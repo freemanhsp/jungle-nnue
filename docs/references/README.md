@@ -1,6 +1,8 @@
 # 本地参考资料索引
 
-来源、路径、校验值与页数见 [manifest.json](manifest.json)，路径相对于主项目根目录。原始资料保留原文，原始规划不代表已经实现的功能或实验结果。
+来源、路径、校验值、页数与下载状态见 [manifest.json](manifest.json)。清单中的所有 `local_path` 均相对于主项目根目录。正式参考源码快照位于 `reference-sources/`，随 Git 管理；外层 `../references/` 仅作可选本机暂存。下载顺序与交接方式见 [下载清单](download-plan.md)。
+
+[同步脚本说明](sync.md) 提供批量克隆、更新与固定版本导入命令。外层 `../references/repos/` 保留 Git 克隆以便更新，内层快照提供稳定阅读与交付。
 
 ## 已有资料
 
@@ -19,3 +21,19 @@
 rg -n '累加器|HalfKP|量化' docs/references/text
 rg -n '7-3|17-5|陷阱' docs/references/original/斗兽棋规则说明.md
 ```
+
+## 正式源码快照配置
+
+以下地址来自初始种子资料，本次未联网验证或下载。下表是默认收录配置，实时状态以 manifest、实际文件和 `sync_references.py status` 为准。commit 和具体阅读文件路径在取得源码后记录。
+
+| 候选 | 来源 | 相对主项目的收录路径 | 用途 | 优先级 |
+|---|---|---|---|---|
+| Pikafish | https://github.com/official-pikafish/Pikafish | `reference-sources/pikafish/` | NNUE 推理与搜索接口 | 首批启用 |
+| nnue-pytorch | https://github.com/official-stockfish/nnue-pytorch | `reference-sources/nnue-pytorch/` | 稀疏特征训练与导出 | 首批启用 |
+| doushouqi-engine | https://github.com/scikie/doushouqi-engine | `reference-sources/doushouqi-engine/` | 斗兽棋规则与搜索候选 | 首批启用 |
+
+后续按具体问题选择资料，不要求一次取得全部候选。索引需补充每个主题对应的实际源码文件、固定 commit、许可和规则差异。缓存的网络获取方式根据当时可用条件确定，优先准备源码和文档；模型与数据单独安排。
+
+正式快照完成提交后随主仓库传递，组织约定见 [reference-sources/README.md](../../reference-sources/README.md)。当前尚无已导入的参考源码。
+
+本次整理没有重新验证种子文档中的公开来源声明。第三方实现和学习资料不能作为本项目已实现、已验证或已取得效果的证据。

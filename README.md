@@ -11,3 +11,5 @@
 算法与实验路线将在论文目标确认后确定；当前没有可运行的训练、搜索或算法测试入口。
 
 原始种子、规则附件、NNUE PDF 与逐页可检索文本已归档，入口见 [本地参考资料](docs/references/README.md)。
+
+已建立参考源码同步工具，使用外层 Git 缓存和内层固定版本快照。命令与限制见 [同步说明](docs/references/sync.md)，需要 Python 与 Git。测试入口见 [tests/README.md](tests/README.md)。真实参考库尚未下载，工具已有 10 个通过的本地 Git 集成测试，不访问外部网络。

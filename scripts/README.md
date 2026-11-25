@@ -1,5 +1,7 @@
 # 维护与复现脚本
 
+`sync_references.py` 根据参考 manifest 克隆、更新外层仓库并导入内层源码快照。默认一个命令执行两个步骤，`--update` 显式推进版本，`--dry-run` 只预览。参数、清单维护和测试命令见 [参考同步说明](../docs/references/sync.md)。
+
 `extract_pdf_text.swift` 用于在 macOS 上通过系统 PDFKit 提取 PDF 的逐页文本，不需要下载第三方 PDF 解析库。需要本机 Swift 工具链；首次编译可能需要一些时间。
 
 从主项目目录运行：

@@ -1,0 +1,3 @@
+# Keep reference snapshots in Git while excluding them from broad rg scans.
+/reference-sources/*
+!/reference-sources/README.md

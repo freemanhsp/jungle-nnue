@@ -7,3 +7,5 @@
 主项目使用独立 Git 仓库，分支为 main；初始骨架纳入本地版本管理，尚未设置远程仓库或推送。下一步整理已有资料，讨论论文主要目的与必要交付。
 
 已归档四份原始资料与两份 PDF 文本，校验值见 docs/references/manifest.json。提供 macOS PDFKit 文本提取脚本；Windows/WSL 可以直接使用已归档文本。外部参考库仍未下载。
+
+已实现 manifest 驱动的参考同步工具、批量下载、固定版本、显式更新、离线导入和本地改动保护，测试入口见 [tests/README.md](../tests/README.md)。此前 10 个本地 Git 集成测试已通过；真实外部仓库下载与 Windows/WSL 实机验证尚未执行。
