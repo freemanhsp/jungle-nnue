@@ -1,0 +1,3 @@
+# Third-party caches: use rg --no-ignore with a specific path when needed.
+/references/repos/
+/references/documents/

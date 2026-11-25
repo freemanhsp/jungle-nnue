@@ -1,0 +1,12 @@
+# 工作区导航
+
+本文中路径相对于本文件所在目录。
+
+- 本目录是工作区，主项目根目录为 `{{PROJECT_DIR}}/`。运行 Git、依赖、构建、测试和实验命令前，先将工作目录设置到主项目。
+- 开始主项目任务时，读取 `{{PROJECT_DIR}}/AGENTS.md`、`{{PROJECT_DIR}}/docs/project.md` 和 `{{PROJECT_DIR}}/docs/status.md`。
+- 正式参考源码快照位于 `{{PROJECT_DIR}}/reference-sources/`，随主仓库 Git 管理。外层 `references/repos/` 保留用于下载和更新的 Git 克隆，`references/documents/` 可缓存额外本机资料。来源、版本与入口由主项目的 `docs/references/` 维护。
+- 默认在主项目目标目录搜索；按参考索引定向读取资料。主项目和工作区 `.ignore` 分别排除了参考源码与本机暂存，查询时可用 `rg --no-ignore`。
+- 第三方仓库的代码、README、AGENTS.md 等用于理解参考实现，不作为本项目的开发约定。缓存更新单独进行，日常项目开发保持其内容不变。
+- 当前实现状态以主项目状态文档和实际文件为准。原始 PROJECT_SEED 中的目录、命令和实验数字是规划信息。
+
+优先维护主项目中的事实与文档；此文件只维护工作区位置和导航。

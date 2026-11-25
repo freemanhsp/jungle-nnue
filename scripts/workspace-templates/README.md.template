@@ -1,0 +1,20 @@
+# 斗兽棋 NNUE 研究工作区
+
+本目录组织毕业设计主项目与本机参考资料。主项目位于 [`{{PROJECT_DIR}}/`]({{PROJECT_DIR}}/README.md)，Git、依赖、开发和实验命令均从主项目目录运行。
+
+```text
+animal-chess/
+├── AGENTS.md       # 工作区导航
+├── {{PROJECT_DIR}}/    # 毕业设计主 Git 仓库
+└── references/     # 可选本机原始下载与额外资料暂存
+```
+
+首次了解项目，依次阅读主项目的 [目标]({{PROJECT_DIR}}/docs/project.md)、[状态]({{PROJECT_DIR}}/docs/status.md) 和 [开发约定]({{PROJECT_DIR}}/AGENTS.md)。外部资料从 [参考索引]({{PROJECT_DIR}}/docs/references/README.md) 查询。
+
+可以打开整个工作区，也可以直接打开 `{{PROJECT_DIR}}/` 开发。工作区本身不建立 Git 仓库。工作区的 `.ignore` 会排除第三方缓存，定向查询缓存时使用 `rg --no-ignore`。
+
+正式参考源码快照位于主仓库的 `reference-sources/`，完成提交后随 Git 交付。首批仓库和下载交接方式见 [下载清单]({{PROJECT_DIR}}/docs/references/download-plan.md)。
+
+初始 `jungle_nnue_codex_seed/` 的四份文件已原样归档至主项目的 `docs/references/original/`，迁移原因和路径见 [目录决策]({{PROJECT_DIR}}/docs/decisions/0001-workspace-layout.md)。
+
+外层导航模板随主仓库保存。新设备可以运行主项目的 `scripts/init_workspace.py` 建立同样的导航与缓存目录，已有文件会保留。详见 [跨设备说明]({{PROJECT_DIR}}/docs/setup.md)。

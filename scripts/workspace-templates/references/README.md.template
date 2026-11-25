@@ -1,0 +1,19 @@
+# 本机参考缓存
+
+`repos/` 保留可克隆与更新的第三方 Git 工作副本，也可暂存手工下载，`documents/` 可存放额外外部文档。本目录是本机缓存。正式参考快照收录到主仓库的 `reference-sources/`，随主仓库 Git 交付。资料状态以主项目参考清单和实际文件为准。
+
+参考清单由主项目的 [索引](../{{PROJECT_DIR}}/docs/references/README.md) 与 [manifest.json](../{{PROJECT_DIR}}/docs/references/manifest.json) 维护；清单中的 `local_path` 相对于 `{{PROJECT_DIR}}/`。
+
+本机暂存位于主 Git 仓库之外。新设备通过主仓库取得正式快照即可；需要额外暂存资料时再单独复制或取得。下载交接方式见主项目的 [下载清单](../{{PROJECT_DIR}}/docs/references/download-plan.md)。
+
+新增或更新缓存时记录来源、commit/文档版本、许可、用途和验证状态。保留原仓库的说明与许可文件。训练数据和模型权重应单独记录来源和大小，不随源码缓存默认下载。
+
+使用主项目的 [同步脚本](../{{PROJECT_DIR}}/docs/references/sync.md) 可批量取得或更新 Git 克隆，再导出固定版本快照。新增参考仓库通过主项目 manifest 配置，无需修改本目录说明。
+
+从工作区查询某个已下载仓库的示例：
+
+```sh
+rg --no-ignore -n 'Accumulator' references/repos/pikafish/src
+```
+
+这是相应缓存存在后的查询示例。第三方实现不代表已通过本项目的规则或数值一致性验证。
