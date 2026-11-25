@@ -9,3 +9,5 @@
 项目使用 Python 3.10+，包源码位于 src/jungle_nnue/，依赖和打包配置维护在 pyproject.toml。engine/ 暂作引擎候选位置，具体语言职责仍待确定。大数据、权重与运行输出放在 Git 忽略的 artifacts/。
 
 算法与实验路线将在论文目标确认后确定；当前没有可运行的训练、搜索或算法测试入口。
+
+原始种子、规则附件、NNUE PDF 与逐页可检索文本已归档，入口见 [本地参考资料](docs/references/README.md)。

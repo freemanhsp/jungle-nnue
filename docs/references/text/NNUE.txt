@@ -1,0 +1,2894 @@
+
+--- Page 1 ---
+NNUE
+前言
+本文件包含的内容：
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+技术内容
+NNUE 及其原理的详细描述
+简明的线性代数基础回顾
+输入定义和因式分解
+适用于 NNUE 网络的组件（层）
+推理代码和优化
+量化的数学原理和实现
+接近可投入生产的优化代码
+PyTorch 训练器的实现（包含重要的 CUDA 内核）
+架构考量和历史
+本文件不包含的内容：
+•
+•
+•
+目录
+•
+•
+•
+网络训练教程（请参见 Wiki 页面）
+数据集、优化器、超参数
+实验结果日志
+前言
+目录
+基础
+◦
+什么是 NNUE？
+◦
+▪
+量化 101 及其重要性
+NNUE 中有哪些有用的层？
+▪
+▪
+▪
+▪
+▪
+▪
+线性层
+具有稀疏输入的线性层
+剪辑 ReLU 层
+Sigmoid 函数
+Quantmoid4
+池化层
+◦
+◦
+◦
+一个简单的输入特征集。
+一个简单的 NNUE 网络
+关于网络规模和代价的考量。
+▪
+▪
+▪
+累加器
+特征集
+第一组隐藏神经元
+后续层
+◦
+◦
+HalfKP
+▪
+多重视角和多重累加器
+▪
+如何组合多个累加器的视角？
+1
+
+--- Page 2 ---
+•
+•
+•
+▪
+▪
+每个视角应使用哪组权重？
+HalfKP 示例及网络示意图
+前向传递实现
+◦
+◦
+◦
+◦
+◦
+◦
+示例网络
+层参数
+累加器
+刷新累加器
+更新累加器
+ClippedReLU
+综合示例
+使用 PyTorch 训练网络
+模型定义
+◦
+◦
+准备输入
+◦
+▪
+▪
+线性层
+▪
+▪
+解析训练数据集并传输到 Python 端
+训练批次结构和通信
+特征分解
+▪
+“K” 因子
+▪
+“HalfRelativeKP” 因子
+分解器的实际效果
+▪
+▪
+虚拟特征合并
+其他分解因子
+◦
+▪
+损失函数及其应用
+▪
+▪
+▪
+▪
+目标
+将评估从 CP 空间转换到 WDL 空间
+沿评估轴使用对局结果
+均方误差（MSE）
+▪
+▪
+▪
+交叉熵
+损失
+梯度
+▪
+▪
+损失
+梯度
+量化
+◦
+Stockfish 的量化方案
+◦
+▪
+特征变换层
+▪
+线性层
+▪
+ClippedReLU
+量化数学及其适用性
+◦
+◦
+实现
+▪
+▪
+特征变换层
+▪
+▪
+特征变换层
+线性层
+优化后的实现
+▪
+m256_process_chunk
+具有分块稀疏输入的线性层
+线性层
+▪
+m256_add_dpbusd_epi32
+▪
+m256_haddx4
+具有稀疏输入的线性层
+▪
+▪
+▪
+几率优化
+2
+
+--- Page 3 ---
+▪
+▪
+▪
+具有稀疏输入的线性层（替代方法）
+▪
+m256_process_chunk_alternative
+具有稀疏输入和分块稀疏输出的线性层
+ClippedReLU
+int16 -> int8
+▪
+▪
+int32 -> int8
+▪
+▪
+Quantmoid4
+池化层
+平均池化
+◦
+▪
+▪
+▪
+在训练过程中考虑量化
+最大池化
+乘积池化
+▪
+范围
+▪
+▪
+▪
+在优化器内部处理
+在优化器外部处理
+考虑虚拟层（分解）
+▪
+非可微层
+▪
+针对训练的安全混合 Quantmoid4 自定义内核
+•
+优化训练器（CUDA）
+◦
+◦
+使用自定义 CUDA 内核
+特征变换层
+▪
+▪
+▪
+▪
+新的数据加载器
+特征变换层前向内核
+特征变换层反向内核
+FeatureTransformerSlice 层
+•
+架构和新方向
+◦
+◦
+◦
+◦
+◦
+简单的 HalfKP Stockfish 架构
+HalfKAv2 特征集
+HalfKAv2_hm 特征集
+部分特征变换层直接传递到输出
+•
+多个 PSQT 输出和多子网络
+历史上的 Stockfish 评估网络架构
+◦
+◦
+◦
+◦
+◦
+◦
+◦
+◦
+◦
+“SFNNv9” 架构
+“SFNNv8” 架构
+“SFNNv7” 架构
+“SFNNv6” 架构
+“SFNNv5” 架构
+“SFNNv4” 架构
+“SFNNv3” 架构
+“SFNNv2” 架构
+“SFNNv1” 架构
+基础
+什么是 NNUE？
+NNUE（ƎUИИ，高效可更新神经网络 Efficiently Updatable Neural Network）是一种神经网络架构，广义上
+讲，它利用了连续评估之间网络输入只有极小变化的特点。该架构由 发明用于将棋，并于 2018 年5月
+Yu Nasu
+3
+
+--- Page 4 ---
+由磯崎元洋（Motohiro Isozaki）将其集成到 YaneuraOu 中；2019 年6月， 将其移植到国际象棋并用于
+Stockfish。但该架构同样适用于许多其他棋类游戏，甚至可能扩展到其他领域。NNUE 的运作基于以下原则：
+1.
+2.
+3.
+网络的非零输入应相对较少。
+连续评估之间，输入应尽可能少地变化。
+网络应足够简单，以便能够在整数域中以低精度进行推理。
+遵循第1条原则意味着，当网络规模扩大时，其输入必须变得稀疏。目前最优的架构输入稀疏度在 0.1% 左右。
+少量非零输入为网络的评估时间设置了较低的上限，即使网络必须完整评估时也是如此。这是 NNUE 网络可以
+在保持极快评估速度的同时具备较大规模的主要原因。
+遵循第2条原则（假设已经满足第一条）就有办法高效地更新网络（至少是网络中计算代价高的部分），而无需
+每次都完整地重新评估网络。其利用了棋盘状态每次走子只发生微小变化这一事实。相比第一条原则，这一点
+的重要性略低，而且具体实现可以选择是否利用此特性，但在那些善加利用的实现中，这一点确实带来了可观
+的性能提升。
+遵循第3条原则使我们能够在常见硬件上获得最大性能，并使模型特别适合低延迟 CPU 推理，这对于传统的棋
+力引擎是必要的。
+总体而言，NNUE 的这些原则也适用于计算代价高的深层网络，但它们在快速的浅层网络中表现尤为出色。这
+类浅层网络适合低延迟的 CPU 推理，无需批处理和专用加速器。目标性能是每线程每秒数百万次评估。这是一
+种极端的使用场景，需要极端的解决方案，而最重要的就是量化。
+量化 101 及其重要性
+量化是将神经网络模型从浮点域转换为整数域的过程。NNUE 网络被设计为能够在低精度整数域中快速评估，
+并可充分利用现代 CPU 的 int8/int16 指令性能。为了实现引擎的最高棋力，浮点数并不是可行的选择，因为与
+浮点相比，整数计算速度极快，而浮点提供的精度提升却很有限（尽管由于浮点实现更简单，一些引擎仍使用
+浮点表示）。量化不可避免地会引入误差，并且网络越深误差累积越多。然而对于相对浅层的 NNUE 网络而
+言，这种误差可以忽略不计。我们将在文档后面更详细地讨论量化。在此之前，我们将使用浮点数而非整数来
+讨论，因为在进入实际代码优化之前，这并不影响理解。此处强调量化，是为了让读者意识到 NNUE 的最终目
+标，因为它是塑造 NNUE 模型、决定可行与不可行方案的最大因素。
+NNUE 中有哪些有用的层？
+NNUE 倚赖可在低精度环境中以简单算术实现的简易层。这意味着线性层（全连接层，基本等同于矩阵乘法）
+和 ClippedReLU 层（0 到 1 区间的截断 ReLU）特别适用于此。此外，一些池化层（乘积/平均/最大）或对更复
+杂激活函数的近似（如 Sigmoid）的层也适用，不过并不常用。
+通常，这类网络被保持在浅层（2-4 层）结构，因为大部分知识都存储在第一层（该层利用了输入的稀疏性以保
+持高效），而在经过第一层之后，网络需要急剧缩小宽度才能满足性能要求（在网络后部再增加更深层的好处
+会被前面大层的影响所抵消）。
+线性层
+线性层（全连接层）只是简单的矩阵乘法。它可以高效实现，支持稀疏输入，并提供良好的容量。线性层接受
+大小为 in_features 的输入向量，产生大小为 out_features 的输出向量。其运算为 y = A * x + b ，其
+中：
+•
+•
+x ：大小为 in_features 的输入列向量
+A ：大小为 (out_features, in_features) 的权重矩阵
+4
+
+--- Page 5 ---
+•
+•
+b ：大小为 out_features 的偏置列向量
+y ：大小为 out_features 的输出列向量
+矩阵向量乘法
+具有稀疏输入的线性层
+矩阵乘法 A * x 从概念上可以简化为：“如果 x[i] 不为零，那么取矩阵 A 的第 i 列，将其乘以 x[i] 并
+加到结果中”。这样就不言自明：每当输入的某个元素为零时，我们就可以跳过权重矩阵的整列计算。这意味
+着我们只需处理输入向量中非零值对应的那几列权重。即使权重矩阵可能有成千上万的列，但对于每个棋局位
+置，我们只关心其中极少的一部分！这就是为什么第一层可以设计得如此之大。
+矩阵与稀疏向量乘法
+剪辑 ReLU 层
+这是一种基于普通 ReLU 的激活函数，但不同之处在于它在下限和上限上都进行了截断。公式为 y =
+min(max(x, 0), 1)。
+剪辑 ReLU
+该层的作用是为网络增加非线性。如果网络只有线性层，那么这些层可以折叠为一层，因为几个矩阵相乘后仍
+可得到一个矩阵，相当于一层即可完成所有线性变换。
+理想情况下，应使用普通 ReLU 代替 ClippedReLU，但由于采用了激进的量化，需要降低隐藏层输入的动态范
+围，因此将值截断至 1 对性能非常重要。
+Sigmoid
+这是一种与 [剪辑] ReLU 相反的平滑激活函数。其公式为 y = 1/(1 + e^{-k x}) ，其中 k 是控制曲线“展
+开”程度的参数。
+Sigmoid 函数
+与剪辑 ReLU 相比，它主要有两个区别：
+1.
+2.
+Sigmoid 是平滑的，在整个定义域内可导，也就是说不存在梯度完全消失的情况。
+Sigmoid 是非线性的，输出值趋近于 0 或 1 但永远不达到这两个极值。
+通常，此函数相比 ReLU 能让网络学到更多东西，但其计算代价高，而且不适合在整数域中进行评估。不过，
+它为改进提供了一个良好的起点……。
+Quantmoid4
+由于 Sigmoid 计算开销太大，我们需要寻找替代方案。其中一个替代方法是使用近似函数。恰好
+sigmoid(4x) （通过特定方式缩放到整数域）可以被一个简单的分段二次函数很好地近似，该函数只需要加
+法、乘法和位移操作即可实现。因为此近似的主要目的是在量化实现中直接使用，所以我们将介绍一个特定变
+体，其输出范围为 [0, 126] （输入也相应缩放）。之所以选择 126 作为上限，是因为这是最大偶数的 8 位整
+数，我们希望 x=0 时输出值正好位于中点。其方程如下：
+Quantmoid4 方程
+5
+
+--- Page 6 ---
+注意，针对正负 x 的方程几乎是相同的。这种相似性使得尽管有两个分支，我们仍可以实现无分支的实现。
+结果曲线如下图所示（同时绘制了缩放后的 sigmoid(4x) 供对比）：
+Quantmoid4 曲线
+其缺点是失去了平滑性，并且输出很早就向 0/1 离散化。然而，这种“离散化”带来的实际误差可以忽略不
+计。
+一旦我们实现并优化该函数，会有更多有趣的内容，所以我们会在后面的量化优化实现部分再回到这个层。
+池化层
+有时我们希望降低输入维度，以使层的规模更易于处理。例如，与其使用 1024->8 这样非常窄的输出层，不如
+采用 512->16 。池化层可以通过降低维度提供一些灵活性。
+池化层通过对不重叠的输入片段应用某个函数 F 来工作，其中 F 的输入数量多于输出数量。例如，可以让
+F 取连续的2个输入并产生1个输出，从而将神经元数量减半。
+可以考虑以下几种类型的池化层：
+1.
+2.
+3.
+平均池化 - 输出输入的平均值。适用于任意数量的输入。
+最大池化 - 输出输入中的最大值。适用于任意数量的输入。
+乘积池化 - 输出输入的乘积。此方法由 Stockfish 引入，在通用的机器学习中并不常见。仅当有2个输入
+时效果较好。有趣的是，它似乎具有类似于 Sigmoid（Quantmoid4）的效果：它增加了网络的容量，
+而其他池化层只能减小维度。
+一个简单的输入特征集
+为了便于说明，我们考虑一个基于棋子位置的简单输入集合。我们称之为 “A” 特征集，因为它们表示“所有
+棋子 (All pieces)”的信息。
+棋盘有 64 个格子，6 种棋子类型（兵、马、象、车、后、王），2 种颜色（白方、黑方）。我们希望将棋子的
+位置编码为输入，因此每个输入对应一个 (格子, 棋子类型, 颜色) 元组。共有 64 * 6 * 2 = 768 个这样的元
+组。如果在格子 S 上有一个颜色为 C 、类型为 P 的棋子，我们将输入 (S, P, C) 置为 1，否则置为 0。尽
+管输入总数有 768 个，但在任意合法的国际象棋局面中最多只有 32 个非零输入，因为棋盘上最多只有32个棋
+子。而且任何一步走子最多只会改变 4 个输入（如王车易位），平均变化应低于 3 个。
+输入的二值性和稀疏性在传递给神经网络时可以加以利用——输入可以仅用特征（索引）列表来表示，因为其
+他位置的值均为 0，并且我们知道每个活动特征对应的值都是 1。
+让我们看一个示例局面： 1k6/8/8/8/3r4/2P5/8/K7 w - - 0 1。
+在上述棋盘位置，我们有 4 个活跃特征：
+•
+•
+•
+•
+(A1, king, white)
+(C3, pawn, white)
+(B8, king, black)
+(D4, rook, black)
+6
+
+--- Page 7 ---
+现在考虑走棋：白兵从 C3 移到 C4。唯一失效的特征是 (C3, pawn, white) ，需要将其替换为 (C4, pawn,
+white)。
+再考虑一步吃子走棋：白兵从 C3 吃到 D4（记作 cxd4）。这步中，兵移动了，因此和前例一样我们移除 (C3,
+pawn, white) 并添加 (D4, pawn, white) ；另外，黑车被吃掉从棋盘移除，所以我们也要移除 (D4, rook,
+black) 。这仍然比从头重新构建输入的工作量小！
+一个简单的 NNUE 网络
+我们将使用前文的 “A” 特征集，所以我们有 768 个输入特征。为说明起见，网络包含 3 个线性层，依次为
+768->8、8->8、8->1。所有层都是线性层，且所有隐藏神经元使用剪辑 ReLU 激活函数。下图展示了该架构：
+A[768]->8->8->1 架构图
+网络从左向右传播。第一层是拥有 768 个输入的大型全连接层，但对每个局面而言，只有很小一部分输入为非
+零 —— 这允许利用稀疏矩阵-向量乘法来优化计算。隐藏层规模小得多，始终采用密集的矩阵-向量乘法计算。
+在最后，我们得到 1 个输出，通常经过训练后代表该局面的评价分（以厘步计分，或与其成比例）。
+关于网络规模和代价的考量
+选择合适的架构非常棘手，因为这涉及准确性和性能之间的权衡。较大的网络能提供更精确的评估，但其速度
+影响可能在实战中完全抵消精度提升。例如，Stockfish 从 256x2->32->32->1 架构逐步过渡到了 1024x2->8-
+>32->1 。
+特征集
+选择特征集时，人们可能倾向于引入复杂的领域知识，但由于涉及的代价，简单方案反而更具吸引力。后文将
+详细解释的 HalfKP 特征集非常简单、快速且效果足够好。更复杂的特征集也有人尝试过，但通常无法弥补性能
+上的损失。HalfKP 特征易于计算，而且在不同局面之间变化很小。
+特征集规模也需要考虑。对于 256x2->32->32->1 架构，HalfKP 输入在第一层大约需要 1000 万个参数，量化
+后大小约为 20MB。对部分用户来说，拥有一个可能包含数亿参数的超大型特征集未必是问题，但对典型用户而
+言就不太方便了。而且，增大特征集规模可能降低某些实现的训练速度，并肯定会增加收敛所需时间。
+第一组隐藏神经元
+第一层的输出数量是最关键的参数，同时对速度和模型大小影响最大。该参数带来的代价有两方面：一是它增
+加了每次更新累加器所需的运算量；二是对于优化实现，需要考虑可用寄存器的数量 —— 在 Stockfish 中，超
+过 256 个神经元就需要对特征索引进行多次遍历，因为 AVX2 没有足够的寄存器。第一组隐藏神经元的数量也
+部分决定了第一层稠密线性层的大小，而第一层的计算成本对总成本影响很大。
+后续层
+与典型机器学习网络不同，大部分知识在此类网络中都存储于第一层。因此，在接近输出端再增加小型层对准
+确率提升不大，甚至在采用量化时会因误差累积而产生负面影响。NNUE 网络异常浅薄，并且保持后续层规模
+较小可以提升性能。
+7
+
+--- Page 8 ---
+累加器
+尽管我们已经注意到不同局面之间只有少量输入会变化，但我们尚未利用这一点。回想线性层其实就是对若干
+权重矩阵列的累加。那么，与其为每个新局面重新计算第一层隐藏神经元，我们可以将其作为局面状态的一部
+分存储，并在每步走棋时根据被添加或移除的特征来更新它！我们只需处理两种简单情况：
+1.
+2.
+某特征 某特征 i 从输入中移除（由 1 变为 0） —— 从累加器中减去权重矩阵的第 i 列。
+i 添加到输入中（由 0 变为 1） —— 将权重矩阵的第 i 列加到累加器中。
+对于单步走棋，找出哪些 “A” 特征改变是很简单的——我们知道哪枚棋子走动了，以及它从哪里移动到哪
+里。吃子和升变可以视为棋子从棋盘上消失或憑空出现的情况。
+但需要注意的是，如果使用浮点值，反复执行加法和减法会引入误差，并随着每步走棋累积。这需要仔细评估
+误差是否足够小，不会影响网络输出结果。值得庆幸的是，理想的实现方式是：在悔棋时不更新累加器，而是
+在搜索栈中存储每个局面的累加器状态。这样误差上界为 O(MAX_DEPTH) ，可以基本忽略不计。
+采用量化后，这个问题不再存在，增量实现可以保持一致性，但此时累加器有可能溢出（无论是否使用增量更
+新）。必须选择合适的量化方案，确保任意可能的活动特征组合之和不超过累加器的最大表示值。
+HalfKP
+HalfKP 是最常见的特征集，其他成功的特征集也都是在其基础上构建的。HalfKP 正好处于规模适中且平均每步
+需要更新的特征极少的甜蜜点上。每个特征是一个四元组 (our_king_square, piece_square, piece_type,
+piece_color) ，其中 piece_type 不包括国王（在 HalfKA 特征集中国王也被包括在内）。也就是说，对于棋
+盘上己方国王的每个位置，都有一组特征 P 表示 (piece_square, piece_type, piece_color) 。这让网络可
+以更好地理解各棋子相对于国王的位置关系。特征总数为 64 * 64 * 5 * 2 = 40960 。（注意，当前
+Stockfish 实现中遗留了将棋的部分，因此多了 64 个未使用的特征，但在本文件中我们忽略它们。）特征索引
+可按如下方式计算：
+p_idx = piece_type * 2 + piece_color
+halfkp_idx = piece_square + (p_idx + king_square * 10) * 64
+需要处理的一个特殊情况是当国王移动时，因为它关联着所有特征。此时所有特征都会变化，因此必须执行一
+次累加器刷新。这使得走国王步的代价更高，但平均而言仍能保持每次评估所需更新次数很低。
+现在，你可能会问：“那是哪个国王呢？”。答案是——双方的国王都要考虑……
+多重视角，多重累加器
+在这里，我们需要分别考虑双方的特征。白方会维护自己的累加器，黑方也维护自己的累加器。实际上，这意
+味着最大活动特征数是单一视角特征集的两倍。更新次数也会翻倍，累加器总大小也会翻倍，但总体而言这种
+牺牲速度换取准确性的做法是值得的。这种方法不可避免地带来一些问题、选项和关于精确模型拓扑的选择。
+我们逐一分析它们。
+8
+
+--- Page 9 ---
+如何组合多个累加器的视角？
+既然我们现在有两个累加器，我们需要以某种方式将它们合并为一个向量继续传递给网络。这个问题可以通过
+两种（或者说三种）方式解决。设白方累加器为 A_w ，黑方累加器为 A_b。
+1.
+2.
+3.
+将 A_w 和 A_b 直接连接， A_w 在前， A_b 在后。这是最简单的方案。在这种情况下，网络输出始
+终是相对于白方视角的评估。
+将 A_w 和 A_b 连接，但如果轮到白方走棋则将 A_w 放在前，否则将 A_b 放前，另一个放后。这样
+做的好处是网络可以学习到Tempo（走棋权重要性）。网络由此可以知道轮到哪一方走，这是国际象棋
+评估中的重要因素，在某些局面会对评估产生巨大影响。此方案中，网络输出始终是相对于执棋方视角
+的评估。
+方法1或2，但不是简单连接而是交替交织：即 A_w[0], A_b[0], A_w[1], A_b[1], ... 。在某些非典
+型架构中这可能有优势，比如并非每次都使用整个合并后的累加器的情况下，交织意味着无论取哪段子
+向量，其中都包含相同数量的白方和黑方信息。例如，当对第一隐藏层应用结构化稀疏时，这种方法可
+能有用，因为结构化稀疏会使后续层仅处理累加器的一个子集。
+每个视角应使用哪组权重？
+我们以相同的方式计算白方和黑方的特征，它们的权重是否有关联？权重可以相关，但不是必须的。不同引擎
+对此有不同处理方式。
+1.
+2.
+双方共用相同的权重。这意味着棋盘状态需要以某种方式转换。例如，白王在 E1 的特征集合应与黑王
+在 E8 的特征集合对应；又如，白王在 G4 应与黑王在 G4 的对应集合不同，否则就乱套了。解决办法是
+将局面镜像翻转，并对黑方视角交换棋子的颜色；这样对于两种视角，棋子位置到特征的映射都是逻辑
+一致的。白王在 E1（白方视角）应等价于黑王在 E8（黑方视角）。你可能认为镜像翻转就是正确方
+法，但国际象棋有垂直对称性，而将棋有旋转对称性。Stockfish 中 HalfKP 的初始实现对黑方采用了旋
+转，这对国际象棋来说可以说并不正确，但结果出人意料地好。
+双方使用不同的权重。白王在 E1 真等同于黑王在 E8 吗？其他棋子呢？可以说，执黑与执白下法不同，
+因此为不同视角使用不同特征似乎有意义。一些引擎就是这么做的，这也完全没问题。唯一的缺点是模
+型规模更大，训练时间略长，但除此之外可能效果更好！这样也完全不必纠结于“镜像还是旋转”，实
+现更简单。
+HalfKP 示例及网络示意图
+类似前文 “A” 特征集的示意图，下面是使用 HalfKP 特征集且权重共用的相同网络的示意图。不同的是两个累
+加器的大小均为 4，因此网络最终形式为 HalfKP[40960]->4x2->8->1。
+我们还是来看先前的示例局面： 1k6/8/8/8/3r4/2P5/8/K7 w - - 0 1。
+现在我们有了两个视角，并分别列出双方的特征。记住特征形式为 (our_king_square, piece_square,
+piece_type, piece_color) ，我们对黑方视角采用了棋盘翻转并颜色取反！（可以将“颜色”理解为“己
+方”或“对方”）
+•
+•
+白方视角： (A1, C3, pawn, white)， (A1, D4, rook, black)
+黑方视角： (B1, C6, pawn, black)， (B1, D5, rook, white)
+现在网络示意图就更有意思了：
+HalfKP[40960]->4x2->8->1
+9
+
+--- Page 10 ---
+前向传递实现
+在本节中，我们将展示一个如何在简单国际象棋引擎中实现模型推理的例子。为简单起见，我们将使用浮点值
+进行说明。输入特征的生成不在本实现讨论范围内。
+示例网络
+我们采用一个更加通用定义的网络，架构为 FeatureSet[N]->M*2->K->1 。因此各层如下：
+1.
+2.
+3.
+4.
+5.
+L_0 : 线性层，维度 N->M
+C_0 : 剪辑 ReLU 层，大小 M*2
+L_1 : 线性层，维度 M*2->K
+C_1 : 剪辑 ReLU 层，大小 K
+L_2 : 线性层，维度 K->1
+层参数
+线性层有两个参数 —— 权重和偏置。我们分别称它们为 L_0.weight 和 L_0.bias 。线性层还包含输入和输出
+数量，分别保存在 L_0.num_inputs 和 L_0.num_outputs 中。
+这里必须提到权重矩阵的存储布局。对于稀疏乘法而言，列优先（内存中按列连续存储）布局更有利，因为我
+们是按列相加。但对于密集乘法，则未必如此，行优先布局也许更优。在此我们先坚持使用列优先布局，但在
+讨论量化和优化时可能会再考量行优先布局。现在，我们假设可以通过 L_0.weight[column_index]
+[row_index] 来访问各个权重元素。
+我们展示的代码非常接近 C++ 实现，但可能省略一些技术细节。
+累加器
+累加器可用一个数组来表示，并与其他局面状态信息一起存储在搜索栈中。
+struct NnueAccumulator {
+// 两个大小为 M 的向量。v[0] 用于白方视角，v[1] 用于黑方视角。
+float v[2][M];
+// 在后续代码片段中将用到这个重载运算符以简化访问语法
+float* operator[](Color perspective) {
+return v[perspective];
+}
+};
+累加器可选择在评估时延迟更新，或者每步走棋后立即更新。在这里无关紧要，但无论怎样必须以某种方式更
+新。对于更新操作，有两种情况，如前所述：
+1.
+2.
+必须从头计算累加器。
+重用之前的累加器，仅更新发生变化的特征。
+10
+
+--- Page 11 ---
+刷新累加器
+void refresh_accumulator(
+const LinearLayer& layer, // 总是 L_0
+NnueAccumulator& new_acc, // 用于存储结果的新累加器
+const std::vector<int>& active_features, // 该局面激活特征的索引列表
+Color perspective // 要刷新的视角
+) {
+// 首先复制层的偏置，这是我们的起点
+for (int i = 0; i < M; ++i) {
+new_acc[perspective][i] = layer.bias[i];
+}
+// 然后将所有激活特征对应的列累加起来。这正是累加器的作用！
+for (int a : active_features) {
+for (int i = 0; i < M; ++i) {
+new_acc[perspective][i] += layer.weight[a][i];
+}
+}
+}
+更新累加器
+void update_accumulator(
+const LinearLayer& layer, // 总是 L_0
+NnueAccumulator& new_acc, // 提供存储空间，用于存储新的累加器
+// （相关部分将被覆盖）
+const NnueAccumulator& prev_acc, // 前一个累加器（要被复用的）
+const std::vector<int>& removed_features, // 被移除的特征索引列表
+const std::vector<int>& added_features, // 被添加的特征索引列表
+Color perspective // 要更新的视角（注意我们有两个视角，
+// 可能出现一种视角需要更新而另一种需要完全刷新）
+) {
+// 首先复制之前的累加器值，作为我们的起点
+for (int i = 0; i < M; ++i) {
+new_acc[perspective][i] = prev_acc[perspective][i];
+}
+// 减去被移除特征的权重
+for (int r : removed_features) {
+for (int i = 0; i < M; ++i) {
+// 直接减去第 r 列
+new_acc[perspective][i] -= layer.weight[r][i];
+}
+}
+// 对于添加的特征则执行类似操作，但将权重加上去
+for (int a : added_features) {
+for (int i = 0; i < M; ++i) {
+11
+
+--- Page 12 ---
+new_acc[perspective][i] += layer.weight[a][i];
+}
+}
+}
+就是这样！很简单，不是吗？
+线性层
+线性层就是简单的向量-矩阵乘法，你可能会问这有什么复杂的吗？目前没什么复杂的，但当涉及优化时情况就
+会变得复杂。现在我们暂不优化，但至少编写一个利用权重矩阵列优先布局的版本。
+float* linear(
+const LinearLayer& layer, // 所使用的层。我们这里有两层：L_1 和 L_2
+float* output, // 已分配好用于存放结果的输出缓冲区
+const float* input // 输入，即前一个剪辑 ReLU 层的输出
+) {
+// 首先将偏置复制到输出，我们之后会在此基础上累加各列的贡献
+for (int i = 0; i < layer.num_outputs; ++i) {
+output[i] = layer.bias[i];
+}
+// 还记得之前那张彩虹图吗？就是在这里体现。
+// 我们逐列累加，按输入值对列进行缩放后加到输出中。
+for (int i = 0; i < layer.num_inputs; ++i) {
+for (int j = 0; j < layer.num_outputs; ++j) {
+output[j] += input[i] * layer.weight[i][j];
+}
+}
+// 返回指向输出缓冲区当前末尾的指针
+return output + layer.num_outputs;
+}
+ClippedReLU
+float* crelu(
+int size, // 不需要特定的层结构，只需元素数量
+float* output, // 已分配好用于存放结果的输出缓冲区
+const float* input // 输入，即前一个线性层的输出
+) {
+for (int i = 0; i < size; ++i) {
+output[i] = min(max(input[i], 0), 1);
+}
+return output + size;
+}
+12
+
+--- Page 13 ---
+综合示例
+下面用一个粗略的伪代码将上述部分串起来。特征索引的生成留给读者自行练习。
+void Position::do_move(...) {
+... // 执行走棋的动作
+for (Color perspective : { WHITE, BLACK }) {
+if (needs_refresh[perspective]) {
+refresh_accumulator(
+L_0,
+this->accumulator,
+this->get_active_features(perspective),
+perspective
+);
+} else {
+update_accumulator(
+L_0,
+this->accumulator,
+this->get_previous_position()->accumulator,
+this->get_removed_features(perspective),
+this->get_added_features(perspective),
+perspective
+);
+}
+}
+}
+float nnue_evaluate(const Position& pos) {
+float buffer[...]; // 分配足够空间存放结果
+// 首先我们需要准备输入！将执棋方的累加器放在前，不执棋的一方放在后。
+float input[2*M];
+Color stm = pos.side_to_move;
+for (int i = 0; i < M; ++i) {
+input[ i] = pos.accumulator[ stm][i];
+input[M+i] = pos.accumulator[!stm][i];
+}
+float* curr_output = buffer;
+float* curr_input = input;
+float* next_output;
+// 依次计算每一层，并将输入和输出的指针前移。
+// 最后一层的输出将成为下一层的输入。
+next_output = crelu(2 * L_0.num_outputs, curr_output, curr_input);
+curr_input = curr_output;
+curr_output = next_output;
+next_output = linear(L_1, curr_output, curr_input);
+13
+
+--- Page 14 ---
+curr_input = curr_output;
+curr_output = next_output;
+next_output = crelu(L_1.num_outputs, curr_output, curr_input);
+curr_input = curr_output;
+curr_output = next_output;
+next_output = linear(L_2, curr_output, curr_input);
+// 完成计算。最后一层应已将一个值写入 *curr_output 所指位置。
+return *curr_output;
+}
+（译者注：“And that's it! That's the whole network. What do you mean you can't use it?! OH
+RIGHT, you don't have a net trained, what a bummer.”此处为原文的调侃语气，在翻译中省略。）
+使用 PyTorch 训练网络
+这一部分将非常简短，毕竟这是在 nnue-pytorch 仓库中的内容，你可以直接查阅代码！我们不会解释 PyTorch
+的工作机制，但会说明一些基础知识以及为了适应这个特殊用例所需注意的细节。
+我们继续使用前向传递实现中相同的网络架构。
+模型定义
+PyTorch 内置了线性层类型，所以定义模型非常简单。
+class NNUE(nn.Module):
+def __init__(self):
+super(NNUE, self).__init__()
+self.ft = nn.Linear(NUM_FEATURES, M)
+self.l1 = nn.Linear(2 * M, N)
+self.l2 = nn.Linear(N, K)
+# 输入是整个一个 batch！
+# `stm` 表示是否轮到白方走棋。1 = 是, 0 = 否。
+def forward(self, white_features, black_features, stm):
+w = self.ft(white_features) # 白方视角
+b = self.ft(black_features) # 黑方视角
+# 记住我们根据执棋方排列两个视角的累加器。
+# 因此通过在张量间插值可以得到两种可能顺序。
+accumulator = (stm * torch.cat([w, b], dim=1)) + ((1 - stm) * torch.cat([b, w], dim=1))
+# 运行线性层，并使用 clamp_ 作为剪辑 ReLU
+l1_x = torch.clamp(accumulator, 0.0, 1.0)
+14
+
+--- Page 15 ---
+l2_x = torch.clamp(self.l1(l1_x), 0.0, 1.0)
+return self.l2(l2_x)
+幸好，PyTorch 通过自动微分自动处理了反向传播。很棒吧！现在最棘手的部分也许会让人意外，那就是如何
+提供数据。
+准备输入
+这里有两个主要瓶颈：
+1.
+2.
+解析训练数据集
+准备张量输入
+解析训练数据集并传输到 Python 端
+你也许想用 Python 来实现这一部分。确实可以，但可惜的是，这样会慢得离谱，差几个数量级都不止。在
+nnue-pytorch 项目中，我们采用 C++ 创建了一个共享库，用来实现非常快速的训练数据解析，并以便于快速转
+换为输入张量的形式提供数据。
+我们使用 Ctypes 来实现 C 与 Python 的交互。如果你需要更多示例，Seer 的训练器 使用了 pybind11。实际
+上，任何能从 Python 调用 C 函数并传递指针的方法都可以。也可以使用其他语言，但记住只有 C 的 ABI 是稳
+定的，这使事情更简单、更具可移植性。所以如果你想用 C++（我们这里就是这样），务必要将导出的函数声
+明为 extern "C" 。
+数据读取器在创建时传入文件，然后会创建指定数量的工作线程，它们异步地处理数据并准备完整的批次。这
+些批次随后传递到 Python 端并转换为 PyTorch 张量。一次仅处理一个样本是不可行的，必须通过产生完整批
+次的方式来提高效率。你可能会问为什么。PyTorch 可以将多个张量组成一个批次，这有什么问题呢？我们来
+看看……
+还记得输入是稀疏的吗？假设批量大小为 8192。如果我们传入 8192 个稀疏张量并试图将它们组成一个批次，
+会发生什么？PyTorch 自己并不擅长做这件事，我们需要帮它一把。最好的方法是构造一个涵盖整个批次的大
+型二维稀疏输入张量。它有两个稀疏维度，索引为 (position_index, feature_index) 。这很简单，性能也
+好，而且不需要创建临时张量！更妙的是，一开始就以整个批次的形式组织，还意味着我们可以减少分配次
+数，并为批次部分使用更好的内存布局。
+因此，我们也不能简单地使用 PyTorch 的 DataLoader ，而只是把它当作一个简单的封装。但这些努力是值得
+的。即便一个工作线程通常也能无压力地喂饱高端 GPU。
+训练批次结构和通信
+至少需要包含以下数据：特征（双方视角）、走棋方（用于累加器切片的顺序），以及局面评估（得分）。我
+们来看如何表示这样的批次。
+struct SparseBatch {
+SparseBatch(const std::vector<TrainingDataEntry>& entries) {
+// 批次中的局面数量
+size = entries.size();
+// 整个批次中白方/黑方活跃特征的总数
+15
+
+--- Page 16 ---
+num_active_white_features = 0;
+num_active_black_features = 0;
+// 每个局面轮到走棋的一方。白方=1，黑方=0。
+// 用于在前向传递中确定累加器切片顺序。
+stm = new float[size];
+// 每个局面的分值。即我们将教给网络的值。
+score = new float[size];
+// 活跃特征的索引。
+// 为什么大小要乘以 2？！因为索引是二维的
+// （position_index, feature_index）。可以看作大小为
+// (num_active_*_features, 2) 的矩阵。
+// 重要：必须确保索引是升序排列的。
+// 即首先是第一个局面，然后是第二个、第三个，以此类推。
+// 并且对于单个局面而言，其特征索引也必须是升序的。
+// 后文会解释为什么需要这样。
+white_features_indices = new int[size * MAX_ACTIVE_FEATURES * 2];
+black_features_indices = new int[size * MAX_ACTIVE_FEATURES * 2];
+fill(entries);
+}
+void fill(const std::vector<TrainingDataEntry>& entries) {
+...
+}
+int size;
+int num_active_white_features;
+int num_active_black_features;
+float* stm;
+float* score;
+int* white_features_indices;
+int* black_features_indices;
+~SparseBatch()
+{
+// RAII！或者使用 std::unique_ptr<T[]>，
+// 但请记住只能通过原始指针跨语言边界传递数据，
+// 因为 std::unique_ptr 没有稳定的 ABI。
+delete[] stm;
+delete[] score;
+delete[] white_features_indices;
+delete[] black_features_indices;
+}
+};
+然后在 Python 中：
+16
+
+--- Page 17 ---
+class SparseBatch(ctypes.Structure):
+_fields_ = [
+('size', ctypes.c_int),
+('num_active_white_features', ctypes.c_int),
+('num_active_black_features', ctypes.c_int),
+('stm', ctypes.POINTER(ctypes.c_float)),
+('score', ctypes.POINTER(ctypes.c_float)),
+('white_features_indices', ctypes.POINTER(ctypes.c_int)),
+('black_features_indices', ctypes.POINTER(ctypes.c_int))
+]
+def get_tensors(self, device):
+# 这只是示意。在实际情况下，你可能需要将数据传输到 GPU。
+# 你也可以异步完成这一步，但要确保源数据在拷贝完成前存在。
+# 参考 torch.tensor.to(...) 了解更多信息。
+# 这是将指针转换为 PyTorch 张量的好办法。
+# 需要提供形状信息。记住我们是一整个批次，第一维是批次大小。
+stm_t = torch.from_numpy(
+np.ctypeslib.as_array(self.stm, shape=(self.size, 1)))
+score_t = torch.from_numpy(
+np.ctypeslib.as_array(self.score, shape=(self.size, 1)))
+# 如前所述，索引张量需要转置（不是转置整个稀疏张量！）。
+# 这只是因为 PyTorch 存储稀疏张量索引的方式。
+# 索引还需要是64位整数。
+white_features_indices_t = torch.transpose(
+torch.from_numpy(
+np.ctypeslib.as_array(self.white_features_indices,
+shape=(self.num_active_white_features, 2))
+), 0, 1).long()
+black_features_indices_t = torch.transpose(
+torch.from_numpy(
+np.ctypeslib.as_array(self.black_features_indices,
+shape=(self.num_active_black_features, 2))
+), 0, 1).long()
+# 所有值都是 1，因此我们可以直接创建这些值张量，而无需拷贝。
+white_features_values_t = torch.ones(self.num_active_white_features)
+black_features_values_t = torch.ones(self.num_active_black_features)
+# 魔法时刻到了。我们通过给定非零值（活跃特征索引）及其对应的值（全为 1）
+# 来构造一个稀疏张量。
+# 张量大小是 batch_size * NUM_FEATURES，通常会非常大，
+# 但由于密度 ~0.1%，它占用空间很小且可加快前向计算。
+# 为了获得最大性能，我们做了一些取巧。通常 PyTorch 会检查索引正确性，
+# 这是一个 O(n) 的昂贵操作。但这里我们用 _sparse_coo_tensor_unsafe 跳过了检查。
+white_features_t = torch._sparse_coo_tensor_unsafe(
+white_features_indices_t, white_features_values_t, (self.size, NUM_FEATURES))
+black_features_t = torch._sparse_coo_tensor_unsafe(
+17
+
+--- Page 18 ---
+black_features_indices_t, black_features_values_t, (self.size, NUM_FEATURES))
+# coalescing 是什么？！它确保索引唯一且有序。
+# 现在你大概明白为什么我们之前说输入必须预先有序了。
+# coalesce 通常是 O(n log n) 操作，且非常耗时。
+# 但这里我们**知道**张量已经是合并过的，因此可以直接告诉 PyTorch 直接利用这个假设。
+white_features_t._coalesced_(True)
+black_features_t._coalesced_(True)
+# 这正是 forward() 所需的输出！
+return white_features_t, black_features_t, stm_t, score_t
+# 还需要告诉 ctypes 如何理解这个类型。
+SparseBatchPtr = ctypes.POINTER(SparseBatch)
+特征分解
+让我们再次关注特征。这里我们仔细看看 HalfKP 特征集。回想一下， HalfKP 特征是形如 (king_square,
+piece_square, piece_type, piece_color) 的元组（其中 piece_type != KING ）。
+HalfKP 特征集是通过将 P 特征集针对棋盘上的每个国王格子进行特化而形成的。这使得特征集规模扩大，
+并导致访问变得稀疏很多。这种稀疏性直接影响了训练过程中每个特征被看到的频率，进而对权重学习产生负
+面影响。
+特征分解可以高效地在训练期间关联特征，使每次训练迭代影响更多的特征。这对训练早期尤其重要，因为即
+使是最罕见的特征权重也能很快被赋予合理的初始值。
+特征分解的工作原理是在训练过程中引入一个“虚拟”特征集（相对于“真实”特征集，这里指 HalfKP ），
+该虚拟特征集包含更稠密的特征，每个虚拟特征直接关联一个或多个“真实”特征（重要的是，虚拟特征与其
+关联的真实特征存在冗余）。这些“虚拟”特征仅在训练过程中存在，它们将为所有关联的“真实”特征学习
+一个共同因子。以 HalfKP 为例来看看它是如何工作的。
+如前所述， HalfKP 只是将特征集 P 扩展了 64 倍——针对棋盘上的每个国王位置都复制一遍。因此每个 P
+特征对应 64 个 HalfKP 特征，在训练时虚拟特征将为所有可能的国王位置学习一个 (piece_square,
+piece_type, piece_color) 特征的公共因子。
+由于“虚拟”特征与“真实”特征存在冗余，因此在训练结束后可以将它们的权重合并进“真实”特征的权重
+中。合并的方法直接取决于网络层（特征变换层）的计算方式。
+虚拟特征合并
+那么我们如何合并它们呢？让我们再次看看矩阵-向量乘法的过程。考虑之前的示例局面
+（ 1k6/8/8/8/3r4/2P5/8/K7 w - - 0 1 ）。
+:
+关注特征 (A1, C3, pawn, white) 。现在，我们也添加对应的 P 特征 (C3, pawn, white) 。当输入通过第
+一层时会发生什么呢？
+18
+
+--- Page 19 ---
+accumulator += weights[(A1, C3, pawn, white)];
+accumulator += weights[(C3, pawn, white)];
+这相当于：
+accumulator += weights[(A1, C3, pawn, white)] + weights[(C3, pawn, white)];
+因此，两者关系非常简单。我们只需将每个 P 特征的权重加到其关联的所有 HalfKP 特征的权重上即可完成
+合并！
+其他分解因子
+有时甚至可以加入更多的分解因子。不过需要注意，仅仅添加更多因子未必改善训练，有时甚至会适得其反。
+一般而言，某些分解因子是否有用取决于训练设置和网络本身。这方面总是值得尝试。话虽如此，我们可以考
+虑 HalfKP 的下列额外因子。
+“K” 因子
+国王位置，共 64 个特征。这类因子需要一些小心处理，因为对于单个局面，该特征会重复出现多次 —— 数量
+等于棋盘上的棋子数。例如对于 HalfKP，由于国王位置特征未编码在特征中，引入这个虚拟特征集纯粹是为了
+解决这一缺失。HalfKA 特征集中就不需要这个因子，因为它特意包含了国王位置特征。总体而言，处理这一点
+比较棘手，甚至可能需要在训练中减小这些特征的梯度（否则梯度为 input * weight ，但相对于其它特征而
+言，这些输入的值很大）。
+“HalfRelativeKP” 因子
+在 HalfKP 中我们使用棋子的绝对位置。但如果我们将位置编码为相对于国王的位置会怎样？相对坐标可能有
+15x15 种组合，其中大多数对应多个 HalfKP 特征。HalfRelativeKP 特征索引可以例如这样计算：
+int get_half_relative_kp_index(Color perspective, Square king_sq, Square piece_sq, Piece piece)
+{
+const int p_idx = static_cast<int>(piece.type()) * 2 + (piece.color() != perspective);
+const Square oriented_king_sq = orient_flip(perspective, king_sq);
+const Square oriented_piece_sq = orient_flip(perspective, piece_sq);
+// 文件/行（列/行）的差值范围始终为 -7..7，需要将其映射到 0..15
+const int relative_file = oriented_piece_sq.file() - oriented_king_sq.file() + 7;
+const int relative_rank = oriented_piece_sq.rank() - oriented_king_sq.rank() + 7;
+return (p_idx * 15 * 15) + (relative_file * 15) + relative_rank;
+}
+分解器的实际效果
+特征分解虽然有助于网络泛化，但似乎只在训练早期有用，也就是网络尚未学到什么知识的时候。它加速了训
+练初期并降低了输入的稀疏性（否则某些输入极为罕见）。但随着训练的进行，其重要性迅速下降，在训练后
+期可以移除以加快训练（毕竟它可能会引入大量活跃特征）。
+19
+
+--- Page 20 ---
+损失函数及其应用
+目标
+训练一个网络实际上就是最小化一个损失函数，该函数需要是平滑的，并且在“最优”评估（训练目标）处达
+到最小值。对于 NNUE，我们通过常规的机器学习方法使用梯度下降来实现这一点（也存在非梯度的方法，这
+里不做讨论）。
+将评估从 CP 空间转换到 WDL 空间
+所谓 CP 空间指的是以厘步（或成比例的引擎内部单位）衡量的评估值。WDL 空间指的是 0=负，0.5=和，1=
+胜。
+当然，也可以直接对评估值（CP 空间）应用损失函数，但这可能会导致梯度过大（或者需要大量超参数调
+优），限制可用损失函数的集合，并且无法利用对局结果来计算损失。我们将专注于在 WDL 空间进行评估。但
+如何在这些空间之间转换呢？通常，可以使用 Sigmoid 函数很好地拟合评估值与胜率的关系。例如，在
+Stockfish 生成的一些数据中，我们有：
+因此代码中我们可以这样转换：
+scaling_factor = 410 # 这个取决于引擎，甚至可能取决于数据
+wdl_space_eval = torch.sigmoid(cp_space_eval / scaling_factor)
+这种转换还有一个好处：将大评估值拉得更“近”，这与实际对局一致，因为对于很大的优势，精确评估并不
+重要。
+沿评估轴使用对局结果
+既然我们在 WDL 空间来计算损失，现在可以将评估值与对局结果插值结合。我们引入一个参数 lambda_ ，用
+于控制插值。
+# game_result 以 WDL 空间表示
+wdl_value = lambda_ * wdl_space_eval + (1 - lambda_) * game_result
+这种插值也可以应用在损失上：
+loss_eval =
+... # 模型评估与局面评估之间的损失
+loss_result =
+... # 模型评估与对局结果之间的损失
+loss = lambda_ * loss_eval + (1 - lambda_) * loss_result
+哪种方式效果更好取决于具体情况 :)
+均方误差（MSE）
+现在我们知道要拟合什么了；接下来看看如何拟合。
+MSE 是非常简单的损失函数，只需取预测值与目标值之差的平方即可。这样得到线性的梯度。
+20
+
+--- Page 21 ---
+在插值前应用：
+scaling =
+... # 取决于引擎和数据。决定了将评估转换到 WDL 空间的 Sigmoid 曲线形状。
+# Stockfish 使用大约 400 左右的值。
+wdl_eval_model = sigmoid(model(...) / scaling)
+wdl_eval_target = sigmoid(target / scaling)
+wdl_value_target = lambda_ * wdl_eval_target + (1 - lambda_) * game_result
+loss = (wdl_eval_model - wdl_value_target)**2
+```【10†L1276-L1284】
+**在插值后应用：**
+```python
+scaling =
+...
+wdl_eval_model = sigmoid(model(...) / scaling)
+wdl_eval_target = sigmoid(target / scaling)
+loss_eval = (wdl_eval_model - wdl_eval_target)**2
+loss_result = (wdl_eval_model - game_result)**2
+loss = lambda_ * loss_eval + (1 - lambda_) * loss_result
+```【10†L1287-L1295】
+注意：实际应用中指数可以取 >2。更高的指数赋予高精度更大权重，但以准确性为代价。Stockfish 网
+络训练时指数取 2.6 也取得了不错效果【10†L1297-L1303】。
+##### 损失 (loss)
+![](img/mse_loss.png)
+![](img/mse_loss_contour.png)
+##### 梯度 (grad)
+![](img/mse_loss_grad.png)
+![](img/mse_loss_grad_contour.png)
+#### 交叉熵
+该损失函数通常用于连续的分类问题，我们的用例可以看作这类问题之一。
+在接近定义域边界时需要小心。通常会加一个非常小的值 (epsilon) 以避免对 0 取对数【10†L1311-
+L1319】。
+**在插值前应用：**
+```python
+epsilon = 1e-12 # 防止出现 log(0)
+scaling =
+...
+wdl_eval_model = sigmoid(model(...) / scaling)
+wdl_eval_target = sigmoid(target / scaling)
+wdl_value_target = lambda_ * wdl_eval_target + (1 - lambda_) * game_result
+21
+
+--- Page 22 ---
+# 损失的第一项对梯度没有贡献，因为我们总是对 `wdl_eval_model` 求导，
+# 但这项使得损失函数在 0 处取得最小值。
+loss = (wdl_value_target * log(wdl_value_target + epsilon) + (1 - wdl_value_target) * log(1 -
+wdl_value_target + epsilon))
+-(wdl_value_target * log(wdl_eval_model + epsilon) + (1 - wdl_value_target) * log(1 -
+wdl_eval_model + epsilon))
+```【10†L1319-L1327】
+**在插值后应用：**
+```python
+epsilon = 1e-12 # 防止出现 log(0)
+scaling =
+...
+wdl_eval_model = sigmoid(model(...) / scaling)
+wdl_eval_target = sigmoid(target / scaling)
+# 损失的第一项对梯度没有贡献，因为我们总是对 `wdl_eval_model` 求导，
+# 但这项使得损失函数在 0 处取得最小值。
+loss_eval = (wdl_eval_target * log(wdl_eval_target + epsilon) + (1 - wdl_eval_target) * log(1
+- wdl_eval_target + epsilon))
+-(wdl_eval_target * log(wdl_eval_model + epsilon) + (1 - wdl_eval_target) *
+log(1 - wdl_eval_model + epsilon))
+loss_result = (game_result * log(wdl_eval_target + epsilon) + (1 - game_result) * log(1
+- wdl_eval_target + epsilon))
+-(game_result * log(wdl_eval_model + epsilon) + (1 - game_result) *
+log(1 - wdl_eval_model + epsilon))
+loss = lambda_ * loss_eval + (1 - lambda_) * loss_result
+```【10†L1336-L1344】
+##### 损失 (loss)
+![](img/cross_entropy_loss.png)
+![](img/cross_entropy_loss_contour.png)
+##### 梯度 (grad)
+![](img/cross_entropy_loss_grad.png)
+![](img/cross_entropy_loss_grad_contour.png)
+## 量化
+在本文件的开头，我们简要提到了量化及其重要性。现在是深入理解的时候了。目标是在所有地方使用尽
+可能小的整数。大多数 CPU 架构提供的指令可以一次处理 8、16、32 甚至 64 个 int8 值，我们应该
+充分利用这一点。这意味着我们需要在权重和输入中使用 int8（范围 -128..127）；当 int8 不够用时则
+使用 int16（范围 -32768..32767）【10†L1369-L1377】。
+设计合适的量化方案并不容易，所以首先介绍目前 Stockfish 使用的方案，然后解释如何推导出这种方
+案、如何编码实现，最后讨论如何优化【10†L1377-L1385】。
+### Stockfish 的量化方案
+22
+
+--- Page 23 ---
+#### 特征变换层
+让我们从特征变换层开始。回想其作用是累加最多 30 行权重（以 HalfKP 为例）。我们希望将后续层
+的输入设为 int8，激活范围（ClippedReLU）为 0..127。但这意味着如果累加器使用 int8，在应用剪
+辑 ReLU 之前累加值就会超出 int8 范围……因此我们对累加器使用 int16，并在执行剪辑 ReLU 时再
+转换为 int8【10†L1383-L1391】。
+#### 线性层
+我们希望使用 int8 输入，并且可以在不损失太多精度的情况下实现。这要感谢专门用于矩阵运算的
+SIMD 指令：它们在进行 int8 乘法时会在 int32 中累加结果。因此不像特征变换层那样存在手动累加溢
+出的问题，我们可以充分利用 int8 乘法和 int32 累加，然后仅在剪辑 ReLU 层将结果转换回 int8。我
+们将在累加完成后加上偏置，因此偏置应以 int32 存储【10†L1393-L1401】。
+#### ClippedReLU
+这里没有特别之处。由于输入未被缩放，该层的操作仅是在不同数值域中进行相同的工作。不同之处在于
+不再将值截断在 0..1，而是截断在 0..127。输入类型通常与输出类型不同，因为输入可以是 int32 或
+int16，而我们希望输出为 int8。虽然值本身不变，但需要进行类型转换【10†L1403-L1411】。
+### 量化数学及其适用性
+要对网络进行量化，我们需要将权重和偏置乘以某个常数以将其转换到新的值域。这在网络推理中的乘法
+环节带来了问题 ——
+`(a*x) * (a*w) = a*a*x*w`，有时我们还需要对输出进行缩放。但每一层仍是相
+互独立的，我们可以逐层分析【11†L1413-L1421】。
+#### 特征变换层
+记住，我们希望将激活范围从 0..1 改为 0..127。由于特征变换层只是简单的加法过程，只需将权重和偏
+置乘以 127 即可。权重和偏置都以 int16 存储。我们也可以将输出除以某个因子 `
+a
+` 来获得更高的精
+度，这种情况下权重和偏置就要乘以 `
+a*127`，但实际中这么做只能略微提高精度【11†L1419-
+L1427】。
+#### 线性层
+为了得到 int8 权重，我们需要应用某个缩放因子。这个缩放因子最终取决于需要保留的精度多少，但不
+能太大，否则可表示的权重幅度会受限。例如，若缩放因子取 64（Stockfish 用的值），则浮点空间中
+的最大权重为 `127/64 = 1.984375`。这个范围足够训练出好的网络，但必须注意在训练中将权重裁剪
+在该范围内。64 这个缩放因子也可以理解为：能表示的最小权重步长是 `1/64 = 0.015625`
+【11†L1429-L1438】。
+线性层只是矩阵乘法，所以我们在乘以输入和权重，但现在两者相对浮点版本都被缩放了。令输入缩放因
+子（激活范围缩放）为 `s_A`，权重缩放因子为 `s_W`。`x
+` 为非量化输入，`w
+` 为非量化权重，
+`b` 为非量化偏置，`y
+` 为非量化输出。那么有：
+x * w + b = y ((s_A * x) * (s_W * w)) + (b * s_A * s_W) = (y * s_A) * s_W (((s_A * x) * (s_W * w)) + (b * s_A *
+s_W)) / s_W = (y * s_A)
+由此我们得知，需要将偏置缩放 `s_A * s_W` 倍，权重缩放 `s_W` 倍，并将输出除以 `s_W`，才能得到
+希望的 `(y * s_A)`，即正确缩放到激活范围的输出。
+23
+
+--- Page 24 ---
+但这仅适用于下一层是剪辑 ReLU 的情况。对于最后一层，输出范围非常不同，量化方案也有所不同。在
+Stockfish 中，我们希望最后一层输出 -10000..10000 范围的值，同时仍使用 int8 权重。这可以在不引
+入额外缩放因子的情况下实现，但为了易于理解，我们引入一个额外的缩放因子。
+我们引入一个新的缩放因子 `s_O`。与其他不同，该因子需要在训练期间（用于损失计算）和推理时都应
+用在输出上。它的作用是将网络浮点输出缩放以匹配 Stockfish 内部评估值的范围。简单说，就是浮点空
+间的 1 等于内部评估单位的 `s_O`。这还有一个额外优势：它让该层的权重幅度与前几层相近。
+现在数学关系变为：
+x * w + b = y (((s_A * x) * (s_W * w)) + (b * s_A * s_W)) * s_O = ((y * s_A) * s_W) * s_O (((s_A * x) * (s_W * w)) +
+(b * s_A * s_W)) * s_O / s_A / s_W = (y * s_O) (((s_A * x) * (s_W / s_A * w)) + (b * s_A * s_W / s_A)) * s_O / s_W
+= (y * s_O) (((s_A * x) * (s_W * s_O / s_A * w)) + (b * s_W * s_O)) / s_W = (y * s_O)
+由此我们得知，需要将偏置缩放 `s_W * s_O` 倍，权重缩放 `s_W * s_O / s_A` 倍，并将输出除以
+`s_W`，才能得到希望的 `(y * s_O)`。
+### 实现
+对于未优化的实现，变化不大。只需要记住将数据类型改为所需大小的整数，在输入时按权重缩放，并在
+线性层输出后除以 `s_W`。`s_W` 通常选择为 2 的幂，以便此操作可以通过简单的按位右移实现，因为整
+数没有 SIMD 除法指令，即使有也会很慢。
+### 优化后的实现
+为简单起见，我们将仅针对 x86-64 指令集的 AVX2 扩展讨论优化。
+#### 特征变换层
+SIMD 对特征变换层的益处有两点：
+1. 每条指令可以执行多个加法。
+2. 寄存器总位宽很大，意味着我们不需要频繁写回内存。
+我们的累加结构变化不大，只是将 float 改为 int16：
+```cpp
+// 现在确保累加器结构按缓存行对齐。
+// 虽然 AVX2 指令不严格要求这一点，但有助于提升性能。
+struct alignas(64) NnueAccumulator {
+// 两个大小为 N 的向量。v[0] 用于白方视角，v[1] 用于黑方视角。
+int16_t v[2][N];
+// 在后续代码片段中将用到这个重载运算符以简化访问语法
+int16_t* operator[](Color perspective) {
+return v[perspective];
+}
+};
+24
+
+--- Page 25 ---
+现在看看 refresh 函数。为简单起见，我们假设有足够的寄存器，不会发生溢出；但实际上当 M > 256 时，需
+要对活跃特征进行多次分块处理，每次仅更新累加器的一部分。单个 AVX2 寄存器可容纳 16 个 int16，共有 16
+个 AVX2 寄存器（AVX-512 则有 32 个）。
+void refresh_accumulator(
+const LinearLayer& layer, // 总是 L_0
+NnueAccumulator& new_acc, // 存储结果
+const std::vector<int>& active_features, // 当前局面的活跃特征索引
+Color perspective // 要刷新的视角
+) {
+// 编译器应为每个值使用一个寄存器，希望不会发生溢出。
+// 始终查看生成的汇编以确保这一点！
+constexpr int register_width = 256 / 16;
+static_assert(M % register_width == 0, "我们每次处理16个元素");
+constexpr int num_chunks = M / register_width;
+__m256i regs[num_chunks];
+// 将偏置加载到寄存器，并只在寄存器中操作
+for (int i = 0; i < num_chunks; ++i) {
+regs[i] = _mm256_load_si256(&layer.bias[i * register_width]);
+}
+for (int a : active_features) {
+for (int i = 0; i < num_chunks; ++i) {
+// 现在每次循环我们做1次内存操作，而不是2次。
+regs[i] = _mm256_add_epi16(regs[i], _mm256_load_si256(&layer.weight[a][i *
+register_width]));
+}
+// 只有在所有累加完成后才写回内存
+for (int i = 0; i < num_chunks; ++i) {
+_mm256_store_si256(&new_acc[perspective][i * register_width], regs[i]);
+}
+}
+}
+update 函数类似：
+void update_accumulator(
+const LinearLayer& layer, // 总是 L_0
+NnueAccumulator& new_acc, // 提供存储空间用于存储新的累加器（相关部分将被覆盖）
+const NnueAccumulator& prev_acc, // 前一个累加器（被复用的）
+const std::vector<int>& removed_features, // 被移除的特征索引列表
+const std::vector<int>& added_features, // 被添加的特征索引列表
+Color perspective // 要更新的视角（注意我们有两个视角，
+// 可能出现一种视角更新另一种完全刷新）
+) {
+// 编译器应为每个值使用一个寄存器，希望不会发生溢出。
+// 始终查看生成的汇编以确保这一点！
+25
+
+--- Page 26 ---
+constexpr int register_width = 256 / 16;
+static_assert(M % register_width == 0, "我们每次处理16个元素");
+constexpr int num_chunks = M / register_width;
+__m256i regs[num_chunks];
+// 将之前的值加载到寄存器，并只在寄存器中操作
+for (int i = 0; i < num_chunks; ++i) {
+regs[i] = _mm256_load_si256(&prev_acc[perspective][i * register_width]);
+}
+// 减去被移除特征的权重
+for (int r : removed_features) {
+for (int i = 0; i < num_chunks; ++i) {
+regs[i] = _mm256_sub_epi16(regs[i], _mm256_load_si256(&layer.weight[r][i *
+register_width]));
+}
+}
+// 对于添加的特征，执行类似操作，只是将权重加上去
+for (int a : added_features) {
+for (int i = 0; i < num_chunks; ++i) {
+regs[i] = _mm256_add_epi16(regs[i], _mm256_load_si256(&layer.weight[a][i *
+register_width]));
+}
+// 所有累加完成后再写回内存
+for (int i = 0; i < num_chunks; ++i) {
+_mm256_store_si256(&new_acc[perspective][i * register_width], regs[i]);
+}
+}
+}
+线性层
+矩阵乘法的优化一般来说很难，有许多方法取决于矩阵大小。鉴于我们假设各层规模较小，我们不深入研究复
+杂的分块算法，而采用手动循环展开并尝试一次处理多个值的方法。这不是最优的，但简洁且已较接近最优。
+我们只讨论输出数是4的倍数的情况。输出层只有1个输出，规模很小，不需要特殊优化。我们还要求输入大小
+是32的倍数，否则需要补0填充。
+int32_t* linear(
+const LinearLayer& layer, // 要使用的层。这里我们有两层：L_1 和 L_2
+int32_t* output, // 已分配好用于存放结果的输出缓冲区
+const int8_t* input // 输入，即前一个剪辑 ReLU 层的输出
+) {
+constexpr int register_width = 256 / 8;
+assert(layer.num_inputs % register_width == 0, "我们每次处理32个元素");
+assert(layer.num_outputs % 4 == 0, "我们按4展开循环");
+const int num_in_chunks = layer.num_inputs / register_width;
+const int num_out_chunks = layer.num_outputs / 4;
+26
+
+--- Page 27 ---
+for (int i = 0; i < num_out_chunks; ++i) {
+// 预备权重偏移。每个偏移对应权重矩阵的一行。
+// 简单地说，就是二维数组的索引。
+const int offset0 = (i * 4 + 0) * layer.num_inputs;
+const int offset1 = (i * 4 + 1) * layer.num_inputs;
+const int offset2 = (i * 4 + 2) * layer.num_inputs;
+const int offset3 = (i * 4 + 3) * layer.num_inputs;
+// 累加从0开始，最后统一加上偏置。
+__m256i sum0 = _mm256_setzero_si256();
+__m256i sum1 = _mm256_setzero_si256();
+__m256i sum2 = _mm256_setzero_si256();
+__m256i sum3 = _mm256_setzero_si256();
+// 内层循环每次处理 32x4 的权重块，一次处理 128 个权重！
+for (int j = 0; j < num_in_chunks; ++j) {
+// 我们按4展开循环，以重用该输入值，减少所需的内存操作次数。
+const __m256i in = _mm256_load_si256(&input[j * register_width]);
+m256_add_dpbusd_epi32(sum0, in, _mm256_load_si256(&layer.weight[offset0 + j *
+register_width]));
+m256_add_dpbusd_epi32(sum1, in, _mm256_load_si256(&layer.weight[offset1 + j *
+register_width]));
+m256_add_dpbusd_epi32(sum2, in, _mm256_load_si256(&layer.weight[offset2 + j *
+register_width]));
+m256_add_dpbusd_epi32(sum3, in, _mm256_load_si256(&layer.weight[offset3 + j *
+register_width]));
+}
+const __m128i bias = _mm_load_si128(&layer.bias[i * 4]);
+// 下面的函数将每个 sum 中的 8 个值水平相加，得到 4 个 int32 值。
+__m128i outval = m256_haddx4(sum0, sum1, sum2, sum3, bias);
+// 在这里考虑权重缩放。
+outval = _mm_srai_epi32(outval, log2_weight_scale);
+_mm_store_si128(&output[i * 4], outval);
+}
+return output + layer.num_outputs;
+}
+m256_add_dpbusd_epi32
+输出需要进一步水平累加，但通过使用4个 sum（sum0, sum1, sum2, sum3）在稍后完成会更快。
+如果支持 VNNI 扩展，此函数可以受益于它，这里通过 USE_VNNI 宏控制。
+void m256_add_dpbusd_epi32(__m256i& acc, __m256i a, __m256i b) {
+#if defined (USE_VNNI)
+// 下面这条指令与下方非 VNNI 实现执行的操作完全相同，但合并为一条指令。
+acc = _mm256_dpbusd_epi32(acc, a, b);
+27
+
+--- Page 28 ---
+#else
+// 将 a * b 相乘，并将相邻输出累加为 int16
+__m256i product0 = _mm256_maddubs_epi16(a, b);
+// 将 product0 与1相乘（幂等）并将相邻输出累加为 int32
+__m256i one = _mm256_set1_epi16(1);
+product0 = _mm256_madd_epi16(product0, one);
+// 加到主 int32 累加器
+acc = _mm256_add_epi32(acc, product0);
+#endif
+};
+m256_haddx4
+该函数接收 4 个包含 8 个 int32 值的 __m256i 寄存器，水平累加它们，得到一个包含 4 个 int32 值的 __m128i
+寄存器，每个值对应一个输入和权重行的乘积之和。在上面的矩阵乘法中，我们为每个权重行/输入保留一个
+sum，因此最后以4个一组填充输出值。
+__m128i m256_haddx4(__m256i sum0, __m256i sum1, __m256i sum2, __m256i sum3, __m128i
+bias) {
+sum0 = _mm256_hadd_epi32(sum0, sum1);
+sum2 = _mm256_hadd_epi32(sum2, sum3);
+sum0 = _mm256_hadd_epi32(sum0, sum2);
+__m128i sum128lo = _mm256_castsi256_si128(sum0);
+__m128i sum128hi = _mm256_extracti128_si256(sum0, 1);
+return _mm_add_epi32(_mm_add_epi32(sum128lo, sum128hi), bias);
+};
+具有稀疏输入的线性层
+在前文中，我们描述了通用的稠密矩阵乘法，但现在深入研究另一种情况。这种情况与特征变换层类似，只是
+这里我们需要执行完整运算，矩阵也更小。但我们为什么要考虑这个呢？事实证明，特征变换层的输出在通过
+剪辑 ReLU 后可能具有相当高的稀疏性。以下是不同特征变换层大小的网络，其第一个稠密全连接层输入的密
+度数据：
+（箱线图中的箱体对应 [25%, 75%] 区间，须线对应 [1%, 99%] 区间）
+可见，对于常见规模密度已经 ≤15%，而且不同网络间都类似！然而我们无法获得等比例的加速，因为这种方
+法的缺点在于访存模式变化和额外的预处理开销。所以这种做法是否适合特定情况需要彻底测试。
+看看如何利用这一特性的代码。
+28
+
+--- Page 29 ---
+int lsb(std::uint32_t v) {
+// 返回 v 中最不显著的置位
+// 实现细节：可用编译器内建函数，例如：
+// https://www.chessprogramming.org/BitScan#Leading_Zero_Count
+}
+// 该实现需要改变布局并将权重扩展为 int16。
+// 我们会转置权重矩阵，因为现在我们要按列而不是按行遍历权重。
+void load_weights(
+const LinearLayer& layer,
+const int8_t* data
+) {
+static_assert(is_same_v<LinearLayer::WeightType, int16_t>
+,
+"此方法要求权重为16位，否则难以拓宽乘积输出到32位。");
+for (int i = 0; i < layer.num_outputs; ++i) {
+for (int j = 0; j < layer.num_inputs; ++j) {
+layer.weights[j*layer.num_outputs + i] = data[i*layer.num_inputs + j];
+}
+}
+// 对于 AVX2，我们还必须交换权重中的某些部分。
+// 这是因为 AVX2 寄存器被视为两个128位的寄存器，
+// 因此在推理过程中部分数据会交织。
+// 下面的处理确保它们最终位于我们想要的位置。
+// 可通过可视化更容易理解。
+// 此循环有效地交换了每个256位块中间的两个64位块。
+for (int i = 0; i < layer.num_outputs; ++i) {
+for (int j = 0; j < layer.num_inputs; ++j) {
+const int simd_lane = j % 16;
+const int simd_lane_64 = simd_lane / 4;
+if (simd_lane_64 == 1) {
+swap(
+layer.weights[i*layer.num_outputs + j + 0],
+layer.weights[i*layer.num_outputs + j + 4]
+);
+}
+}
+}
+}
+int32_t* linear_sparse_input(
+const LinearLayer& layer,
+int32_t* output,
+const int8_t* input
+) {
+static_assert(is_same_v<LinearLayer::WeightType, int16_t>
+,
+"此方法要求权重为16位，否则难以拓宽乘积输出到32位。");
+constexpr int register_width = 256 / 8;
+29
+
+--- Page 30 ---
+constexpr int input_register_width = register_width; constexpr int output_register_width = register_width / 4; constexpr int output_chunk_size = output_register_width * 2; // uint8_t
+// int32_t
+// 我们将一次处理2个寄存器
+assert(layer.num_outputs % output_chunk_size == 0, "我们每次处理16个输出");
+assert(layer.num_inputs % input_register_width == 0);
+// 找出非零输入值的索引
+uint16_t nnz_input_indices[layer.num_inputs];
+int num_nnz_input_indices = 0;
+for (int i = 0; i < layer.num_inputs; i += input_register_width) {
+const __m256i input_chunk = _mm256_load_si256(input + i);
+// 找出哪些值大于0，将对应位设为1
+uint32_t nnz =
+_mm256_movemask_epi8(
+_mm256_cmpgt_epi8(input_chunk, _mm256_setzero_si256())
+);
+// 提取 nnz 中置位的索引
+while (nnz) {
+const int lsb_index = lsb(nnz);
+nnz &= nnz - 1; // 重置 nnz 中最不显著的置位
+nnz_input_indices[num_nnz_input_indices++] = i + lsb_index;
+}
+}
+// 首先复制偏置。编译器善于矢量化这一步。
+// 也可以用 memcpy 实现
+for (int i = 0; i < layer.num_outputs; ++i) {
+output[i] = layer.biases[i];
+}
+const int num_chunks = layer.num_outputs / output_chunk_size;
+int i = 0;
+for (; i + 1 < num_nnz_input_indices; i += 2) {
+// 尽可能每次处理2个输入，因为我们可以更有效地利用可用的内建函数。
+// 通过后续的可视化会更易理解。
+const int input_id0 = nnz_input_indices[i+0];
+const int input_id1 = nnz_input_indices[i+1];
+const __m256i factor = _mm256_set1_epi32(
+input[input_id0] | (input[input_id1] << 16)
+);
+for (int j = 0; j < num_chunks; ++j) {
+const int output_offset0 = (j*2 + 0)*output_register_width;
+const int output_offset1 = (j*2 + 1)*output_register_width;
+// 权重以输出一半的密度打包。
+const int weight_offset = (j*1 + 0)*output_register_width;
+// 每个块需要一次 load+store。
+30
+
+--- Page 31 ---
+// 然而，如果输出足够小，就可以展开循环把所有输出都放进寄存器里。
+// 当然，编译器可能不允许自行这么做。
+__m256i sum0 = _mm256_load_si256(output + output_offset0);
+__m256i sum1 = _mm256_load_si256(output + output_offset1);
+// 记住，这里权重是16位的，因此一个 __m256i 可以容纳16个权重。
+const __m256i col0 = _mm256_load_si256(
+layer.weights + input_id0 * layer.num_outputs + weight_offset
+);
+const __m256i col1 = _mm256_load_si256(
+layer.weights + input_id1 * layer.num_outputs + weight_offset
+);
+// 下面这个函数的可视化有助理解
+m256_process_chunk(sum0, sum1, col0, col1, factor);
+_mm256_store_si256(output + output_offset0, sum0);
+_mm256_store_si256(output + output_offset1, sum1);
+}
+}
+// 处理剩下的单个输入
+for (; i < num_nnz_input_indices; ++i) {
+const int input_id = nnz_input_indices[i];
+const __m256i factor = _mm256_set1_epi32(input[input_id]);
+for (int j = 0; j < num_chunks; ++j) {
+const int output_offset0 = (j*2 + 0)*output_register_width;
+const int output_offset1 = (j*2 + 1)*output_register_width;
+const int weight_offset = (j*1 + 0)*output_register_width;
+__m256i sum0 = _mm256_load_si256(output + output_offset0);
+__m256i sum1 = _mm256_load_si256(output + output_offset1);
+const __m256i col0 = _mm256_load_si256(
+layer.weights + input_id * layer.num_outputs + weight_offset
+);
+m256_process_chunk(sum0, sum1, col0, _mm256_setzero_si256(), factor);
+_mm256_store_si256(output + output_offset0, sum0);
+_mm256_store_si256(output + output_offset1, sum1);
+}
+}
+for (int j = 0; j < layer.num_outputs; j += output_register_width) {
+_mm256_store_si256(output + j, _mm256_srai_epi32(_mm256_load_si256(output + j),
+log2_weight_scale));
+}
+31
+
+--- Page 32 ---
+return output + layer.num_outputs;
+}
+m256_process_chunk
+该函数接受 int16 类型的权重，一个由两个 int8 输入构成的 broadcast int32 “因子”，产生 int32 输出。
+inline void m256_process_chunk(__m256i& sum0, __m256i& sum1, __m256i col0, __m256i col1,
+__m256i factor) {
+// 我们将两列交织，因为 madd 指令会将相邻值相加。
+// 这样我们就相当于把来自两列的结果加在了一起。
+sum0 = _mm256_add_epi32(
+sum0, _mm256_madd_epi16(factor, _mm256_unpacklo_epi16(col0, col1))
+);
+sum1 = _mm256_add_epi32(
+sum1, _mm256_madd_epi16(factor, _mm256_unpackhi_epi16(col0, col1))
+);
+}
+具有稀疏输入的线性层（替代方法）
+在第一种方法中，我们使用了16位权重，但也可以使用8位权重，需要稍微多做一些拆解操作。我们还将展示一
+种通过查找表计算非零输入索引的替代方法。关于后者的更多方法和测试结果，请参见此处。
+// 该实现要求改变布局并将权重扩展为 int16。
+// 我们将转置权重矩阵，因为现在我们按列遍历权重。
+void load_weights(
+const LinearLayer& layer,
+const int8_t* data
+) {
+static_assert(is_same_v<LinearLayer::WeightType, int8_t>
+,
+"此方法要求权重为8位。");
+for (int i = 0; i < layer.num_outputs; ++i) {
+for (int j = 0; j < layer.num_inputs; ++j) {
+layer.weights[j*layer.num_outputs + i] = data[i*layer.num_inputs + j];
+}
+}
+// 这里不需要像之前那样的权重交换技巧。
+// 然而，我们需要额外一个全零的权重列。假定已经分配了足够空间。
+for (int i = 0; i < layer.num_outputs; ++i) {
+layer.weights[layer.num_inputs*layer.num_outputs + i] = 0;
+}
+// constexpr 实现的最低有效位计算函数。
+static constexpr int lsb_constexpr(std::uint32_t v)
+}
+{
+32
+
+--- Page 33 ---
+int c = 0;
+if (!v) return 32;
+while (!(v & 1))
+{
+v >>= 1;
+++c;
+}
+return c;
+}
+// 输入的非零比特索引查找表。
+// std::array<std::uint16_t, 8> 的每个元素可以解释为 __m128i。
+alignas(64) static constexpr std::array<std::array<std::uint16_t, 8>
+, 256> LookupTableIndices = [](){
+std::array<std::array<std::uint16_t, 8>
+, 256> v{};
+for (int i = 0; i < 256; ++i)
+{
+int j = i;
+int k = 0;
+while(j)
+{
+const IndexType lsbIndex = lsb_constexpr(std::uint32_t(j));
+j &= j - 1;
+v[i][k] = lsbIndex;
+++k;
+}
+}
+}();
+return v;
+// 字节的 popcount 查找表。
+// 使用专用 popcnt 指令或许更快。
+static constexpr std::array<std::uint8_t, 256> LookupTableCounts = [](){
+std::array<std::uint8_t, 256> v{};
+for (int i = 0; i < 256; ++i)
+{
+int j = i;
+int k = 0;
+while(j)
+{
+j &= j - 1;
+++k;
+}
+v[i] = k;
+}
+}();
+return v;
+int32_t* linear_sparse_input(
+const LinearLayer& layer,
+int32_t* output,
+const int8_t* input
+33
+
+--- Page 34 ---
+) {
+// 我们将采用分块累加的方法，让累加在寄存器中进行。
+// 类似于特征变换层的最佳实现方式。
+constexpr int input_register_width = 256 / 8;
+constexpr int chunk_size = 256 / 32;
+constexpr int num_chunks_per_tile = 8;
+constexpr int tile_size = chunk_size * num_chunks_per_tile;
+assert(layer.num_outputs % tile_size == 0, "我们每次处理64个输出。当然，这个值可以改。");
+assert(num_chunks_per_tile % 4 == 0, "我们每次处理4个块。");
+constexpr int num_tiles = layer.num_outputs / tile_size;
+// 找出非零输入值的索引。
+// 我们将采用查找表的方法。额外分配16个元素
+// 以保证后面的写操作始终有效（后面会使用更大的写入操作）。
+uint16_t nnz_input_indices[layer.num_inputs + 16];
+int num_nnz_input_indices = 0;
+{
+// 下面的变量用于调整查找到的索引。
+// 也可以采用 int16 的查找表版本（参考上面的链接）
+// 这种版本在孤立测试中更快，但需要更多内存且可能影响缓存。
+__m128i base = _mm_set1_epi16(0);
+__m128i increment = _mm_set1_epi16(8);
+for (int i = 0; i < layer.num_inputs; i += input_register_width) {
+const __m256i input_chunk = _mm256_load_si256(input + i);
+unsigned nnz = _mm256_movemask_epi8(_mm256_cmpgt_epi8(input_chunk,
+_mm256_setzero_si256()));
+unsigned b0 = (nnz) & 0xFF;
+unsigned b1 = (nnz >> 8) & 0xFF;
+unsigned b2 = (nnz >> 16) & 0xFF;
+unsigned b3 = (nnz >> 24) & 0xFF;
+unsigned c0 = LookupTableCounts[b0];
+unsigned c1 = LookupTableCounts[b1];
+unsigned c2 = LookupTableCounts[b2];
+unsigned c3 = LookupTableCounts[b3];
+// 这些写操作在极端情况下可能写到 layer.num_inputs 之外，所以我们预分配了空间。
+// 只有前 c0 个值是有效的。
+_mm_storeu_si128(
+reinterpret_cast<__m128i*>(nnz_input_indices + num_nnz_input_indices),
+_mm_add_epi32(_mm_loadu_si128(reinterpret_cast<const
+__m128i*>(&LookupTableIndices[b0])), base)
+);
+num_nnz_input_indices += c0;
+base = _mm_add_epi32(base, increment);
+_mm_storeu_si128(
+reinterpret_cast<__m128i*>(nnz_input_indices + num_nnz_input_indices),
+_mm_add_epi32(_mm_loadu_si128(reinterpret_cast<const
+34
+
+--- Page 35 ---
+__m128i*>(&LookupTableIndices[b1])), base)
+);
+num_nnz_input_indices += c1;
+base = _mm_add_epi32(base, increment);
+_mm_storeu_si128(
+reinterpret_cast<__m128i*>(nnz_input_indices + num_nnz_input_indices),
+_mm_add_epi32(_mm_loadu_si128(reinterpret_cast<const
+__m128i*>(&LookupTableIndices[b2])), base)
+);
+num_nnz_input_indices += c2;
+base = _mm_add_epi32(base, increment);
+_mm_storeu_si128(
+reinterpret_cast<__m128i*>(nnz_input_indices + num_nnz_input_indices),
+_mm_add_epi32(_mm_loadu_si128(reinterpret_cast<const
+__m128i*>(&LookupTableIndices[b3])), base)
+);
+num_nnz_input_indices += c3;
+base = _mm_add_epi32(base, increment);
+}
+}
+// 我们将每次处理4个输入，为避免两种情况分别写循环，
+// 我们将输入索引长度填充至4的倍数。对新增的索引使用一个全零输入，
+// 其所有权重都为0。
+while (num_nnz_input_indices % 4 != 0)
+nnz_input_indices[num_nnz_input_indices++] = layer.num_inputs;
+// 希望可以放进寄存器文件
+__m256i acc[num_chunks_per_tile];
+for (int i = 0; i < num_tiles; ++i)
+{
+const __m256i* biases_tile = reinterpret_cast<const __m256i*>(&layer.biases[i * tile_size]);
+__m256i* output_tile = reinterpret_cast< __m256i*>(& output[i * tile_size]);
+for (int k = 0; k < num_chunks_per_tile; ++k)
+acc[k] = _mm256_setzero_si256();
+for (int j = 0; j < num_nnz_input_indices; j += 4)
+{
+const __m256i mul0 = _mm256_set1_epi16(input[nnz_input_indices[j+0]] |
+(input[nnz_input_indices[j+1]] << 8));
+const __m256i mul2 = _mm256_set1_epi16(input[nnz_input_indices[j+2]] |
+(input[nnz_input_indices[j+3]] << 8));
+const __m256i* col0 = reinterpret_cast<const
+__m256i*>(&layer.weights[nnz_input_indices[j+0] * layer.num_outputs + i * tile_size]);
+const __m256i* col1 = reinterpret_cast<const
+__m256i*>(&layer.weights[nnz_input_indices[j+1] * layer.num_outputs + i * tile_size]);
+const __m256i* col2 = reinterpret_cast<const
+35
+
+--- Page 36 ---
+__m256i*>(&layer.weights[nnz_input_indices[j+2] * layer.num_outputs + i * tile_size]);
+const __m256i* col3 = reinterpret_cast<const
+__m256i*>(&layer.weights[nnz_input_indices[j+3] * layer.num_outputs + i * tile_size]);
+for (int k = 0; k < num_chunks_per_tile / 4; ++k)
+{
+// 由于 AVX2 将256位寄存器视作2个128位寄存器，
+// 所以 unpack 操作会打乱数据。
+// 我们在得到最终结果时需要考虑这一点。
+m256_process_chunk_alternative(
+acc[k*4 + 0], acc[k*4 + 1], acc[k*4 + 2], acc[k*4 + 3],
+col0[k], col1[k], col2[k], col3[k],
+mul0, mul2
+);
+}
+}
+for (int k = 0; k < num_chunks_per_tile / 4; ++k)
+{
+// 我们需要对寄存器内容“反打乱”。参考可视化更容易理解。
+const __m128i acc00 = _mm256_extracti128_si256(acc[k*4 + 0], 0);
+const __m128i acc01 = _mm256_extracti128_si256(acc[k*4 + 0], 1);
+const __m128i acc10 = _mm256_extracti128_si256(acc[k*4 + 1], 0);
+const __m128i acc11 = _mm256_extracti128_si256(acc[k*4 + 1], 1);
+const __m128i acc20 = _mm256_extracti128_si256(acc[k*4 + 2], 0);
+const __m128i acc21 = _mm256_extracti128_si256(acc[k*4 + 2], 1);
+const __m128i acc30 = _mm256_extracti128_si256(acc[k*4 + 3], 0);
+const __m128i acc31 = _mm256_extracti128_si256(acc[k*4 + 3], 1);
+output_tile[k*4 + 0] = _mm256_srai_epi32(_mm256_add_epi32(_mm256_setr_m128i(acc00,
+acc10), biases_tile[k*4 + 0]), log2_weight_scale);
+output_tile[k*4 + 1] = _mm256_srai_epi32(_mm256_add_epi32(_mm256_setr_m128i(acc20,
+acc30), biases_tile[k*4 + 1]), log2_weight_scale);
+output_tile[k*4 + 2] = _mm256_srai_epi32(_mm256_add_epi32(_mm256_setr_m128i(acc01,
+acc11), biases_tile[k*4 + 2]), log2_weight_scale);
+output_tile[k*4 + 3] = _mm256_srai_epi32(_mm256_add_epi32(_mm256_setr_m128i(acc21,
+acc31), biases_tile[k*4 + 3]), log2_weight_scale);
+}
+}
+return output + layer.num_outputs;
+}
+m256_process_chunk_alternative
+该函数接受对应于 4 个输入的 int8 权重，2 个由 4 个 int8 输入构成并以 int16 扩展的“因子”，产生 int32 输
+出。
+inline void m256_process_chunk_alternative(
+__m256i& acc0, __m256i& acc1, __m256i& acc2, __m256i& acc3,
+__m256i col0, __m256i col1, __m256i col2, __m256i col3,
+36
+
+--- Page 37 ---
+__m256i mul0, __m256i mul2
+) {
+// 用于 madd 的辅助全1向量
+const __m256i ones = _mm256_set1_epi16(1);
+const __m256i prod0 = _mm256_maddubs_epi16(mul0, _mm256_unpacklo_epi8(col0, col1));
+const __m256i prod1 = _mm256_maddubs_epi16(mul0, _mm256_unpackhi_epi8(col0, col1));
+const __m256i prod2 = _mm256_maddubs_epi16(mul2, _mm256_unpacklo_epi8(col2, col3));
+const __m256i prod3 = _mm256_maddubs_epi16(mul2, _mm256_unpackhi_epi8(col2, col3));
+acc0 = _mm256_add_epi32(acc0, _mm256_madd_epi16(ones, _mm256_unpacklo_epi16(prod0,
+prod2)));
+acc1 = _mm256_add_epi32(acc1, _mm256_madd_epi16(ones, _mm256_unpackhi_epi16(prod0,
+prod2)));
+acc2 = _mm256_add_epi32(acc2, _mm256_madd_epi16(ones, _mm256_unpacklo_epi16(prod1,
+prod3)));
+acc3 = _mm256_add_epi32(acc3, _mm256_madd_epi16(ones, _mm256_unpackhi_epi16(prod1,
+prod3)));
+}
+具有分块稀疏输入的线性层
+如果你读了前面两节，你会发现这种方法会变得很复杂。复杂性源于我们需要对每一行分别处理。但如果我们
+将输入分组为更易处理的块呢？乍看这是个坏主意，因为这种方法会将任一块中只要有一个值非零就视为非
+零。但如果我们考虑把4个输入分为一组呢？根据基本概率，如果单个输入为零的概率为 x ，那么4个输入全为
+零的概率为 x^4 。例如，如果 x = 0.9 ，那么 x^4 ≈ 0.65 —— 这比原来多处理了将近4倍的索引……但是
+现在索引数量少了4倍，因为我们分组了！那每个非零输入需要的工作量呢？通常增加4倍，因为每个输入组包
+含4个原输入。然而有两个因素对我们有利：首先，如我们所见，当组大小为1时实现非常复杂，需要更多内存
+或额外拆解权重；其次，它阻止我们高效处理少量输出，因为受到 SIMD 寄存器宽度的限制。例如 Stockfish 在
+大层之后只有16个输出，所以一次处理多个（4个）输入是一种自然而然的优化。
+综上，我们有以下权衡：
+1.
+2.
+3.
+计算的索引数减少4倍。
+每个索引需要处理的输入增加4倍。
+但处理更简单，对于每个输入块我们可以再次进行快速简洁的计算（无需拆解权重，无需16位权重），
+尤其当输出较少时。
+综合起来，对于较大的网络这带来了可观的加速。
+看看大致的代码：
+int lsb(std::uint32_t v) {
+// 返回 v 中最不显著的置位
+// 实现细节：可用编译器内建函数，例如：
+// https://www.chessprogramming.org/BitScan#Leading_Zero_Count
+}
+// 每个输入4个输出
+constexpr int ChunkSize = 4;
+37
+
+--- Page 38 ---
+// 我们每次将处理4个输入，因此需要对权重执行特定置换才能高效计算。
+// 为什么置换要这么做留给读者思考。
+int get_weight_index_scrambled(const LinearLayer& layer, int i)
+{
+return
+(i / ChunkSize) % (layer.num_inputs / ChunkSize) * layer.num_outputs * ChunkSize +
+i / layer.num_inputs * ChunkSize +
+i % ChunkSize;
+}
+void load_weights(
+const LinearLayer& layer,
+const int8_t* data
+) {
+for (int i = 0; i < layer.num_outputs * layer.num_inputs; ++i) {
+layer.weights[get_weight_index_scrambled(i)] = data[i];
+}
+}
+int32_t* linear_sparse_input(
+const LinearLayer& layer,
+int32_t* output,
+const int8_t* input
+) {
+static_assert(is_same_v<LinearLayer::WeightType, int8_t>
+,
+"此方法要求权重为8-bit。");
+constexpr int register_width = 256 / 8;
+constexpr int input_register_width = register_width; constexpr int output_register_width = register_width / 4; assert(layer.num_inputs % input_register_width == 0);
+// uint8_t
+// int32_t
+// 找出非零输入的索引。
+// 请注意我们按4分组输入，因此比较使用 epi32。
+uint16_t nnz_input_indices[layer.num_inputs / ChunkSize];
+int num_nnz_input_indices = 0;
+for (int i = 0; i < layer.num_inputs; i += input_register_width) {
+const __m256i input_chunk = _mm256_load_si256(input + i);
+// 找出哪些32位值大于0，将对应位设为1。
+// 有点烦，我们需要用 _ps，因为没有针对_epi32的版本。
+// 由于需要转换域，这会有一定的性能损失。
+_mm256_movemask_ps((__m256)
+_mm256_cmpgt_epi32(input_chunk, _mm256_setzero_si256())
+);
+// 提取 nnz 中置位的索引
+while (nnz) {
+const int lsb_index = lsb(nnz);
+nnz &= nnz - 1; // 重置 nnz 中最不显著的置位
+nnz_input_indices[num_nnz_input_indices++] = i + lsb_index;
+38
+
+--- Page 39 ---
+}
+}
+// 这次我们将把所有输出都保存在寄存器中，因为我们预计它们不多。
+const int num_regs = layer.num_outputs / output_register_width;
+__m256i acc[num_regs];
+// 用偏置初始化累加器
+const __m256i* biasvec = reinterpret_cast<const __m256i*>(layer.biases);
+for (int k = 0; k < num_regs; ++k)
+acc[k] = biasvec[k];
+// 我们将每次加载4个输入
+const auto input32 = reinterpret_cast<const std::int32_t*>(input);
+// 每次处理一个块。不过可以展开循环以获得一些潜在收益。
+for (int i = 0; i < num_nnz_input_indices; ++i) {
+const int input_id = nnz_input_indices[i];
+// 每次加载4个输入
+const __m256i factor = _mm256_set1_epi32(input32[input_id]);
+// 找到对应的权重
+const auto col = reinterpret_cast<const __m256i*>(&weights[input_id * ChunkSize *
+layer.num_outputs]);
+// 看，现在这部分简单多了吧？！
+// 回到我们熟悉的 m256_add_dpbusd_epi32。水平累加自然而然！
+for (int k = 0; k < num_regs; ++k)
+m256_add_dpbusd_epi32(acc[k], factor, col[k]);
+}
+// 将累加器直接存入输出
+__m256i* outptr = reinterpret_cast<__m256i*>(output);
+for (int k = 0; k < num_regs; ++k)
+outptr[k] = acc[k];
+return output + layer.num_outputs;
+}
+几率优化 (Helping the odds)
+x^4 的计算假设非零输入均匀分布。然而，我们可以稍稍调整：通过重新排序权重，使更可能为非零的值分组
+在一起（比如放在开头）。这可以通过经验手段完成。这能带来细微（约 2%）但基本免费的加速！
+具有稀疏输入和分块稀疏输出的线性层
+再进一步。到目前为止，所有线性层的输出都是稠密的。但我们可以考虑这样一种层：每个输入仅连接到部分
+输出。可以将权重看作对于断开的连接为0。为了方便向量化实现，我们必须将整块权重置0。例如一个 16x128
+的权重矩阵，每个输入只有两个非零的 1x16 子块，它可能像这样：
+39
+
+--- Page 40 ---
+对于 AVX2，这样的子块宽度至少要是8个 int32（输出值类型），但我们这里考虑16宽的块，因为更方便。采用
+这种方法，可以让一个具有256个输出的线性层中，每个输入只影响64个输出（每个输入仅有4个16宽非零权重
+块，4*16=64）。
+这种方法需要在前向传递中增加一些额外工作，而且不能像先前那样漂亮地向量化，但对某些架构来说或许依
+然划算。
+但如果采用这种方法，训练就必须知晓并尝试产生这些0权重的块，而且尽量不损害网络性能。这可以通过剪枝
+（pruning）实现，我们稍后会讨论权重剪枝。推理代码会与具有稀疏输入的线性层情况非常相似。
+void load_weights(
+const LinearLayer& layer,
+const int8_t* data
+) {
+// 这一部分与稀疏输入情况相同，不过
+// 权重矩阵不再是连续的，我们需要填充一些块索引来知道哪个输出对应哪些权重块。
+// 可以在加载时通过检测全零块来完成，
+// 或者采用不同的序列化格式预先存储块索引。
+// 这里我们省略具体实现，仅假设
+// layer.nnz_block_ids[input_id][4]
+// 包含每个输入对应的非零权重块索引。
+}
+int32_t* linear_sparse_input_block_sparse_output(
+const LinearLayer& layer,
+int32_t* output,
+const int8_t* input
+) {
+static_assert(is_same_v<LinearLayer::WeightType, int16_t>
+,
+"此方法要求权重为16位，否则难以拓宽乘积输出到32位。");
+constexpr int register_width = 256 / 8;
+constexpr int input_register_width = register_width; constexpr int output_register_width = register_width / 4; constexpr int output_chunk_size = output_register_width * 2; // uint8_t
+// int32_t
+// 我们将一次处理2个寄存器
+assert(layer.num_outputs % output_chunk_size == 0, "我们每次处理16个输出");
+assert(layer.num_inputs % input_register_width == 0);
+uint16_t nnz_input_indices[layer.num_inputs];
+int num_nnz_input_indices = 0;
+for (int i = 0; i < layer.num_inputs; i += input_register_width) {
+const __m256i input_chunk = _mm256_load_si256(input + i);
+uint32_t nnz =
+_mm256_movemask_epi8(
+_mm256_cmpgt_epi8(input_chunk, _mm256_setzero_si256())
+);
+while (nnz) {
+const int lsb_index = lsb(nnz);
+40
+
+--- Page 41 ---
+nnz &= nnz - 1; // 重置 nnz 中最不显著的置位
+nnz_input_indices[num_nnz_input_indices++] = i + lsb_index;
+}
+for (int i = 0; i < layer.num_outputs; ++i) {
+output[i] = layer.biases[i];
+}
+}
+const int num_chunks = layer.num_outputs / output_chunk_size;
+// 优化总是有代价。我们不能一次处理两个输入，
+// 因为它们可能具有不同的非零权重块。这让实现慢了不少。
+// 也许 AVX512 可以有所作为，但 AVX2 对这个用例有些捉襟见肘。
+for (int i = 0; i < num_nnz_input_indices; ++i) {
+const int input_id = nnz_input_indices[i]
+const __m256i factor = _mm256_set1_epi32(input[input_id]);
+// 我们硬编码每个输入有4个16宽非零权重块。
+for (int j = 0; j < 4; ++j) {
+const int block_id = layer.nnz_block_ids[input_id][j];
+const int output_offset0 = (block_id*2 + 0)*output_register_width;
+const int output_offset1 = (block_id*2 + 1)*output_register_width;
+const int weight_offset = (block_id*1 + 0)*output_register_width;
+__m256i sum0 = _mm256_load_si256(output + output_offset0);
+__m256i sum1 = _mm256_load_si256(output + output_offset1);
+const __m256i col0 = _mm256_load_si256(
+layer.weights + input_id * layer.num_outputs + weight_offset
+);
+m256_process_chunk(sum0, sum1, col0, _mm256_setzero_si256(), factor);
+_mm256_store_si256(output + output_offset0, sum0);
+_mm256_store_si256(output + output_offset1, sum1);
+}
+}
+for (int i = 0; i < layer.num_outputs; i += output_register_width) {
+_mm256_store_si256(output + i, _mm256_srai_epi32(_mm256_load_si256(output + i),
+log2_weight_scale));
+}
+return output + layer.num_outputs;
+}
+ClippedReLU
+截断操作不难，较复杂的是类型转换。我们需要两个版本：一个用于 int16 -> int8，一个用于 int32 -> int8。
+41
+
+--- Page 42 ---
+int16 -> int8
+int8_t* crelu16(
+int size, // 不需要特定的层结构，只需元素数量
+int8_t* output, // 已分配好用于存放结果的输出缓冲区
+const int16_t* input // 输入，即前一个线性层的输出
+) {
+constexpr int in_register_width = 256 / 16;
+constexpr int out_register_width = 256 / 8;
+assert(size % out_register_width == 0, "我们每次处理32个元素");
+const int num_out_chunks = size / out_register_width;
+const __m256i zero = _mm256_setzero_si256();
+const int control = 0b11011000; // 3, 1, 2, 0; 0号lane是最右边的
+for (int i = 0; i < num_out_chunks; ++i) {
+const __m256i in0 = _mm256_load_si256(&input[(i * 2 + 0) * in_register_width]);
+const __m256i in1 = _mm256_load_si256(&input[(i * 2 + 1) * in_register_width]);
+const __m256i result =
+// pack 指令会改变顺序，所以需要通过 permute 纠正
+_mm256_permute4x64_epi64(
+// 下限截断
+_mm256_max_epi8(
+// packs 指令会将值截断到127，因此只需截断下限
+_mm256_packs_epi16(in0, in1),
+zero
+),
+control
+);
+_mm256_store_si256(&output[i * out_register_width], result);
+}
+return output + size;
+}
+int32 -> int8
+int8_t* crelu32(
+int size, // 不需要特定的层结构，只需元素数量
+int8_t* output, // 已分配好用于存放结果的输出缓冲区
+const int32_t* input // 输入，即前一个线性层的输出
+) {
+constexpr int in_register_width = 256 / 32;
+constexpr int out_register_width = 256 / 8;
+assert(size % out_register_width == 0, "我们每次处理32个元素");
+const int num_out_chunks = size / out_register_width;
+42
+
+--- Page 43 ---
+const __m256i zero = _mm256_setzero_si256();
+const __m256i control = _mm256_set_epi32(7, 3, 6, 2, 5, 1, 4, 0);
+for (int i = 0; i < num_out_chunks; ++i) {
+const __m256i in0 =
+_mm256_packs_epi32(
+_mm256_load_si256(&input[(i * 4 + 0) * in_register_width]),
+_mm256_load_si256(&input[(i * 4 + 1) * in_register_width])
+);
+const __m256i in1 =
+_mm256_packs_epi32(
+_mm256_load_si256(&input[(i * 4 + 2) * in_register_width]),
+_mm256_load_si256(&input[(i * 4 + 3) * in_register_width])
+);
+const __m256i result =
+_mm256_permutevar8x32_epi32(
+_mm256_max_epi8(
+_mm256_packs_epi16(in0, in1),
+zero
+),
+control
+);
+_mm256_store_si256(&output[i * out_register_width], result);
+}
+return output + size;
+}
+Quantmoid4
+如前所述，我们将考虑输出范围为 [0, 126] 的实现变体。先回顾需要实现的方程。
+Quantmoid4 方程
+首先注意 min(x, y) - y 可以替换为 -subs(y, x) ，其中 subs 表示无符号减法并饱和至 [0, 255] ，也就
+是不出现负值的减法。
+对于处理分段函数的性质，我们可以使用 copysign 函数或者 blend 函数。由于 AVX2 提供了 blend，我们就用
+它。
+代码可以写得非常简单：
+// 由于在 int8 范围外输出总是0或1，因此输入理论上可以用（饱和的）int8，
+// 但 AVX2 中没有 int8 乘法，因此为方便我们使用 int16。
+int8_t* quantmoid4(
+int size,
+const int16_t* input,
+43
+
+--- Page 44 ---
+int8_t* output
+) {
+constexpr int in_register_width = 256 / 16;
+constexpr int out_register_width = 256 / 8;
+assert(size % out_register_width == 0); // 这里我们不处理余数
+const int num_out_chunks = size / out_register_width;
+const __m256i cst_127_epi16 = _mm256_set1_epi16(127);
+const __m256i cst_126_epi8 = _mm256_set1_epi8(126);
+// 由于 AVX2 指令在128位lane之间交织处理，我们需要在最后恢复顺序，
+// 将两个处理后的输入组合成一个输出。
+// Control 用于指示如何对结果的64位lane进行置换。Control = [0, 2, 1, 3]。
+constexpr int Control = 0b11011000;
+for (int i = 0; i < num_out_chunks; ++i)
+{
+__m256i v0 = _mm256_load_si256(&input[(i * 2 + 0) * in_register_width]);
+__m256i v1 = _mm256_load_si256(&input[(i * 2 + 1) * in_register_width]);
+// 我们稍后需要用到初始输入的符号用于 blend。
+// blend 只使用最高位决定选择，这恰好是符号位。
+__m256i sign = _mm256_packs_epi16(v0, v1);
+// 根据前面提到的恒等式：
+// v0 = min(abs(input[i]), 127) - 127;
+v0 = _mm256_subs_epu16(cst_127_epi16, _mm256_abs_epi16(v0));
+v1 = _mm256_subs_epu16(cst_127_epi16, _mm256_abs_epi16(v1));
+// 由于我们稍后使用 mulhi，需要准备输入，以保证
+// 16位乘法得到的32位结果的高16位落在正确位置。
+// 我们稍后会右移8位（除以256=2^8），因此32位结果会有8位没用。
+// 所以这里我们先左移4位，使得平方乘法后的溢出部分占8位，
+// 这样取16位高位时正好提取我们想要的部分。
+v0 = _mm256_slli_epi16(v0, 4);
+v1 = _mm256_slli_epi16(v1, 4);
+v0 = _mm256_mulhi_epi16(v0, v0);
+v1 = _mm256_mulhi_epi16(v1, v1);
+// 现在我们可以转换为 int8，之后的计算都在 int8 完成。
+v0 = _mm256_packs_epi16(v0, v1);
+// 基于输入符号在 v 和 126-v 之间选择，这样我们就计算了分段函数的正确部分。
+v0 = _mm256_blendv_epi8(_mm256_subs_epi8(cst_126_epi8, v0), v0, sign);
+// 由于 AVX2 特性，输出需要对lane进行反交织处理。
+_mm256_store_si256(&output[i * out_register_width], _mm256_permute4x64_epi64(v0,
+Control));
+}
+44
+
+--- Page 45 ---
+return output + size;
+}
+池化层
+平均池化 (Average Pooling)
+具体实现取决于每个输出对应多少输入。这里展示一个将2个输入缩减为1个输出的 uint8 输入示例。
+注意：通常最好不要取相邻值的平均。例如，这里我们将输入平分为两半并对这两半分别取平均，这是因为
+AVX2 没有合适的指令直接对任意相邻值对求平均。另外，注意舍入差异 —— 例如 AVX2 的 avg 指令是向最近整
+数舍入，而简单除法则向零舍入。
+void average_pooling_2(
+int size,
+const uint8_t* input,
+uint8_t* output
+) {
+constexpr int register_width = 256 / 8;
+assert(size % (register_width * 2) == 0); // 我们不处理余数
+const int num_out_chunks = size / (register_width * 2);
+for (int i = 0; i < num_out_chunks; ++i)
+{
+__m256i v0 = _mm256_load_si256(&input[ i * register_width]);
+__m256i v1 = _mm256_load_si256(&input[(i + num_out_chunks) * register_width]);
+_mm256_store_si256(&output[i * register_width], _mm256_avg_epu8(v0, v1));
+}
+}
+最大池化 (Max Pooling)
+几乎完全相同。只是 AVX2 对 max 操作支持更多输入/输出类型。
+void max_pooling_2(
+int size,
+const uint8_t* input,
+uint8_t* output
+) {
+constexpr int register_width = 256 / 8;
+assert(size % (register_width * 2) == 0); // 我们不处理余数
+const int num_out_chunks = size / (register_width * 2);
+for (int i = 0; i < num_out_chunks; ++i)
+{
+__m256i v0 = _mm256_load_si256(&input[ i * register_width]);
+__m256i v1 = _mm256_load_si256(&input[(i + num_out_chunks) * register_width]);
+45
+
+--- Page 46 ---
+_mm256_store_si256(&output[i * register_width], _mm256_max_epu8(v0, v1));
+}
+}
+乘积池化 (Product Pooling)
+这个稍复杂些，因为乘法引入了非线性，在量化过程中必须考虑。我们考虑输入范围 [0, 127] 的实现，其中
+0 对应浮点0.0，127对应浮点1.0。我们希望输出也保持这个范围，但为了实现这一点，需要除以127（因为
+127*127/127 才能得到理想输出1.0*1.0=1.0）。实际上我们不得不牺牲一些输出范围，改为除以128，这相当
+于将输出限制在 [0, 126] 范围（逻辑上1.0仍可认为对应127，但输出无法覆盖完整 [0.0, 1.0] 范围）。在
+训练时需要考虑这个变化，因为我们不仅让函数乘了输入，还缩小了输出范围。不管怎样，下面是可能的经过
+AVX2 优化的 C++ 实现：
+（Stockfish 将此用于特征变换层激活之后，因此下面给的是 int16->uint8 的例子）。
+void product_pooling_2(
+int size,
+const int16_t* input,
+uint8_t* output
+) {
+constexpr int in_register_width = 256 / 16;
+constexpr int out_register_width = 256 / 8;
+assert(size % (out_register_width * 2) == 0); // 我们不处理余数
+const int num_out_chunks = size / (out_register_width * 2);
+// 用于取消交织
+constexpr int Control = 0b11011000;
+for (int i = 0; i < num_out_chunks; ++i)
+{
+// 我们每次处理4个输入寄存器，产生1个输出寄存器。
+// 因为做的是2->1降维，且输入类型宽度是输出的一倍。
+const __m256i v0a = _mm256_load_si256(&input[(i * 2 + 0) * in_register_width]);
+const __m256i v0b = _mm256_load_si256(&input[(i * 2 + 1) * in_register_width]);
+const __m256i v1a = _mm256_load_si256(&input[(i * 2 + 0 + num_out_chunks) *
+in_register_width]);
+const __m256i v1b = _mm256_load_si256(&input[(i * 2 + 1 + num_out_chunks) *
+in_register_width]);
+// 乘法并除以128（右移7位），向零舍入。
+const __m256i pa = _mm256_srli_epi16(_mm256_mullo_epi16(v0a, v1a), 7);
+const __m256i pb = _mm256_srli_epi16(_mm256_mullo_epi16(v0b, v1b), 7);
+// 取消交织
+out[j] = _mm256_permute4x64_epi64(_mm256_packs_epi16(pa, pb), Control);
+}
+}
+46
+
+--- Page 47 ---
+将该层与剪辑 ReLU 融合在一起效果很好，但需要首先对输入进行截断（如果将两步融合可减少加载/存储次
+数）。
+void max_pooling_2(
+int size,
+const uint8_t* input,
+uint8_t* output
+) {
+constexpr int register_width = 256 / 8;
+assert(size % (register_width * 2) == 0); // 我们不处理余数
+const int num_out_chunks = size / (register_width * 2);
+for (int i = 0; i < num_out_chunks; ++i)
+{
+__m256i v0 = _mm256_load_si256(&input[ i * register_width]);
+__m256i v1 = _mm256_load_si256(&input[(i + num_out_chunks) * register_width]);
+_mm256_store_si256(&output[i * register_width], _mm256_max_epu8(v0, v1));
+}
+}
+在训练过程中考虑量化
+范围 (Range)
+进行（相当激进的）量化降低了权重和偏置的取值范围。不过，我们可以忽略特征变换层和所有偏置，因为它
+们使用较大的整数类型且我们不指望会达到上限。真正有问题的是 int8 权重的线性层，例如在 Stockfish 中，
+其浮点空间值最多约为 2（激活范围为0..1）。这可能是个大问题，因为训练过程中参数变化可能远超量化表示
+所能涵盖的范围。为避免这种情况，有必要在训练时以某种方式限制这些参数的范围。目前最简单的方法是修
+改优化器，在每次优化步骤后将值裁剪到可用范围。这些最小/最大值可以在将参数加入优化器时一并提供。
+在优化器内部处理
+一种做法是在优化器中直接处理。这很好，因为每步优化后立即裁剪，但需要能访问优化器源码。例如：
+# min/max 常量针对 Stockfish 量化方案
+train_params = [
+{'params' : [self.ft.weight, self.ft.bias] },
+{'params' : [self.l1.weight], 'min_weight' : -127/64, 'max_weight' : 127/64 },
+{'params' : [self.l1.bias] },
+{'params' : [self.l2.weight], 'min_weight' : -127/64, 'max_weight' : 127/64 },
+{'params' : [self.l2.bias] },
+{'params' : [self.output.weight], 'min_weight' : -127*127/9600, 'max_weight' : 127*127/
+9600 },
+{'params' : [self.output.bias] },
+]
+optimizer = ranger.Ranger(train_params, lr=LR, betas=(.9, 0.999), eps=1.0e-7)
+然后在优化器中：
+47
+
+--- Page 48 ---
+class Ranger(Optimizer):
+def __init__([...]):
+[...]
+defaults = dict([...]
+min_weight=None, max_weight=None)
+def step(self, closure=None):
+[...]
+for group in self.param_groups:
+for p in group['params']:
+...
+min_weight = group['min_weight']
+max_weight = group['max_weight']
+if min_weight is not None and max_weight is not None:
+p_data_fp32.clamp_(min_weight, max_weight)
+在优化器外部处理
+另一种方法是在优化器外部处理，更加灵活：
+# min/max 常量针对 Stockfish 量化方案
+self.weight_clipping = [
+{'params' : [self.l1.weight], 'min_weight' : -127/64, 'max_weight' : 127/64 },
+{'params' : [self.l2.weight], 'min_weight' : -127/64, 'max_weight' : 127/64 },
+{'params' : [self.output.weight], 'min_weight' : -127*127/9600, 'max_weight' : 127*127/
+9600 },
+]
+# 在某个训练步函数中调用
+def _clip_weights(self):
+for group in self.weight_clipping:
+for p in group['params']:
+p_data_fp32 = p.data
+min_weight = group['min_weight']
+max_weight = group['max_weight']
+p_data_fp32.clamp_(min_weight, max_weight)
+p.data.copy_(p_data_fp32)
+考虑虚拟层（分解）
+有时更复杂的架构会使一些层的参数在训练中是两个层权重的和。这和特征分解很像，只不过作用在整个层上
+（参考例如这里）。可以如下处理：
+# min/max 常量针对 Stockfish 量化方案
+self.weight_clipping = [
+{'params' : [self.l1.weight], 'min_weight' : -127/64, 'max_weight' : 127/64,
+48
+
+--- Page 49 ---
+'virtual_params' : self.some_virtual_factor.weight },
+{'params' : [self.l2.weight], 'min_weight' : -127/64, 'max_weight' : 127/64 },
+{'params' : [self.output.weight], 'min_weight' : -127*127/9600, 'max_weight' : 127*127/
+9600 },
+]
+def _clip_weights(self):
+for group in self.weight_clipping:
+for p in group['params']:
+p_data_fp32 = p.data
+min_weight = group['min_weight']
+max_weight = group['max_weight']
+if 'virtual_params' in group:
+virtual_params = group['virtual_params']
+# 通常虚拟层要小 N 倍
+xs = p_data_fp32.shape[0] // virtual_params.shape[0]
+ys = p_data_fp32.shape[1] // virtual_params.shape[1]
+expanded_virtual_layer = virtual_params.repeat(xs, ys)
+min_weight_t = p_data_fp32.new_full(p_data_fp32.shape, min_weight) -
+expanded_virtual_layer
+max_weight_t = p_data_fp32.new_full(p_data_fp32.shape, max_weight) -
+expanded_virtual_layer
+p_data_fp32 = torch.max(p_data_fp32, min_weight_t)
+p_data_fp32 = torch.min(p_data_fp32, max_weight_t)
+else:
+p_data_fp32.clamp_(min_weight, max_weight)
+p.data.copy_(p_data_fp32)
+非可微层
+有时可能希望从一开始就在量化推理中使用一些非可微的层。其中一个例子就是 Quantmoid4。在这种情况
+下，有两种选择：
+1.
+2.
+在浮点域中直接使用该函数。
+使用其他函数代替。
+第一种方案最简单，但在边界点仍然会有问题。例如 Quantmoid4 使用了非平滑函数，会导致梯度消失。这是
+个问题。此外，这种方案通常需要大量简单运算，会让训练的反向图变得庞大，从而拖慢训练。
+第二种方案非常诱人，尤其考虑到通常量化函数只是某个平滑函数的近似。在这里，可以仅替换梯度，将前向
+仍然用量化版本。例如对于 Quantmoid4，我们可以在前向使用它，同时在反向使用 sigmoid(4x) 的梯度。
+针对训练的安全混合 Quantmoid4 自定义内核
+Quantmoid4 的近似已经足够好，因此我们可以用它来做前向，同时反向使用 sigmoid(4x) 的梯度！
+import torch
+import cupy as cp
+49
+
+--- Page 50 ---
+# 延迟编译
+quantmoid_kernels = dict()
+def make_quantmoid4_forward_kernel():
+key = 'quantmoid4_forward_kernel'
+if not key in quantmoid_kernels:
+# sigmoid(4x) 的近似
+quantmoid4_forward_kernel = cp.RawKernel(r'''
+extern "C" __global__
+void quantmoid4_forward(
+const float* const input,
+float* const output,
+const int total
+) {
+const int i = blockIdx.x * blockDim.x + threadIdx.x;
+if (i >= total)
+return;
+// 记住我们要将输出缩放到 [0.0, 1.0]。
+const float x = input[i];
+const float v = min(floor(abs(x * 127.0f)), 127.0f) - 127.0f;
+const float vv = floor(v * v / 256.0f);
+const float vvv = x > 0.0f ? 126.0f - vv : vv;
+output[i] = vvv / 127.0f;
+}
+''',
+'quantmoid4_forward'
+)
+quantmoid4_forward_kernel.compile()
+quantmoid_kernels[key] = quantmoid4_forward_kernel
+return quantmoid_kernels[key]
+# 定义一个封装上述原生 kernel 的 Python 函数
+def _quantmoid4(x):
+assert x.is_contiguous()
+assert x.is_cuda
+assert x.dtype == torch.float32
+kernel = make_quantmoid4_forward_kernel()
+device = x.device
+count = x.numel()
+output = torch.empty(*x.shape, dtype=torch.float32, device=device, requires_grad=False)
+kernel(
+grid=((count + 1023) // 1024,),
+block=(1024,),
+args=(
+x.data_ptr(),
+output.data_ptr(),
+count
+)
+)
+50
+
+--- Page 51 ---
+return output
+# 现在定义一个 PyTorch 可以识别的类
+# 在这里我们用 sigmoid(4x) 的梯度替换原量化函数的梯度。
+class Quantmoid4(torch.autograd.Function):
+@staticmethod
+def forward(ctx, input):
+ctx.save_for_backward(torch.sigmoid(input * 4.0))
+return _quantmoid4(input)
+@staticmethod
+def backward(ctx, grad_output):
+sigmoid_output,
+= ctx.saved_tensors
+return grad_output * (1.0 - sigmoid_output) * 4.0 * sigmoid_output
+quantmoid4 = Quantmoid4.apply
+# 打印一些值用于验证
+if __name__ == '__main__':
+for i in range(-255, 255):
+x = i / 127.0
+print(x, quantmoid4(torch.tensor([x]).cuda()), quantmoid4(torch.tensor([x]).cuda())-
+torch.sigmoid(torch.tensor([x]).cuda()*4.0))
+优化训练器（CUDA）
+使用自定义 CUDA 内核
+如何运行我们自己的 kernel？我们难道不需要配置 CUDA 编译器等复杂环境吗？有 CuPy 就简单了。CuPy 是一
+个 Python 库，可以让我们通过 Python 字符串编写 CUDA 内核代码，编译等过程都由 CuPy 处理。例如：
+import cupy as cp
+# 创建 kernel
+kernel = cp.RawKernel(r'''
+void kernel_name(...) {
+// 你的 CUDA kernel 代码
+}
+'''
+, 'kernel_name')
+# 可选择立即编译，否则将在首次使用时编译
+kernel.compile()
+# 运行 kernel
+kernel(
+grid=(batch_size,), # grid 维度
+block=(num_threads,), # block 维度
+args=(...) # 传递给 kernel 的参数
+)
+51
+
+--- Page 52 ---
+通过 .data_ptr() 可以轻松将 PyTorch 张量传递给 kernel，它会返回指向该张量的指针。但必须确保内存连
+续。
+特征变换层
+到目前为止，我们一直使用 PyTorch 的稀疏矩阵乘法实现特征变换层，但它的实现并不理想，我们还可以利用
+额外假设来优化。
+1.
+2.
+每个局面活跃特征数有上限。
+我们使用大批量训练。
+因此我们可以将特征索引从 shape [total_num_active_features, 2] 的二维张量（包含每个非零值的局面索
+引和特征索引），替换为 shape [batch_size, max_num_features] 的二维张量，其中每个值对应一个特征索
+引，局面索引用位置决定。需要处理某些局面活跃特征少于 max_num_features 的情况。一种做法是用 -1 标
+记未用的槽，在 kernel 中跳过这些索引。
+这种方法显然也需要修改数据加载器，但修改后反而更简单，因为我们不必再绕过 PyTorch 稀疏张量的问题
+了。先看看修改后数据加载器的部分。
+新的数据加载器
+struct SparseBatch {
+SparseBatch(const std::vector<TrainingDataEntry>& entries) {
+size = entries.size();
+max_active_features = MAX_ACTIVE_FEATURES;
+stm = new float[size];
+score = new float[size];
+// 索引的新布局：[size][MAX_ACTIVE_FEATURES]。
+// 不需要对索引排序，因为新实现无论是否排序都很快！
+white_features_indices = new int[size * MAX_ACTIVE_FEATURES];
+black_features_indices = new int[size * MAX_ACTIVE_FEATURES];
+fill(entries);
+void fill(const std::vector<TrainingDataEntry>& entries) {
+}
+...
+}
+int size;
+int max_active_features;
+float* stm;
+float* score;
+int* white_features_indices;
+int* black_features_indices;
+~SparseBatch()
+52
+
+--- Page 53 ---
+{
+delete[] stm;
+delete[] score;
+delete[] white_features_indices;
+delete[] black_features_indices;
+}
+};
+接着在 Python 中：
+class SparseBatch(ctypes.Structure):
+_fields_ = [
+('size', ctypes.c_int),
+('max_active_features', ctypes.c_int),
+('stm', ctypes.POINTER(ctypes.c_float)),
+('score', ctypes.POINTER(ctypes.c_float)),
+('white_features_indices', ctypes.POINTER(ctypes.c_int)),
+('black_features_indices', ctypes.POINTER(ctypes.c_int))
+]
+def get_tensors(self, device):
+# 这只是示意。在实际情况下，你可能需要将数据传输到 GPU。
+# 也可以异步进行，但要确保源数据在拷贝完成前存在。
+stm_t = torch.from_numpy(np.ctypeslib.as_array(self.stm, shape=(self.size, 1)))
+score_t = torch.from_numpy(np.ctypeslib.as_array(self.score, shape=(self.size, 1)))
+# 现在不用烦 PyTorch 稀疏张量了！
+# 也不需要转置，因为布局由我们掌控！
+white_features_indices_t = torch.from_numpy(
+np.ctypeslib.as_array(self.white_features_indices, shape=(self.size,
+self.max_active_features)))
+black_features_indices_t = torch.from_numpy(
+np.ctypeslib.as_array(self.black_features_indices, shape=(self.size,
+self.max_active_features)))
+# 所有值都是 1，因此可以直接创建，不需要拷贝。
+white_features_values_t = torch.ones(self.num_active_white_features)
+black_features_values_t = torch.ones(self.num_active_black_features)
+# 不需要再 coalesce 了！我们的实现无论输入排序与否都很快！
+return white_features_indices_t, white_features_values_t, black_features_indices_t,
+black_features_values_t, stm_t, score_t
+# 也要让 ctypes 认识这个类型
+SparseBatchPtr = ctypes.POINTER(SparseBatch)
+53
+
+--- Page 54 ---
+特征变换层前向内核
+现在我们尝试为特征变换层编写一个自定义 CUDA kernel。此时你应该已经对特征变换层的工作原理及C语言实
+现有了充分理解。这里我们需要两个 kernel，一个用于前向，一个用于反向。我们将用泛化的方式编写这些
+kernel —— 使其处理值（feature value）而非假定全为1。不过在某些特定场景（取决于特征集和分解方案）可
+以假定所有值为1并进行简化。为方便说明，我们在注释中添加注解。
+typedef unsigned int uint32_t;
+typedef int int32_t;
+extern "C" __global__
+/*
+@assumptions:
+gridDim 为 (BATCH_SIZE,)
+blockDim 为 (N,), 其中
+N * output_thread_slice_size == output_size。
+（即 threadDim.x * output_thread_slice_size = output_size）
+@param: feature_indices
+形状 (BATCH_SIZE, max_active_features) 的矩阵，
+包含每个局面的活跃特征索引。特征索引 -1 表示该槽位为空，
+同时这意味着该 block 此后的索引不再有效。
+这些索引组成一个隐式矩阵，形状为 (BATCH_SIZE, NUM_INPUTS)，
+第一维索引由内存位置推断（长度为 BATCH_SIZE），
+第二维索引由 feature_indices 数组的值给出。
+特征索引用 int32_t 表示。
+@param: feature_values
+形状 (BATCH_SIZE, max_active_features) 的矩阵，
+包含与 feature_indices 对应的值。
+特征值（或称出现次数）类型为 float32。
+@param: weight
+形状 (NUM_INPUTS, output_size) 的权重矩阵。
+权重类型为 float32。
+@param: bias
+形状 (output_size,) 的偏置向量。
+偏置值类型为 float32。
+@param: output
+形状 (BATCH_SIZE, output_size) 的输出矩阵。
+初始值未定，计算时会先将 bias 拷贝到 output。
+输出值类型为 float32。
+@const: max_active_features
+单个局面中活跃（非零）特征的最大数量。
+该值决定了输入矩阵的形状。
+类型为 uint32_t。
+54
+
+--- Page 55 ---
+@const: output_size
+输出数量。必须与权重和偏置的形状匹配。
+类型为 uint32_t。
+@const: output_thread_slice_size
+每个线程处理的输出数量。必须满足 output_size/num_threads。
+等价于 output_size/threadDim.x，但是运行时计算浪费，因此作为常量提供。
+类型为 uint32_t。
+*/
+void feature_transformer_slice_forward(
+const int32_t* const feature_indices,
+const float* const feature_values,
+const float* const weight,
+const float* const bias,
+float* const output
+) {
+// 思路是每个 CUDA block 处理一个局面，每个 block 中有 N 个线程，
+// 每个线程负责输出的一部分。
+// 这些值设为常量以便编译器优化。
+// 由于我们借助 CuPy 提供 JIT 编译，因此可以通过字符串插值
+// 动态生成这些参数特定的 kernel。
+const uint32_t max_active_features = ...;
+const uint32_t output_thread_slice_size = ...;
+const uint32_t output_size = ...;
+// 获取线程共享的内存。理论上我们没有跨线程访问，所以这可以是局部数组，
+// 但未用 __shared__ 标记的数组会放在全局内存，速度较慢，
+// 需要依赖编译器优化。我们手动使用 __shared__ 来控制。
+__shared__
+float shared_output[output_size];
+// 一个 block 对应一个局面
+const uint32_t block_idx = blockIdx.x;
+// 每个线程只处理局部输出的一部分。
+const uint32_t slice_offset = threadIdx.x * output_thread_slice_size;
+// 计算当前线程负责写入全局输出数组的位置偏移
+float* const output_slice = output + block_idx * output_size + slice_offset;
+// 以及对应的 bias 段
+const float* const bias_slice = bias + slice_offset;
+// 共享内存中当前线程负责的段
+float* shared_output_slice = shared_output + slice_offset;
+// 之前使用 PyTorch 稀疏矩阵时，需要提供 (position_index, feature_index) 对，
+// 现在利用我们的假设 —— 有一个 (BATCH_SIZE, max_active_features) 的稠密矩阵，
+// 每个元素仅存一个特征索引，而局面索引由存储位置确定。
+const int32_t* const feature_index_row = feature_indices + block_idx * max_active_features;
+const float* const feature_value_row = feature_values + block_idx * max_active_features;
+55
+
+--- Page 56 ---
+#pragma unroll
+// 将 bias 拷贝到 “本地” 内存（共享内存）
+for (uint32_t s = 0; s < output_thread_slice_size; ++s)
+{
+shared_output_slice[s] = bias_slice[s];
+}
+// 每个线程遍历该局面的所有活跃特征
+for (uint32_t k = 0; k < max_active_features; ++k)
+{
+const int32_t feature_index = feature_index_row[k];
+const float feature_value = feature_value_row[k];
+// 特征索引为 -1 表示没有更多活跃特征。
+// 这个条件对所有线程都一样，所以我们可以提前跳出循环
+// 以提升性能。
+if (feature_index != -1)
+{
+// 计算需要累加的权重段起始地址
+const float* const weight_slice = weight + feature_index * output_size + slice_offset;
+#pragma unroll
+for (uint32_t s = 0; s < output_thread_slice_size; ++s)
+{
+// 将权重按输入值加到 “本地” 内存
+shared_output_slice[s] += weight_slice[s] * feature_value;
+}
+} else break;
+}
+#pragma unroll
+for (uint32_t s = 0; s < output_thread_slice_size; ++s)
+{
+// 最后，将结果写回全局内存
+output_slice[s] = shared_output_slice[s];
+}
+}
+特征变换层反向内核
+typedef unsigned int uint32_t;
+typedef int int32_t;
+extern "C" __global__
+/*
+@assumptions:
+gridDim 为 (BATCH_SIZE,)
+blockDim 为 (N,), 其中
+N * output_thread_slice_size == output_size。
+@param: weight_grad
+形状 (NUM_INPUTS, output_size) 的权重梯度矩阵。
+56
+
+--- Page 57 ---
+梯度是累加的，即在第一次调用前应初始化为0。
+权重类型为 float32。
+@param: bias_grad
+形状 (output_size,) 的偏置梯度向量。
+梯度是累加的，即在第一次调用前应初始化为0。
+偏置类型为 float32。
+@param: output_grad
+形状 (BATCH_SIZE, output_size) 的输出梯度矩阵。
+输出类型为 float32。
+*/
+void feature_transformer_slice_backward(
+const int32_t* const feature_indices,
+const float* const feature_values,
+float* const weight_grad,
+float* const bias_grad,
+const float* const output_grad
+) {
+// 我们计算的一些辅助索引和指针与前向很相似，只是反过来算。
+const uint32_t max_active_features = ...;
+const uint32_t output_thread_slice_size = ...;
+const uint32_t output_size = ...;
+// 实际上我们不需要将输出梯度写到共享内存，因为多半已经缓存了，
+// 但既然放共享内存免费且这个值我们用很多次，那还是用着吧。
+__shared__
+float shared_output_grad[output_size];
+const uint32_t block_idx = blockIdx.x;
+const uint32_t slice_offset = threadIdx.x * output_thread_slice_size;
+const float* const output_grad_slice float* const bias_grad_slice = bias_grad
++ slice_offset;
+float* shared_output_grad_slice = shared_output_grad
++ slice_offset;
+= output_grad + block_idx * output_size + slice_offset;
+const int32_t* const feature_index_row const float* const feature_value_row = feature_indices + block_idx * max_active_features;
+= feature_values + block_idx * max_active_features;
+#pragma unroll
+for (uint32_t s = 0; s < output_thread_slice_size; ++s)
+{
+// 将输出梯度复制到 “本地” 内存，以加快重复访问速度
+shared_output_grad_slice[s] = output_grad_slice[s];
+}
+#pragma unroll
+for (uint32_t s = 0; s < output_thread_slice_size; ++s)
+{
+57
+
+--- Page 58 ---
+// x*w+b=y，所以偏置梯度就是输出梯度的累加
+const float sog = shared_output_grad_slice[s];
+// 我们预计这一层前面接了一个 ClippedReLU，因此会有大量零输出梯度。
+// 而且我们的 kernel 完全受制于内存带宽，所以可以利用这一点来跳过无用加法。
+if (sog != 0.0f)
+{
+// 由于 Nvidia GPU 的特性，从 Kepler 架构开始，
+// 原子加法在更靠近全局内存的专用单元执行。
+// 而我们的访问几乎是随机的，所以这样做有两点好处：
+// 1. 原子加法比普通 += 更快，因为执行单元更接近内存
+// 2. 几乎不会发生两个原子操作访问同一内存地址的情况
+// 我们必须使用原子加，因为我们在修改一个梯度矩阵
+// （不像前向那样每个线程操作不同输出），
+// 所以这对我们来说正好合适。
+atomicAdd(&bias_grad_slice[s], sog);
+}
+}
+// 与前向相同的循环，但现在累加的是梯度
+for (uint32_t k = 0; k < max_active_features; ++k)
+{
+const int32_t feature_index = feature_index_row[k];
+const float feature_value = feature_value_row[k];
+// 没有更多活跃特征就退出循环
+if (feature_index != -1)
+{
+float* const weight_grad_slice = weight_grad + feature_index * output_size + slice_offset;
+#pragma unroll
+for (int s = 0; s < output_thread_slice_size; ++s)
+{
+const float sog = shared_output_grad_slice[s];
+// 与处理偏置时相同的优化
+if (sog != 0.0f)
+{
+// x*w+b=y，所以权重梯度累加 output_grad * x（输入值）
+atomicAdd(&weight_grad_slice[s], sog * feature_value);
+}
+}
+} else break;
+}
+}
+FeatureTransformerSlice 层
+现在我们创建一个安全的封装类，以便可以从 PyTorch 中方便地使用这些 kernel。
+class FeatureTransformerSliceFunction(autograd.Function):
+@staticmethod
+def forward(ctx, feature_indices, feature_values, weight, bias):
+58
+
+--- Page 59 ---
+# 保存反向传递需要的变量
+ctx.save_for_backward(feature_indices, feature_values, weight, bias)
+# 需要大量断言来保证正确性
+assert len(feature_indices.shape) == 2
+assert len(feature_values.shape) == 2
+assert feature_indices.shape[0] == feature_values.shape[0]
+assert feature_indices.shape[1] == feature_values.shape[1]
+assert feature_indices.dtype == torch.int32
+assert feature_values.dtype == torch.float32
+assert len(weight.shape) == 2
+assert weight.dtype == torch.float32
+assert len(bias.shape) == 1
+assert bias.dtype == torch.float32
+assert feature_indices.is_cuda
+assert feature_values.is_cuda
+assert weight.is_cuda
+assert bias.is_cuda
+assert feature_values.device == feature_indices.device
+assert weight.device == feature_indices.device
+assert bias.device == feature_indices.device
+assert feature_indices.is_contiguous()
+assert feature_values.is_contiguous()
+assert weight.is_contiguous()
+assert bias.is_contiguous()
+device = feature_indices.device
+batch_size = feature_indices.shape[0]
+max_active_features = feature_indices.shape[1]
+output_size = weight.shape[1]
+output = torch.empty(batch_size, output_size, dtype=torch.float32, device=device,
+requires_grad=True)
+# make_feature_transformer_slice_forward_kernel 的实现此处略，
+# 它可以动态创建并缓存 kernel
+kernel, num_threads =
+make_feature_transformer_slice_forward_kernel(max_active_features, output_size)
+kernel(
+grid=(batch_size,), # 每个局面对应一个 block
+block=(num_threads,), # 每个 block 的线程数，由上面函数提供
+args=( # 传入各个张量的指针
+feature_indices.data_ptr(),
+feature_values.data_ptr(),
+weight.data_ptr(),
+bias.data_ptr(),
+59
+
+--- Page 60 ---
+output.data_ptr()
+)
+)
+return output
+@staticmethod
+def backward(ctx, grad_output):
+# 不对 feature_indices 和 feature_values 求梯度
+assert not ctx.needs_input_grad[0]
+assert not ctx.needs_input_grad[1]
+grad_output = grad_output.contiguous()
+# 取出保存的张量
+feature_indices, feature_values, weight, bias = ctx.saved_tensors
+device = feature_indices.device
+batch_size = feature_indices.shape[0]
+max_active_features = feature_indices.shape[1]
+output_size = weight.shape[1]
+weight_grad = torch.zeros(weight.shape[0], weight.shape[1], dtype=torch.float32,
+device=device)
+bias_grad = torch.zeros(output_size, dtype=torch.float32, device=device)
+# 与 forward 类似
+kernel, num_threads =
+make_feature_transformer_slice_backward_kernel(max_active_features, output_size)
+kernel(
+grid=(batch_size,),
+block=(num_threads,),
+args=(
+feature_indices.data_ptr(),
+feature_values.data_ptr(),
+weight_grad.data_ptr(),
+bias_grad.data_ptr(),
+grad_output.data_ptr()
+)
+)
+# 返回值顺序与 forward 输入顺序一致
+return None, None, weight_grad, bias_grad
+class FeatureTransformerSlice(nn.Module):
+def __init__(self, num_inputs, num_outputs):
+super(FeatureTransformerSlice, self).__init__()
+self.num_inputs = num_inputs
+self.num_outputs = num_outputs
+# 按 nn.Linear 的方式初始化
+60
+
+--- Page 61 ---
+sigma = math.sqrt(1/num_inputs)
+self.weight = nn.Parameter(torch.rand(num_inputs, num_outputs, dtype=torch.float32) *
+(2 * sigma) - sigma)
+self.bias = nn.Parameter(torch.rand(num_outputs, dtype=torch.float32) * (2 * sigma) -
+sigma)
+def forward(self, feature_indices, feature_values):
+# 前向用 FeatureTransformerSliceFunction，反向自动使用其 backward
+return FeatureTransformerSliceFunction.apply(feature_indices, feature_values,
+self.weight, self.bias)
+}
+架构和新方向
+简单的 HalfKP Stockfish 架构
+这是 Stockfish 使用的第一代架构。不同的是，在本文档中，我们使用的 HalfKP 没有那 64 个遗留的未用特征
+（来自将棋）。除此之外没什么新内容，只是用前面描述的原语重新整理一下架构。
+HalfKAv2 特征集
+HalfKA 特征集在本文档中曾简要提到，是 HalfKP 的兄弟版本。它最初有一个小缺点，浪费了一些空间。
+HalfKAv2 是改进版本，节省了 8% 的空间，其余完全相同。有什么不同呢？来看某个己方国王在 S 格子的特
+征子集。在 HalfKA 中，这里通常有 768 个特征，即 64*12 ，因为有 64 个格子和 12 种棋子（类型+颜色）。
+但可以注意到，当己方国王固定在 S 时，我们知道对方国王不在 S —— 己方国王只会用到那 64 个特征中的
+1 个，而对方国王只会用到 63 个（减去我方国王周围一圈，不过不影响），两者子集也没有重叠！所以我们可
+以将这两类棋子“合二为一”，将种类从 12 缩减为 11，规模减少约 8%。然而，在应用分解时必须小心，将压
+缩还原回完整的 A 特征集（768个特征）。否则，可能混淆国王位置 —— 虽然在单个 64*11 桶中压缩有效，
+但混合多个桶（例如分解时发生的）就不成立了。
+HalfKAv2_hm 特征集
+“hm” 表示“水平镜像”（horizontally mirrored）。此特征集基本上是 HalfKAv2，但假设棋盘具有水平对
+称性。虽然这个假设在国际象棋中显然不成立，但实践效果很好。其想法是：对于每个视角，将棋盘转化，使
+己方国王位于 e..h 列上（可以约定，也可以选 a..d 列）。知道只有一半的国王格会使用，可以将特征集大小减
+半，相应地减少特征变换层大小。Stockfish 自 2021 年8月初开始使用该特征集，从而支持更大的特征变换层而
+无需使用过大的网络。Scorpio 引擎也使用了此特征集，并结合了其他方法来缩减网络规模。
+举例：假设白王在 a1，黑王在 g1。对白方视角，我们将棋盘水平镜像，使白王位于 e..h 列；对黑方视角，由
+于黑王本就在 e..h 列，无需镜像。乍看这种做法在只镜像一方视角的情况下会产生不一致，但实际效果非常好
+—— 棋力差异几乎无法察觉。
+部分特征变换层直接传递到输出
+通常网络很难学习巨大的子力差，甚至很难表示极高的评估值。但我们可以帮它一把。我们已经为棋盘上每个
+棋子累加了一些256长度的向量，这是否让你想到了 PSQT（Piece-Square Table，棋子位置表）？如果我们再
+增加一个维度，把它指定为 “PSQT” 呢？就是这么做。我们简单地将特征变换层权重矩阵的行数改为 257，
+并将最后一个视作 “PSQT”。训练时可以通过初始化它为像 PSQT 那样的合理值来助一臂之力（记得根据量化
+方案缩放！）。不过我们有两个视角？怎么办？简单 —— 取平均，比如用 (our - their) / 2 （注意
+对“their”取负号）。在训练器里实现也很容易。
+61
+
+--- Page 62 ---
+wp = self.ft(w_in)
+bp = self.ft(b_in)
+w, wpsqt = torch.split(wp, wp.shape[1]-1, dim=1)
+b, bpsqt = torch.split(bp, bp.shape[1]-1, dim=1)
+[...]
+y = self.output(l2_) + (wpsqt - bpsqt) * (us - 0.5)
+我们也应该使用包含国王特征的特征集，因为它提供了额外的 PSQT 值，可能很重要。因此我们使用
+HalfKAv2。
+多个 PSQT 输出和多个子网络
+到目前为止，所有网络都使用一个 PSQT 输出和一套层（Stockfish 网络 -32-32-1 那部分；也就是特征变换层之
+后的部分）。但是如果我们能用更多呢？我们需要找到某种容易计算的区分标准来选择输出/层栈。一个不错的
+区分标准是总子力（piece count），因为它易于计算，在对局中变化平稳，并且子力数量的变化会极大地影响
+局面评估。所以我们尝试将网络按子力数量分成8个分支（例如基于 (piece_count - 1) / 4 分成8档）。
+但是如何在训练器中实现呢？“有选择地计算”对于 GPU 并不友好，而且我们还是用批处理的，对吧？确实如
+此，但庆幸的是这些层都很小，所以我们可以干脆把所有分支都算一遍，然后再选结果！并且，多个 N 线性层
+还可以通过将输出数扩大 N 倍来模拟。看看在 PyTorch 中怎么实现：
+# 隐藏神经元数量
+L1 = 256
+L2 = 32
+L3 = 32
+class LayerStacks(nn.Module):
+def __init__(self, count):
+super(LayerStacks, self).__init__()
+self.count = count
+# 将层做大，对 GPU 非常友好
+self.l1 = nn.Linear(2 * L1, L2 * count)
+self.l2 = nn.Linear(L2, L3 * count)
+self.output = nn.Linear(L3, 1 * count)
+# 用于缓存后面的小技巧
+self.idx_offset = None
+# 别忘了按照你的想法初始化层。
+# 或许值得让每个子网络的层以相同方式初始化，
+# 或者为子网络的第一层引入分解器。
+def forward(self, x, layer_stack_indices):
+# 预计算并缓存 offset 以便 gather
+if self.idx_offset == None or self.idx_offset.shape[0] != x.shape[0]:
+# 这里是关键。没有直接办法对每个 batch 样本从多个结果中 gather 一个，
+# 但我们可以将整个 batch 看作 N * batch_size 个输出，
+# 然后将 layer_stack_indices 修改为指向
+# `N * i + layer_stack_indices`，其中 `i` 是样本索引。
+62
+
+--- Page 63 ---
+# 这里预计算加法部分，即 N * i 值。
+self.idx_offset = torch.arange(0, x.shape[0] * self.count, self.count,
+device=layer_stack_indices.device)
+# 将当前 indices 加上预计算的 offset
+indices = layer_stack_indices.flatten() + self.idx_offset
+# 计算整个大层
+l1s_ = self.l1(x)
+# 将输出 reshape 为 `N * batch_size` 块
+# 根据预计算的 indices 选择 `batch_size` 个块
+l1c_ = l1s_.view(-1, L2)[indices]
+# 也可以在这里 apply ClippedReLU，无伤大雅。
+l1y_ = torch.clamp(l1c_, 0.0, 1.0)
+# 第二层类似处理
+l2s_ = self.l2(l1y_)
+l2c_ = l2s_.view(-1, L3)[indices]
+l2y_ = torch.clamp(l2c_, 0.0, 1.0)
+# 第三层也是类似，只是没有 clamp，因为这是输出
+l3s_ = self.output(l2y_)
+l3y_ = l3s_.view(-1, 1)[indices]
+return l3y_
+}
+处理 PSQT 输出就简单多了，因为我们其实有办法直接 gather 单个值（之所以上面不能用，是因为要 gather
+整行）：
+wp = self.input(w_in)
+bp = self.input(b_in)
+w, wpsqt = torch.split(wp, wp.shape[1]-8, dim=1)
+b, bpsqt = torch.split(bp, bp.shape[1]-8, dim=1)
+[...]
+psqt_indices_unsq = psqt_indices.unsqueeze(dim=1)
+wpsqt = wpsqt.gather(1, psqt_indices_unsq)
+bpsqt = bpsqt.gather(1, psqt_indices_unsq)
+y = self.layer_stacks(l0_, layer_stack_indices) + (wpsqt - bpsqt) * (us - 0.5)
+历史上的 Stockfish 评估网络架构
+“SFNNv9” 架构
+与 “SFNNv5” 架构相同，只是 L1 大小增加到 3072。
+2024-04-01 - *（正在使用）
+提交 0716b845fdef8a20102b07eaec074b8da8162523
+63
+
+--- Page 64 ---
+“SFNNv8” 架构
+与 “SFNNv5” 架构相同，只是 L1 大小增加到 2560。
+2023-09-22 - 2024-04-01
+提交 782c32223583d7774770fc56e50bd88aae35cd1a
+“SFNNv7” 架构
+与 “SFNNv5” 架构相同，只是 L1 大小增加到 2048。
+2023-07-01 - 2023-09-22
+提交 915532181f11812c80ef0b57bc018de4ea2155ec
+“SFNNv6” 架构
+与 “SFNNv5” 架构相同，只是 L1 大小从 1024 增加到 1536。
+2023-05-31 - 2023-07-01
+提交 c1fff71650e2f8bf5a2d63bdc043161cdfe8e460
+“SFNNv5” 架构
+2022-05-14 - 2023-05-31
+提交 c079acc26f93acc2eda08c7218c60559854f52f0
+“SFNNv4” 架构
+2022-02-10 - 2022-05-14
+提交 cb9c2594fcedc881ae8f8bfbfdf130cf89840e4c
+“SFNNv3” 架构
+2021-08-15 - 2022-02-10
+提交 d61d38586ee35fd4d93445eb547e4af27cc86e6b
+“SFNNv2” 架构
+2021-05-18 - 2021-08-15
+提交 e8d64af1230fdac65bb0da246df3e7abe82e0838
+64
+
+--- Page 65 ---
+“SFNNv1” 架构
+也称为 “Stockfish 12 架构”。
+2020-08-06 - 2021-05-18
+提交 84f3e867903f62480c33243dd0ecbffd342796fc
+65

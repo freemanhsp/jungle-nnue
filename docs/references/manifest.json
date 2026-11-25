@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "path_base": "main_repository_root",
+  "archived_on": "2026-11-26",
+  "documents": [
+    {
+      "id": "PROJECT_SEED.md",
+      "status": "available_local",
+      "local_path": "docs/references/original/PROJECT_SEED.md",
+      "sha256": "309b53b5164b9848bfc0a577f9de7d42b35f11549c678b5bd2358909e21afa97",
+      "bytes": 55833,
+      "source": "initial_local_project_materials",
+      "original_source_url": null,
+      "license_status": "not_confirmed_for_redistribution"
+    },
+    {
+      "id": "斗兽棋规则说明.md",
+      "status": "available_local",
+      "local_path": "docs/references/original/斗兽棋规则说明.md",
+      "sha256": "fa1d4a528bb313e090218db6e7dc3e2527e1562258b13c95bccd0be396dc139c",
+      "bytes": 15824,
+      "source": "initial_local_project_materials",
+      "original_source_url": null,
+      "license_status": "not_confirmed_for_redistribution"
+    },
+    {
+      "id": "NNUE.pdf",
+      "status": "available_local",
+      "local_path": "docs/references/original/NNUE.pdf",
+      "sha256": "a91585dab0f85b4a9463e6c8c188d8528942eb81a9f6b040bfd382e687f8c925",
+      "bytes": 906234,
+      "source": "initial_local_project_materials",
+      "original_source_url": null,
+      "license_status": "not_confirmed_for_redistribution",
+      "extracted_text": {
+        "local_path": "docs/references/text/NNUE.txt",
+        "sha256": "625a0e0d0643fe0f155a1201cc53e759fc973967055c8c6a00a315c53f3f860c",
+        "pages": 65,
+        "method": "macOS PDFKit page.string",
+        "extraction_script": "scripts/extract_pdf_text.swift"
+      }
+    },
+    {
+      "id": "NNUE介绍.pdf",
+      "status": "available_local",
+      "local_path": "docs/references/original/NNUE介绍.pdf",
+      "sha256": "511fc10b2a14dee767aa8fd8d5eef855734d2fc7555ab39d5dc87b1e3965405a",
+      "bytes": 1247841,
+      "source": "initial_local_project_materials",
+      "original_source_url": null,
+      "license_status": "not_confirmed_for_redistribution",
+      "extracted_text": {
+        "local_path": "docs/references/text/NNUE介绍.txt",
+        "sha256": "fcadf6b8c710bd56e28918c6e88b3b28ae9cfb61ebdde2ac947bf3b0ac6aa96c",
+        "pages": 7,
+        "method": "macOS PDFKit page.string",
+        "extraction_script": "scripts/extract_pdf_text.swift"
+      }
+    }
+  ],
+  "repositories": [
+    {
+      "id": "pikafish",
+      "source_url": "https://github.com/official-pikafish/Pikafish",
+      "local_path": "reference-sources/pikafish",
+      "status": "not_downloaded",
+      "commit": null,
+      "license_status": "not_reviewed",
+      "purpose": "NNUE inference and search implementation reference",
+      "validated_for_project": false,
+      "priority": "first_batch",
+      "snapshot_policy": "source_docs_tests_configs_license_without_git_history_or_large_artifacts",
+      "enabled": true,
+      "ref": null
+    },
+    {
+      "id": "nnue-pytorch",
+      "source_url": "https://github.com/official-stockfish/nnue-pytorch",
+      "local_path": "reference-sources/nnue-pytorch",
+      "status": "not_downloaded",
+      "commit": null,
+      "license_status": "not_reviewed",
+      "purpose": "Sparse feature training and model export reference",
+      "validated_for_project": false,
+      "priority": "first_batch",
+      "snapshot_policy": "source_docs_tests_configs_license_without_git_history_or_large_artifacts",
+      "enabled": true,
+      "ref": null
+    },
+    {
+      "id": "doushouqi-engine",
+      "source_url": "https://github.com/scikie/doushouqi-engine",
+      "local_path": "reference-sources/doushouqi-engine",
+      "status": "not_downloaded",
+      "commit": null,
+      "license_status": "not_reviewed",
+      "purpose": "Candidate Jungle rules and search reference",
+      "validated_for_project": false,
+      "priority": "first_batch",
+      "snapshot_policy": "source_docs_tests_configs_license_without_git_history_or_large_artifacts",
+      "enabled": true,
+      "ref": null
+    }
+  ],
+  "reference_sync": {
+    "cache_root": "../references/repos",
+    "max_file_bytes": 10485760,
+    "max_snapshot_bytes": 104857600,
+    "exclude_patterns": [
+      "*.nnue",
+      "*.pt",
+      "*.pth",
+      "*.ckpt",
+      "*.safetensors",
+      "*.onnx",
+      "*.binpack",
+      ".DS_Store",
+      ".venv/**",
+      "venv/**",
+      "__pycache__/**",
+      "**/__pycache__/**",
+      "node_modules/**",
+      "**/node_modules/**",
+      "build/**",
+      "dist/**",
+      "data/**",
+      "datasets/**",
+      "models/**",
+      "checkpoints/**",
+      "runs/**"
+    ]
+  }
+}

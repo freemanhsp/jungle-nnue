@@ -1,0 +1,21 @@
+# 维护与复现脚本
+
+`extract_pdf_text.swift` 用于在 macOS 上通过系统 PDFKit 提取 PDF 的逐页文本，不需要下载第三方 PDF 解析库。需要本机 Swift 工具链；首次编译可能需要一些时间。
+
+从主项目目录运行：
+
+```sh
+swift -module-cache-path /private/tmp/jungle-nnue-swift-cache \
+  scripts/extract_pdf_text.swift \
+  docs/references/original/NNUE.pdf \
+  docs/references/text/NNUE.txt
+
+swift -module-cache-path /private/tmp/jungle-nnue-swift-cache \
+  scripts/extract_pdf_text.swift \
+  docs/references/original/NNUE介绍.pdf \
+  docs/references/text/NNUE介绍.txt
+```
+
+脚本原子替换指定文本输出，不修改 PDF。图表、图片和部分公式的排版可能无法体现在提取文本中，需要回看原件。重新提取后核对页数，并更新 `docs/references/manifest.json` 中提取文本的校验值。
+
+数据检查、样本生成、实验执行与结果汇总脚本均尚未实现，待相应模块建立后加入。
