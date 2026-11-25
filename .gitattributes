@@ -1,0 +1,7 @@
+# Keep project text portable between macOS and Windows/WSL.
+* text=auto eol=lf
+
+# Original reference files must retain their exact archived bytes.
+docs/references/original/** -text
+reference-sources/** -text
+*.pdf binary
