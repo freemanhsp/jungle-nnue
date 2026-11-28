@@ -26,10 +26,12 @@ python3 -B scripts/prepare_research.py artifacts/data/katago-none-research-v2/so
 .venv/bin/python -B scripts/screen_relations.py artifacts/data/katago-none-research-v2/prepared --output artifacts/runs/shared-relations/screening-v1
 ```
 
-[固定配置](../../../configs/experiments/shared-relations-screening-v1.json)、[共享特征](../../specs/shared-captures.md) 与 [选择规则](../../specs/training-selection.md) 已建立。四组参数为 65,859/130,371/74,051/74,091；选择规则和相关模型用例通过，准备执行 24 次实际训练。
+[固定配置](../../../configs/experiments/shared-relations-screening-v1.json)、[共享特征](../../specs/shared-captures.md) 与 [选择规则](../../specs/training-selection.md) 已建立。四组参数为 65,859/130,371/74,051/74,091；选择规则和相关模型用例通过，两版各 24 次训练现均已完成。
 
 上述 v1 已完成，[逐行训练结果](row-weighted-results.md) 记录 19/24 次选 epoch0 的共同问题。按 [0006](../../decisions/0006-align-group-training.md) 另立 [v2 分量等权训练配置](../../../configs/experiments/shared-relations-screening-v2.json)，相同四组/数据/种子/预算统一对齐优化目标，原结果保留。复现 v2：
 
 ```sh
 .venv/bin/python -B scripts/screen_relations.py artifacts/data/katago-none-research-v2/prepared --protocol configs/experiments/shared-relations-screening-v2.json --output artifacts/runs/shared-relations/screening-v2
 ```
+
+[v2 开发结果](results.md) 记录 full 主 CE 0.965367/0.985121/0.980720/0.967763，所有 full 模型选中训练后权重，仍无共享特征可靠收益；small 共享三个模型均选 epoch0，不能支持学习效率。将 full 三组的权重与测试指标先冻结，再检验保留 test；本开发摘要没有 test 推理结果。

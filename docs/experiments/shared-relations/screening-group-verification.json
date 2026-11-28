@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "source_result_sha256": "d0cb7057a24b8213704eae7e8de2121cb9a1e23131cc4dd22b767ea70d1cce97",
+  "trials": 24,
+  "selected_epoch0_trials": 6,
+  "full_selected_epoch0_trials": 0,
+  "compared_rows": 219132,
+  "maximum_cpu_probability_error": 2.1974151892534266e-07,
+  "checkpoint_probability_error": 0,
+  "core_artifact_bytes": 211489767,
+  "all_trial_artifact_and_current_code_hashes_match": true,
+  "all_trials_git_clean": true,
+  "selected_epochs_match_earliest_curve_minimum": true,
+  "reserved_test_model_evaluated": false
+}
