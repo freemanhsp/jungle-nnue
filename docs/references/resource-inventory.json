@@ -854,5 +854,10 @@
     "reference_tool_tests_passed": 14,
     "dataset_offline_repeat": "passed; full SHA256 checked, no data network request",
     "credentials": "authorization not forwarded by urllib redirects; curl secret header passed via standard input and absent from command log"
+  },
+  "supplemental_acquisitions": {
+    "inventory_path": "docs/references/recovered-resources.json",
+    "review_path": "docs/references/recovered-resource-review.md",
+    "note": "Initial summary/tasks retain original downloader outcomes; current local recovery recorded separately"
   }
 }

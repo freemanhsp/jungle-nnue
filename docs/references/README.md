@@ -6,6 +6,8 @@
 
 首批三个仓库的标签与特征阅读见 [源码审查](source-review.md)。2026-11-29 新下载包的状态、优先级、规则与数据格式、框架接入见 [新资源审查](resource-review.md) 和 [资源清单](resource-inventory.json)。已补充 KataGo-AnimalChess、MistyJungle、gaieepo/doushouqi 和 netcan/AnimalChess 四份源码快照；数据与发布包的完整状态以新清单为准。
 
+随后新增的实际资料包补回三个发布包/引擎、逆向分析源码归档和一篇学位论文，见 [补回资源审查](recovered-resource-review.md) 与 [核验清单](recovered-resources.json)。原清单保留最初下载结果，当前可得性须结合补回记录。论文、配置与说明已整理到内层，发布二进制仍在外层，尚未运行。
+
 ## 已有资料
 
 | 主题 | 原件 | 可搜索文本 | 定位 |

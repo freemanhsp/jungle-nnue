@@ -4,5 +4,6 @@
 # Original reference files must retain their exact archived bytes.
 docs/references/original/** -text
 docs/references/dataset-selfplay.cfg -text
+docs/references/release-text/**/*.cfg -text
 reference-sources/** -text
 *.pdf binary

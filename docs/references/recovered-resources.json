@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-11-29",
+  "cache_root_relative_to_main": "../references/jungle-chess-recovered-resources",
+  "resources": [
+    {
+      "path": "engines/Dandelion_KataGo_Animalchess_2.1Pro.zip",
+      "source_url": "https://github.com/hzyhhzy/KataGomo/releases/download/AnimalChess20250216/Dandelion_KataGo_Animalchess_2.1Pro.zip",
+      "size_bytes": 58694423,
+      "sha256": "f176f10dd8c892a232c5748108be3bf1bc0a3b5bc7e9543d28a1e3c72eacad28",
+      "official_sha256": null,
+      "status": "downloaded_verified"
+    },
+    {
+      "path": "engines/Dandelion-3.1.zip",
+      "source_url": "https://github.com/lxsgx23/Dandelion-Chess/releases/download/v3.1/3.1.zip",
+      "size_bytes": 197626892,
+      "sha256": "cd23beef6992519bcf2252a86a9db9277bf46e0a2d0aa0a45207f9c5c67388e7",
+      "official_sha256": "cd23beef6992519bcf2252a86a9db9277bf46e0a2d0aa0a45207f9c5c67388e7",
+      "status": "downloaded_verified"
+    },
+    {
+      "path": "engines/misty-jungle-v0.0.7/jungle-engine",
+      "source_url": "https://github.com/brianhliou/misty-jungle/releases/download/v0.0.7/jungle-engine",
+      "size_bytes": 492600,
+      "sha256": "4493c1749286e96d1b9b0dc852509b89d1b6e84bafd7e66932ee610de14de376",
+      "official_sha256": "4493c1749286e96d1b9b0dc852509b89d1b6e84bafd7e66932ee610de14de376",
+      "status": "downloaded_verified"
+    },
+    {
+      "path": "leiden/retrograde.tgz",
+      "source_url": "https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/retrograde.tgz",
+      "size_bytes": 10240,
+      "sha256": "e999a5791e7468ae07791e35b802e2e62d9925719887cd25a0fef0977976906d",
+      "official_sha256": null,
+      "status": "downloaded_verified"
+    },
+    {
+      "path": "leiden/2014-Bas-van-Boven-Solving-Jungle-Checkers.pdf",
+      "source_url": "https://theses.liacs.nl/pdf/2013-2014BasvanBoven.pdf",
+      "size_bytes": 394755,
+      "sha256": "bbd3dede40a6102d2f1921a4c48c258bfd62901226829d5e6fbb5ba0cd81981b",
+      "official_sha256": null,
+      "status": "downloaded_verified"
+    }
+  ],
+  "verification_scope": "Local sizes and hashes, outer and nested ZIP CRC, static reading; source URLs and official hashes from supplied manifest and prior inventory; no network or engine execution",
+  "runtime_validated": false,
+  "archived_documents": [
+    "docs/references/papers/2014_Solving_Jungle_Checkers.pdf",
+    "docs/references/text/2014_Solving_Jungle_Checkers.txt",
+    "docs/references/archives/retrograde.tgz",
+    "docs/references/release-text/katago-2.1pro/engine2024.cfg",
+    "docs/references/release-text/katago-2.1pro/engine2024_cpu.cfg",
+    "docs/references/release-text/katago-2.1pro/readme.txt",
+    "docs/references/release-text/dandelion-3.1/engine2024.cfg",
+    "docs/references/release-text/dandelion-3.1/engine2024_cpu.cfg",
+    "docs/references/release-text/dandelion-3.1/rules.txt",
+    "docs/references/release-text/dandelion-3.1/authors.txt",
+    "docs/references/release-text/dandelion-3.1/readme.txt"
+  ],
+  "availability_after_local_recovery": {
+    "available": 27,
+    "still_missing": 32
+  },
+  "initial_task_overrides": [
+    {
+      "category": "release",
+      "id": "katago-animalchess",
+      "status": "available_local"
+    },
+    {
+      "category": "release",
+      "id": "dandelion-v3.1",
+      "status": "available_local"
+    },
+    {
+      "category": "release",
+      "id": "misty-jungle-latest",
+      "status": "available_local"
+    },
+    {
+      "category": "file",
+      "id": "bagheera/retrograde.tgz",
+      "status": "available_local"
+    },
+    {
+      "category": "file",
+      "id": "papers/2014_Solving_Jungle_Checkers.pdf",
+      "status": "available_local"
+    }
+  ],
+  "models": [
+    {
+      "source_package": "engines/Dandelion_KataGo_Animalchess_2.1Pro.zip",
+      "member": "Dandelion_KataGo_Animalchess_2.1Pro/b10c192nbt.bin.gz",
+      "model_name": "animalchess1-b10c192n-s87982080-d183728196",
+      "model_format_version": 11,
+      "spatial_input_count": 40,
+      "global_input_count": 28,
+      "validation": "Header only; no model loading or inference"
+    },
+    {
+      "source_package": "engines/Dandelion-3.1.zip",
+      "member": "3.1/resource/engine/b10c384nbt.bin.gz",
+      "model_name": "animalchessV3-b10c384n_sgd-s233204736-d263512651",
+      "model_format_version": 201,
+      "spatial_input_count": 48,
+      "global_input_count": 64,
+      "validation": "Header only; no model loading or inference"
+    },
+    {
+      "source_package": "engines/Dandelion-3.1.zip",
+      "member": "3.1/resource/others/weights_old/b10c192nbt.bin.gz",
+      "model_name": "animalchess-b10c192n-s134199808-d414840670",
+      "model_format_version": 11,
+      "spatial_input_count": 40,
+      "global_input_count": 28,
+      "validation": "Header only; no model loading or inference"
+    },
+    {
+      "source_package": "engines/Dandelion-3.1.zip",
+      "member": "3.1/resource/others/weights_old/b10c384nbt.bin.gz",
+      "model_name": "animalchess-b10c384n-s120759296-d414840670",
+      "model_format_version": 11,
+      "spatial_input_count": 40,
+      "global_input_count": 28,
+      "validation": "Header only; no model loading or inference"
+    }
+  ],
+  "thesis": {
+    "pages": 60,
+    "board": "7x7; four animals per side; ordinary squares except dens",
+    "initial_position_solved": false,
+    "reported_tablebase_piece_count": 5,
+    "evidence_pdf_pages": [
+      2,
+      6,
+      7,
+      39,
+      40,
+      41
+    ]
+  },
+  "retrograde": {
+    "files": 8,
+    "bytes": 21546,
+    "board": "7x9",
+    "default_used_pieces": 2,
+    "generated_database_included": false,
+    "dependencies_missing": "../core and ../interface; Makefile references ../core/position.cc",
+    "license_statement": "Copyright 2013 LIACS, Universiteit Leiden; All Rights Reserved"
+  },
+  "bundle_path_relative_to_main": "../references/jungle-chess-recovered-resources.zip",
+  "bundle_sha256": "6df5f57484b76d497608716535ff15f86189153008c4a71b4bc83c544ba68e87",
+  "verification": {
+    "original_files_checked": 5,
+    "zip_archives_crc_checked": 3,
+    "total_manifest_documents_hash_checked": 27,
+    "thesis_page_markers_checked": 60,
+    "affected_local_document_links_checked": 63,
+    "new_archived_document_bytes": 521071,
+    "git_archive_byte_preservation": "checked with Git attribute filtering; no staged files",
+    "engine_executed": false,
+    "network_used": false
+  }
+}
