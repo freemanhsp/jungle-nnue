@@ -6,19 +6,30 @@ from dataclasses import dataclass
 import math
 
 FEATURE_SCHEMA = "jungle-f1-piece-square-context-v1"
+F2_FEATURE_SCHEMA = "jungle-f2-potential-capture-context-v1"
 PIECE_FEATURES = 1008
 COMMON_GLOBALS = 17
 MAX_ACTIVE = 16
 RULES = {"scoring": 0, "draw": "draw", "loop": "none"}
+FEATURE_LAYOUTS = {FEATURE_SCHEMA: (PIECE_FEATURES, MAX_ACTIVE),
+                   F2_FEATURE_SCHEMA: (2 * PIECE_FEATURES, 2 * MAX_ACTIVE)}
 
 
 @dataclass(frozen=True)
 class Features:
     piece_ids: tuple[int, ...]
     common_globals: tuple[float, ...]
+    threat_ids: tuple[int, ...] = ()
+    schema: str = FEATURE_SCHEMA
+
+    @property
+    def active_ids(self) -> tuple[int, ...]:
+        return self.piece_ids + self.threat_ids
 
 
-def extract_features(record: dict) -> Features:
+def extract_features(record: dict, schema: str = FEATURE_SCHEMA) -> Features:
+    if schema not in FEATURE_LAYOUTS:
+        raise ValueError("unsupported feature schema")
     if record.get("schema") != "jungle-observation-wld-v1" or record.get("rules") != RULES:
         raise ValueError("F1 v1 requires the observation v1 NONE/DRAW/scoring0 task")
     history = record["history"]
@@ -42,4 +53,11 @@ def extract_features(record: dict) -> Features:
     context = tuple(float(value) for value in record["common_globals"])
     if len(context) != COMMON_GLOBALS or not all(math.isfinite(v) for v in context):
         raise ValueError("common context must contain 17 finite values")
-    return Features(tuple(ids), context)
+    threat_ids = ()
+    if schema == F2_FEATURE_SCHEMA:
+        from .captures import potential_captures
+        victims = {target for _, target in potential_captures(board)}
+        threat_ids = tuple(PIECE_FEATURES + (0 if board[square] > 0 else 8) * 63
+                           + (abs(board[square]) - 1) * 63 + square
+                           for square in sorted(victims))
+    return Features(tuple(ids), context, threat_ids, schema)

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "capture_schema": "katagomo-scoring0-potential-capture-v1",
+  "original_rows": 1856,
+  "rows_including_transforms": 5568,
+  "transforms": [
+    "original",
+    "x reflection",
+    "y reflection and side swap"
+  ],
+  "occupied_enemy_pair_checks": 367524,
+  "capture_pairs": 2247,
+  "mismatches": 0,
+  "source_revision": "f7743af9e29bdc27c1dcef17e42086edf07cb076",
+  "source_sha256": {
+    "cpp/game/gamelogic.cpp": "8396a117db22381183b66b8db28150330043484291d594c305f28e51b75e1de9",
+    "cpp/game/gamelogic.h": "f159dd43f9954f1b064f918ab3d587dafa0e96f85f23c943334facd25319a893",
+    "cpp/game/board.h": "cd56198003c3a62f02477ca37a08b2479398c03b5a23df75c31d04b6e5d5565e",
+    "cpp/game/boardhistory.h": "dcab2e12d7eebd71fc0e712d9bb74eacb562b1e665af5ce54db629421bd4e620",
+    "cpp/game/rules.h": "354f27ab9c0d22cabdeca7114f944d04545a9caa2bdc606705576fdb1e667371"
+  },
+  "code_sha256": {
+    "src/jungle_nnue/captures.py": "04b9effaa37cabd04f7405c12352a3c69a3dc1d5205ff0faa94fd4bb6f29c2c4",
+    "src/jungle_nnue/features.py": "3c189a855bd7dbdf7c149845e6476dc05d472b22e1e553bd1a48ede90f7e4289",
+    "src/jungle_nnue/capture_validation.py": "58bdfa18c811f3fe85c934ac1622e834fe5d27bb779f600f09b5e5935f93bb92",
+    "scripts/check_capture_reference.py": "bb8b7c7fb66086cda1d4d5a570dec72c761e541b39c2a94becd98dde6c435e90",
+    "tests/support/capture_oracle.cpp": "697fea280b64e7bf46b40d55442b1ea0664adfea09305bff5125f0a08ef7ee88"
+  },
+  "dataset_manifest_sha256": "b3d0c1d5b51b0690f2b77087451088dd06c9f5ef9ddd4f1c4e1a6a86badda3d9",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.0.123.102)",
+  "compile_log_sha256": "140e266090d3b0e8dec8330650977ebe78ba0d203467f1669b8f8c96827d4f64",
+  "scope": "unchanged GameLogic::isLegal scoring0 stage1 occupied enemy targets; minimal board adapter; no history, terminal, search or full-engine validation"
+}

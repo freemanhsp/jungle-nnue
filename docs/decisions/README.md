@@ -8,4 +8,5 @@
 |---|---|
 | [0001 工作区与主仓库组织](0001-workspace-layout.md) | 已采用 |
 | [0002 参考源码快照随主仓库交付](0002-reference-source-snapshots.md) | 已采用 |
-| [0003 外部规则下的离线开发任务](0003-offline-development-task.md) | 已采用；F2 和正式协议待定 |
+| [0003 外部规则下的离线开发任务](0003-offline-development-task.md) | 已采用；F2 开发候选见 0004，正式协议待定 |
+| [0004 F2 潜在捕获与容量开发对照](0004-f2-development-comparison.md) | 已采用为开发候选；正式协议待定 |

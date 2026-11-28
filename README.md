@@ -16,6 +16,7 @@
 - [新资源优先级、数据适配与项目接入](docs/references/resource-review.md)
 - [已执行的数据适配、筛选统计与路线结论](docs/experiments/data-adaptation/README.md)
 - [F1 开发闭环、配置与复现入口](docs/experiments/f1-development/README.md)
+- [F2 潜在捕获特征及来源规则验证](docs/specs/potential-captures.md)
 - [扩展资料下载器](scripts/research_download/README.md)
 - [参考仓库克隆与更新脚本](docs/references/sync.md)
 - [重要决策](docs/decisions/README.md)

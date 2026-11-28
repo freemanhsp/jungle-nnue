@@ -61,3 +61,5 @@ F1 特征：`.venv/bin/python -B -m unittest discover -s tests -p 'test_features
 真实 12 轮开发训练单独运行，不放入默认回归；它同时检查训练器、清单和实际观察的协作，结果见 [F1 开发闭环](../docs/experiments/f1-development/README.md)。后续按新风险补充规则与状态恢复、F2 和完整研究协议的验证。
 
 新增测试入口后，同步更新主 README 和 [状态文档](../docs/status.md)。不将规划中的测试写成已经通过。
+
+F2 捕获与索引：`.venv/bin/python -B -m unittest discover -s tests -p 'test_capture_features.py' -v`。四个标准库用例验证来源规则的独立分支、旗标去重/索引和方向转换。可选真实来源差分用 `python3 -B scripts/check_capture_reference.py artifacts/data/katago-none-development-v1/prepared --output artifacts/runs/f2-development/new-capture-check`，需本机 C++17 编译器及固定快照；不联网、不修改来源。当前 Mac 的 5,568 个棋盘/367,524 个异方捕获对检查通过；编译检查不加入默认回归，范围见 [规范](../docs/specs/potential-captures.md)。
