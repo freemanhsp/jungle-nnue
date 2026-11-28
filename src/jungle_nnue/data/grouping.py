@@ -43,22 +43,25 @@ class GameGroups:
         self.game_rows[game] += 1
         self.board_rows[board] += 1
 
+    def components(self) -> dict[str, tuple[str, ...]]:
+        """Canonical membership, stable independently of union order."""
+        components: dict[str, list[str]] = {}
+        for game in self.game_rows:
+            components.setdefault(self._find(game), []).append(game)
+        return {min(games): tuple(sorted(games)) for games in components.values()}
+
     def split_assignments(self, seed: int, train_fraction: float) -> dict[str, tuple[str, str]]:
         """Stable by component membership, independent of union/insertion order."""
         if type(seed) is not int or not 0 < train_fraction < 1:
             raise ValueError("invalid split seed or train fraction")
-        components: dict[str, list[str]] = {}
-        for game in self.game_rows:
-            components.setdefault(self._find(game), []).append(game)
+        components = self.components()
         if len(components) < 2:
             raise ValueError("at least two independent components are needed for train/dev")
-        canonical = {root: min(games) for root, games in components.items()}
-        ordered = sorted(canonical.values(), key=lambda group: hashlib.sha256(f"{seed}:{group}".encode()).digest())
+        ordered = sorted(components, key=lambda group: hashlib.sha256(f"{seed}:{group}".encode()).digest())
         train_count = max(1, min(len(ordered) - 1, int(len(ordered) * train_fraction)))
         training = set(ordered[:train_count])
-        return {game: (canonical[self._find(game)],
-                       "train" if canonical[self._find(game)] in training else "dev")
-                for game in self.game_rows}
+        return {game: (group, "train" if group in training else "dev")
+                for group, games in components.items() for game in games}
 
     def report(self) -> dict:
         rows: Counter = Counter()

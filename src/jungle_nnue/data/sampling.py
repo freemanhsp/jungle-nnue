@@ -24,7 +24,7 @@ def sample_archive(archive: Path, config: dict, verification: dict, output: Path
     steps, count, bound = config["training_steps"], config["files_per_period"], config["max_member_bytes"]
     if (not isinstance(steps, list) or not steps or len(steps) != len(set(steps))
             or any(type(step) is not int or step < 0 for step in steps)
-            or type(count) is not int or not 1 <= count <= 10
+            or type(count) is not int or not 1 <= count <= 32
             or type(bound) is not int or not 0 < bound <= 64 * 2**20):
         raise ValueError("invalid bounded selection parameters")
     output.parent.mkdir(parents=True, exist_ok=True)

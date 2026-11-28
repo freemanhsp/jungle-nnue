@@ -22,9 +22,8 @@ def sha256_file(path: Path) -> str:
     return digest.hexdigest()
 
 
-def prepare_development(source: Path, config: dict, output: Path) -> dict:
-    if output.exists():
-        raise ValueError("output already exists")
+def collect_candidates(source: Path, config: dict) -> tuple:
+    """Read all selected rows with the unchanged v1 semantic filter."""
     manifest_path = source / "manifest.json"
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     if manifest.get("config") != config or manifest.get("dataset_id") != config["dataset_id"]:
@@ -32,7 +31,6 @@ def prepare_development(source: Path, config: dict, output: Path) -> dict:
     if config["profile"] != {"scoring": 0, "draw": "draw", "loop": "none"}:
         raise ValueError("v1 development task requires scoring0/DRAW/NONE")
     candidates = []
-    groups = GameGroups()
     filtered: Counter = Counter()
     checked = 0
     source_ids = set()
@@ -73,7 +71,16 @@ def prepare_development(source: Path, config: dict, output: Path) -> dict:
                                  "target_origin": obs.target_origin}}
             family = obs.board_family()
             candidates.append((record, family))
-            groups.add(obs.game_hash, family)
+    return candidates, checked, filtered, manifest_path
+
+
+def prepare_development(source: Path, config: dict, output: Path) -> dict:
+    if output.exists():
+        raise ValueError("output already exists")
+    candidates, checked, filtered, manifest_path = collect_candidates(source, config)
+    groups = GameGroups()
+    for record, family in candidates:
+        groups.add(record["source"]["game_hash"], family)
     assignments = groups.split_assignments(config["split_seed"], config["train_fraction"])
     splits: dict[str, list[tuple[dict, str]]] = {"train": [], "dev": []}
     for record, family in candidates:

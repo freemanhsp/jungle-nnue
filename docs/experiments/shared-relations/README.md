@@ -10,3 +10,12 @@
 4. 执行与分析：记录所有 24 次实际结果、覆盖、成本和选择依据；正式协议先冻结，保留测试只有在冻结后才使用。
 
 原始分片、数据、权重与预测均在 artifacts/，主仓库保存配置、来源/划分/运行摘要及可读分析。新 test 不用于开发推理、特征覆盖筛选或案例选择。
+
+## 数据复现入口
+
+```sh
+python3 -B scripts/sample_dataset.py ../references/research/datasets/katago-animalchess-2025/selfplay.zip --config configs/data/research-v2.json --output artifacts/data/katago-none-research-v2/source
+python3 -B scripts/prepare_research.py artifacts/data/katago-none-research-v2/source --legacy artifacts/data/katago-none-development-v1/prepared --output artifacts/data/katago-none-research-v2/prepared
+```
+
+归档参数可替换为本机实际路径；主代码不依赖外层固定位置。Windows 使用相应 Python 入口，实际跨平台运行尚未核验。准备需先有原开发材料作为隔离锚点。

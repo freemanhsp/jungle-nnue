@@ -81,10 +81,15 @@ class Observation:
 
     def board_family(self) -> str:
         """Conservative board-only group, including left/right reflection."""
-        direct = bytes(piece + 8 for piece in self.board)
-        reflected = bytes(self.board[y * 7 + 6 - x] + 8 for y in range(9) for x in range(7))
-        prefix = f"{self.scoring}:{self.draw}:{self.loop}:".encode("ascii")
-        return hashlib.sha256(prefix + min(direct, reflected)).hexdigest()
+        return board_family(self.board, self.scoring, self.draw, self.loop)
+
+
+def board_family(board, scoring: int, draw: str, loop: str) -> str:
+    """Same conservative identity for decoded and previously prepared boards."""
+    direct = bytes(piece + 8 for piece in board)
+    reflected = bytes(board[y * 7 + 6 - x] + 8 for y in range(9) for x in range(7))
+    prefix = f"{scoring}:{draw}:{loop}:".encode("ascii")
+    return hashlib.sha256(prefix + min(direct, reflected)).hexdigest()
 
 
 def _read_exact(stream: BinaryIO, size: int) -> bytes:

@@ -8,6 +8,7 @@
 | `position-format.md` | 棋子、颜色、格子索引、序列化与必要历史信息 | 待设计 |
 | [features.md](features.md) | 特征语义、索引、激活条件、视角和更新机制 | F1 开发 v1；尚无真实增量更新 |
 | [potential-captures.md](potential-captures.md) | 来源几何捕获子集与 F2 旗标 | F2 开发候选已核验；非完整规则状态 |
+| [research-dataset.md](research-dataset.md) | 旧材料隔离、保留 test、嵌套训练档位 | 准备工具已建立；实际数据随后记录 |
 | [dataset-schema.md](dataset-schema.md) | 观察字段、标签/来源、开发分组切分与版本约束 | 开发 v1 已建立；正式数据协议待定 |
 | [model-format.md](model-format.md) | 导出权重、版本、数值范围、推理一致性要求 | F1 浮点 JSON 与断点 v1 |
 
