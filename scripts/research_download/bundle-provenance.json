@@ -1,0 +1,30 @@
+{
+  "source": "user_provided_download_bundle",
+  "archive_sha256": "79617f61c7b0bbabe9cb8af0f8f84cd17e9d377c7b74acef47ebe898bb3cc947",
+  "original_file_sha256": {
+    "download_resources.py": "0ce5e9a7dc3f5f23598cfd423e5f1e1fe10c1a119c744d875289a2641f43c8d4",
+    "download_all.sh": "b46a43d5d3624edd9ab4e06156a375dd0a439cdd1d4ddb8b64a4dc2e0c8a0aa4",
+    "download_all.bat": "c1c43a7591680abe5c379e05789a3517d338b2a91535ae8a3257de111e3a33ad",
+    "README.md": "b0e072ff575f67756b1bb7747ac6c17e421b7eb5af416cc271ff2e532322dd92",
+    "resource_manifest.csv": "7712fc94bf920743e26cd4d01ec09b55cbdd0fb6ec128d2384de92d8c2c71b74"
+  },
+  "adapted_on": "2026-11-29",
+  "changes": [
+    "project-relative external cache",
+    "configurable shorter retries",
+    "reuse completed ZIP sources",
+    "GitHub release asset API with browser URL fallback",
+    "optional pinned ModelScope revision",
+    "category-specific report filenames"
+  ],
+  "maintenance_changes": [
+    "Default external references/research cache",
+    "Verified source ZIP commit and hash records",
+    "Process-local TLS CA fallback on macOS; existing gh authentication without credential logging",
+    "Finite file retries/time budgets; Git timeout and ZIP fallback",
+    "Release API asset endpoint with size/digest validation",
+    "Pinned ModelScope revision, parallel streams and completed archive SHA256 validation",
+    "Category-specific reports and non-pausing Windows launcher",
+    "Standard-library V201 NPZ sample inspector"
+  ]
+}

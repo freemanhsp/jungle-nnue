@@ -1,0 +1,60 @@
+﻿category,name,source,relative_path
+source,katagomo-main,https://github.com/hzyhhzy/KataGomo,repos/katagomo-main (or archives/*.zip)
+source,katago-animalchess,https://github.com/hzyhhzy/KataGomo/tree/AnimalChess2025,repos/katago-animalchess (or archives/*.zip)
+source,dandelion,https://github.com/lxsgx23/Dandelion-Chess,repos/dandelion (or archives/*.zip)
+source,misty-jungle,https://github.com/brianhliou/misty-jungle,repos/misty-jungle (or archives/*.zip)
+source,doushouqi-nnue-demo,https://github.com/scikie/doushouqi-engine,repos/doushouqi-nnue-demo (or archives/*.zip)
+source,doushouqi-alphazero,https://github.com/gaieepo/doushouqi,repos/doushouqi-alphazero (or archives/*.zip)
+source,netcan-animalchess,https://github.com/netcan/AnimalChess,repos/netcan-animalchess (or archives/*.zip)
+source,pikafish,https://github.com/official-pikafish/Pikafish,repos/pikafish (or archives/*.zip)
+source,stockfish,https://github.com/official-stockfish/Stockfish,repos/stockfish (or archives/*.zip)
+source,nnue-pytorch,https://github.com/official-stockfish/nnue-pytorch,repos/nnue-pytorch (or archives/*.zip)
+source,katago-original,https://github.com/lightvector/KataGo,repos/katago-original (or archives/*.zip)
+pdf,2013_Complexity_and_Retrograde_Analysis.pdf,https://ml.informatik.uni-freiburg.de/wp-content/uploads/papers/13-BNAIC-Complexity.pdf,papers/2013_Complexity_and_Retrograde_Analysis.pdf
+pdf,2014_Endgame_Analysis_of_Dou_Shou_Qi.pdf,https://arxiv.org/pdf/1604.07312,papers/2014_Endgame_Analysis_of_Dou_Shou_Qi.pdf
+pdf,2014_Endgame_Analysis_published_copy.pdf,https://liacs.leidenuniv.nl/~visjk/icga2014a.pdf,papers/2014_Endgame_Analysis_published_copy.pdf
+pdf,2013_Complexity_presentation.pdf,https://ml.informatik.uni-freiburg.de/wp-content/uploads/papers/13-BNAIC-Complexity-slides.pdf,papers/2013_Complexity_presentation.pdf
+pdf,2014_Solving_Jungle_Checkers.pdf,https://theses.liacs.nl/pdf/2013-2014BasvanBoven.pdf,papers/2014_Solving_Jungle_Checkers.pdf
+jsonl,katago-vs-misty-2026-09-21.jsonl,https://mistboard.com/jungle-games/katago-vs-misty-2026-09-21.jsonl,matches/katago-vs-misty-2026-09-21.jsonl
+html,katago_vs_misty.html,https://mistboard.com/blog/katago-jungle,reports/katago_vs_misty.html
+html,misty_jungle_engine.html,https://mistboard.com/blog/dou-shou-qi-engine,reports/misty_jungle_engine.html
+html,mistboard_rules.html,https://mistboard.com/rules/jungle,reports/mistboard_rules.html
+html,katagomo_research_archive.html,https://hzyhhzy.github.io/boardgames/games.html,reports/katagomo_research_archive.html
+html,nnue_features.html,https://official-stockfish.github.io/docs/nnue-pytorch-wiki/docs/features.html,reports/nnue_features.html
+html,nnue_principles.html,https://official-stockfish.github.io/docs/nnue-pytorch-wiki/docs/nnue.html,reports/nnue_principles.html
+html,development.html,https://liacs.leidenuniv.nl/~visjk/doushouqi/development.html,bagheera/development.html
+html,about.html,https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html,bagheera/about.html
+gzip,retrograde.tgz,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/retrograde.tgz,bagheera/retrograde.tgz
+source,location.h,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/location.h,bagheera/core/location.h
+source,move.h,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/move.h,bagheera/core/move.h
+source,movement.h,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/movement.h,bagheera/core/movement.h
+source,pieces.h,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/pieces.h,bagheera/core/pieces.h
+source,position.h,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/position.h,bagheera/core/position.h
+source,position.cc,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/position.cc,bagheera/core/position.cc
+source,terrain.h,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/terrain.h,bagheera/core/terrain.h
+source,types.h,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/types.h,bagheera/core/types.h
+source,zobrist.h,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/zobrist.h,bagheera/core/zobrist.h
+source,core_extensions.h,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/core_extensions.h,bagheera/interface/core_extensions.h
+source,cstdio_interface.h,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/cstdio_interface.h,bagheera/interface/cstdio_interface.h
+source,jlkiss64.h,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/jlkiss64.h,bagheera/interface/jlkiss64.h
+source,options.h,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/options.h,bagheera/interface/options.h
+source,alphabeta.cc,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/alphabeta.cc,bagheera/engine/alphabeta.cc
+source,engine.cc,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/engine.cc,bagheera/engine/engine.cc
+source,engine_types.h,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/engine_types.h,bagheera/engine/engine_types.h
+source,evaluation.h,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/evaluation.h,bagheera/engine/evaluation.h
+source,iterative_deepening.cc,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/iterative_deepening.cc,bagheera/engine/iterative_deepening.cc
+source,main.cc,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/main.cc,bagheera/engine/main.cc
+source,negamax.cc,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/negamax.cc,bagheera/engine/negamax.cc
+source,negascout.cc,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/negascout.cc,bagheera/engine/negascout.cc
+source,perft.cc,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/perft.cc,bagheera/engine/perft.cc
+source,quiescence.cc,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/quiescence.cc,bagheera/engine/quiescence.cc
+source,search.h,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/search.h,bagheera/engine/search.h
+source,search.cc,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/search.cc,bagheera/engine/search.cc
+source,timer.h,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/timer.h,bagheera/engine/timer.h
+source,transposition.h,https://liacs.leidenuniv.nl/~visjk/doushouqi/bin/transposition.h,bagheera/engine/transposition.h
+release,katago-animalchess,https://github.com/hzyhhzy/KataGomo/releases/tag/AnimalChess20250216,releases/hzyhhzy__KataGomo/<tag>/
+release,dandelion-v3.1,https://github.com/lxsgx23/Dandelion-Chess/releases/tag/v3.1,releases/lxsgx23__Dandelion-Chess/<tag>/
+release,dandelion-latest,https://github.com/lxsgx23/Dandelion-Chess/releases/latest,releases/lxsgx23__Dandelion-Chess/<tag>/
+release,dandelion-v4-if-public,https://github.com/lxsgx23/Dandelion-Chess/releases/,releases/lxsgx23__Dandelion-Chess/<tag>/
+release,misty-jungle-latest,https://github.com/brianhliou/misty-jungle/releases/latest,releases/brianhliou__misty-jungle/<tag>/
+dataset,sigmoid/katago-animalchess-2025,https://www.modelscope.cn/datasets/sigmoid/katago-animalchess-2025,datasets/katago-animalchess-2025/

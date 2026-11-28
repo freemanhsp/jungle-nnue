@@ -86,3 +86,21 @@ python3 -B -m unittest discover -s tests -p 'test_reference_sync.py' -v
 ```
 
 2026-11-26 首次取得三个真实参考库，外层缓存与内层固定版本一致，快照文件校验通过。初步阅读结果见 [源码审查](source-review.md)；第三方程序和 Windows/WSL 实机运行仍未验证。
+
+## 官方 ZIP 的首次离线导入
+
+Git 克隆不可用时，扩展下载器可保存官方 ZIP 及 source-versions.json。后者记录经过 GitHub commits API 核实的完整 commit、ZIP 根目录和 SHA256，不以短 SHA 冒充完整版本。选定条目先配置到 manifest，再从主项目运行：
+
+```sh
+python3 -B scripts/import_reference_archive.py --id katago-animalchess --archive ../references/research/archives/katago-animalchess.zip --versions ../references/research/source-versions.json
+```
+
+导入器核对 manifest、版本记录、归档 SHA256 和根目录，检查路径及大小限制，校验 ZIP CRC，生成与同步工具兼容的 provenance。仅初始化缺失快照；已有一致快照可重复执行，有本机改动或不同快照时拒绝覆盖。Git 模式由 ZIP 保存的权限推断，符号链接保存为目标文本，归档不提供完整 Git 历史或已下载子模块的保证。
+
+导入后，默认 sync_references.py 可以验证并跳过已存在的固定快照，新设备不必重新下载外层 ZIP；--update 仍按原 Git 同步路径显式推进。新版审查不能直接用初次 source-versions.json 替代。
+
+```sh
+python3 -B -m unittest discover -s tests -p 'test_reference_archive.py' -v
+```
+
+四个离线用例覆盖：字节保留与重复导入、归档/版本不一致、路径穿越与大小写冲突、已有修改保护。

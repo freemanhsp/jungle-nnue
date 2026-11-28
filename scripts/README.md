@@ -25,3 +25,9 @@ swift -module-cache-path /private/tmp/jungle-nnue-swift-cache \
 脚本原子替换指定文本输出，不修改 PDF。图表、图片和部分公式的排版可能无法体现在提取文本中，需要回看原件。重新提取后核对页数，并更新 `docs/references/manifest.json` 中提取文本的校验值。
 
 数据检查、样本生成、实验执行与结果汇总脚本均尚未实现，待相应模块建立后加入。
+
+research_download/ 保存用户提供下载包的维护副本，默认下载到外层 references/research/，支持分类续跑、固定数据版本与校验，详见 [下载器说明](research_download/README.md)。
+
+import_reference_archive.py 将已核验官方 ZIP 首次导入内层源码快照，适用于 Git 克隆不可用的环境；要求完整 commit 和归档校验记录，保护已有内容。用法与测试见 [同步说明](../docs/references/sync.md)。
+
+research_download/inspect_research_npz.py 是 V201 分片的有限格式检查器，读取数值数组并统计阶段、规则与目标，不是正式训练数据管线。实际检查记录由 [参考索引](../docs/references/README.md) 导航。
