@@ -1,6 +1,6 @@
 # 基于 NNUE 的斗兽棋局面评估方法研究与实现
 
-本项目是本科毕业设计的研究与实现仓库。当前已建立数据适配、分组开发集、F1 训练/导出/独立 CPU 推理，以及 F2 潜在捕获开发比较入口；完整规则引擎、搜索和正式实验尚未实现。
+本项目是本科毕业设计的研究与实现仓库。当前已完成数据适配、分组开发集、F1 训练/导出/独立 CPU 推理，以及 F2 潜在捕获与容量开发比较；完整规则引擎、搜索和正式实验尚未实现。
 
 ## 从这里开始
 
@@ -18,6 +18,7 @@
 - [F1 开发闭环、配置与复现入口](docs/experiments/f1-development/README.md)
 - [F2 潜在捕获特征及来源规则验证](docs/specs/potential-captures.md)
 - [F2 与容量开发比较、固定配置和复现](docs/experiments/f2-development/README.md)
+- [F1/F2 实验目的入门说明](docs/experiments/f2-development/purpose.md)
 - [扩展资料下载器](scripts/research_download/README.md)
 - [参考仓库克隆与更新脚本](docs/references/sync.md)
 - [重要决策](docs/decisions/README.md)

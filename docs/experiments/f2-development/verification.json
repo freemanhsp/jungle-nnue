@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "source_result_sha256": "26c23adb143e55c528e8bf37bb90437a681b5f3fab977bfec82d369841c06c87",
+  "trial_count": 9,
+  "compared_rows_total": 16704,
+  "maximum_cpu_probability_error": 1.9012897523040806e-07,
+  "checkpoint_probability_error": 0.0,
+  "all_trial_code_and_artifact_hashes_match": true,
+  "all_trials_git_clean": true,
+  "standalone_f2_dev_rows": 233,
+  "standalone_cpu_prediction_error": 0.0,
+  "standalone_predictions_sha256": "f2ff79a5d685ceaf0ec8de9adf14483ca6f54d238061274e09a3532150eab70e",
+  "initial_f1_seed1729_dev_prediction_error": 0.0,
+  "trial_artifacts_bytes": 51486895,
+  "additional_group_and_subset_means": {
+    "f1-h64": {
+      "equal_game_ce": 0.7712687827728847,
+      "subsets": {
+        "has_potential_capture": 0.892225266021605,
+        "no_potential_capture": 0.6535019879260212
+      }
+    },
+    "f2-h64": {
+      "equal_game_ce": 0.7933443730755623,
+      "subsets": {
+        "has_potential_capture": 0.9609574023944208,
+        "no_potential_capture": 0.615576939012021
+      }
+    },
+    "f1-h128": {
+      "equal_game_ce": 0.8295876066456871,
+      "subsets": {
+        "has_potential_capture": 0.9983462926769926,
+        "no_potential_capture": 0.7090642949346404
+      }
+    }
+  },
+  "position_feature_coverage": {
+    "train_distinct_position_ids": 625,
+    "dev_distinct_position_ids": 383,
+    "dev_position_ids_unseen_in_train": 17
+  }
+}
