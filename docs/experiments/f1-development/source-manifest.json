@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "dataset_id": "katago-none-development-v1",
+  "source_revision": "b327bb2a17fffb306b01514adc2115dba9f681e4",
+  "archive_bytes": 12633119439,
+  "prior_archive_sha256": "6dd2f24d4573ea60774b5e3b268bfa142d2a35f1a4a536e462a421de864494e1",
+  "whole_archive_sha256_recomputed": false,
+  "selection": "specified periods, lexicographic first NPZ members; no target inspection",
+  "config": {
+    "schema_version": 1,
+    "dataset_id": "katago-none-development-v1",
+    "source_revision": "b327bb2a17fffb306b01514adc2115dba9f681e4",
+    "archive_bytes": 12633119439,
+    "archive_sha256_from_prior_verification": "6dd2f24d4573ea60774b5e3b268bfa142d2a35f1a4a536e462a421de864494e1",
+    "training_steps": [
+      120443904,
+      148148224,
+      176852992,
+      205425664,
+      233204736
+    ],
+    "files_per_period": 2,
+    "max_member_bytes": 16777216,
+    "profile": {
+      "scoring": 0,
+      "draw": "draw",
+      "loop": "none"
+    },
+    "split_seed": 1729,
+    "train_fraction": 0.8
+  },
+  "members": [
+    {
+      "training_step": 120443904,
+      "archive_member": "b10c384n_sgd-s120443904-d152723728/tdata/03FB68C6F5EC64F9.npz",
+      "path": "npz/03FB68C6F5EC64F9.npz",
+      "bytes": 5810935,
+      "sha256": "914237c2bdee4181c1105cb4290843971579d6b9d4c477b3599e6cbe19ef4987",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 120443904,
+      "archive_member": "b10c384n_sgd-s120443904-d152723728/tdata/1F4A349056982E75.npz",
+      "path": "npz/1F4A349056982E75.npz",
+      "bytes": 5869018,
+      "sha256": "b3b113f64d36c845af451620afe1f21da70426f5c06d271b215b3a05289794ae",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 148148224,
+      "archive_member": "b10c384n_sgd-s148148224-d178972643/tdata/001F84E756FAE538.npz",
+      "path": "npz/001F84E756FAE538.npz",
+      "bytes": 5810461,
+      "sha256": "62e9c1bfc728f942c083b607f3b9adf43d638f2a867d278f1b66593a5564c23f",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 148148224,
+      "archive_member": "b10c384n_sgd-s148148224-d178972643/tdata/059D7725D405537E.npz",
+      "path": "npz/059D7725D405537E.npz",
+      "bytes": 5826036,
+      "sha256": "2ff8ddb877937e0d82fbfefd7fe5fbf1e8a71c2f97cdad1ffd143aa114e54f9c",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 176852992,
+      "archive_member": "b10c384n_sgd-s176852992-d207271747/tdata/05FA70A4FD8371FF.npz",
+      "path": "npz/05FA70A4FD8371FF.npz",
+      "bytes": 4657229,
+      "sha256": "fc04750e4edb775dc2858bf9a5c29ec0c655b312d7ddc3c1b95536459260577e",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 176852992,
+      "archive_member": "b10c384n_sgd-s176852992-d207271747/tdata/062195D8B0E43510.npz",
+      "path": "npz/062195D8B0E43510.npz",
+      "bytes": 5834934,
+      "sha256": "0a3f4611fab2451d31a2feadd785111cdb92f6bdc5244bd827d972582c816379",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 205425664,
+      "archive_member": "b10c384n_sgd-s205425664-d235486053/tdata/00F3AC64DFAB0E0A.npz",
+      "path": "npz/00F3AC64DFAB0E0A.npz",
+      "bytes": 5834916,
+      "sha256": "98cc77db39405c0e572dcf502180a32e617dcd0e85be220b6f269d0766b86024",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 205425664,
+      "archive_member": "b10c384n_sgd-s205425664-d235486053/tdata/06B88AEA2C19D9E9.npz",
+      "path": "npz/06B88AEA2C19D9E9.npz",
+      "bytes": 5835893,
+      "sha256": "d6adbaaffa970f4a9fffcea70d62c7623b66cb842b0d42701403fc1a7aaa9e88",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 233204736,
+      "archive_member": "b10c384n_sgd-s233204736-d263512651/tdata/16FC53CA12D0514F.npz",
+      "path": "npz/16FC53CA12D0514F.npz",
+      "bytes": 5955905,
+      "sha256": "7504ff78df9b65657589c7df1adf62ff830bdd699c4e120422f179253634f2dc",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 233204736,
+      "archive_member": "b10c384n_sgd-s233204736-d263512651/tdata/83AE006CA8ADA1AB.npz",
+      "path": "npz/83AE006CA8ADA1AB.npz",
+      "bytes": 5945382,
+      "sha256": "5407c097b4e72693a2e63cedde127b3dee07fe165d609ea9919678d57a01676d",
+      "crc32_checked": true
+    }
+  ],
+  "sample_bytes": 57380709,
+  "run": {
+    "git_head": "4caef2d36c07fe9675a889dc3d445ecc58f3f3f7",
+    "config_sha256": "d169ebde75cb1d52f1581055e23dc48e48bdaddb4ad5ff867cc32232327c1f81",
+    "code_sha256": {
+      "src/jungle_nnue/data/sampling.py": "154e4d83fc2a444fd8102efdcd0e14f457e29a1cc9524426d055ad055a49ae35",
+      "scripts/sample_dataset.py": "a5c82bb38afc0b40dc3648a14a3795c394d4578de3f4902a33a8f7ec1c47dd2a"
+    }
+  }
+}

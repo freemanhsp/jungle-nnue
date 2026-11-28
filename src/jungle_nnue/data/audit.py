@@ -161,6 +161,7 @@ def audit_dataset(paths: list[Path], config: dict) -> tuple[dict, list[dict]]:
     checked = valid = 0
     for path in paths:
         counts: Counter = Counter()
+        file_profiles: Counter = Counter()
         games = set()
         for index, raw in iter_npz_rows(path, max_rows=config["max_rows_per_file"]):
             checked += 1
@@ -199,6 +200,7 @@ def audit_dataset(paths: list[Path], config: dict) -> tuple[dict, list[dict]]:
                 if reasons:
                     continue
                 profiles[name].add(obs, raw.globals)
+                file_profiles[name] += 1
                 if example_counts[name] < config["examples_per_profile"]:
                     matched.append(name)
                     example_counts[name] += 1
@@ -220,7 +222,7 @@ def audit_dataset(paths: list[Path], config: dict) -> tuple[dict, list[dict]]:
             for block in iter(lambda: stream.read(2**20), b""):
                 digest.update(block)
         files.append({"name": path.name, "bytes": path.stat().st_size, "sha256": digest.hexdigest(),
-                      **dict(counts), "distinct_games": len(games)})
+                      **dict(counts), "distinct_games": len(games), "profile_rows": dict(file_profiles)})
         file_games.append(games)
     overlap = [{"first": paths[i].name, "second": paths[j].name,
                 "shared_games": len(file_games[i] & file_games[j])}

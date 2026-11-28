@@ -187,6 +187,7 @@ class AdapterTests(unittest.TestCase):
                          {"nonstandard_inventory": 1, "side_search_target": 1})
         stats = report["profiles"]["candidate"]
         self.assertEqual(stats["rows"], 2)
+        self.assertEqual([f["profile_rows"] for f in report["files"]], [{"candidate": 1}, {"candidate": 1}])
         self.assertEqual(stats["grouping"]["unique_games"], 2)
         self.assertEqual(stats["grouping"]["connected_components"], 1)
         self.assertEqual(len(examples), 3)

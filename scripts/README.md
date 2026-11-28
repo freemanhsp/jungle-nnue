@@ -26,6 +26,8 @@ swift -module-cache-path /private/tmp/jungle-nnue-swift-cache \
 
 `audit_dataset.py` 调用包内 `data/` 模块完成 V201 观察数据适配检查。传入 NPZ、`--config`（可选）和新的 `--output` 目录，输出统计和少量原始字段样例。无需第三方依赖或联网；命令及已知规则边界见 [数据适配报告](../docs/experiments/data-adaptation/README.md)。样本生成、训练和评测脚本尚未实现。
 
+`sample_dataset.py` 按 development-v1 配置从已核验的本机完整 ZIP 中选取固定时期的 NPZ。复用完整包的历史核验记录，核对当前大小并对实际成员检查 CRC/哈希；不展开整包，不重复完整哈希。已有输出拒绝覆盖，来源与 [五期抽样结果](../docs/experiments/f1-development/sampling.md) 可复现。
+
 research_download/ 保存用户提供下载包的维护副本，默认下载到外层 references/research/，支持分类续跑、固定数据版本与校验，详见 [下载器说明](research_download/README.md)。
 
 import_reference_archive.py 将已核验官方 ZIP 首次导入内层源码快照，适用于 Git 克隆不可用的环境；要求完整 commit 和归档校验记录，保护已有内容。用法与测试见 [同步说明](../docs/references/sync.md)。

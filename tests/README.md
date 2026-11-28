@@ -52,6 +52,8 @@ PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_katago_v201.py'
 
 真实分片的逐行审计属于有界数据检查，用独立 CLI 按需运行，见 [报告](../docs/experiments/data-adaptation/README.md)，不把大数据扫描加入默认单元测试。规则、特征、训练和推理的算法测试尚未建立。
 
+有限抽样：`PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_dataset_sampling.py' -v`。三个小 ZIP 用例覆盖确定性时期/字典序选择、历史核验与既有内容保护、缺少时期/大小上限失败；不读取真实 12.63 GB 数据包。
+
 后续优先验证规则与状态恢复、特征索引、数据与标签质量、模型学习能力、保存与加载、训练与推理一致性。适用阶段依实际实现确定。
 
 新增测试入口后，同步更新主 README 和 [状态文档](../docs/status.md)。不将规划中的测试写成已经通过。
