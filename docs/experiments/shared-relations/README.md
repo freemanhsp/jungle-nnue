@@ -35,3 +35,14 @@ python3 -B scripts/prepare_research.py artifacts/data/katago-none-research-v2/so
 ```
 
 [v2 开发结果](results.md) 记录 full 主 CE 0.965367/0.985121/0.980720/0.967763，所有 full 模型选中训练后权重，仍无共享特征可靠收益；small 共享三个模型均选 epoch0，不能支持学习效率。将 full 三组的权重与测试指标先冻结，再检验保留 test；本开发摘要没有 test 推理结果。
+
+## 冻结保留测试入口
+
+[0007 决策](../../decisions/0007-frozen-observation-holdout.md)、[冻结配置](../../../configs/experiments/shared-relations-holdout-v1.json) 与 [评分规范](../../specs/reserved-evaluation.md) 固定 full 的 F1-H64、共享-H64、F1-H72 三组及九份所选权重。先提交并确认工作树干净，才运行：
+
+```sh
+python3 -B -S scripts/evaluate_reserved.py artifacts/data/katago-none-research-v2/prepared --screening artifacts/runs/shared-relations/screening-v2 --check-only
+python3 -B -S scripts/evaluate_reserved.py artifacts/data/katago-none-research-v2/prepared --screening artifacts/runs/shared-relations/screening-v2 --output artifacts/runs/shared-relations/holdout-v1
+```
+
+check-only 不打开 test 文件。评估不重新训练、只用标准库独立 CPU 推理，已有输出拒绝覆盖。首次结果产生后不再用 test 调整候选。跨设备须准备匹配哈希的数据与 v2 输出；主仓库里的轻量摘要不包含完整模型和大数据。

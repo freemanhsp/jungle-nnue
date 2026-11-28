@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "experiment_id": "shared-relations-holdout-v1",
+  "dataset_id": "katago-none-research-v2",
+  "dataset_manifest_sha256": "565889387a5e29c382d5a27108bf9e5ddd50d6bdfb2b3ccd7da2c0a703cf634d",
+  "test_split": {
+    "path": "test.jsonl",
+    "sha256": "18c65a0b801f13c1c0ef3af73246c71633a9903d4ff3145f692ae345f5db055f",
+    "bytes": 1925558,
+    "rows": 2105,
+    "games": 71,
+    "groups": 64,
+    "targets": {
+      "draw": 1250,
+      "win": 452,
+      "loss": 403
+    },
+    "period_rows": {
+      "120443904": 571,
+      "148148224": 552,
+      "176852992": 326,
+      "205425664": 305,
+      "232200192": 351
+    },
+    "piece_count_rows": {
+      "3": 6,
+      "6": 53,
+      "7": 39,
+      "8": 64,
+      "9": 169,
+      "10": 349,
+      "11": 298,
+      "12": 267,
+      "13": 272,
+      "14": 147,
+      "15": 51,
+      "16": 390
+    }
+  },
+  "screening_experiment_id": "shared-relations-screening-v2",
+  "screening_result_sha256": "d0cb7057a24b8213704eae7e8de2121cb9a1e23131cc4dd22b767ea70d1cce97",
+  "primary_metric": "equal_group_cross_entropy",
+  "seeds": [
+    1729,
+    1730,
+    1731
+  ],
+  "models": [
+    {
+      "group": "f1-h64",
+      "seed": 1729,
+      "run_path": "full/f1-h64-seed1729",
+      "result_sha256": "52ac73407ee04fe287835d95f2712ab378bfd2e4d94f9aa5c26fdd9742fa886c",
+      "model_sha256": "e46b36f49a2667f72f2c205be76e3e7feaa9ac2281de6a8321240893e7a4114a",
+      "checkpoint_sha256": "472f89adfde004bc7d1256cead72074f75a2030c2ffbe99d987c93586fc83318",
+      "selected_epoch": 2
+    },
+    {
+      "group": "f1-h64",
+      "seed": 1730,
+      "run_path": "full/f1-h64-seed1730",
+      "result_sha256": "d3dec5dc068b4e6717b699a5eb7d70413120b33c9a72655c0cc74db101fb315b",
+      "model_sha256": "b60d9fd9771c59d1b9f3058248fccbac3a731e5228cead717996a2f83eaf95dc",
+      "checkpoint_sha256": "08b27cf6f6cdae1b545f81661a96d08e5375eded0622b090271ca6018e44b41c",
+      "selected_epoch": 2
+    },
+    {
+      "group": "f1-h64",
+      "seed": 1731,
+      "run_path": "full/f1-h64-seed1731",
+      "result_sha256": "47d2eb653de8ac6e431d17675a9ce1dd9fe7b0d9e7b10ef61579afbe59b0b6fa",
+      "model_sha256": "93bcdf1bc0db04e476386bf483341f0e096af0374990e695ba1099f1194dec53",
+      "checkpoint_sha256": "42ce0a729d3e6afb1732ec9162088e69d3518453232b2abeef8e2d784ca478f1",
+      "selected_epoch": 3
+    },
+    {
+      "group": "pairs-h64",
+      "seed": 1729,
+      "run_path": "full/pairs-h64-seed1729",
+      "result_sha256": "f38e780d71757f2c0a3ee1fa4bd93c5278d0349aa61dd6860fa2c500d9d07df5",
+      "model_sha256": "5dbae490587f5274badda4bd6d4c83ceac35a5655ac9c9a89ba51267ac713aa8",
+      "checkpoint_sha256": "eeba9d03adb3e895629e7a4b0424a1b6ec4e1dfc8f6bb54ac5620fe74dbb8833",
+      "selected_epoch": 2
+    },
+    {
+      "group": "pairs-h64",
+      "seed": 1730,
+      "run_path": "full/pairs-h64-seed1730",
+      "result_sha256": "518623c14f0124ea7d19f2b5025e4ae22521800929576014c62c869608551404",
+      "model_sha256": "76420196696385c0d54b3d5580a5e6f55eb99eb976b5dddb1a66205f94c916e4",
+      "checkpoint_sha256": "ee9375eb3185915683d7144f8de77029d1282e0811d315e0456d4460c4b9d4d8",
+      "selected_epoch": 2
+    },
+    {
+      "group": "pairs-h64",
+      "seed": 1731,
+      "run_path": "full/pairs-h64-seed1731",
+      "result_sha256": "57aacef11b10f28b94ebe567d281ee3354c93dfa2a89bb04dc9f153c591b258e",
+      "model_sha256": "256d135efb06c35ddfae0367c0390fe7ccd86b4d9253b42d85733ad532d27e1e",
+      "checkpoint_sha256": "1cc4620c88e87a5755a8eaaf62026fc8459fc94e4453a8781dcc1c8fe2ec3fe8",
+      "selected_epoch": 1
+    },
+    {
+      "group": "f1-h72",
+      "seed": 1729,
+      "run_path": "full/f1-h72-seed1729",
+      "result_sha256": "8c23b71b10b6deef8730ad634b95b788d3522bb2ed2edecc392b528fc0a0d375",
+      "model_sha256": "ff862bb212aae3415f3fa1d75c16f828a84d9a7b1f8f50d2b741e887479e86b3",
+      "checkpoint_sha256": "b2220f10385f7ee44c3fae4b4219e184a36ee63233df533a3e02a76f43bed003",
+      "selected_epoch": 2
+    },
+    {
+      "group": "f1-h72",
+      "seed": 1730,
+      "run_path": "full/f1-h72-seed1730",
+      "result_sha256": "51ccbf26ae62520bc786d7bae5223edf3b46ffffa12e65e1d947ee203122a1e3",
+      "model_sha256": "3a89454d5d798ee81bb63209ba2d1c846cf15ce36745a339c59ba0b0879cccea",
+      "checkpoint_sha256": "78d6b57f2fb83d6b585fd40a9e911953f6de39f73024aef3bc919ec4e846f505",
+      "selected_epoch": 2
+    },
+    {
+      "group": "f1-h72",
+      "seed": 1731,
+      "run_path": "full/f1-h72-seed1731",
+      "result_sha256": "f1b28d9063c3c52843c84b50854464ea635d7cd86164519747252d12fcf5f83e",
+      "model_sha256": "23c1294a89bf7d18eae75f2aa501bae89d470394d9631861851af40b2b5cd369",
+      "checkpoint_sha256": "1eb67c45df404f9af0735e8bee60116bb9c4030065e5bc2deb5a6ac3ed0f245f",
+      "selected_epoch": 3
+    }
+  ],
+  "baselines": [
+    "uniform",
+    "training_row_prior",
+    "training_equal_group_prior"
+  ],
+  "selection_scope": "same fixed full-training runs selected only on dev; candidate retained to test hypothesis despite no dev advantage",
+  "no_retraining_for_holdout": true,
+  "scope": "one reserved observational holdout; no optimal-value, playing-strength or incremental claim",
+  "secondary_metrics": [
+    "cross_entropy",
+    "accuracy",
+    "brier_sum_3_classes"
+  ],
+  "diagnostic_subsets": [
+    "has_capture",
+    "no_capture",
+    "win",
+    "loss",
+    "draw"
+  ],
+  "bootstrap": {
+    "resamples": 2000,
+    "seed": 2630,
+    "unit": "component differences averaged across three seeds",
+    "percentile_indices": [
+      49,
+      1949
+    ]
+  },
+  "interpretation_rule": "Support the candidate only if both primary paired differences and both corresponding 95 percent intervals are below zero; otherwise no reliable benefit evidence in this experiment."
+}
