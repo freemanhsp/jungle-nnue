@@ -56,6 +56,144 @@
         "method": "macOS PDFKit page.string",
         "extraction_script": "scripts/extract_pdf_text.swift"
       }
+    },
+    {
+      "id": "research/papers/2013_Complexity_and_Retrograde_Analysis.pdf",
+      "status": "available_local",
+      "local_path": "docs/references/papers/2013_Complexity_and_Retrograde_Analysis.pdf",
+      "sha256": "d2ab1a3886ecc8452fd07eccd5582d7f76ccbd29c9bd89a08b30fc9d66fdb264",
+      "bytes": 199701,
+      "source": "https://ml.informatik.uni-freiburg.de/wp-content/uploads/papers/13-BNAIC-Complexity.pdf",
+      "license_status": "not_confirmed_for_redistribution",
+      "kind": "pdf"
+    },
+    {
+      "id": "research/papers/2014_Endgame_Analysis_of_Dou_Shou_Qi.pdf",
+      "status": "available_local",
+      "local_path": "docs/references/papers/2014_Endgame_Analysis_of_Dou_Shou_Qi.pdf",
+      "sha256": "d56c1fc5a54b28cc9703a68560f4a15137385da460f88adf2365c0ff5f1233ff",
+      "bytes": 78374,
+      "source": "https://arxiv.org/pdf/1604.07312",
+      "license_status": "not_confirmed_for_redistribution",
+      "kind": "pdf"
+    },
+    {
+      "id": "research/papers/2013_Complexity_presentation.pdf",
+      "status": "available_local",
+      "local_path": "docs/references/papers/2013_Complexity_presentation.pdf",
+      "sha256": "cf262411600193eac2f53f93c16ceca1b5f00e4e76e191a86368c5d8962ca854",
+      "bytes": 1203392,
+      "source": "https://ml.informatik.uni-freiburg.de/wp-content/uploads/papers/13-BNAIC-Complexity-slides.pdf",
+      "license_status": "not_confirmed_for_redistribution",
+      "kind": "pdf"
+    },
+    {
+      "id": "research/papers/2013_Complexity_and_Retrograde_Analysis.txt",
+      "status": "available_local",
+      "local_path": "docs/references/text/2013_Complexity_and_Retrograde_Analysis.txt",
+      "sha256": "e5052e7bd33bebeb203ffd9a8cc1a0253d260542a932aa03d8d036608dca8693",
+      "bytes": 30651,
+      "source": "https://ml.informatik.uni-freiburg.de/wp-content/uploads/papers/13-BNAIC-Complexity.pdf",
+      "license_status": "not_confirmed_for_redistribution",
+      "kind": "pdf_text",
+      "pages": 8,
+      "method": "macOS PDFKit page.string",
+      "original_document": "docs/references/papers/2013_Complexity_and_Retrograde_Analysis.pdf"
+    },
+    {
+      "id": "research/papers/2014_Endgame_Analysis_of_Dou_Shou_Qi.txt",
+      "status": "available_local",
+      "local_path": "docs/references/text/2014_Endgame_Analysis_of_Dou_Shou_Qi.txt",
+      "sha256": "70066ea5b44696be2d92cc07bfc1882bd03cc08d8454a023142468a6e0518c42",
+      "bytes": 19057,
+      "source": "https://arxiv.org/pdf/1604.07312",
+      "license_status": "not_confirmed_for_redistribution",
+      "kind": "pdf_text",
+      "pages": 5,
+      "method": "macOS PDFKit page.string",
+      "original_document": "docs/references/papers/2014_Endgame_Analysis_of_Dou_Shou_Qi.pdf"
+    },
+    {
+      "id": "research/reports/katago_vs_misty.txt",
+      "status": "available_local",
+      "local_path": "docs/references/web-text/katago_vs_misty.txt",
+      "sha256": "48ce42086f1acb055f9962c4e956fd9c0f8fdbcc5489f711f973b86ee4048762",
+      "bytes": 14491,
+      "source": "https://mistboard.com/blog/katago-jungle",
+      "license_status": "not_confirmed_for_redistribution",
+      "kind": "html_text",
+      "method": "Python HTMLParser; script/style removed, headings and paragraphs separated",
+      "original_html_sha256": "f5ba0387f890f9111383659a98ccb833396c554190ff43235b357844b5902846"
+    },
+    {
+      "id": "research/reports/katagomo_research_archive.txt",
+      "status": "available_local",
+      "local_path": "docs/references/web-text/katagomo_research_archive.txt",
+      "sha256": "ee43b937b8526be2ac7aef0fb09317701e1dc6765782381d52ba1196a8552734",
+      "bytes": 19028,
+      "source": "https://hzyhhzy.github.io/boardgames/games.html",
+      "license_status": "not_confirmed_for_redistribution",
+      "kind": "html_text",
+      "method": "Python HTMLParser; script/style removed, headings and paragraphs separated",
+      "original_html_sha256": "08071e50696bb23871f2f527b2ecf1e6eda640c1772983976e1588a5ccd3b7c9"
+    },
+    {
+      "id": "research/reports/mistboard_rules.txt",
+      "status": "available_local",
+      "local_path": "docs/references/web-text/mistboard_rules.txt",
+      "sha256": "74c11b92f6d8e488b9d6f23c1c848808023bb965b3b0ccbe60d526dd0ead1ed7",
+      "bytes": 7655,
+      "source": "https://mistboard.com/rules/jungle",
+      "license_status": "not_confirmed_for_redistribution",
+      "kind": "html_text",
+      "method": "Python HTMLParser; script/style removed, headings and paragraphs separated",
+      "original_html_sha256": "da99a6a784b5e2a613717ce7d1cca08272549f601f580fc27201f9cf3ecc5ba3"
+    },
+    {
+      "id": "research/reports/misty_jungle_engine.txt",
+      "status": "available_local",
+      "local_path": "docs/references/web-text/misty_jungle_engine.txt",
+      "sha256": "9161e71d3bf167cdbbd9e7507fafab0e417a60bb0018942fc824eca146d47974",
+      "bytes": 10875,
+      "source": "https://mistboard.com/blog/dou-shou-qi-engine",
+      "license_status": "not_confirmed_for_redistribution",
+      "kind": "html_text",
+      "method": "Python HTMLParser; script/style removed, headings and paragraphs separated",
+      "original_html_sha256": "1bf66c063fec5b6c5ff6295ba5612168b7c4e64cb6ba1334f1a6b52049398ffd"
+    },
+    {
+      "id": "research/reports/nnue_features.txt",
+      "status": "available_local",
+      "local_path": "docs/references/web-text/nnue_features.txt",
+      "sha256": "84642b9d871b145ece38ff7a2ea91f24da85c3806ab7916108dd41a11e1e5bda",
+      "bytes": 3833,
+      "source": "https://official-stockfish.github.io/docs/nnue-pytorch-wiki/docs/features.html",
+      "license_status": "not_confirmed_for_redistribution",
+      "kind": "html_text",
+      "method": "Python HTMLParser; script/style removed, headings and paragraphs separated",
+      "original_html_sha256": "7fbf9b696b753e892be76f84562715186a033df08835caae4b6e9e62de23896f"
+    },
+    {
+      "id": "research/reports/nnue_principles.txt",
+      "status": "available_local",
+      "local_path": "docs/references/web-text/nnue_principles.txt",
+      "sha256": "8d79eeb6eb978f5866b864f81245489e1b90bbe87d5031943c5b1abea8362653",
+      "bytes": 139621,
+      "source": "https://official-stockfish.github.io/docs/nnue-pytorch-wiki/docs/nnue.html",
+      "license_status": "not_confirmed_for_redistribution",
+      "kind": "html_text",
+      "method": "Python HTMLParser; script/style removed, headings and paragraphs separated",
+      "original_html_sha256": "e1ebcbc4f9a1f1075908514d13697b47f7776a20078d12051916056ca4561dd7"
+    },
+    {
+      "id": "research/matches/katago-vs-misty-2026-09-21.jsonl",
+      "status": "available_local",
+      "local_path": "docs/references/matches/katago-vs-misty-2026-09-21.jsonl",
+      "sha256": "c7092abc902346ba8cca160f615a2a5687f8358e9f7b0d893ff377b69c0a7cab",
+      "bytes": 257171,
+      "source": "https://mistboard.com/jungle-games/katago-vs-misty-2026-09-21.jsonl",
+      "license_status": "not_confirmed_for_redistribution",
+      "kind": "jsonl"
     }
   ],
   "repositories": [
@@ -152,6 +290,138 @@
         "runtime_validated": false
       },
       "license_summary": "README claims MIT; complete license text not found in imported snapshot"
+    },
+    {
+      "id": "doushouqi-alphazero",
+      "source_url": "https://github.com/gaieepo/doushouqi",
+      "local_path": "reference-sources/doushouqi-alphazero",
+      "status": "imported",
+      "commit": "3dee20adcd0aebaf605eaa216a050238869c807c",
+      "license_status": "not_identified",
+      "license_summary": "No root license found; README declares Bagheera origin, reuse permission unresolved",
+      "purpose": "Bagheera-derived C++ state/undo and Python bridge reference; not primary training route",
+      "validated_for_project": false,
+      "priority": "secondary",
+      "enabled": true,
+      "ref": null,
+      "snapshot_policy": "source_docs_tests_configs_license_without_git_history_or_large_artifacts",
+      "source_review": {
+        "status": "initial_static_review",
+        "reviewed_on": "2026-11-29",
+        "notes_path": "docs/references/resource-review.md",
+        "runtime_validated": false
+      },
+      "downloaded_commit": "3dee20adcd0aebaf605eaa216a050238869c807c",
+      "snapshot": {
+        "commit": "3dee20adcd0aebaf605eaa216a050238869c807c",
+        "files": 39,
+        "bytes": 281561,
+        "sha256": "5258ffbe84b3d2158d074668711880ccb925875d159e3ccd5b0208da9972c308",
+        "provenance_path": "reference-sources/doushouqi-alphazero/.reference-provenance.json",
+        "license_files": []
+      }
+    },
+    {
+      "id": "katago-animalchess",
+      "source_url": "https://github.com/hzyhhzy/KataGomo",
+      "local_path": "reference-sources/katago-animalchess",
+      "status": "imported",
+      "commit": "f7743af9e29bdc27c1dcef17e42086edf07cb076",
+      "license_status": "root_license_identified",
+      "license_summary": "MIT with separately licensed vendored components",
+      "purpose": "KataGo Jungle input, rule variants, NPZ labels and dataset adapter reference",
+      "validated_for_project": false,
+      "priority": "first_priority",
+      "enabled": true,
+      "ref": "AnimalChess2025",
+      "snapshot_policy": "source_docs_tests_configs_license_without_git_history_or_large_artifacts",
+      "source_review": {
+        "status": "initial_static_review",
+        "reviewed_on": "2026-11-29",
+        "notes_path": "docs/references/resource-review.md",
+        "runtime_validated": false
+      },
+      "downloaded_commit": "f7743af9e29bdc27c1dcef17e42086edf07cb076",
+      "snapshot": {
+        "commit": "f7743af9e29bdc27c1dcef17e42086edf07cb076",
+        "files": 357,
+        "bytes": 9254129,
+        "sha256": "9cd7186720442f09d06ab99a911efaea33e906428df3f091951c53710f88040a",
+        "provenance_path": "reference-sources/katago-animalchess/.reference-provenance.json",
+        "license_files": [
+          "LICENSE",
+          "cpp/external/clblast/LICENSE",
+          "cpp/external/filesystem-1.5.8/LICENSE",
+          "cpp/external/half-2.1.0/LICENSE.txt",
+          "cpp/external/httplib/LICENSE",
+          "cpp/external/mozilla-cacerts/LICENSE",
+          "cpp/external/tclap-1.2.2/COPYING"
+        ]
+      }
+    },
+    {
+      "id": "misty-jungle",
+      "source_url": "https://github.com/brianhliou/misty-jungle",
+      "local_path": "reference-sources/misty-jungle",
+      "status": "imported",
+      "commit": "3b2babb5439104ad991016abf12c1e6edb689dcb",
+      "license_status": "root_license_identified",
+      "license_summary": "MIT root license identified",
+      "purpose": "Candidate classical evaluator, scored search API and limited tablebase reference",
+      "validated_for_project": false,
+      "priority": "first_priority",
+      "enabled": true,
+      "ref": null,
+      "snapshot_policy": "source_docs_tests_configs_license_without_git_history_or_large_artifacts",
+      "source_review": {
+        "status": "initial_static_review",
+        "reviewed_on": "2026-11-29",
+        "notes_path": "docs/references/resource-review.md",
+        "runtime_validated": false
+      },
+      "downloaded_commit": "3b2babb5439104ad991016abf12c1e6edb689dcb",
+      "snapshot": {
+        "commit": "3b2babb5439104ad991016abf12c1e6edb689dcb",
+        "files": 16,
+        "bytes": 1340956,
+        "sha256": "a4d9f9811d3dc8773e51dc41ebce4fb8c196f10d73dda9976a1c097b7830ba8b",
+        "provenance_path": "reference-sources/misty-jungle/.reference-provenance.json",
+        "license_files": [
+          "LICENSE"
+        ]
+      }
+    },
+    {
+      "id": "netcan-animalchess",
+      "source_url": "https://github.com/netcan/AnimalChess",
+      "local_path": "reference-sources/netcan-animalchess",
+      "status": "imported",
+      "commit": "3db39ceb4fae98f46224bd7134eb83eab411e622",
+      "license_status": "root_license_identified",
+      "license_summary": "MIT root license identified",
+      "purpose": "Rust board/search and policy-value training architecture reference",
+      "validated_for_project": false,
+      "priority": "secondary",
+      "enabled": true,
+      "ref": null,
+      "snapshot_policy": "source_docs_tests_configs_license_without_git_history_or_large_artifacts",
+      "source_review": {
+        "status": "initial_static_review",
+        "reviewed_on": "2026-11-29",
+        "notes_path": "docs/references/resource-review.md",
+        "runtime_validated": false
+      },
+      "downloaded_commit": "3db39ceb4fae98f46224bd7134eb83eab411e622",
+      "snapshot": {
+        "commit": "3db39ceb4fae98f46224bd7134eb83eab411e622",
+        "files": 49,
+        "bytes": 1947454,
+        "sha256": "ea5833ee9a3194d155c8d59b807160daa9cd61628cb65bbaebec7ba605680ecc",
+        "provenance_path": "reference-sources/netcan-animalchess/.reference-provenance.json",
+        "license_files": [
+          "LICENSE"
+        ]
+      }
     }
   ],
   "reference_sync": {

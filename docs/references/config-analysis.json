@@ -1,0 +1,2270 @@
+{
+  "source_archive_sha256": "6dd2f24d4573ea60774b5e3b268bfa142d2a35f1a4a536e462a421de864494e1",
+  "config_count": 117,
+  "selected_fields_only": true,
+  "field_distribution": {
+    "maxVisits": {
+      "200": 89,
+      "400": 28
+    },
+    "cheapSearchVisits": {
+      "50": 89,
+      "150": 28
+    },
+    "scoringRules": {
+      "0,1,2,3": 117
+    },
+    "drawJudgeRules": {
+      "DRAW,DRAW,COUNT,WEIGHT": 117
+    },
+    "loopRules": {
+      "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND": 117
+    },
+    "randomInitPieceProb": {
+      "0.9": 117
+    },
+    "randomInitPieceDensity": {
+      "0.25": 117
+    },
+    "randomMovePieceRate": {
+      "0.7": 117
+    },
+    "noResultRandRadius": {
+      "1.0": 117
+    },
+    "maxRowsPerTrainFile": {
+      "50000": 117
+    },
+    "validationProp": {
+      "0.0": 117
+    },
+    "numGameThreads": {
+      "1100": 117
+    }
+  },
+  "configs": [
+    {
+      "member": "b10c384n_sgd-s120443904-d152723728/selfplay-6B12E0DE6634853D.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s121424896-d153620324/selfplay-1DC7D29BCF42B614.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s122406912-d154542548/selfplay-4D19B86DAC7BBC42.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s123388928-d155432279/selfplay-B550AD356CCC2BDE.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s124396544-d156333347/selfplay-F4E71851CA45D18B.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s125403136-d157223955/selfplay-A568CC0A19B410F8.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s126386176-d158125500/selfplay-ECDBD061883B37E5.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s127345664-d159040350/selfplay-C4778FDFD395382F.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s128306176-d159925480/selfplay-2220B73554749E32.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s129267712-d160829117/selfplay-11A6882740012910.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s130275328-d161737993/selfplay-49B76A749ECE0FC5.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s131258368-d162627067/selfplay-825E04DC1F65CE94.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s132265984-d163536826/selfplay-401C0657A32FD6A6.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s133249024-d164507026/selfplay-620308806CFB663E.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s134232064-d165451814/selfplay-AABBD0946AF321B3.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s135239680-d166429276/selfplay-EF4762834BEF542E.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s136247296-d167390320/selfplay-A6CFEA80C7B770DC.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s137205760-d168348665/selfplay-1A00A34B9D9AA375.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s138213376-d169317610/selfplay-8423AC22C4A8E8DF.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s139220992-d170294650/selfplay-3B42883C43052CAD.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s140228608-d171235704/selfplay-D3680034C2DE241B.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s141236224-d172241442/selfplay-9A50AC6FC05FA945.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s142223360-d173183028/selfplay-5344CD7AA43D9EBF.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s143208448-d174140804/selfplay-D89069E66900ED20.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s144166912-d175114974/selfplay-E95CE18456CACBB4.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s145149952-d176069190/selfplay-D93025EE175C0E57.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s146157568-d177043794/selfplay-676CFDEB339AD386.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s147140608-d178011238/selfplay-7FD2C797FAFF634A.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s148148224-d178972643/selfplay-51955E68AB287036.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s149131264-d179948042/selfplay-2EFFE0181F379DAE.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s150138880-d180914948/selfplay-31FA365550E42B06.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s151146496-d181882534/selfplay-D7B167BF11BAAC3B.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s152129536-d182847467/selfplay-77AF84F6A1EEADE8.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s153112576-d183834292/selfplay-181615E76192BAF5.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s154116096-d184799520/selfplay-D4DBBF51D77BAA87.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s155118592-d185784509/selfplay-1E45BA6D4E9363C0.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s156124160-d186757265/selfplay-F408C56629F18FB7.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s157130752-d187730135/selfplay-CE9A75CB85317C6A.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s158106624-d188678250/selfplay-7887DBCC8D305BA4.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s159085568-d189636735/selfplay-646A43D9E7DAC5EE.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s160056320-d190616634/selfplay-4C6C398F26E3CA73.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s161040384-d191600860/selfplay-5E25F4FD9083AEB0.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s162045952-d192555367/selfplay-0A7BF81FBD5AE86C.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s163017728-d193518069/selfplay-205D2188167D033C.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s164017152-d194472948/selfplay-9E1BDEB3BB246499.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s165020672-d195457936/selfplay-C20E85D051EAEE71.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s166000640-d196441227/selfplay-BB91B0D748EB572B.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s166983680-d197387510/selfplay-4D1231F012646B34.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s167966720-d198350623/selfplay-6B6996A3581C0018.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s167966720-d198350623/selfplay-A01A7D966D535C4E.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s168945664-d199510388/selfplay-5DEBD9F8B7612A3B.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s169924608-d200485064/selfplay-D01DDDB26D910726.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s170931200-d201433120/selfplay-4D1F1A3694E48C3B.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s171938816-d202394633/selfplay-E7C63EC44014277F.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s172945408-d203359308/selfplay-D1B37BA7075A685C.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s173926400-d204335492/selfplay-DE1C7C4D8EA939DE.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s174905344-d205323220/selfplay-F64B17B476ECD6BB.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s175876096-d206292321/selfplay-904832A893140CE4.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s176852992-d207271747/selfplay-639B7F81BA4B7150.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s177855488-d208231061/selfplay-0C5C4A7ED34BFA07.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s178822144-d209203061/selfplay-BC235F80FB60E930.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s179787776-d210127762/selfplay-E3E90D1744E6844C.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s180755456-d211109345/selfplay-33211E43D93FB3CF.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s181745664-d212092960/selfplay-650A1148026E83BA.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s182716416-d213068498/selfplay-47D0B8A8130FA063.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s183707648-d214047585/selfplay-94DA68E42EB0DEF5.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s184674304-d215027109/selfplay-3C7192D4E92BCEF4.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s184674304-d215027109/selfplay-E4415FA2E56D5BF1.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s185670656-d216146485/selfplay-0F13C0DF116CA9EB.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s186644480-d217115840/selfplay-25AEBF8479C34BAD.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s187654144-d218068063/selfplay-0ED259A245E663AA.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s188658688-d219053727/selfplay-2BA68E545DB69FF0.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s189638656-d220029775/selfplay-BDC20537DE7FE47E.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s190645248-d220996706/selfplay-AB479B6470E40548.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s191652864-d221962937/selfplay-5EEE2E12F78214F1.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s192635904-d222936178/selfplay-531EC9856A77C933.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s193618944-d223899287/selfplay-392942AE1D3192AA.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s194600960-d224851450/selfplay-1BF51567488D8C4A.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s195580928-d225843565/selfplay-9B34D47D190BC125.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s196559872-d226826494/selfplay-ED3798E79D50BBE4.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s197538816-d227786407/selfplay-5460ED4376695AC1.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s198518784-d228742102/selfplay-3F2D056AF55C6B21.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s199524352-d229694643/selfplay-52F4CC7A4D818996.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s200504320-d230661799/selfplay-BD41E457E011B254.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s201509888-d231645581/selfplay-7549A6D13D23A2CB.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s202488832-d232610580/selfplay-CBC8CAB05F932C27.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s203469824-d233577984/selfplay-4DD4CAB5E9362986.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s204440576-d234537807/selfplay-E06B62929FBA3A17.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s205425664-d235486053/selfplay-FB2C2404889A98E6.cfg",
+      "bytes": 9710,
+      "sha256": "ee6935d9ffca89d2b58d4627a9c7cef3a05fae99b33a93c19be28a03c814dff3",
+      "fields": {
+        "maxVisits": "200",
+        "cheapSearchVisits": "50",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s206433280-d236461126/selfplay-00C7919E300644DB.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s207428608-d237472288/selfplay-0473AB51F38E96AE.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s208424960-d238481551/selfplay-C8D89DBFC168F3CD.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s209394688-d239495863/selfplay-2973B8E8F42E4A00.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s210372608-d240498738/selfplay-2A741902F3DCBE68.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s211344384-d241498132/selfplay-5B12B43E0733023A.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s212350976-d242478747/selfplay-AA5B42965FB18545.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s213327872-d243469029/selfplay-B91A56857205E709.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s214323200-d244472079/selfplay-BA1DB20A7843A0FC.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s215322624-d245480526/selfplay-9F0C7673DC962EEA.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s216325120-d246492504/selfplay-642EE2AEE51B0676.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s217325568-d247501151/selfplay-579D2558FE1E52B1.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s218293248-d248504194/selfplay-50FB1D8F6EFF09B4.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s219275264-d249512831/selfplay-4A99AE4CB7105A56.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s220285952-d250516251/selfplay-FD8A4363BFCB445F.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s221299712-d251519944/selfplay-4C19C233E89D1E56.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s222281728-d252514154/selfplay-6F4B57B4DC7A5200.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s223263744-d253509859/selfplay-EBB41E091C851E1B.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s224271360-d254504376/selfplay-97896EE5B09E3026.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s225252352-d255504696/selfplay-9C50CF6178FDB907.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s226255872-d256503860/selfplay-A216A0B59E1563A9.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s227263488-d257493160/selfplay-6DB037B3A43C3FE2.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s228245504-d258498029/selfplay-8CE827FF3CB499DA.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s229251072-d259500511/selfplay-45262DBD89E39252.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s230234112-d260498396/selfplay-2AA89DCCA63F00B3.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s231217152-d261505587/selfplay-22EEE58372F7BC79.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s232200192-d262515730/selfplay-6F31F7052C1127F0.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    },
+    {
+      "member": "b10c384n_sgd-s233204736-d263512651/selfplay-444C16C60C2E61B9.cfg",
+      "bytes": 9711,
+      "sha256": "4d3e82f8790d664204598afc4ede95b443c700f5b3c3097c75b61372b9ca1746",
+      "fields": {
+        "maxVisits": "400",
+        "cheapSearchVisits": "150",
+        "scoringRules": "0,1,2,3",
+        "drawJudgeRules": "DRAW,DRAW,COUNT,WEIGHT",
+        "loopRules": "NONE,SEVENTHREE,SEVENTHREE,FIVETWO,FIVETWO,TWOONE,TWOONE,TWOONE,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND,REPEATEND",
+        "randomInitPieceProb": "0.9",
+        "randomInitPieceDensity": "0.25",
+        "randomMovePieceRate": "0.7",
+        "noResultRandRadius": "1.0",
+        "maxRowsPerTrainFile": "50000",
+        "validationProp": "0.0",
+        "numGameThreads": "1100"
+      }
+    }
+  ]
+}

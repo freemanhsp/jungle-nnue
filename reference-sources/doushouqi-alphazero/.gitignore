@@ -1,0 +1,32 @@
+MEMO.md
+
+# C++ build
+play
+build/
+*.o
+*.dSYM/
+
+# Training
+checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/

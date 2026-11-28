@@ -1,0 +1,18 @@
+[
+  {
+    "outer_member": "b10c384n_sgd-s120443904-d152723728/tdata/03FB68C6F5EC64F9.npz",
+    "bytes": 5810935,
+    "sha256": "914237c2bdee4181c1105cb4290843971579d6b9d4c477b3599e6cbe19ef4987",
+    "crc32_verified": true,
+    "local_path": "samples/03FB68C6F5EC64F9.npz",
+    "partial_source": true
+  },
+  {
+    "outer_member": "b10c384n_sgd-s120443904-d152723728/tdata/1F4A349056982E75.npz",
+    "bytes": 5869018,
+    "sha256": "b3b113f64d36c845af451620afe1f21da70426f5c06d271b215b3a05289794ae",
+    "crc32_verified": true,
+    "local_path": "samples/1F4A349056982E75.npz",
+    "partial_source": true
+  }
+]

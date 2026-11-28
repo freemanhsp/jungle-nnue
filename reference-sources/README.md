@@ -1,6 +1,6 @@
 # 参考源码快照
 
-本目录用于保存选定第三方仓库的固定版本源码快照，随主项目 Git 管理。已导入 Pikafish、nnue-pytorch 与 doushouqi-engine 的固定版本快照，尚未运行第三方程序；初步阅读结果见 [源码审查](../docs/references/source-review.md)。
+本目录用于保存选定第三方仓库的固定版本源码快照，随主项目 Git 管理。已导入 Pikafish、nnue-pytorch、doushouqi-engine，以及 KataGo-AnimalChess、MistyJungle、gaieepo/doushouqi、netcan/AnimalChess，共七份固定源码快照；新资源入口见 [资源审查](../docs/references/resource-review.md)。尚未运行第三方程序；初步阅读结果见 [源码审查](../docs/references/source-review.md)。
 
 使用 [同步脚本](../docs/references/sync.md) 可以先克隆到外层，再导入本目录。脚本为每份快照生成 `.reference-provenance.json`，记录源 commit、逐文件校验、Git 模式和实际排除内容；符号链接以原目标文本保存，子模块另行列出。
 
@@ -10,7 +10,7 @@
 
 阅读与导入不代表采用该实现作为本项目代码。各仓库仍需核对实际许可、规则差异和接口。
 
-主项目 `.ignore` 排除此目录中的第三方子目录，避免默认搜索扫描所有参考库；`.gitignore` 不排除此目录，源码快照可以正常提交。定向搜索示例（相应源码导入后）：
+主项目 `.ignore` 排除此目录中的第三方子目录，避免默认搜索扫描所有参考库；主项目 `.gitignore` 不排除此目录。快照保留的第三方 `.gitignore` 仍可能隐藏上游已跟踪文件（如配置示例或汇编源码）。提交导入时，逐项确认 provenance 的 `files` 已进入 Git 暂存区；遗漏项按清单使用 `git add -f -- <文件路径>`，并核对暂存内容的 SHA256，保持上游文件原样。定向搜索示例（相应源码导入后）：
 
 ```sh
 rg --no-ignore -n 'Accumulator' reference-sources/pikafish/src

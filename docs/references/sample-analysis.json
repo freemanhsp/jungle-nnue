@@ -1,0 +1,1206 @@
+{
+  "sample_only": true,
+  "files": [
+    {
+      "file": "03FB68C6F5EC64F9.npz",
+      "sha256": "914237c2bdee4181c1105cb4290843971579d6b9d4c477b3599e6cbe19ef4987",
+      "rows": 50000,
+      "array_expansion_bytes": 102751536,
+      "stages": {
+        "1": 22682,
+        "0": 27318
+      },
+      "rules": [
+        {
+          "scoring": 0,
+          "draw": "count",
+          "loop": "fivetwo",
+          "rows": 616
+        },
+        {
+          "scoring": 0,
+          "draw": "count",
+          "loop": "none",
+          "rows": 172
+        },
+        {
+          "scoring": 0,
+          "draw": "count",
+          "loop": "repeatend",
+          "rows": 702
+        },
+        {
+          "scoring": 0,
+          "draw": "count",
+          "loop": "seventhree",
+          "rows": 796
+        },
+        {
+          "scoring": 0,
+          "draw": "count",
+          "loop": "twoone",
+          "rows": 633
+        },
+        {
+          "scoring": 0,
+          "draw": "draw",
+          "loop": "fivetwo",
+          "rows": 569
+        },
+        {
+          "scoring": 0,
+          "draw": "draw",
+          "loop": "none",
+          "rows": 330
+        },
+        {
+          "scoring": 0,
+          "draw": "draw",
+          "loop": "repeatend",
+          "rows": 2211
+        },
+        {
+          "scoring": 0,
+          "draw": "draw",
+          "loop": "seventhree",
+          "rows": 936
+        },
+        {
+          "scoring": 0,
+          "draw": "draw",
+          "loop": "twoone",
+          "rows": 2090
+        },
+        {
+          "scoring": 0,
+          "draw": "weight",
+          "loop": "fivetwo",
+          "rows": 781
+        },
+        {
+          "scoring": 0,
+          "draw": "weight",
+          "loop": "none",
+          "rows": 265
+        },
+        {
+          "scoring": 0,
+          "draw": "weight",
+          "loop": "repeatend",
+          "rows": 881
+        },
+        {
+          "scoring": 0,
+          "draw": "weight",
+          "loop": "seventhree",
+          "rows": 257
+        },
+        {
+          "scoring": 0,
+          "draw": "weight",
+          "loop": "twoone",
+          "rows": 1122
+        },
+        {
+          "scoring": 1,
+          "draw": "count",
+          "loop": "fivetwo",
+          "rows": 312
+        },
+        {
+          "scoring": 1,
+          "draw": "count",
+          "loop": "none",
+          "rows": 386
+        },
+        {
+          "scoring": 1,
+          "draw": "count",
+          "loop": "repeatend",
+          "rows": 1214
+        },
+        {
+          "scoring": 1,
+          "draw": "count",
+          "loop": "seventhree",
+          "rows": 764
+        },
+        {
+          "scoring": 1,
+          "draw": "count",
+          "loop": "twoone",
+          "rows": 542
+        },
+        {
+          "scoring": 1,
+          "draw": "draw",
+          "loop": "fivetwo",
+          "rows": 1565
+        },
+        {
+          "scoring": 1,
+          "draw": "draw",
+          "loop": "none",
+          "rows": 184
+        },
+        {
+          "scoring": 1,
+          "draw": "draw",
+          "loop": "repeatend",
+          "rows": 2129
+        },
+        {
+          "scoring": 1,
+          "draw": "draw",
+          "loop": "seventhree",
+          "rows": 1031
+        },
+        {
+          "scoring": 1,
+          "draw": "draw",
+          "loop": "twoone",
+          "rows": 886
+        },
+        {
+          "scoring": 1,
+          "draw": "weight",
+          "loop": "fivetwo",
+          "rows": 814
+        },
+        {
+          "scoring": 1,
+          "draw": "weight",
+          "loop": "none",
+          "rows": 244
+        },
+        {
+          "scoring": 1,
+          "draw": "weight",
+          "loop": "repeatend",
+          "rows": 783
+        },
+        {
+          "scoring": 1,
+          "draw": "weight",
+          "loop": "seventhree",
+          "rows": 840
+        },
+        {
+          "scoring": 1,
+          "draw": "weight",
+          "loop": "twoone",
+          "rows": 1619
+        },
+        {
+          "scoring": 2,
+          "draw": "count",
+          "loop": "fivetwo",
+          "rows": 414
+        },
+        {
+          "scoring": 2,
+          "draw": "count",
+          "loop": "none",
+          "rows": 57
+        },
+        {
+          "scoring": 2,
+          "draw": "count",
+          "loop": "repeatend",
+          "rows": 748
+        },
+        {
+          "scoring": 2,
+          "draw": "count",
+          "loop": "seventhree",
+          "rows": 553
+        },
+        {
+          "scoring": 2,
+          "draw": "count",
+          "loop": "twoone",
+          "rows": 1094
+        },
+        {
+          "scoring": 2,
+          "draw": "draw",
+          "loop": "fivetwo",
+          "rows": 747
+        },
+        {
+          "scoring": 2,
+          "draw": "draw",
+          "loop": "none",
+          "rows": 487
+        },
+        {
+          "scoring": 2,
+          "draw": "draw",
+          "loop": "repeatend",
+          "rows": 2392
+        },
+        {
+          "scoring": 2,
+          "draw": "draw",
+          "loop": "seventhree",
+          "rows": 1106
+        },
+        {
+          "scoring": 2,
+          "draw": "draw",
+          "loop": "twoone",
+          "rows": 840
+        },
+        {
+          "scoring": 2,
+          "draw": "weight",
+          "loop": "fivetwo",
+          "rows": 242
+        },
+        {
+          "scoring": 2,
+          "draw": "weight",
+          "loop": "none",
+          "rows": 145
+        },
+        {
+          "scoring": 2,
+          "draw": "weight",
+          "loop": "repeatend",
+          "rows": 1914
+        },
+        {
+          "scoring": 2,
+          "draw": "weight",
+          "loop": "seventhree",
+          "rows": 950
+        },
+        {
+          "scoring": 2,
+          "draw": "weight",
+          "loop": "twoone",
+          "rows": 664
+        },
+        {
+          "scoring": 3,
+          "draw": "count",
+          "loop": "fivetwo",
+          "rows": 480
+        },
+        {
+          "scoring": 3,
+          "draw": "count",
+          "loop": "none",
+          "rows": 139
+        },
+        {
+          "scoring": 3,
+          "draw": "count",
+          "loop": "repeatend",
+          "rows": 1015
+        },
+        {
+          "scoring": 3,
+          "draw": "count",
+          "loop": "seventhree",
+          "rows": 301
+        },
+        {
+          "scoring": 3,
+          "draw": "count",
+          "loop": "twoone",
+          "rows": 554
+        },
+        {
+          "scoring": 3,
+          "draw": "draw",
+          "loop": "fivetwo",
+          "rows": 1067
+        },
+        {
+          "scoring": 3,
+          "draw": "draw",
+          "loop": "none",
+          "rows": 1524
+        },
+        {
+          "scoring": 3,
+          "draw": "draw",
+          "loop": "repeatend",
+          "rows": 1774
+        },
+        {
+          "scoring": 3,
+          "draw": "draw",
+          "loop": "seventhree",
+          "rows": 418
+        },
+        {
+          "scoring": 3,
+          "draw": "draw",
+          "loop": "twoone",
+          "rows": 1093
+        },
+        {
+          "scoring": 3,
+          "draw": "weight",
+          "loop": "fivetwo",
+          "rows": 952
+        },
+        {
+          "scoring": 3,
+          "draw": "weight",
+          "loop": "repeatend",
+          "rows": 1446
+        },
+        {
+          "scoring": 3,
+          "draw": "weight",
+          "loop": "seventhree",
+          "rows": 201
+        },
+        {
+          "scoring": 3,
+          "draw": "weight",
+          "loop": "twoone",
+          "rows": 1009
+        }
+      ],
+      "outcome_targets": [
+        {
+          "wln": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "rows": 17017
+        },
+        {
+          "wln": [
+            0.0,
+            0.13043,
+            0.86957
+          ],
+          "rows": 1630
+        },
+        {
+          "wln": [
+            0.0,
+            0.23077,
+            0.76923
+          ],
+          "rows": 3285
+        },
+        {
+          "wln": [
+            0.0,
+            0.31034,
+            0.68966
+          ],
+          "rows": 414
+        },
+        {
+          "wln": [
+            0.0,
+            0.375,
+            0.625
+          ],
+          "rows": 825
+        },
+        {
+          "wln": [
+            0.0,
+            0.42857,
+            0.57143
+          ],
+          "rows": 61
+        },
+        {
+          "wln": [
+            0.0,
+            0.54545,
+            0.45455
+          ],
+          "rows": 95
+        },
+        {
+          "wln": [
+            0.0,
+            0.57447,
+            0.42553
+          ],
+          "rows": 32
+        },
+        {
+          "wln": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "rows": 9154
+        },
+        {
+          "wln": [
+            0.13043,
+            0.0,
+            0.86957
+          ],
+          "rows": 1814
+        },
+        {
+          "wln": [
+            0.23077,
+            0.0,
+            0.76923
+          ],
+          "rows": 3606
+        },
+        {
+          "wln": [
+            0.31034,
+            0.0,
+            0.68966
+          ],
+          "rows": 404
+        },
+        {
+          "wln": [
+            0.375,
+            0.0,
+            0.625
+          ],
+          "rows": 955
+        },
+        {
+          "wln": [
+            0.42857,
+            0.0,
+            0.57143
+          ],
+          "rows": 56
+        },
+        {
+          "wln": [
+            0.54545,
+            0.0,
+            0.45455
+          ],
+          "rows": 105
+        },
+        {
+          "wln": [
+            0.57447,
+            0.0,
+            0.42553
+          ],
+          "rows": 41
+        },
+        {
+          "wln": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "rows": 10506
+        }
+      ],
+      "unique_game_hashes": 504,
+      "flags": {
+        "maxmoves_enabled": 19605,
+        "no_capture_limit_enabled": 31682,
+        "hit_turn_limit": 0,
+        "zero_row_weight": 0,
+        "precomputed_result_flag": 24,
+        "draw_rule_rows": 23379,
+        "draw_rule_soft_outcomes": 0
+      },
+      "draw_utility_min_max": [
+        -0.9999160766601562,
+        0.9999160766601562
+      ],
+      "first_row": {
+        "mask_squares": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78
+        ],
+        "own_den": [
+          75
+        ],
+        "opponent_den": [
+          3
+        ],
+        "spatial_history_active_bits": 0,
+        "outcome": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "immediate_search_target": [
+          0.8905113339424133,
+          0.0639786496758461,
+          0.045510001480579376
+        ],
+        "raw_nn_winloss": 0.8040298819541931,
+        "turn_index": 53.0,
+        "stage": 1.0
+      }
+    },
+    {
+      "file": "1F4A349056982E75.npz",
+      "sha256": "b3b113f64d36c845af451620afe1f21da70426f5c06d271b215b3a05289794ae",
+      "rows": 50000,
+      "array_expansion_bytes": 102751536,
+      "stages": {
+        "1": 22349,
+        "0": 27651
+      },
+      "rules": [
+        {
+          "scoring": 0,
+          "draw": "count",
+          "loop": "fivetwo",
+          "rows": 665
+        },
+        {
+          "scoring": 0,
+          "draw": "count",
+          "loop": "none",
+          "rows": 257
+        },
+        {
+          "scoring": 0,
+          "draw": "count",
+          "loop": "repeatend",
+          "rows": 739
+        },
+        {
+          "scoring": 0,
+          "draw": "count",
+          "loop": "seventhree",
+          "rows": 464
+        },
+        {
+          "scoring": 0,
+          "draw": "count",
+          "loop": "twoone",
+          "rows": 1005
+        },
+        {
+          "scoring": 0,
+          "draw": "draw",
+          "loop": "fivetwo",
+          "rows": 523
+        },
+        {
+          "scoring": 0,
+          "draw": "draw",
+          "loop": "none",
+          "rows": 348
+        },
+        {
+          "scoring": 0,
+          "draw": "draw",
+          "loop": "repeatend",
+          "rows": 2682
+        },
+        {
+          "scoring": 0,
+          "draw": "draw",
+          "loop": "seventhree",
+          "rows": 1145
+        },
+        {
+          "scoring": 0,
+          "draw": "draw",
+          "loop": "twoone",
+          "rows": 1409
+        },
+        {
+          "scoring": 0,
+          "draw": "weight",
+          "loop": "fivetwo",
+          "rows": 137
+        },
+        {
+          "scoring": 0,
+          "draw": "weight",
+          "loop": "none",
+          "rows": 36
+        },
+        {
+          "scoring": 0,
+          "draw": "weight",
+          "loop": "repeatend",
+          "rows": 1202
+        },
+        {
+          "scoring": 0,
+          "draw": "weight",
+          "loop": "seventhree",
+          "rows": 478
+        },
+        {
+          "scoring": 0,
+          "draw": "weight",
+          "loop": "twoone",
+          "rows": 596
+        },
+        {
+          "scoring": 1,
+          "draw": "count",
+          "loop": "fivetwo",
+          "rows": 507
+        },
+        {
+          "scoring": 1,
+          "draw": "count",
+          "loop": "none",
+          "rows": 214
+        },
+        {
+          "scoring": 1,
+          "draw": "count",
+          "loop": "repeatend",
+          "rows": 1163
+        },
+        {
+          "scoring": 1,
+          "draw": "count",
+          "loop": "seventhree",
+          "rows": 493
+        },
+        {
+          "scoring": 1,
+          "draw": "count",
+          "loop": "twoone",
+          "rows": 542
+        },
+        {
+          "scoring": 1,
+          "draw": "draw",
+          "loop": "fivetwo",
+          "rows": 1046
+        },
+        {
+          "scoring": 1,
+          "draw": "draw",
+          "loop": "none",
+          "rows": 303
+        },
+        {
+          "scoring": 1,
+          "draw": "draw",
+          "loop": "repeatend",
+          "rows": 3218
+        },
+        {
+          "scoring": 1,
+          "draw": "draw",
+          "loop": "seventhree",
+          "rows": 701
+        },
+        {
+          "scoring": 1,
+          "draw": "draw",
+          "loop": "twoone",
+          "rows": 935
+        },
+        {
+          "scoring": 1,
+          "draw": "weight",
+          "loop": "fivetwo",
+          "rows": 674
+        },
+        {
+          "scoring": 1,
+          "draw": "weight",
+          "loop": "none",
+          "rows": 468
+        },
+        {
+          "scoring": 1,
+          "draw": "weight",
+          "loop": "repeatend",
+          "rows": 1488
+        },
+        {
+          "scoring": 1,
+          "draw": "weight",
+          "loop": "seventhree",
+          "rows": 389
+        },
+        {
+          "scoring": 1,
+          "draw": "weight",
+          "loop": "twoone",
+          "rows": 479
+        },
+        {
+          "scoring": 2,
+          "draw": "count",
+          "loop": "fivetwo",
+          "rows": 603
+        },
+        {
+          "scoring": 2,
+          "draw": "count",
+          "loop": "none",
+          "rows": 160
+        },
+        {
+          "scoring": 2,
+          "draw": "count",
+          "loop": "repeatend",
+          "rows": 1583
+        },
+        {
+          "scoring": 2,
+          "draw": "count",
+          "loop": "seventhree",
+          "rows": 621
+        },
+        {
+          "scoring": 2,
+          "draw": "count",
+          "loop": "twoone",
+          "rows": 834
+        },
+        {
+          "scoring": 2,
+          "draw": "draw",
+          "loop": "fivetwo",
+          "rows": 453
+        },
+        {
+          "scoring": 2,
+          "draw": "draw",
+          "loop": "none",
+          "rows": 111
+        },
+        {
+          "scoring": 2,
+          "draw": "draw",
+          "loop": "repeatend",
+          "rows": 2305
+        },
+        {
+          "scoring": 2,
+          "draw": "draw",
+          "loop": "seventhree",
+          "rows": 1060
+        },
+        {
+          "scoring": 2,
+          "draw": "draw",
+          "loop": "twoone",
+          "rows": 1010
+        },
+        {
+          "scoring": 2,
+          "draw": "weight",
+          "loop": "fivetwo",
+          "rows": 470
+        },
+        {
+          "scoring": 2,
+          "draw": "weight",
+          "loop": "none",
+          "rows": 372
+        },
+        {
+          "scoring": 2,
+          "draw": "weight",
+          "loop": "repeatend",
+          "rows": 850
+        },
+        {
+          "scoring": 2,
+          "draw": "weight",
+          "loop": "seventhree",
+          "rows": 340
+        },
+        {
+          "scoring": 2,
+          "draw": "weight",
+          "loop": "twoone",
+          "rows": 585
+        },
+        {
+          "scoring": 3,
+          "draw": "count",
+          "loop": "fivetwo",
+          "rows": 590
+        },
+        {
+          "scoring": 3,
+          "draw": "count",
+          "loop": "none",
+          "rows": 86
+        },
+        {
+          "scoring": 3,
+          "draw": "count",
+          "loop": "repeatend",
+          "rows": 1303
+        },
+        {
+          "scoring": 3,
+          "draw": "count",
+          "loop": "seventhree",
+          "rows": 376
+        },
+        {
+          "scoring": 3,
+          "draw": "count",
+          "loop": "twoone",
+          "rows": 985
+        },
+        {
+          "scoring": 3,
+          "draw": "draw",
+          "loop": "fivetwo",
+          "rows": 1296
+        },
+        {
+          "scoring": 3,
+          "draw": "draw",
+          "loop": "none",
+          "rows": 237
+        },
+        {
+          "scoring": 3,
+          "draw": "draw",
+          "loop": "repeatend",
+          "rows": 3298
+        },
+        {
+          "scoring": 3,
+          "draw": "draw",
+          "loop": "seventhree",
+          "rows": 470
+        },
+        {
+          "scoring": 3,
+          "draw": "draw",
+          "loop": "twoone",
+          "rows": 1678
+        },
+        {
+          "scoring": 3,
+          "draw": "weight",
+          "loop": "fivetwo",
+          "rows": 660
+        },
+        {
+          "scoring": 3,
+          "draw": "weight",
+          "loop": "none",
+          "rows": 510
+        },
+        {
+          "scoring": 3,
+          "draw": "weight",
+          "loop": "repeatend",
+          "rows": 1709
+        },
+        {
+          "scoring": 3,
+          "draw": "weight",
+          "loop": "seventhree",
+          "rows": 769
+        },
+        {
+          "scoring": 3,
+          "draw": "weight",
+          "loop": "twoone",
+          "rows": 370
+        }
+      ],
+      "outcome_targets": [
+        {
+          "wln": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "rows": 14530
+        },
+        {
+          "wln": [
+            0.0,
+            0.13043,
+            0.86957
+          ],
+          "rows": 1304
+        },
+        {
+          "wln": [
+            0.0,
+            0.23077,
+            0.76923
+          ],
+          "rows": 2702
+        },
+        {
+          "wln": [
+            0.0,
+            0.31034,
+            0.68966
+          ],
+          "rows": 307
+        },
+        {
+          "wln": [
+            0.0,
+            0.375,
+            0.625
+          ],
+          "rows": 860
+        },
+        {
+          "wln": [
+            0.0,
+            0.42857,
+            0.57143
+          ],
+          "rows": 170
+        },
+        {
+          "wln": [
+            0.0,
+            0.47368,
+            0.52632
+          ],
+          "rows": 59
+        },
+        {
+          "wln": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "rows": 11299
+        },
+        {
+          "wln": [
+            0.13043,
+            0.0,
+            0.86957
+          ],
+          "rows": 1302
+        },
+        {
+          "wln": [
+            0.23077,
+            0.0,
+            0.76923
+          ],
+          "rows": 2993
+        },
+        {
+          "wln": [
+            0.31034,
+            0.0,
+            0.68966
+          ],
+          "rows": 357
+        },
+        {
+          "wln": [
+            0.375,
+            0.0,
+            0.625
+          ],
+          "rows": 893
+        },
+        {
+          "wln": [
+            0.42857,
+            0.0,
+            0.57143
+          ],
+          "rows": 188
+        },
+        {
+          "wln": [
+            0.47368,
+            0.0,
+            0.52632
+          ],
+          "rows": 81
+        },
+        {
+          "wln": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "rows": 12955
+        }
+      ],
+      "unique_game_hashes": 1047,
+      "flags": {
+        "maxmoves_enabled": 18384,
+        "no_capture_limit_enabled": 33438,
+        "hit_turn_limit": 0,
+        "zero_row_weight": 0,
+        "precomputed_result_flag": 44,
+        "draw_rule_rows": 24228,
+        "draw_rule_soft_outcomes": 0
+      },
+      "draw_utility_min_max": [
+        -0.9972533583641052,
+        0.9972533583641052
+      ],
+      "first_row": {
+        "mask_squares": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78
+        ],
+        "own_den": [
+          75
+        ],
+        "opponent_den": [
+          3
+        ],
+        "spatial_history_active_bits": 0,
+        "outcome": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "immediate_search_target": [
+          0.0005415604682639241,
+          0.016790829598903656,
+          0.9826676249504089
+        ],
+        "raw_nn_winloss": -0.00010683279833756387,
+        "turn_index": 161.0,
+        "stage": 1.0
+      }
+    }
+  ],
+  "shared_game_hashes_between_first_two_samples": 0
+}

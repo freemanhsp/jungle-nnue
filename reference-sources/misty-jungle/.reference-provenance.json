@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "source_url": "https://github.com/brianhliou/misty-jungle",
+  "commit": "3b2babb5439104ad991016abf12c1e6edb689dcb",
+  "policy": {
+    "exclude_patterns": [
+      "*.nnue",
+      "*.pt",
+      "*.pth",
+      "*.ckpt",
+      "*.safetensors",
+      "*.onnx",
+      "*.binpack",
+      ".DS_Store",
+      ".venv/**",
+      "venv/**",
+      "__pycache__/**",
+      "**/__pycache__/**",
+      "node_modules/**",
+      "**/node_modules/**",
+      "build/**",
+      "dist/**",
+      "data/**",
+      "datasets/**",
+      "models/**",
+      "checkpoints/**",
+      "runs/**"
+    ],
+    "max_file_bytes": 10485760,
+    "max_snapshot_bytes": 104857600
+  },
+  "files": {
+    ".github/workflows/ci.yml": "316e1afc2879a2faf720398162d91626878827cdbd7bb36c1e55f437d4120737",
+    ".github/workflows/release.yml": "0fe8fe017a388608d36f5f86218d29cf08b5cce4a2615f40a79a0445d73e9b54",
+    ".gitignore": "91fd7893b5e72457d826c585c8dc44a3766c2b144cc4983d65cc84d67d0a5574",
+    "Cargo.lock": "8e63dde4d40995568922354fbfb73f015e1fe32c20f4864aebc033ecb5c428dc",
+    "Cargo.toml": "962a08de6d1de68aae7b0a957582457873c3aab2b9b66aac63540483fbbbdd29",
+    "LICENSE": "3019a951b219438e6f5cc996d37b7653e59184fe46df9ec89497ebdc9566c491",
+    "README.md": "610b6ffac887fe30e8b3f0dfef9264662c619d292816dad25841112fddf136b0",
+    "assets/game.webp": "56b9a52e10ec77adfe5d99455698df87550c267c907a94d27ac69fe777fec71d",
+    "jungle-engine/Cargo.toml": "591f2d83132917d0095c94d1bd95d5e4d8ac0909c2178ee469cf5b2b878cf96e",
+    "jungle-engine/src/main.rs": "fbab2549553f707daea8225917f9c25d4c37ff867598dd43a3d77950ec7fc939",
+    "jungle-wasm/Cargo.toml": "f09903833a28385eb7767f89ecaa8c9a6d8a8f783cf84db9651d9ade9c95c7ec",
+    "jungle-wasm/src/lib.rs": "df91209f5729004fd7ff1cfe71e90d4dce4a1eb2d825fada721fc4bf3aa9dae1",
+    "jungle_rust/Cargo.toml": "dfe7d030ddb23c08f9b164a84ef1aa8f3c62ee7e20839417076410da120609f2",
+    "jungle_rust/pyproject.toml": "ba19408f75e2eea61f3c02eb36ab266a7ddef74a2c54a3e31ad64461e814f1d2",
+    "jungle_rust/src/engine.rs": "c48399eff618403f795c00de9dd630b78af9aa4fb42561b86aef0c299f266e4f",
+    "jungle_rust/src/lib.rs": "5586ef242fcc751bf4899016f8810c5e29823a04a58527ee522f081ebb791a16"
+  },
+  "file_modes": {
+    ".github/workflows/ci.yml": "100644",
+    ".github/workflows/release.yml": "100644",
+    ".gitignore": "100644",
+    "Cargo.lock": "100644",
+    "Cargo.toml": "100644",
+    "LICENSE": "100644",
+    "README.md": "100644",
+    "assets/game.webp": "100644",
+    "jungle-engine/Cargo.toml": "100644",
+    "jungle-engine/src/main.rs": "100644",
+    "jungle-wasm/Cargo.toml": "100644",
+    "jungle-wasm/src/lib.rs": "100644",
+    "jungle_rust/Cargo.toml": "100644",
+    "jungle_rust/pyproject.toml": "100644",
+    "jungle_rust/src/engine.rs": "100644",
+    "jungle_rust/src/lib.rs": "100644"
+  },
+  "bytes": 1340956,
+  "sha256": "a4d9f9811d3dc8773e51dc41ebce4fb8c196f10d73dda9976a1c097b7830ba8b",
+  "excluded": [],
+  "symlinks_as_text": {},
+  "license_files": [
+    "LICENSE"
+  ],
+  "archive": {
+    "sha256": "e99d9d3992ac81be73b58a8b4289c6fd2b58a9d7af2f26bb9a6f1a00a97bb891",
+    "root": "brianhliou-misty-jungle-3b2babb",
+    "commit_resolution": "GitHub commits API; recorded in resource inventory"
+  }
+}

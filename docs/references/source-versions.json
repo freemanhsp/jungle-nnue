@@ -1,0 +1,112 @@
+[
+  {
+    "id": "dandelion",
+    "repository": "lxsgx23/Dandelion-Chess",
+    "source_url": "https://github.com/lxsgx23/Dandelion-Chess",
+    "requested_ref": null,
+    "commit": "18366bf53902a25e17707af53cd78a8b31b4a003",
+    "archive_root": "lxsgx23-Dandelion-Chess-18366bf",
+    "archive_sha256": "e4e16fa5d8a119772b7eb51fca4878b2d9f535218039ea41c0441c60bd690d45",
+    "archive_bytes": 89480
+  },
+  {
+    "id": "doushouqi-alphazero",
+    "repository": "gaieepo/doushouqi",
+    "source_url": "https://github.com/gaieepo/doushouqi",
+    "requested_ref": null,
+    "commit": "3dee20adcd0aebaf605eaa216a050238869c807c",
+    "archive_root": "gaieepo-doushouqi-3dee20a",
+    "archive_sha256": "0e7b8d472893a77f535e6462c68afd5ece65e1e0e4407f4c41d8ab8b11528ddc",
+    "archive_bytes": 89416
+  },
+  {
+    "id": "doushouqi-nnue-demo",
+    "repository": "scikie/doushouqi-engine",
+    "source_url": "https://github.com/scikie/doushouqi-engine",
+    "requested_ref": null,
+    "commit": "272378eb0b195bbaf09cd29a57d83db1a5587824",
+    "archive_root": "scikie-doushouqi-engine-272378e",
+    "archive_sha256": "2937d9105c6e7cdbe75272ba07bd94759801e4569b82e4dcf0b202bec89f42c0",
+    "archive_bytes": 92854
+  },
+  {
+    "id": "katago-animalchess",
+    "repository": "hzyhhzy/KataGomo",
+    "source_url": "https://github.com/hzyhhzy/KataGomo",
+    "requested_ref": "AnimalChess2025",
+    "commit": "f7743af9e29bdc27c1dcef17e42086edf07cb076",
+    "archive_root": "hzyhhzy-KataGomo-f7743af",
+    "archive_sha256": "d936d322281052b29a52d97a99392045f284336e6f0ddb5fd8bab9a6658a3cf8",
+    "archive_bytes": 4487162
+  },
+  {
+    "id": "katago-original",
+    "repository": "lightvector/KataGo",
+    "source_url": "https://github.com/lightvector/KataGo",
+    "requested_ref": null,
+    "commit": "864d4448d89141faae3625317779dbe76849f025",
+    "archive_root": "lightvector-KataGo-864d444",
+    "archive_sha256": "e7de02fa51dd9337b6036ddc4fe189295c7bc355c447c90726033225b54f2d97",
+    "archive_bytes": 69231717
+  },
+  {
+    "id": "katagomo-main",
+    "repository": "hzyhhzy/KataGomo",
+    "source_url": "https://github.com/hzyhhzy/KataGomo",
+    "requested_ref": null,
+    "commit": "43c334a3540dc09daf054911c4037e02726df75a",
+    "archive_root": "hzyhhzy-KataGomo-43c334a",
+    "archive_sha256": "e513d9c273229591c1c8c78d066ad8126804edab7739256d8f2046b1c2b8fc22",
+    "archive_bytes": 16988
+  },
+  {
+    "id": "misty-jungle",
+    "repository": "brianhliou/misty-jungle",
+    "source_url": "https://github.com/brianhliou/misty-jungle",
+    "requested_ref": null,
+    "commit": "3b2babb5439104ad991016abf12c1e6edb689dcb",
+    "archive_root": "brianhliou-misty-jungle-3b2babb",
+    "archive_sha256": "e99d9d3992ac81be73b58a8b4289c6fd2b58a9d7af2f26bb9a6f1a00a97bb891",
+    "archive_bytes": 1246307
+  },
+  {
+    "id": "netcan-animalchess",
+    "repository": "netcan/AnimalChess",
+    "source_url": "https://github.com/netcan/AnimalChess",
+    "requested_ref": null,
+    "commit": "3db39ceb4fae98f46224bd7134eb83eab411e622",
+    "archive_root": "netcan-AnimalChess-3db39ce",
+    "archive_sha256": "b9f5672e2a8604a3423fec4f30e58fd8007abcecb5b2b3e4d62f7239e8f7a511",
+    "archive_bytes": 1880057
+  },
+  {
+    "id": "nnue-pytorch",
+    "repository": "official-stockfish/nnue-pytorch",
+    "source_url": "https://github.com/official-stockfish/nnue-pytorch",
+    "requested_ref": null,
+    "commit": "3f95157e4f2009dcb49facdbcc9e5945142f685e",
+    "archive_root": "official-stockfish-nnue-pytorch-3f95157",
+    "archive_sha256": "514976899b4c0f3a16bbc31a4ef39521f3f1787c939b410530c013972a9495e3",
+    "archive_bytes": 8005875
+  },
+  {
+    "id": "pikafish",
+    "repository": "official-pikafish/Pikafish",
+    "source_url": "https://github.com/official-pikafish/Pikafish",
+    "requested_ref": null,
+    "commit": "51c86b5ee8618b1ea326b61e9bed9844d94379c0",
+    "archive_root": "official-pikafish-Pikafish-51c86b5",
+    "archive_sha256": "6a6da637b5f040eecbbabcba147d84543a014d36d73f4db8ff4c059b6ddb1d63",
+    "archive_bytes": 567139
+  },
+  {
+    "id": "stockfish",
+    "repository": "official-stockfish/Stockfish",
+    "source_url": "https://github.com/official-stockfish/Stockfish",
+    "requested_ref": null,
+    "commit": "7a41728ab05c68e2d3028813ed0d5e2c027fa9d6",
+    "archive_root": "official-stockfish-Stockfish-7a41728",
+    "archive_sha256": "7eaf9225739120a6e3ee0e8319f0850da595d66f7fbe9340fff69efa1341e9bf",
+    "archive_bytes": 385696
+  }
+]

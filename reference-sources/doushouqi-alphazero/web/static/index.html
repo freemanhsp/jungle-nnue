@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>斗兽棋 — Dou Shou Qi</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div id="app">
+    <h1>斗兽棋 <span class="subtitle">Jungle Chess</span></h1>
+    <div id="info-bar">
+      <span id="turn-indicator"></span>
+      <span id="move-count"></span>
+      <span id="status-msg"></span>
+    </div>
+    <canvas id="board"></canvas>
+    <div id="captured-area">
+      <div class="captured-side">
+        <span class="label">White captured:</span>
+        <span id="captured-white"></span>
+      </div>
+      <div class="captured-side">
+        <span class="label">Black captured:</span>
+        <span id="captured-black"></span>
+      </div>
+    </div>
+    <div id="controls">
+      <button id="undo-btn">Undo</button>
+      <button id="reset-btn">New Game</button>
+    </div>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
