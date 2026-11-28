@@ -32,6 +32,8 @@ swift -module-cache-path /private/tmp/jungle-nnue-swift-cache \
 
 `train_f1.py` 调用包内训练器，在分组开发集上运行配置规定的短 CPU 训练，保存断点、导出 JSON、逐行比较独立推理，记录指标、基线、耗时和版本；输出目录必须是新目录。`predict_f1.py` 用标准库加载导出 JSON，输入观察 JSONL，逐行向 stdout 输出 W/L/D 概率。用法见 [F1 闭环](../docs/experiments/f1-development/README.md)。
 
+`compare_features.py` 按固定协议顺序运行 F1/F2/容量三个组和约定种子，复用同一训练器，输出完整 trial 和开发比较摘要。`train_f1.py` 的配置可指定 feature_schema，`predict_f1.py` 自动读取 F1/F2 导出身份。`check_capture_reference.py` 调用包内验证器，编译最小适配器与未修改来源捕获子集作有限差分核对。入口与范围见 [F2 开发比较](../docs/experiments/f2-development/README.md)。
+
 research_download/ 保存用户提供下载包的维护副本，默认下载到外层 references/research/，支持分类续跑、固定数据版本与校验，详见 [下载器说明](research_download/README.md)。
 
 import_reference_archive.py 将已核验官方 ZIP 首次导入内层源码快照，适用于 Git 克隆不可用的环境；要求完整 commit 和归档校验记录，保护已有内容。用法与测试见 [同步说明](../docs/references/sync.md)。

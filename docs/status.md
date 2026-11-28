@@ -7,6 +7,7 @@
 ## 已存在
 
 - F2 潜在捕获旗标的来源规则规范与标准库提取器已建立；四个手算/方向/索引用例通过，来源捕获子集在 5,568 个棋盘/367,524 个异方占据对上无差异。按 [0004](decisions/0004-f2-development-comparison.md) 准备共享训练接口和九次短开发比较，正式协议仍未冻结。
+- 共享训练/断点/JSON/独立 CPU 接口已支持 F2，F1 回归与一个 F2 模型接口测试通过；[固定比较配置](../configs/experiments/f2-development-v1.json) 与 [执行入口](experiments/f2-development/README.md) 已建立，准备运行九次短训练。
 
 - 分组开发集准备器与固定来源/哈希/划分记录，见 [F1 开发闭环](experiments/f1-development/README.md)。
 - F1 棋子位置特征加公共上下文、PyTorch CPU 模型/训练器、版本化断点与 JSON 导出、独立标准库推理。四个小用例检查手算特征/输入边界、稀疏对稠密、保存/续一步一致性与不加载 site-packages 的 CPU CLI。

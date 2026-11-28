@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Predict W/L/D JSONL with the independent standard-library CPU evaluator."""
+"""Predict F1/F2 W/L/D JSONL with the standard-library CPU evaluator."""
 
 import argparse
 import json

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "experiment_id": "f2-potential-capture-development-v1",
+  "dataset_id": "katago-none-development-v1",
+  "seeds": [1729, 1730, 1731],
+  "models": [
+    {"id": "f1-h64", "feature_schema": "jungle-f1-piece-square-context-v1", "hidden": 64},
+    {"id": "f2-h64", "feature_schema": "jungle-f2-potential-capture-context-v1", "hidden": 64},
+    {"id": "f1-h128", "feature_schema": "jungle-f1-piece-square-context-v1", "hidden": 128}
+  ],
+  "training": {
+    "schema_version": 1,
+    "epochs": 12,
+    "batch_size": 256,
+    "learning_rate": 0.003,
+    "threads": 2,
+    "cpu_probability_tolerance": 0.00001
+  }
+}

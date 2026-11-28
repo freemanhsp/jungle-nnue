@@ -6,18 +6,21 @@ import json
 import math
 from pathlib import Path
 
-from .features import COMMON_GLOBALS, FEATURE_SCHEMA, PIECE_FEATURES, RULES, extract_features
+from .features import COMMON_GLOBALS, FEATURE_LAYOUTS, FEATURE_SCHEMA, F2_FEATURE_SCHEMA, RULES, extract_features
 
 MODEL_SCHEMA = "jungle-f1-float-json-v1"
+MODEL_SCHEMAS = {FEATURE_SCHEMA: MODEL_SCHEMA, F2_FEATURE_SCHEMA: "jungle-f2-float-json-v1"}
 
 
 class CPUModel:
     def __init__(self, document: dict):
-        if (document.get("schema") != MODEL_SCHEMA
-                or document.get("feature_schema") != FEATURE_SCHEMA
+        self.feature_schema = document.get("feature_schema")
+        if (self.feature_schema not in MODEL_SCHEMAS
+                or document.get("schema") != MODEL_SCHEMAS[self.feature_schema]
                 or document.get("rules") != RULES
                 or document.get("classes") != ["win", "loss", "draw"]
-                or document.get("activation") != "clip_0_1"):
+                or document.get("activation") != "clip_0_1"
+                or document.get("source_dtype") != "float32"):
             raise ValueError("unsupported model semantics")
         self.hidden = document["hidden"]
         if type(self.hidden) is not int or not 1 <= self.hidden <= 4096:
@@ -28,7 +31,8 @@ class CPUModel:
         self.hidden_bias = weights["hidden_bias"]
         self.output = weights["output"]
         self.output_bias = weights["output_bias"]
-        self._matrix(self.pieces, PIECE_FEATURES, self.hidden)
+        count, _ = FEATURE_LAYOUTS[self.feature_schema]
+        self._matrix(self.pieces, count, self.hidden)
         self._matrix(self.context, self.hidden, COMMON_GLOBALS)
         self._vector(self.hidden_bias, self.hidden)
         self._matrix(self.output, 3, self.hidden)
@@ -51,9 +55,9 @@ class CPUModel:
         return cls(json.loads(path.read_text(encoding="utf-8")))
 
     def predict(self, record: dict) -> tuple[float, float, float]:
-        features = extract_features(record)
+        features = extract_features(record, self.feature_schema)
         hidden = self.hidden_bias.copy()
-        for index in features.piece_ids:
+        for index in features.active_ids:
             row = self.pieces[index]
             for unit in range(self.hidden):
                 hidden[unit] += row[unit]

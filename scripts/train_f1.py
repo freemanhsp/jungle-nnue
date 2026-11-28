@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run bounded CPU F1 training on a prepared train/dev observation dataset."""
+"""Run bounded CPU F1/F2 training on a prepared train/dev observation dataset."""
 
 import argparse
 import json

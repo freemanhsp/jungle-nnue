@@ -14,9 +14,9 @@ import numpy
 import torch
 
 from .data.development import DATASET_SCHEMA, sha256_file
-from .features import FEATURE_SCHEMA, RULES, extract_features
-from .inference import CPUModel, MODEL_SCHEMA
-from .model import CHECKPOINT_SCHEMA, F1Network, feature_batch, load_checkpoint
+from .features import FEATURE_LAYOUTS, FEATURE_SCHEMA, RULES, extract_features
+from .inference import CPUModel, MODEL_SCHEMAS
+from .model import CHECKPOINT_SCHEMA, SparseNetwork, feature_batch, load_checkpoint
 
 
 def write_json(path: Path, value: dict):
@@ -26,8 +26,10 @@ def write_json(path: Path, value: dict):
 def validate_config(config: dict):
     expected = {"schema_version", "run_id", "seed", "hidden", "epochs", "batch_size",
                 "learning_rate", "threads", "cpu_probability_tolerance"}
-    if set(config) != expected or config["schema_version"] != 1:
+    if set(config) not in (expected, expected | {"feature_schema"}) or config["schema_version"] != 1:
         raise ValueError("unsupported training configuration")
+    if config.get("feature_schema", FEATURE_SCHEMA) not in FEATURE_LAYOUTS:
+        raise ValueError("unsupported training features")
     for key, lower, upper in (("hidden", 1, 4096), ("epochs", 1, 100), ("batch_size", 1, 65536),
                               ("threads", 1, 64), ("seed", 0, 2**32 - 1)):
         if type(config[key]) is not int or not lower <= config[key] <= upper:
@@ -53,8 +55,8 @@ def read_split(path: Path, expected: dict) -> list[dict]:
     return rows
 
 
-def tensors(rows: list[dict]) -> tuple:
-    inputs = feature_batch([extract_features(row) for row in rows])
+def tensors(rows: list[dict], schema: str = FEATURE_SCHEMA) -> tuple:
+    inputs = feature_batch([extract_features(row, schema) for row in rows])
     targets = torch.tensor([row["target_wld"] for row in rows], dtype=torch.float32)
     weights = torch.tensor([row["weight"] for row in rows], dtype=torch.float32)
     if not torch.isfinite(weights.sum()) or not torch.all(weights > 0):
@@ -79,7 +81,7 @@ def metrics(probabilities: torch.Tensor, targets: torch.Tensor, weights: torch.T
             "rows": len(targets), "weight_sum": float(weighted.sum())}
 
 
-def evaluate(model: F1Network, data: tuple) -> tuple[dict, torch.Tensor]:
+def evaluate(model: SparseNetwork, data: tuple) -> tuple[dict, torch.Tensor]:
     inputs, targets, weights = data
     model.eval()
     with torch.no_grad():
@@ -87,19 +89,19 @@ def evaluate(model: F1Network, data: tuple) -> tuple[dict, torch.Tensor]:
     return metrics(probabilities, targets, weights), probabilities
 
 
-def save_checkpoint(path: Path, model: F1Network, optimizer: torch.optim.Optimizer,
+def save_checkpoint(path: Path, model: SparseNetwork, optimizer: torch.optim.Optimizer,
                     config: dict, epoch: int, shuffle: torch.Generator, dataset_sha256: str):
-    torch.save({"schema": CHECKPOINT_SCHEMA, "feature_schema": FEATURE_SCHEMA,
+    torch.save({"schema": CHECKPOINT_SCHEMA, "feature_schema": model.feature_schema,
                 "config": config, "epoch": epoch, "model": model.state_dict(),
                 "optimizer": optimizer.state_dict(), "torch_rng": torch.get_rng_state(),
                 "shuffle_rng": shuffle.get_state(), "dataset_manifest_sha256": dataset_sha256}, path)
 
 
-def export_model(path: Path, model: F1Network, provenance: dict):
+def export_model(path: Path, model: SparseNetwork, provenance: dict):
     state = model.state_dict()
     names = {"pieces": "pieces.weight", "context": "context.weight",
              "hidden_bias": "hidden_bias", "output": "output.weight", "output_bias": "output.bias"}
-    document = {"schema": MODEL_SCHEMA, "feature_schema": FEATURE_SCHEMA, "rules": RULES,
+    document = {"schema": MODEL_SCHEMAS[model.feature_schema], "feature_schema": model.feature_schema, "rules": RULES,
                 "classes": ["win", "loss", "draw"], "hidden": model.hidden,
                 "activation": "clip_0_1", "source_dtype": "float32",
                 "weights": {name: state[key].detach().cpu().tolist() for name, key in names.items()},
@@ -113,7 +115,7 @@ def code_provenance(root: Path, config_path: Path) -> dict:
         result = subprocess.run(["git", *args], cwd=root, capture_output=True, text=True)
         return result.stdout.strip() if result.returncode == 0 else None
     names = ["src/jungle_nnue/" + name + ".py"
-             for name in ("features", "model", "training", "inference")]
+             for name in ("features", "captures", "model", "training", "inference")]
     names += ["scripts/train_f1.py", "scripts/predict_f1.py", "pyproject.toml"]
     status = git("status", "--porcelain")
     return {"git_head": git("rev-parse", "HEAD"),
@@ -128,6 +130,7 @@ def run_training(dataset: Path, config_path: Path, output: Path, root: Path) -> 
         raise ValueError("output already exists; use a new run directory")
     config = json.loads(config_path.read_text(encoding="utf-8"))
     validate_config(config)
+    feature_schema = config.get("feature_schema", FEATURE_SCHEMA)
     manifest_path = dataset / "manifest.json"
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     if (manifest["dataset_schema"] != DATASET_SCHEMA or manifest["config"]["profile"] != RULES
@@ -144,8 +147,8 @@ def run_training(dataset: Path, config_path: Path, output: Path, root: Path) -> 
     torch.use_deterministic_algorithms(True)
     torch.manual_seed(config["seed"])
     shuffle = torch.Generator().manual_seed(config["seed"])
-    data = {name: tensors(records) for name, records in rows.items()}
-    model = F1Network(config["hidden"])
+    data = {name: tensors(records, feature_schema) for name, records in rows.items()}
+    model = SparseNetwork(config["hidden"], feature_schema)
     optimizer = torch.optim.Adam(model.parameters(), lr=config["learning_rate"])
     history = []
     for name in data:
@@ -213,7 +216,7 @@ def run_training(dataset: Path, config_path: Path, output: Path, root: Path) -> 
             timings.append((time.perf_counter() - tick) / len(rows["dev"]) * 1e6)
         parameter_count = sum(p.numel() for p in model.parameters())
         report = {"schema_version": 1, "run_id": config["run_id"], "config": config,
-                  "feature_schema": FEATURE_SCHEMA, "model_schema": MODEL_SCHEMA,
+                  "feature_schema": feature_schema, "model_schema": MODEL_SCHEMAS[feature_schema],
                   "dataset_id": manifest["dataset_id"], "dataset_manifest_sha256": dataset_sha256,
                   "splits": manifest["splits"], "parameter_count": parameter_count,
                   "float32_parameter_bytes": 4 * parameter_count,
@@ -235,7 +238,7 @@ def run_training(dataset: Path, config_path: Path, output: Path, root: Path) -> 
                              "total_seconds_excluding_process_import": time.perf_counter() - started},
                   "artifacts": {path.name: {"sha256": sha256_file(path), "bytes": path.stat().st_size}
                                 for path in sorted(staging.iterdir())},
-                  "scope": "development loop only; no F2, true incremental updates, search, quantization or playing-strength claim"}
+                  "scope": "development loop only; no true incremental updates, search, quantization or playing-strength claim"}
         write_json(staging / "result.json", report)
         if output.exists():
             raise ValueError("output appeared during training")
