@@ -1,6 +1,8 @@
 # 共享捕获关系筛选
 
-日期：2026-11-29。正在执行 [0005 决策](../../decisions/0005-shared-relations-screening.md)，原 F1/F2 结果保留。[扩充数据](data.md) 已完成：train 11,156 行/335 分量、small 3,705/111、dev 1,700/62、test 2,105/64，隔离交集为零。目标是检查统一选权重后，一个跨位置共享的关系编码是否有预测收益及更好的有限数据表现。
+日期：2026-11-29。[0005](../../decisions/0005-shared-relations-screening.md) 开发筛选、[0006](../../decisions/0006-align-group-training.md) 共同权重修订及 [0007](../../decisions/0007-frozen-observation-holdout.md) 首次保留测试均已完成，原 F1/F2 和两版各 24 次训练完整保留。[开发结果](results.md) 未见可靠共享优势；[冻结测试报告](holdout-results.md) 记录共享主 CE 均值改善，但相对基础 F1 区间含零，尚未满足事前收益条件。
+
+[扩充数据](data.md) 为 train 11,156 行/335 分量、small 3,705/111、dev 1,700/62、test 2,105/64，已采样关联图隔离交集为零。目标是检查统一选权重后，一个跨位置共享的关系编码是否有预测收益及更好的有限数据表现。
 
 ## 施工与提交边界
 
@@ -46,3 +48,5 @@ python3 -B -S scripts/evaluate_reserved.py artifacts/data/katago-none-research-v
 ```
 
 check-only 不打开 test 文件。评估不重新训练、只用标准库独立 CPU 推理，已有输出拒绝覆盖。首次结果产生后不再用 test 调整候选。跨设备须准备匹配哈希的数据与 v2 输出；主仓库里的轻量摘要不包含完整模型和大数据。
+
+首次测试已在干净提交 6ecd54d 上完成；[轻量结果](holdout-result.json) 和 [保存预测复核](holdout-verification.json) 随 Git 管理。重新运行属于同一已观察 test 的复现，须使用新的输出目录，不提供新的独立检验。

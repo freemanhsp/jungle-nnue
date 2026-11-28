@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "source_result_sha256": "47380bf9e2ebb418c88ab8572d5b765cfa02de64b9307b9c00cc4e5c37022ee5",
+  "frozen_protocol_sha256": "929923e23422461227c2841b97be85da62d8fbc5518a848894c95a71091c2252",
+  "evaluation_git_head": "6ecd54d7e25718959ade5c0033ba9d82eaf3c4aa",
+  "evaluation_git_clean": true,
+  "prediction_rows_verified": 18945,
+  "models": 9,
+  "test_games": 71,
+  "test_components": 64,
+  "maximum_metric_recalculation_difference": 2.7755575615628914e-15,
+  "maximum_group_ce_difference": 1.7763568394002505e-15,
+  "maximum_aggregate_difference": 1.582067810090848e-15,
+  "maximum_bootstrap_recalculation_difference": 6.938893903907228e-17,
+  "all_prediction_sources_targets_weights_hashes_match": true,
+  "all_frozen_protocol_and_code_hashes_match": true,
+  "verification_model_inference_or_training_rerun": false,
+  "pretest_dev_metric_check": {
+    "models": 9,
+    "rows": 15300,
+    "maximum_metric_difference": 1.5455324131607995e-08,
+    "group_ce_difference": 0,
+    "test_file_opened": false
+  },
+  "core_artifact_bytes": 9720859
+}

@@ -12,4 +12,4 @@
 | [0004 F2 潜在捕获与容量开发对照](0004-f2-development-comparison.md) | 已采用为开发候选；正式协议待定 |
 | [0005 共享捕获关系与扩大对局筛选](0005-shared-relations-screening.md) | 已采用本轮边界；先开发筛选再冻结协议 |
 | [0006 对齐训练与主评价统计权重](0006-align-group-training.md) | 一次有界共同修订；旧 24 次结果保留 |
-| [0007 冻结观察任务三组保留测试](0007-frozen-observation-holdout.md) | 已采用；先提交协议与权重身份，再 test 推理 |
+| [0007 冻结观察任务三组保留测试](0007-frozen-observation-holdout.md) | 已按冻结内容执行；未满足共同收益条件，保留全部结果 |

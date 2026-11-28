@@ -1,6 +1,6 @@
 # 基于 NNUE 的斗兽棋局面评估方法研究与实现
 
-本项目是本科毕业设计的研究与实现仓库。当前已完成数据适配、分组开发集、F1 训练/导出/独立 CPU 推理，以及 F2 潜在捕获与容量开发比较；完整规则引擎、搜索和正式实验尚未实现。
+本项目是本科毕业设计的研究与实现仓库。已完成观察数据适配、F1/F2 开发比较、共享关系筛选及一次冻结三组保留测试；测试有均值改善信号，可靠共享收益尚未确认。完整规则引擎、真实 NNUE 增量和搜索尚未实现。
 
 ## 从这里开始
 
@@ -19,6 +19,8 @@
 - [F2 潜在捕获特征及来源规则验证](docs/specs/potential-captures.md)
 - [F2 与容量开发比较、固定配置和复现](docs/experiments/f2-development/README.md)
 - [F1/F2 实验目的入门说明](docs/experiments/f2-development/purpose.md)
+- [共享关系：扩充数据、两档开发与复现](docs/experiments/shared-relations/README.md)
+- [首次冻结测试：结果、判断与后续路线](docs/experiments/shared-relations/holdout-results.md)
 - [扩展资料下载器](scripts/research_download/README.md)
 - [参考仓库克隆与更新脚本](docs/references/sync.md)
 - [重要决策](docs/decisions/README.md)
@@ -30,11 +32,11 @@
 
 ```text
 jungle-nnue/
-├── src/jungle_nnue/  # data/ 数据管线；F1 特征、训练和推理模块
+├── src/jungle_nnue/  # 数据、F1/F2 特征、训练、推理与冻结评估
 ├── engine/          # 引擎实现候选位置
 ├── tests/           # 工具、数据、特征与小型模型集成检查
 ├── scripts/         # 维护与复现脚本
-├── configs/         # 数据与 F1 开发训练配置、环境快照
+├── configs/         # 数据、训练/实验冻结配置与环境快照
 ├── docs/            # 目标、状态、规范、决策、实验和资料
 ├── reference-sources/ # 随 Git 交付的第三方源码快照
 └── artifacts/       # 数据、权重和运行输出
