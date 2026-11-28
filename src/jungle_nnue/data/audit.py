@@ -8,6 +8,7 @@ import hashlib
 import json
 from pathlib import Path
 
+from .grouping import GameGroups
 from .katago_v201 import ADAPTER_VERSION, COMMON_GLOBAL_COLUMNS, DataFormatError, Observation, decode_row, iter_npz_rows, render_board
 
 
@@ -37,67 +38,6 @@ def validate_config(config: dict) -> None:
         names.add(profile["name"])
 
 
-class _Groups:
-    """Connect games sharing any board/reflection family, conservatively."""
-
-    def __init__(self):
-        self.parent: dict[str, str] = {}
-        self.sizes: dict[str, int] = {}
-        self.board_owner: dict[str, str] = {}
-        self.game_rows: Counter = Counter()
-        self.board_rows: Counter = Counter()
-        self.shared_board_links = 0
-
-    def _find(self, game: str) -> str:
-        root = game
-        while self.parent[root] != root:
-            root = self.parent[root]
-        while game != root:
-            parent = self.parent[game]
-            self.parent[game] = root
-            game = parent
-        return root
-
-    def add(self, game: str, board: str) -> None:
-        if game not in self.parent:
-            self.parent[game] = game
-            self.sizes[game] = 1
-        if board in self.board_owner:
-            other = self.board_owner[board]
-            if other != game:
-                self.shared_board_links += 1
-            first, second = self._find(game), self._find(other)
-            if first != second:
-                if self.sizes[first] < self.sizes[second]:
-                    first, second = second, first
-                self.parent[second] = first
-                self.sizes[first] += self.sizes.pop(second)
-        else:
-            self.board_owner[board] = game
-        self.game_rows[game] += 1
-        self.board_rows[board] += 1
-
-    def report(self) -> dict:
-        rows: Counter = Counter()
-        games: Counter = Counter()
-        for game, count in self.game_rows.items():
-            root = self._find(game)
-            rows[root] += count
-            games[root] += 1
-        total = sum(rows.values())
-        return {
-            "unique_games": len(self.game_rows), "board_reflection_families": len(self.board_rows),
-            "repeated_board_family_rows": sum(c - 1 for c in self.board_rows.values()),
-            "cross_game_board_links": self.shared_board_links,
-            "connected_components": len(rows),
-            "largest_component_rows": max(rows.values(), default=0),
-            "largest_component_fraction": max(rows.values(), default=0) / total if total else 0,
-            "largest_component_games": max(games.values(), default=0),
-            "top_component_row_counts": sorted(rows.values(), reverse=True)[:10],
-            "scope": "sample only; board-only grouping includes x-reflection and ignores history/context, conservatively",
-        }
-
-
 class _Stats:
     def __init__(self):
         self.rows = 0
@@ -107,7 +47,7 @@ class _Stats:
         self.weight_sum = 0.0
         self.utility_min = None
         self.utility_max = None
-        self.groups = _Groups()
+        self.groups = GameGroups()
 
     def add(self, obs: Observation, raw_globals: tuple[float, ...]) -> None:
         self.rows += 1

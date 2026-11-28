@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "dataset_schema": "jungle-observation-wld-v1",
+  "adapter_version": "katago-v201-observation-v1",
+  "dataset_id": "katago-none-development-v1",
+  "config": {
+    "schema_version": 1,
+    "dataset_id": "katago-none-development-v1",
+    "source_revision": "b327bb2a17fffb306b01514adc2115dba9f681e4",
+    "archive_bytes": 12633119439,
+    "archive_sha256_from_prior_verification": "6dd2f24d4573ea60774b5e3b268bfa142d2a35f1a4a536e462a421de864494e1",
+    "training_steps": [
+      120443904,
+      148148224,
+      176852992,
+      205425664,
+      233204736
+    ],
+    "files_per_period": 2,
+    "max_member_bytes": 16777216,
+    "profile": {
+      "scoring": 0,
+      "draw": "draw",
+      "loop": "none"
+    },
+    "split_seed": 1729,
+    "train_fraction": 0.8
+  },
+  "source_manifest_sha256": "468201d80cf578b4fdd60d0670c81098669e30dcd0e0d426c59ddda0f3649fcf",
+  "checked_rows": 490397,
+  "candidate_rows": 1856,
+  "exclusion_counts_nonexclusive": {
+    "stage1": 219790,
+    "other_rules": 486659,
+    "nonstandard_inventory": 116866
+  },
+  "common_global_columns": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    23,
+    24,
+    25
+  ],
+  "grouping": {
+    "unique_games": 54,
+    "board_reflection_families": 1416,
+    "repeated_board_family_rows": 440,
+    "cross_game_board_links": 0,
+    "connected_components": 54,
+    "largest_component_rows": 160,
+    "largest_component_fraction": 0.08620689655172414,
+    "largest_component_games": 1,
+    "top_component_row_counts": [
+      160,
+      121,
+      119,
+      82,
+      75,
+      68,
+      67,
+      63,
+      62,
+      58
+    ],
+    "scope": "sample only; board-only grouping includes x-reflection and ignores history/context, conservatively"
+  },
+  "split_method": "seeded component order; 80% of components, not individual rows",
+  "split_overlap": {
+    "shared_games": 0,
+    "shared_board_reflection_families": 0
+  },
+  "splits": {
+    "train": {
+      "path": "train.jsonl",
+      "sha256": "1e033388a5f2554a218b126debecaea3a2f02630cdab12c402c69dad0043d675",
+      "bytes": 1483255,
+      "rows": 1623,
+      "games": 43,
+      "groups": 43,
+      "targets": {
+        "win": 360,
+        "loss": 364,
+        "draw": 899
+      },
+      "period_rows": {
+        "120443904": 210,
+        "148148224": 402,
+        "176852992": 510,
+        "205425664": 266,
+        "233204736": 235
+      }
+    },
+    "dev": {
+      "path": "dev.jsonl",
+      "sha256": "656f29b83d99bcbcdcbaac866e00ff37b6cb158de27cf39c06e846d64ec2ef82",
+      "bytes": 217548,
+      "rows": 233,
+      "games": 11,
+      "groups": 11,
+      "targets": {
+        "loss": 30,
+        "win": 44,
+        "draw": 159
+      },
+      "period_rows": {
+        "120443904": 86,
+        "176852992": 7,
+        "205425664": 59,
+        "233204736": 81
+      }
+    }
+  },
+  "scope": "train/dev for development only; no formal test set or full-history certification",
+  "run": {
+    "git_head": "a0388dd72b4b5a4a0230574c86fbe749e16d8dcf",
+    "elapsed_seconds": 24.403,
+    "config_sha256": "d169ebde75cb1d52f1581055e23dc48e48bdaddb4ad5ff867cc32232327c1f81",
+    "code_sha256": {
+      "src/jungle_nnue/data/development.py": "8c9c61c14e2119b64003897086e884334fa96c7528527c6dd6632a820bb2cc72",
+      "src/jungle_nnue/data/grouping.py": "89ec1b8f1b616b222884a9ff62fb4a0810d1f9583ff9f5ec08c08da885903471",
+      "src/jungle_nnue/data/katago_v201.py": "06b08066f85b273e001aacc11ce6622aa53bb2b6771856238eee7b3e73d8d9e7",
+      "scripts/prepare_development.py": "3f50d0e439ed34c37068b40065f52113406bc76a8607b4b98e22b6b66c75b8a9"
+    }
+  }
+}

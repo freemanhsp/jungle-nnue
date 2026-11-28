@@ -54,6 +54,8 @@ PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_katago_v201.py'
 
 有限抽样：`PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_dataset_sampling.py' -v`。三个小 ZIP 用例覆盖确定性时期/字典序选择、历史核验与既有内容保护、缺少时期/大小上限失败；不读取真实 12.63 GB 数据包。
 
+开发集：`PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_development_dataset.py' -v`。三个小用例验证连接分量划分不受输入顺序影响、不能拆开唯一分量，以及一次保存来源/共同上下文/零泄漏的实际数据准备和输入变化保护。V201 数值样例复用 v201_fixtures.py，不依赖真实下载数据。
+
 后续优先验证规则与状态恢复、特征索引、数据与标签质量、模型学习能力、保存与加载、训练与推理一致性。适用阶段依实际实现确定。
 
 新增测试入口后，同步更新主 README 和 [状态文档](../docs/status.md)。不将规划中的测试写成已经通过。
