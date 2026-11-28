@@ -21,6 +21,8 @@
 - [F1/F2 实验目的入门说明](docs/experiments/f2-development/purpose.md)
 - [共享关系：扩充数据、两档开发与复现](docs/experiments/shared-relations/README.md)
 - [首次冻结测试：结果、判断与后续路线](docs/experiments/shared-relations/holdout-results.md)
+- [Pikafish 完整执行链路与斗兽棋迁移](docs/references/pikafish-strategy.md)
+- [单/双视角与全量/增量计算对照](docs/experiments/incremental-comparison/README.md)
 - [扩展资料下载器](scripts/research_download/README.md)
 - [参考仓库克隆与更新脚本](docs/references/sync.md)
 - [重要决策](docs/decisions/README.md)

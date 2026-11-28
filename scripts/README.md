@@ -36,6 +36,8 @@ swift -module-cache-path /private/tmp/jungle-nnue-swift-cache \
 
 `prepare_research.py` 用旧开发材料作隔离锚点，准备 train/dev/test 与嵌套 small-train。`screen_relations.py` 按固定协议运行四组、两档、三种子的有界比较，只建立 train/dev 视图。`evaluate_reserved.py` 检查已提交协议和权重哈希后，使用标准库评估冻结三组的保留 test；check-only 不读取 test。命令和结果见 [共享关系实验](../docs/experiments/shared-relations/README.md)。
 
+`compare_incremental.py` 按已提交协议核对 train/dev 相邻完整走子观察与十二份既有权重，对比四种单/双视角全量/差量计算，保存独立全量差分、撤销/分支核对和三轮计时；不训练或读取 test。入口见 [增量计算对照](../docs/experiments/incremental-comparison/README.md)。
+
 research_download/ 保存用户提供下载包的维护副本，默认下载到外层 references/research/，支持分类续跑、固定数据版本与校验，详见 [下载器说明](research_download/README.md)。
 
 import_reference_archive.py 将已核验官方 ZIP 首次导入内层源码快照，适用于 Git 克隆不可用的环境；要求完整 commit 和归档校验记录，保护已有内容。用法与测试见 [同步说明](../docs/references/sync.md)。

@@ -2,7 +2,7 @@
 
 更新日期：2026-11-29。当前阶段：F1、原 F2、共享关系两版开发筛选及 [首次冻结保留测试](experiments/shared-relations/holdout-results.md) 已完成。共享测试主 CE 均值改善，但相对基础 F1 的区间含零，尚未满足事前共同收益条件；本轮已收束，完整规则、真实增量和对弈尚未实现。
 
-后续授权：用户同意继续对照与路线积累。已完成 [Pikafish 完整链路分析](references/pikafish-strategy.md)，正在按 [增量计算对照](experiments/incremental-comparison/README.md) 复用十二份既有权重和 train/dev 相邻观察，验证四种计算方式；不再使用已观察 test 或重新训练。
+后续授权：用户同意继续对照与路线积累。已完成 [Pikafish 完整链路分析](references/pikafish-strategy.md)，建立 [双固定视角缓存与转移](specs/accumulators.md)、十二份权重/四种方式的 [固定比较](experiments/incremental-comparison/README.md)。五个新风险用例及 2,496 个真实转移几何核对通过，实际推理/计时待提交后执行；不再使用已观察 test 或重新训练。
 
 最新：按 [0007](decisions/0007-frozen-observation-holdout.md) 先在 6ecd54d 冻结协议及九份 dev 所选权重，再于干净工作树推理 test 2,105 行/64 分量。F1-H64/共享-H64/F1-H72 的测试主 CE 均值为 1.021155/0.982635/1.037846；共享减基础 F1 的区间 [-0.080885, 0.001080]，减容量对照为 [-0.100908, -0.011255]。所有模型行准确率和行 CE 未超过训练常量。18,945 行保存预测独立复算与来源/哈希核对通过，没有重训或看 test 后修改候选。
 

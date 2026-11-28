@@ -14,5 +14,6 @@
 | [model-format.md](model-format.md) | 导出权重、版本、数值范围、推理一致性要求 | F1 浮点 JSON 与断点 v1 |
 | [training-selection.md](training-selection.md) | dev 分量等权选权重、旧配置兼容 | 三个选择/隔离用例通过 |
 | [reserved-evaluation.md](reserved-evaluation.md) | 已提交协议、冻结权重与标准库保留测试评分 | dev 核对、首次 test 与保存预测独立复算已完成 |
+| [accumulators.md](accumulators.md) | 双固定视角未激活缓存、观察转移与撤销 | 五个风险用例、真实转移几何通过；完整对照待执行 |
 
 规范供不同语言实现共同使用。确认后的文档需区分已决定内容与待定问题，记录版本和兼容性变化。原始规则说明是需求起点，尚未解决的歧义见 [status.md](../status.md)。

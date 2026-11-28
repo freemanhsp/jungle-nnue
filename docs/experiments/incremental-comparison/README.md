@@ -1,6 +1,6 @@
 # NNUE 增量计算对照
 
-日期：2026-11-29。状态：用户授权继续对照与路线积累；本轮执行增量正确性及成本比较，不增加特征或重新训练。起始问题：Pikafish 的双视角/增量逻辑用于当前斗兽棋模型，能保持预测不变吗，完整推理能快多少？
+日期：2026-11-29。状态：缓存、转移准备、固定协议和比较入口已建立，五个独立风险检查通过，全部 2,496 个源转移几何已核对；准备在提交后执行。起始问题：Pikafish 的双视角/增量逻辑用于当前斗兽棋模型，能保持预测不变吗，完整推理能快多少？
 
 设计依据见 [Pikafish 完整链路分析](../../references/pikafish-strategy.md)。当前模型只读取单一行棋方视角；新双视角是两份缓存，预测仍只用当前一份，不改变后层输入或模型容量。公共上下文按实际观察重算，不从一方伪造另一方的上下文。
 
@@ -35,3 +35,14 @@
 4. 实际执行后，原始细项在 artifacts/runs/incremental-comparison/v1/，轻量摘要和报告随 Git 保存，再提交结果与导航。
 
 不修改原参考快照、旧数据、训练权重或首次 holdout 结果。若输出相同但整体没有加速，同样保留结果，不因它未达预期扩大训练或修改指标。
+
+## 执行入口
+
+[缓存规范](../../specs/accumulators.md) 和 [固定配置](../../../configs/experiments/incremental-comparison-v1.json) 已建立。代码/配置提交并确认工作树干净后，从主项目执行：
+
+```sh
+python3 -B -S scripts/compare_incremental.py artifacts/data/katago-none-research-v2/prepared --screening artifacts/runs/shared-relations/screening-v2 --check-only
+python3 -B -S scripts/compare_incremental.py artifacts/data/katago-none-research-v2/prepared --screening artifacts/runs/shared-relations/screening-v2 --output artifacts/runs/incremental-comparison/v1
+```
+
+只需标准库与已准备数据/导出模型，不导入训练器或 PyTorch。check-only 核对身份和真实转移，不运行模型。原始差分轨迹与计时留在 artifacts/，没有新训练或 test 推理。

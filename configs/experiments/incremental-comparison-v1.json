@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "experiment_id": "incremental-comparison-v1",
+  "dataset_manifest_sha256": "565889387a5e29c382d5a27108bf9e5ddd50d6bdfb2b3ccd7da2c0a703cf634d",
+  "screening_result_sha256": "d0cb7057a24b8213704eae7e8de2121cb9a1e23131cc4dd22b767ea70d1cce97",
+  "models": [
+    {
+      "group": "f1-h64",
+      "seed": 1729,
+      "run_path": "full/f1-h64-seed1729",
+      "model_sha256": "e46b36f49a2667f72f2c205be76e3e7feaa9ac2281de6a8321240893e7a4114a",
+      "result_sha256": "52ac73407ee04fe287835d95f2712ab378bfd2e4d94f9aa5c26fdd9742fa886c",
+      "hidden": 64,
+      "feature_schema": "jungle-f1-piece-square-context-v1"
+    },
+    {
+      "group": "f1-h64",
+      "seed": 1730,
+      "run_path": "full/f1-h64-seed1730",
+      "model_sha256": "b60d9fd9771c59d1b9f3058248fccbac3a731e5228cead717996a2f83eaf95dc",
+      "result_sha256": "d3dec5dc068b4e6717b699a5eb7d70413120b33c9a72655c0cc74db101fb315b",
+      "hidden": 64,
+      "feature_schema": "jungle-f1-piece-square-context-v1"
+    },
+    {
+      "group": "f1-h64",
+      "seed": 1731,
+      "run_path": "full/f1-h64-seed1731",
+      "model_sha256": "93bcdf1bc0db04e476386bf483341f0e096af0374990e695ba1099f1194dec53",
+      "result_sha256": "47d2eb653de8ac6e431d17675a9ce1dd9fe7b0d9e7b10ef61579afbe59b0b6fa",
+      "hidden": 64,
+      "feature_schema": "jungle-f1-piece-square-context-v1"
+    },
+    {
+      "group": "flags-h64",
+      "seed": 1729,
+      "run_path": "full/flags-h64-seed1729",
+      "model_sha256": "99ae705c39ab0076e782ab47b7285cdf5f47b72d3463822827f6d03fc65bcfe3",
+      "result_sha256": "8620032dcb5d8d46cc14a18b8416988ff33bcf8435d2a48e48ece5015aef09e6",
+      "hidden": 64,
+      "feature_schema": "jungle-f2-potential-capture-context-v1"
+    },
+    {
+      "group": "flags-h64",
+      "seed": 1730,
+      "run_path": "full/flags-h64-seed1730",
+      "model_sha256": "f526457a83e3bd4bd64937b64979f52423ad396cbcc862f43bfaff6fdc5440e0",
+      "result_sha256": "39865060321c1fda36de232b5260a5c394cefc91f5da82fbb740fb243a264f9a",
+      "hidden": 64,
+      "feature_schema": "jungle-f2-potential-capture-context-v1"
+    },
+    {
+      "group": "flags-h64",
+      "seed": 1731,
+      "run_path": "full/flags-h64-seed1731",
+      "model_sha256": "b63d57981445c6be689d09af06341a5fa11349d851ef8f76042e6da9bb171f49",
+      "result_sha256": "20d83b56ed388be0d221024ad9ff1682454792ec9a87fd80d87c28fe9355684f",
+      "hidden": 64,
+      "feature_schema": "jungle-f2-potential-capture-context-v1"
+    },
+    {
+      "group": "pairs-h64",
+      "seed": 1729,
+      "run_path": "full/pairs-h64-seed1729",
+      "model_sha256": "5dbae490587f5274badda4bd6d4c83ceac35a5655ac9c9a89ba51267ac713aa8",
+      "result_sha256": "f38e780d71757f2c0a3ee1fa4bd93c5278d0349aa61dd6860fa2c500d9d07df5",
+      "hidden": 64,
+      "feature_schema": "jungle-f2-shared-capture-context-v1"
+    },
+    {
+      "group": "pairs-h64",
+      "seed": 1730,
+      "run_path": "full/pairs-h64-seed1730",
+      "model_sha256": "76420196696385c0d54b3d5580a5e6f55eb99eb976b5dddb1a66205f94c916e4",
+      "result_sha256": "518623c14f0124ea7d19f2b5025e4ae22521800929576014c62c869608551404",
+      "hidden": 64,
+      "feature_schema": "jungle-f2-shared-capture-context-v1"
+    },
+    {
+      "group": "pairs-h64",
+      "seed": 1731,
+      "run_path": "full/pairs-h64-seed1731",
+      "model_sha256": "256d135efb06c35ddfae0367c0390fe7ccd86b4d9253b42d85733ad532d27e1e",
+      "result_sha256": "57aacef11b10f28b94ebe567d281ee3354c93dfa2a89bb04dc9f153c591b258e",
+      "hidden": 64,
+      "feature_schema": "jungle-f2-shared-capture-context-v1"
+    },
+    {
+      "group": "f1-h72",
+      "seed": 1729,
+      "run_path": "full/f1-h72-seed1729",
+      "model_sha256": "ff862bb212aae3415f3fa1d75c16f828a84d9a7b1f8f50d2b741e887479e86b3",
+      "result_sha256": "8c23b71b10b6deef8730ad634b95b788d3522bb2ed2edecc392b528fc0a0d375",
+      "hidden": 72,
+      "feature_schema": "jungle-f1-piece-square-context-v1"
+    },
+    {
+      "group": "f1-h72",
+      "seed": 1730,
+      "run_path": "full/f1-h72-seed1730",
+      "model_sha256": "3a89454d5d798ee81bb63209ba2d1c846cf15ce36745a339c59ba0b0879cccea",
+      "result_sha256": "51ccbf26ae62520bc786d7bae5223edf3b46ffffa12e65e1d947ee203122a1e3",
+      "hidden": 72,
+      "feature_schema": "jungle-f1-piece-square-context-v1"
+    },
+    {
+      "group": "f1-h72",
+      "seed": 1731,
+      "run_path": "full/f1-h72-seed1731",
+      "model_sha256": "23c1294a89bf7d18eae75f2aa501bae89d470394d9631861851af40b2b5cd369",
+      "result_sha256": "f1b28d9063c3c52843c84b50854464ea635d7cd86164519747252d12fcf5f83e",
+      "hidden": 72,
+      "feature_schema": "jungle-f1-piece-square-context-v1"
+    }
+  ],
+  "methods": [
+    "full",
+    "single_delta",
+    "dual_full",
+    "dual_delta"
+  ],
+  "repeats": 3,
+  "probability_tolerance": 1e-09,
+  "allowed_splits": [
+    "train",
+    "dev"
+  ],
+  "no_training": true,
+  "transitions": {
+    "splits": {
+      "train": {
+        "source_rows": 11156,
+        "duplicate_times_removed": 1440,
+        "segments": 1622,
+        "transitions": 2157,
+        "move_kinds": {
+          "quiet": 2113,
+          "capture": 44
+        },
+        "jumps": 82,
+        "source_sha256": "b744af314803340265a0f94d65b13d5ecc21a3702281e9dec14396aa768c05a4"
+      },
+      "dev": {
+        "source_rows": 1700,
+        "duplicate_times_removed": 240,
+        "segments": 260,
+        "transitions": 339,
+        "move_kinds": {
+          "quiet": 332,
+          "capture": 7
+        },
+        "jumps": 10,
+        "source_sha256": "586a68d1c50e86d496447ce21ca393dfc25ce6ff129ff2c3cd14f39d40a54e39"
+      }
+    },
+    "transitions": 2496,
+    "segments": 1882,
+    "test_file_opened": false,
+    "scope": "consecutive complete source moves; geometry checked, full history/reachability not certified"
+  },
+  "primary_cost": "forward transition plus prediction; initialization and undo reported separately",
+  "scope": "fixed-view sparse arithmetic, full relation extraction, eager snapshot stacks; no new model/test selection or engine strength claim"
+}

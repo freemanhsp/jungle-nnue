@@ -62,6 +62,8 @@ F1 特征：`.venv/bin/python -B -m unittest discover -s tests -p 'test_features
 
 新增测试入口后，同步更新主 README 和 [状态文档](../docs/status.md)。不将规划中的测试写成已经通过。
 
+增量缓存与数据边界：`PYTHONPATH=src python3 -B -S -m unittest discover -s tests -p 'test_accumulators.py' -v`。五个用例分别验证未裁剪隐藏值与换方的手算 softmax、吃子/上下文/分支/坏输入恢复、鼠解除远处跳河捕获关系及两种关系 ID、来源两阶段转移与错误几何、去重并且没有 test 文件也能读取 train/dev。只用标准库，不训练。真实状态差分与计时使用 [独立实验入口](../docs/experiments/incremental-comparison/README.md)，不放入日常测试。
+
 F2 捕获与索引：`.venv/bin/python -B -m unittest discover -s tests -p 'test_capture_features.py' -v`。四个标准库用例验证来源规则的独立分支、旗标去重/索引和方向转换。可选真实来源差分用 `python3 -B scripts/check_capture_reference.py artifacts/data/katago-none-development-v1/prepared --output artifacts/runs/f2-development/new-capture-check`，需本机 C++17 编译器及固定快照；不联网、不修改来源。当前 Mac 的 5,568 个棋盘/367,524 个异方捕获对检查通过；编译检查不加入默认回归，范围见 [规范](../docs/specs/potential-captures.md)。
 
 F2 模型：`.venv/bin/python -B -m unittest discover -s tests -p 'test_f2_model.py' -v`。一个小用例验证新增旗标索引/32 项 padding 的稠密对照、F2 断点/JSON 恢复与混用模型 schema 拒绝。共享训练接口修改后，原 F1 特征及两项模型测试已回归通过；九次真实开发训练单独运行并保留结果，不加入默认回归。
