@@ -1,5 +1,7 @@
 # 本地参考资料索引
 
+完整的人读索引见 **[全部本地资源描述表](resource-catalog.md)**：汇总内层归档和外层缓存的内容、用途、位置、已查验范围、待调查问题及缺失资源。判断当前拥有哪些资料时先读该表；manifest 与下载记录用于核对具体来源和版本。
+
 来源、路径、校验值、页数与下载状态见 [manifest.json](manifest.json)。清单中的所有 `local_path` 均相对于主项目根目录。正式参考源码快照位于 `reference-sources/`，随 Git 管理；外层 `../references/` 仅作可选本机暂存。下载顺序与交接方式见 [下载清单](download-plan.md)。
 
 [同步脚本说明](sync.md) 提供批量克隆、更新与固定版本导入命令。外层 `../references/repos/` 保留 Git 克隆以便更新，内层快照提供稳定阅读与交付。

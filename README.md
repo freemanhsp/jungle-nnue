@@ -10,6 +10,7 @@
 - [测试取舍与运行入口](tests/README.md)
 - [规则和接口规范入口](docs/specs/README.md)
 - [本地参考资料索引](docs/references/README.md)
+- [全部资源的内容、用途与查验状态](docs/references/resource-catalog.md)
 - [首批源码的标签与训练流程审查](docs/references/source-review.md)
 - [参考资料下载清单](docs/references/download-plan.md)
 - [新资源优先级、数据适配与项目接入](docs/references/resource-review.md)
