@@ -15,6 +15,7 @@
 - [参考仓库克隆与更新脚本](docs/references/sync.md)
 - [重要决策](docs/decisions/README.md)
 - [实验组织方式](docs/experiments/README.md)
+- [研究问题、工作复用与课题范围](docs/experiments/research-questions.md)
 - [Windows/WSL 与新设备初始化](docs/setup.md)
 
 ## 目录

@@ -34,6 +34,8 @@
 
 ## 下载与交接
 
+若下一步要核查斗兽棋的求解范围，优先补充种子文档列出的 Endgame Analysis of Dou Shou Qi（https://arxiv.org/abs/1604.07312）及 OpenML 双棋子残局数据说明。当前没有取得论文正文或数据，也没有确认完整初始局面已求解；核查问题与证据边界见 [研究问题](../experiments/research-questions.md)。此项是专题资料候选，不自动加入源码同步清单或启动下载。
+
 推荐使用 [参考同步脚本](sync.md)：从主项目运行 `python3 scripts/sync_references.py`，按 manifest 批量浅克隆到外层，再导出固定版本到内层。重复运行保持已固定版本，`--update` 显式获取新版。后续需要新增仓库时维护 manifest 即可。Windows 使用 `py -3`。
 
 脚本之外，也可以手动下载 ZIP：
