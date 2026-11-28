@@ -164,12 +164,13 @@ A01 不是 P04 的简化游戏五子库，也不是 Bagheera 27 个文件的完�
 | 首批源码审查 | [source-review.md](source-review.md) | 标签目标、关系特征、推理/训练一致性与 scikie 实现问题；静态证据 |
 | 扩展资源审查 | [resource-review.md](resource-review.md) | 新四库、真实数据字段、监督路线与目录接入；保留初次调查背景 |
 | 补回资源审查 | [recovered-resource-review.md](recovered-resource-review.md) | 发布模型版本、CPU 替换、简化游戏/求解边界与源码依赖；未运行 |
+| Pikafish 完整执行链路 | [pikafish-strategy.md](pikafish-strategy.md) | 固定 S01 的特征、整数网络、双视角增量、刷新、规则、搜索与迁移边界；训练配方仍有缺口，未运行 Pikafish |
 | 原方案审查 | [plan-review.md](../experiments/plan-review.md) | 原始规划的目标、标签、公平对照和实施顺序缺口；建议未全部定案 |
 | 实验候选路线 | [design-options.md](../experiments/design-options.md) | 初始问题与当前回答、监督/F2/容量/评价取舍；不是冻结的实验计划 |
 | 新资源对方向与流程的影响 | [resource-impact.md](../experiments/resource-impact.md) | 基于当前已取得资源的候选监督优先级、特征文献先例与下一步产物；保持主线，已补充后续适配结论入口 |
 | 有限数据适配执行记录 | [报告](../experiments/data-adaptation/README.md)、[统计](../experiments/data-adaptation/summary.json)、[规范](../specs/katago-v201-adapter.md) | 固定格式观察还原、候选数量、来源/标签/上下文、部分历史缺口和对局/镜像族分析；未建立正式训练集 |
 | 论文问题与范围说明 | [research-questions.md](../experiments/research-questions.md) | 研究贡献、追加棋力要求时的复用、求解声明，以及 LLM/多模态问题；后者不在本课题范围 |
-| 当前目标、状态与规范入口 | [project.md](../project.md)、[status.md](../status.md)、[specs](../specs/README.md) | 判断已实现与待定内容的入口；当前仍在实验设计讨论，没有规则/特征/训练算法实现 |
+| 当前目标、状态与规范入口 | [project.md](../project.md)、[status.md](../status.md)、[specs](../specs/README.md) | 实际状态入口；已有数据/特征/训练和首次冻结测试，完整规则/真实增量/搜索进展以状态文档为准 |
 
 ## 11. 资料维护工具和下载包
 
