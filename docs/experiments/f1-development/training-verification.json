@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source_result_sha256": "6a4640313ae1513aa2ed8c13c551aba987d3893131d817bc2cbb64352005613d",
+  "standalone_python": "3.12.10; no torch/numpy installed",
+  "standalone_cli_rows": 233,
+  "standalone_cpu_prediction_max_error": 0.0,
+  "standalone_predictions_sha256": "2274781668cf0907b61b174236d88990754cf9e92ded842bb8a7dde75cd0d71c",
+  "independent_standard_library_dev_metrics": {
+    "cross_entropy": 0.7026195471881516,
+    "accuracy": 0.703862660944206,
+    "brier_sum_3_classes": 0.3994307092349191
+  },
+  "dev_confusion_rows_truth_columns_prediction_wld": [
+    [
+      22,
+      13,
+      9
+    ],
+    [
+      6,
+      13,
+      11
+    ],
+    [
+      6,
+      24,
+      129
+    ]
+  ],
+  "cpu_inference_median_microseconds": 67.35944209116722,
+  "artifact_and_code_hashes_match": true
+}
