@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "dataset_manifest_sha256": "565889387a5e29c382d5a27108bf9e5ddd50d6bdfb2b3ccd7da2c0a703cf634d",
+  "independent_split_and_legacy_overlap_checks_passed": true,
+  "small_is_exact_group_subset": true,
+  "unique_source_row_counts": {
+    "train": 11156,
+    "dev": 1700,
+    "test": 2105
+  },
+  "observed_row_weights": {
+    "train": [
+      1.0
+    ],
+    "dev": [
+      1.0
+    ],
+    "test": [
+      1.0
+    ]
+  },
+  "test_model_evaluated": false,
+  "scope": "structural/hash/label audit only; no reserved-test features or model outputs"
+}
