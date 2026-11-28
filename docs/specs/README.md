@@ -12,5 +12,6 @@
 | [research-dataset.md](research-dataset.md) | 旧材料隔离、保留 test、嵌套训练档位 | 扩充数据与结构复核已完成 |
 | [dataset-schema.md](dataset-schema.md) | 观察字段、标签/来源、开发分组切分与版本约束 | 开发 v1 已建立；正式数据协议待定 |
 | [model-format.md](model-format.md) | 导出权重、版本、数值范围、推理一致性要求 | F1 浮点 JSON 与断点 v1 |
+| [training-selection.md](training-selection.md) | dev 分量等权选权重、旧配置兼容 | 三个选择/隔离用例通过 |
 
 规范供不同语言实现共同使用。确认后的文档需区分已决定内容与待定问题，记录版本和兼容性变化。原始规则说明是需求起点，尚未解决的歧义见 [status.md](../status.md)。

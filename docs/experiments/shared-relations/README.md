@@ -19,3 +19,11 @@ python3 -B scripts/prepare_research.py artifacts/data/katago-none-research-v2/so
 ```
 
 归档参数可替换为本机实际路径；主代码不依赖外层固定位置。Windows 使用相应 Python 入口，实际跨平台运行尚未核验。准备需先有原开发材料作为隔离锚点。
+
+## 固定开发比较入口
+
+```sh
+.venv/bin/python -B scripts/screen_relations.py artifacts/data/katago-none-research-v2/prepared --output artifacts/runs/shared-relations/screening-v1
+```
+
+[固定配置](../../../configs/experiments/shared-relations-screening-v1.json)、[共享特征](../../specs/shared-captures.md) 与 [选择规则](../../specs/training-selection.md) 已建立。四组参数为 65,859/130,371/74,051/74,091；选择规则和相关模型用例通过，准备执行 24 次实际训练。

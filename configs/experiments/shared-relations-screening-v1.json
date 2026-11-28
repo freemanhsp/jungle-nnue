@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "experiment_id": "shared-relations-screening-v1",
+  "dataset_id": "katago-none-research-v2",
+  "levels": ["small", "full"],
+  "seeds": [1729, 1730, 1731],
+  "models": [
+    {"id": "f1-h64", "feature_schema": "jungle-f1-piece-square-context-v1", "hidden": 64},
+    {"id": "flags-h64", "feature_schema": "jungle-f2-potential-capture-context-v1", "hidden": 64},
+    {"id": "pairs-h64", "feature_schema": "jungle-f2-shared-capture-context-v1", "hidden": 64},
+    {"id": "f1-h72", "feature_schema": "jungle-f1-piece-square-context-v1", "hidden": 72}
+  ],
+  "training": {
+    "schema_version": 1,
+    "epochs": 20,
+    "batch_size": 256,
+    "learning_rate": 0.003,
+    "threads": 2,
+    "cpu_probability_tolerance": 0.00001,
+    "selection_metric": "equal_group_cross_entropy"
+  }
+}

@@ -24,4 +24,6 @@ PyTorch 使用 float32。标准库推理使用 Python float（通常 float64）�
 
 沿用初次断点 schema `jungle-f1-checkpoint-v1`，以 feature_schema 区分 F1/F2；保存模型 state_dict、Adam 状态、训练配置、完成 epoch、torch/shuffle RNG 状态与数据 manifest 哈希。加载使用 `torch.load(map_location='cpu', weights_only=True)` 并严格匹配特征与模型维度。当前读取器保留对初次 F1 断点/JSON 的兼容。
 
+指定 [dev 选择](training-selection.md) 时，epoch、模型、优化器和 RNG 均对应所选轮次；最大训练轮次仍在配置中。报告保留最后一轮指标与选择依据，避免混用最佳权重和最后优化器状态。
+
 继续训练时需核对数据/配置，恢复优化器、两个 RNG 和 epoch；当前提供底层保存/加载接口及续一步一致性测试，没有自动续训 CLI。推理只需导出的 JSON。跨平台的浮点实现与依赖版本可能影响训练复现，当前仅验证本机 CPU。

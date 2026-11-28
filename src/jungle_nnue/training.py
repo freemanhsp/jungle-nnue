@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from collections import defaultdict
+import copy
 import json
 import math
 from pathlib import Path
@@ -26,8 +28,10 @@ def write_json(path: Path, value: dict):
 def validate_config(config: dict):
     expected = {"schema_version", "run_id", "seed", "hidden", "epochs", "batch_size",
                 "learning_rate", "threads", "cpu_probability_tolerance"}
-    if set(config) not in (expected, expected | {"feature_schema"}) or config["schema_version"] != 1:
+    if not expected <= set(config) <= expected | {"feature_schema", "selection_metric"} or config["schema_version"] != 1:
         raise ValueError("unsupported training configuration")
+    if "selection_metric" in config and config["selection_metric"] != "equal_group_cross_entropy":
+        raise ValueError("unsupported development selection metric")
     if config.get("feature_schema", FEATURE_SCHEMA) not in FEATURE_LAYOUTS:
         raise ValueError("unsupported training features")
     for key, lower, upper in (("hidden", 1, 4096), ("epochs", 1, 100), ("batch_size", 1, 65536),
@@ -69,24 +73,35 @@ def weighted_loss(logits: torch.Tensor, targets: torch.Tensor, weights: torch.Te
     return (rows * weights).sum() / weights.sum()
 
 
-def metrics(probabilities: torch.Tensor, targets: torch.Tensor, weights: torch.Tensor) -> dict:
+def metrics(probabilities: torch.Tensor, targets: torch.Tensor, weights: torch.Tensor,
+            group_ids: list[str] | None = None) -> dict:
     # CE floor only affects deterministic baselines / extreme softmax underflow.
     ce = -(targets * probabilities.double().clamp_min(1e-12).log()).sum(dim=1)
     correct = (probabilities.argmax(dim=1) == targets.argmax(dim=1)).double()
     brier = ((probabilities.double() - targets) ** 2).sum(dim=1)
     weighted = weights.double()
-    return {"cross_entropy": float((ce * weighted).sum() / weighted.sum()),
+    result = {"cross_entropy": float((ce * weighted).sum() / weighted.sum()),
             "accuracy": float((correct * weighted).sum() / weighted.sum()),
             "brier_sum_3_classes": float((brier * weighted).sum() / weighted.sum()),
             "rows": len(targets), "weight_sum": float(weighted.sum())}
+    if group_ids is not None:
+        if len(group_ids) != len(targets):
+            raise ValueError("group count differs from predictions")
+        totals = defaultdict(lambda: [0.0, 0.0])
+        for group, value, weight in zip(group_ids, ce.tolist(), weighted.tolist()):
+            totals[group][0] += value * weight
+            totals[group][1] += weight
+        result["equal_group_cross_entropy"] = sum(v / w for v, w in totals.values()) / len(totals)
+        result["groups"] = len(totals)
+    return result
 
 
-def evaluate(model: SparseNetwork, data: tuple) -> tuple[dict, torch.Tensor]:
+def evaluate(model: SparseNetwork, data: tuple, group_ids: list[str] | None = None) -> tuple[dict, torch.Tensor]:
     inputs, targets, weights = data
     model.eval()
     with torch.no_grad():
         probabilities = model(*inputs).softmax(dim=1)
-    return metrics(probabilities, targets, weights), probabilities
+    return metrics(probabilities, targets, weights, group_ids), probabilities
 
 
 def save_checkpoint(path: Path, model: SparseNetwork, optimizer: torch.optim.Optimizer,
@@ -151,9 +166,22 @@ def run_training(dataset: Path, config_path: Path, output: Path, root: Path) -> 
     model = SparseNetwork(config["hidden"], feature_schema)
     optimizer = torch.optim.Adam(model.parameters(), lr=config["learning_rate"])
     history = []
+    selecting = "selection_metric" in config
+    group_ids = {name: [row["group_id"] for row in records] for name, records in rows.items()} if selecting else {}
+    best = None
+
+    def consider(epoch, result):
+        nonlocal best
+        if selecting and (best is None or result[config["selection_metric"]] < best["score"]):
+            best = {"score": result[config["selection_metric"]], "epoch": epoch,
+                    "model": copy.deepcopy(model.state_dict()), "optimizer": copy.deepcopy(optimizer.state_dict()),
+                    "torch_rng": torch.get_rng_state().clone(), "shuffle_rng": shuffle.get_state().clone()}
+
     for name in data:
-        result, _ = evaluate(model, data[name])
+        result, _ = evaluate(model, data[name], group_ids.get(name))
         history.append({"epoch": 0, "split": name, **result})
+        if name == "dev":
+            consider(0, result)
     training_seconds = 0.0
     inputs, targets, weights = data["train"]
     for epoch in range(1, config["epochs"] + 1):
@@ -169,22 +197,32 @@ def run_training(dataset: Path, config_path: Path, output: Path, root: Path) -> 
             optimizer.step()
         training_seconds += time.perf_counter() - step_started
         for name in data:
-            result, _ = evaluate(model, data[name])
+            result, _ = evaluate(model, data[name], group_ids.get(name))
             history.append({"epoch": epoch, "split": name, **result})
-    final = {name: evaluate(model, split) for name, split in data.items()}
+            if name == "dev":
+                consider(epoch, result)
+    last_epoch_metrics = {name: evaluate(model, split, group_ids.get(name))[0] for name, split in data.items()} if selecting else None
+    checkpoint_epoch = config["epochs"]
+    if best is not None:
+        model.load_state_dict(best["model"])
+        optimizer.load_state_dict(best["optimizer"])
+        torch.set_rng_state(best["torch_rng"])
+        shuffle.set_state(best["shuffle_rng"])
+        checkpoint_epoch = best["epoch"]
+    final = {name: evaluate(model, split, group_ids.get(name)) for name, split in data.items()}
     _, train_targets, train_weights = data["train"]
     prior = (train_targets * train_weights[:, None]).sum(dim=0) / train_weights.sum()
     draw = torch.tensor([0, 0, 1], dtype=torch.float32)
-    baselines = {label: {name: metrics(prob.expand(len(split[1]), 3), split[1], split[2])
+    baselines = {label: {name: metrics(prob.expand(len(split[1]), 3), split[1], split[2], group_ids.get(name))
                          for name, split in data.items()}
                  for label, prob in (("training_weighted_prior", prior), ("always_draw", draw))}
     output.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix=".jungle-f1-", dir=output.parent) as temporary:
         staging = Path(temporary)
         checkpoint = staging / "checkpoint.pt"
-        save_checkpoint(checkpoint, model, optimizer, config, config["epochs"], shuffle, dataset_sha256)
+        save_checkpoint(checkpoint, model, optimizer, config, checkpoint_epoch, shuffle, dataset_sha256)
         restored, saved = load_checkpoint(checkpoint)
-        restored_error = max(float((evaluate(restored, data[name])[1] - final[name][1]).abs().max())
+        restored_error = max(float((evaluate(restored, data[name], group_ids.get(name))[1] - final[name][1]).abs().max())
                              for name in data)
         if restored_error != 0:
             raise ValueError("checkpoint restoration changed predictions")
@@ -227,7 +265,7 @@ def run_training(dataset: Path, config_path: Path, output: Path, root: Path) -> 
                   "provenance": code_provenance(root, config_path), "history": history,
                   "final_metrics": {name: result[0] for name, result in final.items()},
                   "baselines": baselines, "training_prior_wld": prior.tolist(),
-                  "metric_convention": "row-weighted CE/accuracy/Brier; CE probability floor 1e-12; fixed last epoch",
+                  "metric_convention": "row-weighted CE/accuracy/Brier; CE floor 1e-12; dev equal-group CE selects earliest minimum" if selecting else "row-weighted CE/accuracy/Brier; CE probability floor 1e-12; fixed last epoch",
                   "verification": {"checkpoint_max_probability_error": restored_error,
                                    "independent_cpu_max_probability_error": maximum_error,
                                    "compared_rows": sum(len(value) for value in rows.values())},
@@ -239,6 +277,11 @@ def run_training(dataset: Path, config_path: Path, output: Path, root: Path) -> 
                   "artifacts": {path.name: {"sha256": sha256_file(path), "bytes": path.stat().st_size}
                                 for path in sorted(staging.iterdir())},
                   "scope": "development loop only; no true incremental updates, search, quantization or playing-strength claim"}
+        if selecting:
+            report["selection"] = {"metric": config["selection_metric"], "selected_epoch": checkpoint_epoch,
+                                   "maximum_epoch": config["epochs"], "selected_dev_score": best["score"],
+                                   "rule": "include epoch0; strict improvement only; earliest minimum; no test access"}
+            report["last_epoch_metrics"] = last_epoch_metrics
         write_json(staging / "result.json", report)
         if output.exists():
             raise ValueError("output appeared during training")
