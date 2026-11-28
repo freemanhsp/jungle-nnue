@@ -11,3 +11,4 @@
 | [0003 外部规则下的离线开发任务](0003-offline-development-task.md) | 已采用；F2 开发候选见 0004，正式协议待定 |
 | [0004 F2 潜在捕获与容量开发对照](0004-f2-development-comparison.md) | 已采用为开发候选；正式协议待定 |
 | [0005 共享捕获关系与扩大对局筛选](0005-shared-relations-screening.md) | 已采用本轮边界；先开发筛选再冻结协议 |
+| [0006 对齐训练与主评价统计权重](0006-align-group-training.md) | 一次有界共同修订；旧 24 次结果保留 |

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "source_result_sha256": "c55bb9cace8d3129c506a6dcae65b87244e90f7c126e94b372e321be360bf14c",
+  "trials": 24,
+  "selected_epoch0_trials": 19,
+  "compared_rows": 219132,
+  "maximum_cpu_probability_error": 1.508985970621879e-07,
+  "checkpoint_probability_error": 0,
+  "core_artifact_bytes": 202756599,
+  "all_trial_artifact_hashes_match": true,
+  "all_trials_git_clean": true,
+  "selected_epochs_match_earliest_curve_minimum": true,
+  "reserved_test_model_evaluated": false,
+  "scope": "actual row-loss screening; no feature-benefit claim from untrained models"
+}
