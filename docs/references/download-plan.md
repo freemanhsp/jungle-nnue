@@ -1,8 +1,8 @@
 # 参考仓库下载清单
 
-依据：原始 [PROJECT_SEED.md 第 12 节](original/PROJECT_SEED.md#12-已调研的公开仓库数据入口与参考文献)。原文列出候选资源，没有要求一次下载全部仓库。以下优先级是基于当前课题方向的首批整理建议，尚未联网验证各仓库的当前可访问性。
+依据：原始 [PROJECT_SEED.md 第 12 节](original/PROJECT_SEED.md#12-已调研的公开仓库数据入口与参考文献)。原文列出候选资源，没有要求一次下载全部仓库。以下优先级是基于当前课题方向的首批整理建议，首批三个仓库已实际下载并导入，其余候选仍未取得。
 
-## 第一批：建议先下载这三个
+## 第一批：已下载并导入这三个
 
 | 仓库 | 地址 | 主要阅读目的 | 正式收录位置 |
 |---|---|---|---|
@@ -10,7 +10,7 @@
 | Stockfish NNUE PyTorch | https://github.com/official-stockfish/nnue-pytorch | 稀疏特征训练、数据管线、损失、checkpoint 和模型导出 | `reference-sources/nnue-pytorch/` |
 | scikie/doushouqi-engine | https://github.com/scikie/doushouqi-engine | 斗兽棋规则、Alpha-Beta、NNUE 和样本生成的候选参考 | `reference-sources/doushouqi-engine/` |
 
-第三个仓库在种子文档中只依据 README 列为候选，尚未验证规则完整性、训练效果或实际许可证。下载后先审计；它不是已经确定可复用的规则引擎。
+第三个仓库已做初步静态阅读，发现规则与附件冲突、训练/推理特征不一致、标签视角与随机划分问题；README 声称 MIT，但未见完整许可证文件。证据见 [源码审查](source-review.md)，当前仅作为阅读参考。
 
 ## 第二批：按后续问题补充
 
@@ -21,6 +21,8 @@
 | Stockfish | https://github.com/official-stockfish/Stockfish | 需要追溯 Pikafish 的 NNUE 上游或对照实现时 |
 | Fairy-Stockfish | https://github.com/fairy-stockfish/Fairy-Stockfish | 需要审查多棋类规则与引擎结构时 |
 | Variant NNUE tools | https://github.com/fairy-stockfish/variant-nnue-tools | 调查变体引擎的数据生成路线时 |
+
+若要继续追溯 nnue-pytorch 的完整数据与训练配方，可补充 https://github.com/vondele/nettest 。它由当前训练器文档指向，尚未加入同步清单或下载。
 
 ## 初期暂缓
 
@@ -41,4 +43,4 @@
 3. 导入前检查归档内容、大小、许可证和版本。正式快照放入主仓库 `reference-sources/`，更新 manifest 和主题到源码文件的索引，并记录排除内容。
 4. 完成 Git 提交与同步后，新设备取得主仓库即可获得已收录的快照。额外的本机下载缓存不需要随主仓库同步。
 
-ZIP 本身不一定包含 commit 信息；保留来源页面与版本记录能减少后续对照的不确定性。当前尚未下载、导入或验证上述任何第三方源码。
+ZIP 本身不一定包含 commit 信息；保留来源页面与版本记录能减少后续对照的不确定性。首批三个源码快照已导入并做初步静态阅读，其余候选未取得；没有执行第三方训练、数据生成或引擎验证。

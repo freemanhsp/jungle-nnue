@@ -1,0 +1,14 @@
+__pycache__/
+.container_home/
+env/
+build/
+build-pgo-generate/
+logs/
+testing
+libtraining_data_loader.*
+*.yaml
+pgo_data/
+bench
+bench_*
+!tests/**/*.py
+

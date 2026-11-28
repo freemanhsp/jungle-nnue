@@ -10,6 +10,7 @@
 - [测试取舍与运行入口](tests/README.md)
 - [规则和接口规范入口](docs/specs/README.md)
 - [本地参考资料索引](docs/references/README.md)
+- [首批源码的标签与训练流程审查](docs/references/source-review.md)
 - [第一批参考仓库下载清单](docs/references/download-plan.md)
 - [参考仓库克隆与更新脚本](docs/references/sync.md)
 - [重要决策](docs/decisions/README.md)
@@ -30,7 +31,7 @@ jungle-nnue/
 └── artifacts/       # 数据、权重和运行输出
 ```
 
-正式参考源码快照收录到 `reference-sources/`，随主仓库交付；相邻的 `../references/` 可暂存原始下载和额外本机资料。目前尚未取得任何参考仓库。
+正式参考源码快照收录到 `reference-sources/`，随主仓库交付；相邻的 `../references/` 可暂存原始下载和额外本机资料。已取得 Pikafish、nnue-pytorch 与 doushouqi-engine 的固定版本快照，并完成初步静态阅读；快照与审查已纳入主仓库本地提交，跨设备开发时同步主仓库即可取得。尚未运行第三方训练或引擎。
 
 取得主仓库后，可以运行 `python3 scripts/init_workspace.py` 重建外层导航与可选缓存目录；Windows 可使用 `py -3 scripts/init_workspace.py`。模板随主仓库管理，脚本保留已有文件。外层导航和暂存不影响独立阅读与开发主项目。
 
@@ -58,4 +59,4 @@ python3 scripts/sync_references.py --update
 python3 -B -m unittest discover -s tests -p 'test_reference_sync.py' -v
 ```
 
-前两行分别用于固定版本同步与显式更新，需要 Git 和可访问源仓库的网络条件。第三行运行本地 Git 集成测试，不访问外部网络。Windows 可将 `python3` 换成 `py -3`。当前未对真实参考仓库执行下载。
+前两行分别用于固定版本同步与显式更新，需要 Git 和可访问源仓库的网络条件。第三行运行本地 Git 集成测试，不访问外部网络。Windows 可将 `python3` 换成 `py -3`。首批三个参考库已下载并导入快照，固定版本见 manifest；Windows/WSL 实机执行仍待验证。

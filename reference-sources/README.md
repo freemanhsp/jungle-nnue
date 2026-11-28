@@ -1,6 +1,6 @@
 # 参考源码快照
 
-本目录用于保存选定第三方仓库的固定版本源码快照，随主项目 Git 管理。当前只有本说明，尚未导入参考源码。
+本目录用于保存选定第三方仓库的固定版本源码快照，随主项目 Git 管理。已导入 Pikafish、nnue-pytorch 与 doushouqi-engine 的固定版本快照，尚未运行第三方程序；初步阅读结果见 [源码审查](../docs/references/source-review.md)。
 
 使用 [同步脚本](../docs/references/sync.md) 可以先克隆到外层，再导入本目录。脚本为每份快照生成 `.reference-provenance.json`，记录源 commit、逐文件校验、Git 模式和实际排除内容；符号链接以原目标文本保存，子模块另行列出。
 

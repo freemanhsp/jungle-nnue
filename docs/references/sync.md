@@ -85,4 +85,4 @@ Windows PowerShell 将 `python3` 换成 `py -3`，其他参数相同。`--timeou
 python3 -B -m unittest discover -s tests -p 'test_reference_sync.py' -v
 ```
 
-当前尚未对真实外部仓库执行下载，Windows/WSL 实机验证仍待后续完成。
+2026-11-26 首次取得三个真实参考库，外层缓存与内层固定版本一致，快照文件校验通过。初步阅读结果见 [源码审查](source-review.md)；第三方程序和 Windows/WSL 实机运行仍未验证。

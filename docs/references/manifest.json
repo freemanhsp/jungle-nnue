@@ -63,43 +63,95 @@
       "id": "pikafish",
       "source_url": "https://github.com/official-pikafish/Pikafish",
       "local_path": "reference-sources/pikafish",
-      "status": "not_downloaded",
-      "commit": null,
-      "license_status": "not_reviewed",
+      "status": "imported",
+      "commit": "3063a28667d141bfb550124b76a7a74215f31d9a",
+      "license_status": "root_license_identified",
       "purpose": "NNUE inference and search implementation reference",
       "validated_for_project": false,
       "priority": "first_batch",
       "snapshot_policy": "source_docs_tests_configs_license_without_git_history_or_large_artifacts",
       "enabled": true,
-      "ref": null
+      "ref": null,
+      "downloaded_commit": "3063a28667d141bfb550124b76a7a74215f31d9a",
+      "snapshot": {
+        "commit": "3063a28667d141bfb550124b76a7a74215f31d9a",
+        "files": 133,
+        "bytes": 1999978,
+        "sha256": "dc1b3cdff8a71baaa00ee84b2762249a5db7e30e2cf0e5f10e5bf0e5f78a659d",
+        "provenance_path": "reference-sources/pikafish/.reference-provenance.json",
+        "license_files": [
+          "Copying.txt"
+        ]
+      },
+      "source_review": {
+        "status": "initial_static_review",
+        "reviewed_on": "2026-11-26",
+        "notes_path": "docs/references/source-review.md",
+        "runtime_validated": false
+      },
+      "license_summary": "GPL v3 root license identified; component-specific reuse review pending"
     },
     {
       "id": "nnue-pytorch",
       "source_url": "https://github.com/official-stockfish/nnue-pytorch",
       "local_path": "reference-sources/nnue-pytorch",
-      "status": "not_downloaded",
-      "commit": null,
-      "license_status": "not_reviewed",
+      "status": "imported",
+      "commit": "33f19756ec2decd9c9e4b4abbfacf2ea0264cef8",
+      "license_status": "root_license_identified",
       "purpose": "Sparse feature training and model export reference",
       "validated_for_project": false,
       "priority": "first_batch",
       "snapshot_policy": "source_docs_tests_configs_license_without_git_history_or_large_artifacts",
       "enabled": true,
-      "ref": null
+      "ref": null,
+      "downloaded_commit": "33f19756ec2decd9c9e4b4abbfacf2ea0264cef8",
+      "snapshot": {
+        "commit": "33f19756ec2decd9c9e4b4abbfacf2ea0264cef8",
+        "files": 227,
+        "bytes": 14290339,
+        "sha256": "fe6e62767e67d662c410e83ce524141e224f1f3fb9a324299afe91e4ed429d39",
+        "provenance_path": "reference-sources/nnue-pytorch/.reference-provenance.json",
+        "license_files": [
+          "LICENSE"
+        ]
+      },
+      "source_review": {
+        "status": "initial_static_review",
+        "reviewed_on": "2026-11-26",
+        "notes_path": "docs/references/source-review.md",
+        "runtime_validated": false
+      },
+      "license_summary": "GPL v3 root license identified; component-specific reuse review pending"
     },
     {
       "id": "doushouqi-engine",
       "source_url": "https://github.com/scikie/doushouqi-engine",
       "local_path": "reference-sources/doushouqi-engine",
-      "status": "not_downloaded",
-      "commit": null,
-      "license_status": "not_reviewed",
+      "status": "imported",
+      "commit": "272378eb0b195bbaf09cd29a57d83db1a5587824",
+      "license_status": "readme_claim_only",
       "purpose": "Candidate Jungle rules and search reference",
       "validated_for_project": false,
       "priority": "first_batch",
       "snapshot_policy": "source_docs_tests_configs_license_without_git_history_or_large_artifacts",
       "enabled": true,
-      "ref": null
+      "ref": null,
+      "downloaded_commit": "272378eb0b195bbaf09cd29a57d83db1a5587824",
+      "snapshot": {
+        "commit": "272378eb0b195bbaf09cd29a57d83db1a5587824",
+        "files": 30,
+        "bytes": 288846,
+        "sha256": "b94ebe53877b94b387ee0c73bf7cd7618ed21e412a19565bf0f3d624b8c80923",
+        "provenance_path": "reference-sources/doushouqi-engine/.reference-provenance.json",
+        "license_files": []
+      },
+      "source_review": {
+        "status": "initial_static_review",
+        "reviewed_on": "2026-11-26",
+        "notes_path": "docs/references/source-review.md",
+        "runtime_validated": false
+      },
+      "license_summary": "README claims MIT; complete license text not found in imported snapshot"
     }
   ],
   "reference_sync": {
