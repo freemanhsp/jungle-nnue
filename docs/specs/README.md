@@ -1,12 +1,12 @@
 # 规范入口
 
-当前已建立 V201 观察、开发/研究数据、F1/F2 特征、浮点模型与首次冻结保留测试规范；完整附件规则及真实增量/对弈协议仍待确定。
+当前已建立 V201 观察、开发/研究数据、F1/F2 特征、浮点模型、首次冻结保留测试及观察转移增量规范；完整附件规则、局部关系更新与对弈协议仍待确定。
 
 | 后续文档 | 应明确的内容 | 当前状态 |
 |---|---|---|
 | `ruleset-v1.md` | 地形坐标、初始摆法、移动与吃子优先级、终局与历史规则 | 待确认 |
 | `position-format.md` | 棋子、颜色、格子索引、序列化与必要历史信息 | 待设计 |
-| [features.md](features.md) | 特征语义、索引、激活条件、视角和更新机制 | F1 开发 v1；尚无真实增量更新 |
+| [features.md](features.md) | 特征语义、索引、激活条件、视角和更新机制 | F1 开发 v1；全量与首层双视角增量均已验证 |
 | [potential-captures.md](potential-captures.md) | 来源几何捕获子集与 F2 旗标 | F2 开发候选已核验；非完整规则状态 |
 | [shared-captures.md](shared-captures.md) | 128 项跨位置共享捕获关系 | 语义/模型核对及开发、冻结 test 已完成；可靠收益未确认 |
 | [research-dataset.md](research-dataset.md) | 旧材料隔离、保留 test、嵌套训练档位 | 扩充数据与结构复核已完成 |
@@ -14,6 +14,6 @@
 | [model-format.md](model-format.md) | 导出权重、版本、数值范围、推理一致性要求 | F1 浮点 JSON 与断点 v1 |
 | [training-selection.md](training-selection.md) | dev 分量等权选权重、旧配置兼容 | 三个选择/隔离用例通过 |
 | [reserved-evaluation.md](reserved-evaluation.md) | 已提交协议、冻结权重与标准库保留测试评分 | dev 核对、首次 test 与保存预测独立复算已完成 |
-| [accumulators.md](accumulators.md) | 双固定视角未激活缓存、观察转移与撤销 | 五个风险用例、真实转移几何通过；完整对照待执行 |
+| [accumulators.md](accumulators.md) | 双固定视角未激活缓存、观察转移与撤销 | 五个风险用例、十二份权重及 2,496 个转移对照通过；Python 完整路径未加速 |
 
 规范供不同语言实现共同使用。确认后的文档需区分已决定内容与待定问题，记录版本和兼容性变化。原始规则说明是需求起点，尚未解决的歧义见 [status.md](../status.md)。

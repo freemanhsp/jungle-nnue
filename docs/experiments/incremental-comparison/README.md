@@ -1,6 +1,6 @@
 # NNUE 增量计算对照
 
-日期：2026-11-29。状态：缓存、转移准备、固定协议和比较入口已建立，五个独立风险检查通过，全部 2,496 个源转移几何已核对；准备在提交后执行。起始问题：Pikafish 的双视角/增量逻辑用于当前斗兽棋模型，能保持预测不变吗，完整推理能快多少？
+日期：2026-11-29。状态：已在 9867c4a 干净工作树完成十二份权重、2,496 个转移的固定对照。输出与撤销一致，首层运算下降但 Python 完整路径未加速，见 [实际报告](results.md)、[结果](result.json) 与 [独立复核](verification.json)。起始问题：Pikafish 的双视角/增量逻辑用于当前斗兽棋模型，能保持预测不变吗，完整推理能快多少？
 
 设计依据见 [Pikafish 完整链路分析](../../references/pikafish-strategy.md)。当前模型只读取单一行棋方视角；新双视角是两份缓存，预测仍只用当前一份，不改变后层输入或模型容量。公共上下文按实际观察重算，不从一方伪造另一方的上下文。
 
@@ -45,4 +45,4 @@ python3 -B -S scripts/compare_incremental.py artifacts/data/katago-none-research
 python3 -B -S scripts/compare_incremental.py artifacts/data/katago-none-research-v2/prepared --screening artifacts/runs/shared-relations/screening-v2 --output artifacts/runs/incremental-comparison/v1
 ```
 
-只需标准库与已准备数据/导出模型，不导入训练器或 PyTorch。check-only 核对身份和真实转移，不运行模型。原始差分轨迹与计时留在 artifacts/，没有新训练或 test 推理。
+只需标准库与已准备数据/导出模型，不导入训练器或 PyTorch。check-only 核对身份和真实转移，不运行模型。原始差分轨迹与计时留在 artifacts/，没有新训练或 test 推理。v1 已存在，复现时指定新输出目录；严格复现本轮代码可使用结果所记的 9867c4a 版本，协议和模型身份仍须一致，工作树保持干净。

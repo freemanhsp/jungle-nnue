@@ -14,6 +14,6 @@ target、weight、group_id、来源、访问数、教师输出均不作为特征
 
 ## 当前计算
 
-隐藏层等于激活棋子特征对应 embedding 行的和，加 17 维公共输入的线性投影与隐藏偏置，再截断到 [0,1]。三类线性输出接 softmax，顺序为 win/loss/draw。当前每次重算稀疏和；尚无走子前后更新 accumulator 的真实增量实现。没有镜像增强、量化或搜索。
+隐藏层等于激活棋子特征对应 embedding 行的和，加 17 维公共输入的线性投影与隐藏偏置，再截断到 [0,1]。三类线性输出接 softmax，顺序为 win/loss/draw。原 CPUModel 仍逐行全量求和；另有 [双固定视角未裁剪缓存](accumulators.md) 在观察转移中加减首层、恢复原快照，保持本特征/模型语义。十二份权重的输出对照通过，当前 Python 完整路径未加速，见 [结果](../experiments/incremental-comparison/results.md)。没有镜像增强、量化或搜索。
 
 这些是 F1 开发基线的确定语义。后续 [F2 潜在一步捕获规范](potential-captures.md) 已定义为开发候选，增加 1008 个被捕获旗标索引并共用公共输入；正式实验协议仍待单独确定。

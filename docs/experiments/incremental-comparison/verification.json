@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "experiment_id": "incremental-comparison-v1",
+  "method": "Independent saved-trace and timing aggregation; original feature extraction for full row counts; no model inference or training.",
+  "git_head": "9867c4aea2555aa7920c7b1bf487377ef6a9cead",
+  "result_sha256": "d865644f6ee63e240c14c0c2228e6d9647265628a464aa5a94ac72fc974d2195",
+  "verifier_sha256": "080a01e1825b214a8ee7af4a97c9eee20bdbf21b2a34e772c56bd5577ef4900c",
+  "models_checked": 12,
+  "saved_transition_records_checked": 29952,
+  "cached_probability_vectors_compared": 89856,
+  "timing_rounds_checked": 144,
+  "source_transitions_checked": 2496,
+  "source_segments_checked": 1882,
+  "maximum_saved_probability_error": 0.0,
+  "maximum_aggregation_or_timing_identity_error": 5.684341886080802e-14,
+  "maximum_timing_probability_checksum_spread": 0.0,
+  "code_protocol_data_model_trace_hashes_match": true,
+  "test_file_opened": false,
+  "scope": "Saved forward predictions and arithmetic counts independently rechecked; root/undo/branch checks executed by the frozen runner, not reconstructed from forward traces."
+}

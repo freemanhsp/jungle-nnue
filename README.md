@@ -1,6 +1,6 @@
 # 基于 NNUE 的斗兽棋局面评估方法研究与实现
 
-本项目是本科毕业设计的研究与实现仓库。已完成观察数据适配、F1/F2 开发比较、共享关系筛选及一次冻结三组保留测试；测试有均值改善信号，可靠共享收益尚未确认。完整规则引擎、真实 NNUE 增量和搜索尚未实现。
+本项目是本科毕业设计的研究与实现仓库。已完成观察数据适配、F1/F2 开发比较、共享关系筛选及一次冻结三组保留测试；可靠共享收益尚未确认。首层双视角增量与撤销已通过真实观察转移对照，当前 Python 完整路径未加速。完整规则引擎、局部关系更新和搜索尚未实现。
 
 ## 从这里开始
 
@@ -23,6 +23,7 @@
 - [首次冻结测试：结果、判断与后续路线](docs/experiments/shared-relations/holdout-results.md)
 - [Pikafish 完整执行链路与斗兽棋迁移](docs/references/pikafish-strategy.md)
 - [单/双视角与全量/增量计算对照](docs/experiments/incremental-comparison/README.md)
+- [增量实际结果：首层节省与完整路径成本](docs/experiments/incremental-comparison/results.md)
 - [扩展资料下载器](scripts/research_download/README.md)
 - [参考仓库克隆与更新脚本](docs/references/sync.md)
 - [重要决策](docs/decisions/README.md)
@@ -34,7 +35,7 @@
 
 ```text
 jungle-nnue/
-├── src/jungle_nnue/  # 数据、F1/F2 特征、训练、推理与冻结评估
+├── src/jungle_nnue/  # 数据、特征、训练、全量/增量推理与冻结评估
 ├── engine/          # 引擎实现候选位置
 ├── tests/           # 工具、数据、特征与小型模型集成检查
 ├── scripts/         # 维护与复现脚本
