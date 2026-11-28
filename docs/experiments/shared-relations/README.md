@@ -27,3 +27,9 @@ python3 -B scripts/prepare_research.py artifacts/data/katago-none-research-v2/so
 ```
 
 [固定配置](../../../configs/experiments/shared-relations-screening-v1.json)、[共享特征](../../specs/shared-captures.md) 与 [选择规则](../../specs/training-selection.md) 已建立。四组参数为 65,859/130,371/74,051/74,091；选择规则和相关模型用例通过，准备执行 24 次实际训练。
+
+上述 v1 已完成，[逐行训练结果](row-weighted-results.md) 记录 19/24 次选 epoch0 的共同问题。按 [0006](../../decisions/0006-align-group-training.md) 另立 [v2 分量等权训练配置](../../../configs/experiments/shared-relations-screening-v2.json)，相同四组/数据/种子/预算统一对齐优化目标，原结果保留。复现 v2：
+
+```sh
+.venv/bin/python -B scripts/screen_relations.py artifacts/data/katago-none-research-v2/prepared --protocol configs/experiments/shared-relations-screening-v2.json --output artifacts/runs/shared-relations/screening-v2
+```

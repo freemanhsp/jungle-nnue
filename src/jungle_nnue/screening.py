@@ -70,6 +70,10 @@ def run_screening(dataset: Path, protocol_path: Path, output: Path, root: Path) 
     training_settings = {"schema_version": 1, "epochs": 20, "batch_size": 256, "learning_rate": .003,
                          "threads": 2, "cpu_probability_tolerance": 1e-5,
                          "selection_metric": "equal_group_cross_entropy"}
+    if protocol["experiment_id"] == "shared-relations-screening-v2":
+        training_settings["loss_weighting"] = "equal_group"
+    elif protocol["experiment_id"] != "shared-relations-screening-v1":
+        raise ValueError("unknown fixed screening version")
     if (protocol["schema_version"] != 1 or actual != expected or len(protocol["models"]) != 4
             or protocol["levels"] != ["small", "full"] or protocol["seeds"] != [1729, 1730, 1731]
             or protocol["training"] != training_settings):

@@ -28,10 +28,14 @@ def write_json(path: Path, value: dict):
 def validate_config(config: dict):
     expected = {"schema_version", "run_id", "seed", "hidden", "epochs", "batch_size",
                 "learning_rate", "threads", "cpu_probability_tolerance"}
-    if not expected <= set(config) <= expected | {"feature_schema", "selection_metric"} or config["schema_version"] != 1:
+    if not expected <= set(config) <= expected | {"feature_schema", "selection_metric", "loss_weighting"} or config["schema_version"] != 1:
         raise ValueError("unsupported training configuration")
     if "selection_metric" in config and config["selection_metric"] != "equal_group_cross_entropy":
         raise ValueError("unsupported development selection metric")
+    if config.get("loss_weighting", "row") not in ("row", "equal_group"):
+        raise ValueError("unsupported optimization weighting")
+    if config.get("loss_weighting") == "equal_group" and config.get("selection_metric") != "equal_group_cross_entropy":
+        raise ValueError("group optimization requires matching development selection")
     if config.get("feature_schema", FEATURE_SCHEMA) not in FEATURE_LAYOUTS:
         raise ValueError("unsupported training features")
     for key, lower, upper in (("hidden", 1, 4096), ("epochs", 1, 100), ("batch_size", 1, 65536),
@@ -68,9 +72,24 @@ def tensors(rows: list[dict], schema: str = FEATURE_SCHEMA) -> tuple:
     return inputs, targets, weights
 
 
-def weighted_loss(logits: torch.Tensor, targets: torch.Tensor, weights: torch.Tensor) -> torch.Tensor:
+def weighted_loss(logits: torch.Tensor, targets: torch.Tensor, weights: torch.Tensor,
+                  *, batch_mean: bool = False) -> torch.Tensor:
     rows = -(targets * logits.log_softmax(dim=1)).sum(dim=1)
-    return (rows * weights).sum() / weights.sum()
+    return (rows * weights).sum() / (len(weights) if batch_mean else weights.sum())
+
+
+def equal_group_weights(weights: torch.Tensor, group_ids: list[str]) -> torch.Tensor:
+    """Mean-one weights; every training component has identical total mass."""
+    if len(group_ids) != len(weights) or not group_ids:
+        raise ValueError("training group IDs differ from weights")
+    totals = defaultdict(float)
+    for group, value in zip(group_ids, weights.tolist()):
+        totals[group] += value
+    factors = torch.tensor([len(weights) / (len(totals) * totals[group]) for group in group_ids], dtype=weights.dtype)
+    result = weights * factors
+    if not torch.all(torch.isfinite(result)) or not torch.all(result > 0):
+        raise ValueError("group weights cannot be represented")
+    return result
 
 
 def metrics(probabilities: torch.Tensor, targets: torch.Tensor, weights: torch.Tensor,
@@ -184,13 +203,16 @@ def run_training(dataset: Path, config_path: Path, output: Path, root: Path) -> 
             consider(0, result)
     training_seconds = 0.0
     inputs, targets, weights = data["train"]
+    group_optimization = config.get("loss_weighting") == "equal_group"
+    optimization_weights = equal_group_weights(weights, group_ids["train"]) if group_optimization else weights
     for epoch in range(1, config["epochs"] + 1):
         model.train()
         step_started = time.perf_counter()
         order = torch.randperm(len(targets), generator=shuffle)
         for indices in order.split(config["batch_size"]):
             optimizer.zero_grad(set_to_none=True)
-            loss = weighted_loss(model(*(value[indices] for value in inputs)), targets[indices], weights[indices])
+            loss = weighted_loss(model(*(value[indices] for value in inputs)), targets[indices],
+                                 optimization_weights[indices], batch_mean=group_optimization)
             if not torch.isfinite(loss):
                 raise ValueError("nonfinite training loss")
             loss.backward()
@@ -216,6 +238,10 @@ def run_training(dataset: Path, config_path: Path, output: Path, root: Path) -> 
     baselines = {label: {name: metrics(prob.expand(len(split[1]), 3), split[1], split[2], group_ids.get(name))
                          for name, split in data.items()}
                  for label, prob in (("training_weighted_prior", prior), ("always_draw", draw))}
+    if group_optimization:
+        group_prior = (train_targets * optimization_weights[:, None]).sum(dim=0) / optimization_weights.sum()
+        baselines["training_equal_group_prior"] = {name: metrics(group_prior.expand(len(split[1]), 3),
+            split[1], split[2], group_ids.get(name)) for name, split in data.items()}
     output.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix=".jungle-f1-", dir=output.parent) as temporary:
         staging = Path(temporary)
@@ -282,6 +308,10 @@ def run_training(dataset: Path, config_path: Path, output: Path, root: Path) -> 
                                    "maximum_epoch": config["epochs"], "selected_dev_score": best["score"],
                                    "rule": "include epoch0; strict improvement only; earliest minimum; no test access"}
             report["last_epoch_metrics"] = last_epoch_metrics
+        if group_optimization:
+            report["optimization"] = {"weighting": "equal_group", "weight_mean": float(optimization_weights.mean()),
+                "weight_min": float(optimization_weights.min()), "weight_max": float(optimization_weights.max()),
+                "prior_wld": group_prior.tolist(), "scope": "train-only group totals; mean weighted loss per uniform batch"}
         write_json(staging / "result.json", report)
         if output.exists():
             raise ValueError("output appeared during training")

@@ -15,6 +15,14 @@ from test_capture_features import position
 ROOT = Path(__file__).resolve().parents[1]
 
 class SelectionTests(unittest.TestCase):
+    def test_equal_group_loss_matches_full_group_objective_with_mean_one_weights(self):
+        weights = training.equal_group_weights(torch.ones(3), ['a','a','b'])
+        self.assertTrue(torch.allclose(weights,torch.tensor([.75,.75,1.5])))
+        logits = torch.log(torch.tensor([[.8,.1,.1],[.8,.1,.1],[.1,.2,.7]]))
+        target = torch.tensor([[1.,0,0],[1.,0,0],[0,1.,0]])
+        expected = (-math.log(.8)-math.log(.2))/2
+        self.assertAlmostEqual(float(training.weighted_loss(logits,target,weights,batch_mean=True)),expected,places=6)
+
     def test_group_equal_metric_does_not_weight_longer_games_more(self):
         p = torch.tensor([[.8,.1,.1],[.8,.1,.1],[.1,.2,.7]], dtype=torch.float64)
         t = torch.tensor([[1.,0,0],[1.,0,0],[0,1.,0]])
