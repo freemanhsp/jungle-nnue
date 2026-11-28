@@ -50,5 +50,3 @@ def write_npz(path, rows, *, overrides=None):
     with zipfile.ZipFile(path, "w", compression=zipfile.ZIP_DEFLATED) as archive:
         for name, payload in arrays.items():
             archive.writestr(name, payload)
-
-

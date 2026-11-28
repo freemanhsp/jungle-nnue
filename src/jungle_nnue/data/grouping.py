@@ -79,5 +79,3 @@ class GameGroups:
             "top_component_row_counts": sorted(rows.values(), reverse=True)[:10],
             "scope": "sample only; board-only grouping includes x-reflection and ignores history/context, conservatively",
         }
-
-
