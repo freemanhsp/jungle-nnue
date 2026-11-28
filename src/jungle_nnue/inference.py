@@ -6,10 +6,11 @@ import json
 import math
 from pathlib import Path
 
-from .features import COMMON_GLOBALS, FEATURE_LAYOUTS, FEATURE_SCHEMA, F2_FEATURE_SCHEMA, RULES, extract_features
+from .features import COMMON_GLOBALS, FEATURE_LAYOUTS, FEATURE_SCHEMA, F2_FEATURE_SCHEMA, SHARED_FEATURE_SCHEMA, RULES, extract_features
 
 MODEL_SCHEMA = "jungle-f1-float-json-v1"
-MODEL_SCHEMAS = {FEATURE_SCHEMA: MODEL_SCHEMA, F2_FEATURE_SCHEMA: "jungle-f2-float-json-v1"}
+MODEL_SCHEMAS = {FEATURE_SCHEMA: MODEL_SCHEMA, F2_FEATURE_SCHEMA: "jungle-f2-float-json-v1",
+                 SHARED_FEATURE_SCHEMA: "jungle-f2-shared-float-json-v1"}
 
 
 class CPUModel:

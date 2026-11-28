@@ -6,6 +6,8 @@
 
 F1 schema 为 `jungle-f1-float-json-v1`、feature_schema 为 [F1 v1](features.md)；F2 schema 为 `jungle-f2-float-json-v1`、feature_schema 为 [F2 v1](potential-captures.md)。二者严格匹配，必需字段包含 hidden、rules、classes=`[win,loss,draw]`、activation=`clip_0_1`、source_dtype=`float32` 与 weights；provenance 记录原断点哈希、开发集 manifest 哈希和 epoch。非当前规则、schema 不匹配、维度错误、非有限权重拒绝加载。
 
+[共享捕获关系](shared-captures.md) feature_schema 为 jungle-f2-shared-capture-context-v1，JSON schema 为 jungle-f2-shared-float-json-v1。查表 N=1136，其余字段及断点格式相同。共享关系 H64 为 74,051 参数，近似容量对照 F1-H72 为 74,091；旧两种 schema 保持兼容。
+
 | weights 字段 | 形状 | 含义 |
 | --- | --- | --- |
 | pieces | N×H | 稀疏查表行；F1 N=1008，F2 N=2016（位置加旗标） |

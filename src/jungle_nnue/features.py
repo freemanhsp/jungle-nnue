@@ -7,12 +7,14 @@ import math
 
 FEATURE_SCHEMA = "jungle-f1-piece-square-context-v1"
 F2_FEATURE_SCHEMA = "jungle-f2-potential-capture-context-v1"
+SHARED_FEATURE_SCHEMA = "jungle-f2-shared-capture-context-v1"
 PIECE_FEATURES = 1008
 COMMON_GLOBALS = 17
 MAX_ACTIVE = 16
 RULES = {"scoring": 0, "draw": "draw", "loop": "none"}
 FEATURE_LAYOUTS = {FEATURE_SCHEMA: (PIECE_FEATURES, MAX_ACTIVE),
-                   F2_FEATURE_SCHEMA: (2 * PIECE_FEATURES, 2 * MAX_ACTIVE)}
+                   F2_FEATURE_SCHEMA: (2 * PIECE_FEATURES, 2 * MAX_ACTIVE),
+                   SHARED_FEATURE_SCHEMA: (PIECE_FEATURES + 128, MAX_ACTIVE * 5)}
 
 
 @dataclass(frozen=True)
@@ -54,10 +56,16 @@ def extract_features(record: dict, schema: str = FEATURE_SCHEMA) -> Features:
     if len(context) != COMMON_GLOBALS or not all(math.isfinite(v) for v in context):
         raise ValueError("common context must contain 17 finite values")
     threat_ids = ()
-    if schema == F2_FEATURE_SCHEMA:
+    if schema in (F2_FEATURE_SCHEMA, SHARED_FEATURE_SCHEMA):
         from .captures import potential_captures
-        victims = {target for _, target in potential_captures(board)}
-        threat_ids = tuple(PIECE_FEATURES + (0 if board[square] > 0 else 8) * 63
-                           + (abs(board[square]) - 1) * 63 + square
-                           for square in sorted(victims))
+        pairs = potential_captures(board)
+        if schema == F2_FEATURE_SCHEMA:
+            victims = {target for _, target in pairs}
+            threat_ids = tuple(PIECE_FEATURES + (0 if board[square] > 0 else 8) * 63
+                               + (abs(board[square]) - 1) * 63 + square
+                               for square in sorted(victims))
+        else:
+            threat_ids = tuple(sorted({PIECE_FEATURES + (0 if board[target] > 0 else 64)
+                                      + (abs(board[attacker]) - 1) * 8 + abs(board[target]) - 1
+                                      for attacker, target in pairs}))
     return Features(tuple(ids), context, threat_ids, schema)

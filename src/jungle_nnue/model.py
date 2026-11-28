@@ -20,6 +20,8 @@ def feature_batch(features: list[Features]) -> tuple[torch.Tensor, torch.Tensor,
     mask = torch.zeros((len(features), maximum), dtype=torch.float32)
     for row, feature in enumerate(features):
         count = len(feature.active_ids)
+        if count > maximum:
+            raise ValueError("active feature count exceeds schema bound")
         ids[row, :count] = torch.tensor(feature.active_ids, dtype=torch.long)
         mask[row, :count] = 1
     context = torch.tensor([f.common_globals for f in features], dtype=torch.float32)
