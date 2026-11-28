@@ -4,7 +4,7 @@
 
 [同步脚本说明](sync.md) 提供批量克隆、更新与固定版本导入命令。外层 `../references/repos/` 保留 Git 克隆以便更新，内层快照提供稳定阅读与交付。
 
-首批三个仓库已导入并完成初步静态阅读，重点结论与源码入口见 [源码审查](source-review.md)。
+首批三个仓库的标签与特征阅读见 [源码审查](source-review.md)。2026-11-29 新下载包的状态、优先级、规则与数据格式、框架接入见 [新资源审查](resource-review.md) 和 [资源清单](resource-inventory.json)。已补充 KataGo-AnimalChess、MistyJungle、gaieepo/doushouqi 和 netcan/AnimalChess 四份源码快照；数据与发布包的完整状态以新清单为准。
 
 ## 已有资料
 
@@ -26,7 +26,7 @@ rg -n '7-3|17-5|陷阱' docs/references/original/斗兽棋规则说明.md
 
 ## 正式源码快照配置
 
-以下三个仓库已实际下载、导入，固定版本的文件校验通过。下表是默认收录配置，实时状态以 manifest、实际文件和 `sync_references.py status` 为准。固定 commit 见 manifest，具体阅读入口见源码审查；运行效果与完整适用性仍待验证。
+下表列首批三个仓库，新四库见资源审查；七份正式快照均有固定版本与文件校验。下表是默认收录配置，实时状态以 manifest、实际文件和 `sync_references.py status` 为准。固定 commit 见 manifest，具体阅读入口见源码审查；运行效果与完整适用性仍待验证。
 
 | 候选 | 来源 | 相对主项目的收录路径 | 用途 | 优先级 |
 |---|---|---|---|---|
@@ -39,3 +39,15 @@ rg -n '7-3|17-5|陷阱' docs/references/original/斗兽棋规则说明.md
 正式快照随主仓库传递，组织约定见 [reference-sources/README.md](../../reference-sources/README.md)。初始化脚本只生成外层导航和可选暂存目录，不自动下载源码。三个快照已在 2026-11-29 纳入主仓库本地提交，同步主仓库即可迁移到其他设备。
 
 本次整理没有重新验证种子文档中的公开来源声明。第三方实现和学习资料不能作为本项目已实现、已验证或已取得效果的证据。
+
+## 新资料的离线入口
+
+- [扩展资源审查](resource-review.md)：原始问题、资源优先级、实际数据字段、规则冲突与项目接入。
+- [资源清单](resource-inventory.json) 与 [完整源码版本](source-versions.json)：成功、失败、来源与校验。
+- [2013 复杂度论文](papers/2013_Complexity_and_Retrograde_Analysis.pdf) 与 [文本](text/2013_Complexity_and_Retrograde_Analysis.txt)，8 页。
+- [2014 残局论文](papers/2014_Endgame_Analysis_of_Dou_Shou_Qi.pdf) 与 [文本](text/2014_Endgame_Analysis_of_Dou_Shou_Qi.txt)，5 页。
+- [2013 演示](papers/2013_Complexity_presentation.pdf)。
+- [对战技术报告文本](web-text/katago_vs_misty.txt)、[Misty 引擎报告文本](web-text/misty_jungle_engine.txt)、[规则页文本](web-text/mistboard_rules.txt)。
+- [200 局原始记录](matches/katago-vs-misty-2026-09-21.jsonl)、[分片统计](sample-analysis.json)、[实际自对弈配置](dataset-selfplay.cfg)。
+
+新归档仅用于资料阅读；网页、棋谱、论文的再分发许可尚未确认，数据声明与源码许可不能自动授予发布权重的复用许可。

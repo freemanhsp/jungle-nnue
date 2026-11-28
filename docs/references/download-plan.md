@@ -1,6 +1,6 @@
 # 参考仓库下载清单
 
-依据：原始 [PROJECT_SEED.md 第 12 节](original/PROJECT_SEED.md#12-已调研的公开仓库数据入口与参考文献)。原文列出候选资源，没有要求一次下载全部仓库。以下优先级是基于当前课题方向的首批整理建议，首批三个仓库已实际下载并导入，其余候选仍未取得。
+依据：原始 [PROJECT_SEED.md 第 12 节](original/PROJECT_SEED.md#12-已调研的公开仓库数据入口与参考文献)。原文列出候选资源，没有要求一次下载全部仓库。以下优先级是基于当前课题方向的首批整理建议，首批三个仓库已实际下载并导入。2026-11-29 又运行用户提供的扩展包，新增四份正式源码；以下候选优先级保留初次整理背景，最新状态见 [资源审查](resource-review.md)。
 
 ## 第一批：已下载并导入这三个
 
@@ -28,13 +28,13 @@
 
 - `official-pikafish/Networks`：权重不能直接用于斗兽棋，当前需要先读源码。
 - `official-pikafish/pikafish-nnue-pytorch`：种子文档注明可能不公开，不能默认可下载；先使用 Stockfish 公开训练器作为参考。
-- `gaieepo/doushouqi`、`Tynab/animal-chess`：原文列为 AlphaZero 或其他深度学习路线参考，当前 NNUE 主线没有要求先准备它们。
-- KataGo-AnimalChess 数据与 OpenML 两棋子残局数据：属于数据候选，不是本轮源码下载清单。数据与模型另行确定格式、规模及用途。
+- `gaieepo/doushouqi` 已于 2026-11-29 取得，作为次级接口参考；`Tynab/animal-chess` 仍暂缓：原文列为 AlphaZero 或其他深度学习路线参考，当前 NNUE 主线没有要求先准备它们。
+- KataGo-AnimalChess 数据已按用户扩展清单尝试下载并读取有限分片，状态见资源清单；OpenML 两棋子残局数据仍未取得。数据适用性与模型路线均未冻结。
 - `ynasu87/nnue`：NNUE 原始脉络资料，论文理论追溯时可补充；本地已有两份 NNUE 学习资料。
 
 ## 下载与交接
 
-若下一步要核查斗兽棋的求解范围，优先补充种子文档列出的 Endgame Analysis of Dou Shou Qi（https://arxiv.org/abs/1604.07312）及 OpenML 双棋子残局数据说明。当前没有取得论文正文或数据，也没有确认完整初始局面已求解；核查问题与证据边界见 [研究问题](../experiments/research-questions.md)。此项是专题资料候选，不自动加入源码同步清单或启动下载。
+若下一步要核查斗兽棋的求解范围，优先补充种子文档列出的 Endgame Analysis of Dou Shou Qi（https://arxiv.org/abs/1604.07312）及 OpenML 双棋子残局数据说明。2026-11-29 已取得该论文正文，确认其范围至四子残局；OpenML 数据仍未取得，也没有确认完整初始局面已求解；核查问题与证据边界见 [研究问题](../experiments/research-questions.md)。此项是专题资料候选，不自动加入源码同步清单或启动下载。
 
 推荐使用 [参考同步脚本](sync.md)：从主项目运行 `python3 scripts/sync_references.py`，按 manifest 批量浅克隆到外层，再导出固定版本到内层。重复运行保持已固定版本，`--update` 显式获取新版。后续需要新增仓库时维护 manifest 即可。Windows 使用 `py -3`。
 
@@ -45,4 +45,4 @@
 3. 导入前检查归档内容、大小、许可证和版本。正式快照放入主仓库 `reference-sources/`，更新 manifest 和主题到源码文件的索引，并记录排除内容。
 4. 完成 Git 提交与同步后，新设备取得主仓库即可获得已收录的快照。额外的本机下载缓存不需要随主仓库同步。
 
-ZIP 本身不一定包含 commit 信息；保留来源页面与版本记录能减少后续对照的不确定性。首批三个源码快照已导入并做初步静态阅读，其余候选未取得；没有执行第三方训练、数据生成或引擎验证。
+ZIP 本身不一定包含 commit 信息；保留来源页面与版本记录能减少后续对照的不确定性。已有七份正式源码快照，全部外部下载状态见资源清单。KataGo 数据和发布包另有校验记录；没有执行第三方训练、数据生成或引擎验证。
