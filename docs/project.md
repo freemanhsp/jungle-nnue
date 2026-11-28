@@ -34,7 +34,9 @@
 
 ## 接下来需要讨论
 
-[已执行的数据适配](experiments/data-adaptation/README.md) 表明 100,000 行可还原为观察，完整附件历史不能恢复。用户现已认可先做外部规则下的离线特征比较，开发口径固定为 scoring=0、DRAW、NONE，见 [0003 决策](decisions/0003-offline-development-task.md)。跨时期补抽与分组开发集已完成，[F1 开发闭环](experiments/f1-development/README.md) 已有实现入口；特殊历史规则后续需扩展状态与对应数据，不保证只加开关即可。
+[已执行的数据适配](experiments/data-adaptation/README.md) 表明 100,000 行可还原为观察，完整附件历史不能恢复。用户现已认可先做外部规则下的离线特征比较，开发口径固定为 scoring=0、DRAW、NONE，见 [0003 决策](decisions/0003-offline-development-task.md)。跨时期补抽、分组开发集及 [F1 小闭环](experiments/f1-development/results.md) 已验收；特殊历史规则后续需扩展状态与对应数据，不保证只加开关即可。
+
+[论文实验路线与阶段复盘](experiments/roadmap.md) 汇总后续 F2 开发、正式数据/协议、受控比较、实现成本与论文交付的建议顺序，并说明如何根据证据修订。它是讨论版路线，尚未冻结 F2 或正式规则。
 
 重新审查原规划后的问题与候选调整见 [实验方案审查](experiments/plan-review.md)，尚未将这些建议确认为正式实验协议。
 
