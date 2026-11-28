@@ -1,6 +1,6 @@
 # 基于 NNUE 的斗兽棋局面评估方法研究与实现
 
-本项目是本科毕业设计的研究与实现仓库。当前已建立目录、文档入口和本地参考资料归档；规则引擎、特征提取、训练、推理和实验尚未实现。
+本项目是本科毕业设计的研究与实现仓库。当前已建立目录、文档和参考资料，以及有限分片的数据适配检查；规则引擎、特征提取、训练和推理尚未实现。
 
 ## 从这里开始
 
@@ -14,6 +14,7 @@
 - [首批源码的标签与训练流程审查](docs/references/source-review.md)
 - [参考资料下载清单](docs/references/download-plan.md)
 - [新资源优先级、数据适配与项目接入](docs/references/resource-review.md)
+- [已执行的数据适配、筛选统计与路线结论](docs/experiments/data-adaptation/README.md)
 - [扩展资料下载器](scripts/research_download/README.md)
 - [参考仓库克隆与更新脚本](docs/references/sync.md)
 - [重要决策](docs/decisions/README.md)
@@ -25,11 +26,11 @@
 
 ```text
 jungle-nnue/
-├── src/jungle_nnue/  # Python 包骨架
+├── src/jungle_nnue/  # Python 包；data/ 为观察数据适配与审计
 ├── engine/          # 引擎实现候选位置
-├── tests/           # 本地工具集成测试与测试约定
+├── tests/           # 本地工具、数据适配测试与测试约定
 ├── scripts/         # 维护与复现脚本
-├── configs/         # 实验配置，尚无可运行配置
+├── configs/         # 有限数据审计配置；尚无训练配置
 ├── docs/            # 目标、状态、规范、决策、实验和资料
 ├── reference-sources/ # 随 Git 交付的第三方源码快照
 └── artifacts/       # 数据、权重和运行输出
@@ -49,9 +50,24 @@ source .venv/bin/activate
 python -m pip install -e .
 ```
 
-以上为包安装方式，尚未在独立虚拟环境验证；安装可能需要联网取得构建依赖。当前包只有占位入口，尚无训练 CLI、搜索程序或算法测试入口。实际命令建立后在此更新。
+以上为包安装方式，尚未在独立虚拟环境验证；安装可能需要联网取得构建依赖。当前数据适配 CLI 可直接从源码运行，只使用标准库；尚无训练 CLI 或搜索程序。
 
 Windows 原生环境、WSL 和 Mac 分别建立虚拟环境；PowerShell 的命令与同步方式见 [跨设备说明](docs/setup.md)。
+
+## 有限数据适配
+
+已取得本机分片后，可运行：
+
+```sh
+python3 -B scripts/audit_dataset.py \
+  ../references/research/samples/03FB68C6F5EC64F9.npz \
+  ../references/research/samples/1F4A349056982E75.npz \
+  --output artifacts/runs/data-adaptation/new-audit
+
+PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_katago_v201.py' -v
+```
+
+不依赖 NumPy、PyTorch 或联网；输出目录必须是新目录。输入路径可换成设备上的实际文件位置；初始化脚本不自动提供大数据。两份分片 100,000 行已完成观察解码，筛出多个外部规则候选；17-5/7-3 的适用性缺口及进入训练的条件见 [结论报告](docs/experiments/data-adaptation/README.md)。
 
 PDF 文本提取脚本及其 macOS 使用方法见 [scripts/README.md](scripts/README.md)。原始文件校验值和资料版本见 [manifest.json](docs/references/manifest.json)。
 

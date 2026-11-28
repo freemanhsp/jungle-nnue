@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "max_rows_per_file": 50000,
+  "examples_per_profile": 3,
+  "exclude_hit_turn_limit": true,
+  "require_standard_inventory": true,
+  "require_main_game": true,
+  "profiles": [
+    {"name": "scoring0-draw-seventhree", "scoring": 0, "draw": "draw", "loop": "seventhree"},
+    {"name": "scoring0-draw-none", "scoring": 0, "draw": "draw", "loop": "none"},
+    {"name": "scoring0-draw-repeatend", "scoring": 0, "draw": "draw", "loop": "repeatend"},
+    {"name": "scoring0-draw-twoone", "scoring": 0, "draw": "draw", "loop": "twoone"},
+    {"name": "scoring0-draw-fivetwo", "scoring": 0, "draw": "draw", "loop": "fivetwo"}
+  ]
+}

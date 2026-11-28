@@ -2,7 +2,7 @@
 
 更新日期：2026-11-29。范围：内层主仓库已归档的资料，以及当前外层 references/ 实际存在的源码、数据、发布包和下载记录。正文按资源编目，同一份资料的 ZIP、解压目录、内层副本和提取文本不重复算作独立研究成果。
 
-当前可以开始阅读、讨论设计和做小规模适配；尚无第三方引擎的本机运行验证、我们的训练结果或棋力结果。下表的用途是研究建议，不能将“文件完整”解释为“适合直接采用”。
+当前已执行两份分片的小规模语义适配，见 [结论](../experiments/data-adaptation/README.md)；尚无第三方引擎的本机运行验证、我们的训练结果或棋力结果。下表的用途是研究建议，不能将“文件完整”解释为“适合直接采用”。
 
 ## 1. 怎样理解位置与查验状态
 
@@ -41,7 +41,7 @@
 | S01 Pikafish，3063a28667d1 | [README](../../reference-sources/pikafish/README.md)、[累加器](../../reference-sources/pikafish/src/nnue/nnue_accumulator.cpp) | NNUE 推理、动态攻击关系、增量更新与搜索接入；主参考 | 已定位 FullThreats、评估/搜索接口；根 GPL v3，组件复用另审 | 中国象棋规则和网络不能直接给斗兽棋评分；发布网络的完整数据/配方未还原 |
 | S02 nnue-pytorch，33f19756ec2d | [README](../../reference-sources/nnue-pytorch/README.md)、[模型](../../reference-sources/nnue-pytorch/model/nnue.py) | 稀疏训练、标签映射、损失、导出；主参考 | 已核对 score/outcome 混合目标、关系特征和验证设置；根 GPL v3 | 加载器面向国际象棋；斗兽棋接口需要适配；完整生产流程仍缺 nettest |
 | S03 scikie/doushouqi-engine，272378eb0b19 | [README](../../reference-sources/doushouqi-engine/README.md)、[特征](../../reference-sources/doushouqi-engine/src/nnue_features.py) | 查看小型 NNUE 流程和已有问题；对照参考 | 静态检查发现训练/推理特征、标签视角、划分和激活不一致；README 声称 MIT，未见完整许可 | 规则也与附件冲突，教师受本机权重影响；当前不作为可信训练器或规则基准 |
-| S04 KataGomo AnimalChess2025，f7743af9e29b | [README](../../reference-sources/katago-animalchess/README.md)、[输入](../../reference-sources/katago-animalchess/cpp/neuralnet/nninputs.cpp)、[目标](../../reference-sources/katago-animalchess/cpp/dataio/trainingwrite.cpp) | 现成数据适配、规则变体、CNN/MCTS 标签解释；当前重点 | 已核对 V201 空间/全局输入、阶段、软目标、和棋效用和格式旧指针；MIT，内置组件有独立许可 | 历史状态恢复、单一规则筛选、固定效用与数据划分待做；不是 NNUE 实现 |
+| S04 KataGomo AnimalChess2025，f7743af9e29b | [README](../../reference-sources/katago-animalchess/README.md)、[输入](../../reference-sources/katago-animalchess/cpp/neuralnet/nninputs.cpp)、[目标](../../reference-sources/katago-animalchess/cpp/dataio/trainingwrite.cpp) | 现成数据适配、规则变体、CNN/MCTS 标签解释；当前重点 | 已核对 V201、上下翻转、同种多子、主对局/旁路目标和公共上下文；MIT，内置组件有独立许可 | 已实现观察适配与候选筛选；完整附件历史不可恢复，正式效用/规则与划分尚未冻结；不是 NNUE 实现 |
 | S05 MistyJungle，3b2babb54391 | [README](../../reference-sources/misty-jungle/README.md)、[评估/搜索](../../reference-sources/misty-jungle/jungle_rust/src/engine.rs)、[CLI](../../reference-sources/misty-jungle/jungle-engine/src/main.rs) | 手工教师、带分数搜索接口、小残局参考；当前重点 | 已读 eval_hand/可选 eval_net、节点与深度接口、残局功能；根 MIT | 规则、计步和完整循环历史不同；须固定 no-net/no-tablebase 等配置并运行核验 |
 | S06 gaieepo/doushouqi，3dee20adcd0a | [README](../../reference-sources/doushouqi-alphazero/README.md)、[Position](../../reference-sources/doushouqi-alphazero/cpp/core/position.h) | Bagheera 派生 C++ 状态、do/undo、Python 桥接；次级参考 | 已初读状态与 AlphaZero 接口；未找到根许可证 | 不等于已取得 Bagheera 原版；代码复用许可、规则和运行仍未确认 |
 | S07 netcan/AnimalChess，3db39ceb4fae | [README](../../reference-sources/netcan-animalchess/README.md)、[棋盘](../../reference-sources/netcan-animalchess/core/src/board.rs) | Rust 规则/搜索与 policy-value 接口比较；次级参考 | 已初读结构；根 MIT | nightly/旧依赖、规则、数据和训练配方未验证；不作为当前实现基础 |
@@ -94,7 +94,7 @@ P03 与 P04 研究不同规则对象，“四子”与“五子”不能直接�
 | 编号 / 资源 | 本地入口 | 可以用来做什么 | 已查验 | 仍待调查 |
 |---|---|---|---|---|
 | D01 sigmoid/katago-animalchess-2025 完整自弈数据 | [selfplay.zip](../../../references/research/datasets/katago-animalchess-2025/selfplay.zip)、[验证记录](dataset-verification.json) | 候选局面与监督标签；先做少量适配闭环 | 固定 revision b327bb2a17fffb306b01514adc2115dba9f681e4；12,633,119,439 字节，完整 SHA256 与官方元信息一致；目录有 2327 NPZ、117 cfg | 未全量展开数组或检查每行合法性；混合规则、软目标、效用和历史需适配，不是已经清洗好的 NNUE 数据 |
-| D02 两份完整 NPZ 样本 | [03FB68C6F5EC64F9.npz](../../../references/research/samples/03FB68C6F5EC64F9.npz)、[1F4A349056982E75.npz](../../../references/research/samples/1F4A349056982E75.npz)、[统计](sample-analysis.json) | 开发字段解释、筛选和 F1/F2 共同状态转换 | 两个成员 CRC/哈希核对；实际读各 50,000 行，共 100,000；发现 45,031 条 stage=1 中间状态 | 统计只代表两个分片，不代表全数据分布；stage=0 筛选、规则/历史恢复和防泄漏划分尚未实现 |
+| D02 两份完整 NPZ 样本 | [03FB68C6F5EC64F9.npz](../../../references/research/samples/03FB68C6F5EC64F9.npz)、[1F4A349056982E75.npz](../../../references/research/samples/1F4A349056982E75.npz)、[初始统计](sample-analysis.json)、[适配报告](../experiments/data-adaptation/README.md) | 开发字段解释、筛选和 F1/F2 共同观察转换 | 100,000 行观察解码通过；45,031 行 stage=1，22,713 行同种多子；五个外部规则候选合计 5,436 行 | 只代表两个早期分片；有规则/历史缺口，候选分组统计已完成，正式训练划分尚未建立 |
 | D03 数据卡与元信息 | [数据卡](../../../references/research/datasets/katago-animalchess-2025/README.md)、[归档验证](dataset-verification.json) | 来源、声明许可、格式代码指针和版本追溯 | 数据卡声明 Apache 2.0，指向 230d8f55e21554b0cb8be7c4acbe9cad3ed9f0b6 | 介绍简略，不提供完整配方；许可声明和代码指针不足以确认所有标签语义或权重复用许可 |
 | D04 全部 117 份生成 cfg 与一份原始配置 | [配置统计](config-analysis.json)、[selfplay.cfg](dataset-selfplay.cfg) | 记录训练阶段、规则分布与标注预算 | 已读取 117 cfg 的相关字段：89 份 200/50 visits，28 份 400/150，validationProp 全 0 | 最大配置值不是每行实际访问数；需要另设计独立划分；示例源码配置不能当真实生成配置 |
 | D05 数据卡旧 commit 的四份格式源码 | [来源记录](resource-inventory.json)、[旧输入](../../../references/research/dataset-generation-source/cpp/neuralnet/nninputs.cpp)、[旧写入](../../../references/research/dataset-generation-source/cpp/dataio/trainingwrite.cpp) | 核对旧数据与内层当前输入/标签定义 | nninputs.cpp/h、trainingwrite.cpp/h 与 S04 对应四文件逐字节一致 | 四文件相同不能证明整套生成程序、构建或参数相同；旧代码版本与当前源码 pin 分开记录 |
@@ -166,7 +166,8 @@ A01 不是 P04 的简化游戏五子库，也不是 Bagheera 27 个文件的完�
 | 补回资源审查 | [recovered-resource-review.md](recovered-resource-review.md) | 发布模型版本、CPU 替换、简化游戏/求解边界与源码依赖；未运行 |
 | 原方案审查 | [plan-review.md](../experiments/plan-review.md) | 原始规划的目标、标签、公平对照和实施顺序缺口；建议未全部定案 |
 | 实验候选路线 | [design-options.md](../experiments/design-options.md) | 初始问题与当前回答、监督/F2/容量/评价取舍；不是冻结的实验计划 |
-| 新资源对方向与流程的影响 | [resource-impact.md](../experiments/resource-impact.md) | 基于当前已取得资源的候选监督优先级、特征文献先例与下一步产物；保持主线，未开始适配或训练 |
+| 新资源对方向与流程的影响 | [resource-impact.md](../experiments/resource-impact.md) | 基于当前已取得资源的候选监督优先级、特征文献先例与下一步产物；保持主线，已补充后续适配结论入口 |
+| 有限数据适配执行记录 | [报告](../experiments/data-adaptation/README.md)、[统计](../experiments/data-adaptation/summary.json)、[规范](../specs/katago-v201-adapter.md) | 固定格式观察还原、候选数量、来源/标签/上下文、部分历史缺口和对局/镜像族分析；未建立正式训练集 |
 | 论文问题与范围说明 | [research-questions.md](../experiments/research-questions.md) | 研究贡献、追加棋力要求时的复用、求解声明，以及 LLM/多模态问题；后者不在本课题范围 |
 | 当前目标、状态与规范入口 | [project.md](../project.md)、[status.md](../status.md)、[specs](../specs/README.md) | 判断已实现与待定内容的入口；当前仍在实验设计讨论，没有规则/特征/训练算法实现 |
 
@@ -179,6 +180,7 @@ A01 不是 P04 的简化游戏五子库，也不是 Bagheera 27 个文件的完�
 | 参考同步 / ZIP 导入工具 | [同步说明](sync.md)、[同步脚本](../../scripts/sync_references.py)、[导入脚本](../../scripts/import_reference_archive.py) | 固定源码版本、状态核验、保护已有修改与首次 ZIP 导入 | 已有 10 个 Git 与 4 个 ZIP 本地用例通过；不等于第三方代码测试通过 |
 | PDF 文本提取 | [脚本](../../scripts/extract_pdf_text.swift)、[说明](../../scripts/README.md) | macOS PDFKit 逐页提取，可搜索且不修改原件 | O03/O04 重提取字节一致，P01/P03/P04 有文本与页数；图表/公式可能缺失，不是跨平台 PDF 工具 |
 | NPZ 有限格式检查器 | [inspect_research_npz.py](../../scripts/research_download/inspect_research_npz.py) | 用标准库读取 V201 数值数组，统计有限分片 | 实际读 D02 的 10 万行；不反序列化 pickle；不是生产训练读取器 |
+| V201 语义适配审计 | [audit_dataset.py](../../scripts/audit_dataset.py)、[包内模块](../../src/jungle_nnue/data/katago_v201.py) | 流式读取、观察还原、候选过滤、分组统计和样例 | 标准库实现；9 个小用例及两个分片 100,000 行观察检查通过；不恢复完整 GameState |
 | 跨设备工作区初始化 | [init_workspace.py](../../scripts/init_workspace.py)、[setup.md](../setup.md) | 从内层仓库重建外层导航与可选目录 | Mac 首次/重复执行、路径改名/空格、保留已有文件等已验证；Windows/WSL 尚未实机验证 |
 | 补回原资料包与来源清单 | [原 ZIP](../../../references/jungle-chess-recovered-resources.zip)、[README](../../../references/jungle-chess-recovered-resources/README.md)、[manifest](../../../references/jungle-chess-recovered-resources/manifest.json)、[SHA256SUMS](../../../references/jungle-chess-recovered-resources/SHA256SUMS.txt) | 五份原始文件的取得说明与整体交接 | 五份原件、外层/内层 ZIP 已核验；本机未重新联网确认来源声明 |
 | 工具测试约定与入口 | [tests/README.md](../../tests/README.md) | 区分工具验证、算法验证和慢实验；按独立风险选择测试 | 14 个参考工具测试已有通过记录；本轮文档整理未新增或重跑测试 |

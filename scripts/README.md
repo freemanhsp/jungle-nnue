@@ -24,7 +24,7 @@ swift -module-cache-path /private/tmp/jungle-nnue-swift-cache \
 
 脚本原子替换指定文本输出，不修改 PDF。图表、图片和部分公式的排版可能无法体现在提取文本中，需要回看原件。重新提取后核对页数，并更新 `docs/references/manifest.json` 中提取文本的校验值。
 
-数据检查、样本生成、实验执行与结果汇总脚本均尚未实现，待相应模块建立后加入。
+`audit_dataset.py` 调用包内 `data/` 模块完成 V201 观察数据适配检查。传入 NPZ、`--config`（可选）和新的 `--output` 目录，输出统计和少量原始字段样例。无需第三方依赖或联网；命令及已知规则边界见 [数据适配报告](../docs/experiments/data-adaptation/README.md)。样本生成、训练和评测脚本尚未实现。
 
 research_download/ 保存用户提供下载包的维护副本，默认下载到外层 references/research/，支持分类续跑、固定数据版本与校验，详见 [下载器说明](research_download/README.md)。
 

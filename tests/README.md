@@ -42,7 +42,15 @@ python3 -B -m unittest discover -s tests -p 'test_reference_sync.py' -v
 
 ZIP 导入验证：`python3 -B -m unittest discover -s tests -p 'test_reference_archive.py' -v`。四个用例覆盖字节与重复导入、归档/版本错误、路径穿越/大小写冲突、已有修改保护。全体参考工具的快速回归可用 `python3 -B -m unittest discover -s tests -p 'test_reference*.py' -v`，本机本轮 14 个用例约 5.5 秒通过。
 
-规则、特征、训练和推理的算法测试尚未建立，后续选择其测试入口。
+V201 观察数据适配检查（源码检出时指定包路径；安装主包后可省略 PYTHONPATH）：
+
+```sh
+PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_katago_v201.py' -v
+```
+
+9 个小用例覆盖手工局面的视角/坐标、位填充/碰撞/水域、规则/部分历史、阶段、标签/元数据、镜像族、同种多子、固定数值容器和一次端到端筛选/分组；本机约 0.02 秒。无需真实下载分片、NumPy 或 PyTorch。PowerShell 未安装包时先设置 `$env:PYTHONPATH = 'src'`。
+
+真实分片的逐行审计属于有界数据检查，用独立 CLI 按需运行，见 [报告](../docs/experiments/data-adaptation/README.md)，不把大数据扫描加入默认单元测试。规则、特征、训练和推理的算法测试尚未建立。
 
 后续优先验证规则与状态恢复、特征索引、数据与标签质量、模型学习能力、保存与加载、训练与推理一致性。适用阶段依实际实现确定。
 
