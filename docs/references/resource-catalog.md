@@ -69,7 +69,7 @@
 |---|---|---|---|---|
 | P01 2013 Complexity and Retrograde Analysis，8 页 | [PDF](papers/2013_Complexity_and_Retrograde_Analysis.pdf) / [文本](text/2013_Complexity_and_Retrograde_Analysis.txt) | 复杂度、残局逆向分析、相关研究 | 文件哈希、提取页数已查；已核对复杂度结论的对象 | 广义/可变规模结论不能直接证明固定 7×9 实例的复杂度，更不是完整求解证明 |
 | P02 2013 配套演示 | [PDF](papers/2013_Complexity_presentation.pdf) | 阅读论文时辅助理解图示与研究流程 | 文件完整性已核对 | 尚未逐页深入审查；无单独文本副本，具体技术以论文正文为主 |
-| P03 Endgame Analysis of Dou Shou Qi，5 页 | [PDF](papers/2014_Endgame_Analysis_of_Dou_Shou_Qi.pdf) / [文本](text/2014_Endgame_Analysis_of_Dou_Shou_Qi.txt) | 标准斗兽棋至四子残局、真值评价和求解边界 | 已核对正文范围和 stalemate 判和口径；哈希与文本已记录 | 没取得论文的完整残局数据库；其裁决与附件有差异，不能声称完整斗兽棋已求解 |
+| P03 Endgame Analysis of Dou Shou Qi，5 页 | [PDF](papers/2014_Endgame_Analysis_of_Dou_Shou_Qi.pdf) / [文本](text/2014_Endgame_Analysis_of_Dou_Shou_Qi.txt) | 标准斗兽棋至四子残局、真值评价、特征/决策树先例和求解边界 | 已核对正文范围、二子特征/决策树与 stalemate 判和口径；哈希与文本已记录 | 没取得论文的完整残局数据库；其裁决与附件有差异，二子特征结论不能直接推广，不能声称完整斗兽棋已求解 |
 | P04 Bas van Boven，Solving Jungle Checkers，60 页 | [PDF](papers/2014_Solving_Jungle_Checkers.pdf) / [文本](text/2014_Solving_Jungle_Checkers.txt) | 本科论文结构、alpha-beta/证明数搜索、残局存储和验证方式 | 原件/文本哈希、60 页标记核对；读了规则、残局和结论 | 7×7、每方四子的简化游戏；报告五子库和 3000 亿节点搜索，仍未求解初始局面；体积/结果不可移用到完整斗兽棋 |
 
 P03 与 P04 研究不同规则对象，“四子”与“五子”不能直接比较求解程度。PDF 文本不保留全部图表与公式排版；学术引用应回看原件。下载来源已记录，论文/网页的再分发授权尚未完成核查。
@@ -166,6 +166,7 @@ A01 不是 P04 的简化游戏五子库，也不是 Bagheera 27 个文件的完�
 | 补回资源审查 | [recovered-resource-review.md](recovered-resource-review.md) | 发布模型版本、CPU 替换、简化游戏/求解边界与源码依赖；未运行 |
 | 原方案审查 | [plan-review.md](../experiments/plan-review.md) | 原始规划的目标、标签、公平对照和实施顺序缺口；建议未全部定案 |
 | 实验候选路线 | [design-options.md](../experiments/design-options.md) | 初始问题与当前回答、监督/F2/容量/评价取舍；不是冻结的实验计划 |
+| 新资源对方向与流程的影响 | [resource-impact.md](../experiments/resource-impact.md) | 基于当前已取得资源的候选监督优先级、特征文献先例与下一步产物；保持主线，未开始适配或训练 |
 | 论文问题与范围说明 | [research-questions.md](../experiments/research-questions.md) | 研究贡献、追加棋力要求时的复用、求解声明，以及 LLM/多模态问题；后者不在本课题范围 |
 | 当前目标、状态与规范入口 | [project.md](../project.md)、[status.md](../status.md)、[specs](../specs/README.md) | 判断已实现与待定内容的入口；当前仍在实验设计讨论，没有规则/特征/训练算法实现 |
 
