@@ -60,20 +60,20 @@ py -3 scripts/init_workspace.py
 
 ## Python 环境
 
-每种设备和操作系统分别建立 `.venv`，不直接复制 Mac、Windows 或 WSL 的虚拟环境及编译产物。当前只建立最小包配置，尚未选择训练、测试或 CUDA 依赖，也未验证下面的独立环境安装步骤。
+每种设备和操作系统分别建立 `.venv`，不直接复制 Mac、Windows 或 WSL 的虚拟环境及编译产物。数据处理与独立 CPU 推理只需标准库；小型 F1 训练使用可选 training 依赖（NumPy/PyTorch）。Mac CPU 环境已验证安装，[版本快照](../configs/environments/macos-arm64-cpu.json) 不作为 Windows/WSL 的锁文件。
 
 macOS 或 WSL/Linux：
 
 ```sh
 python3 -m venv .venv
-.venv/bin/python -m pip install -e .
+.venv/bin/python -m pip install -e '.[training]'
 ```
 
 Windows PowerShell：
 
 ```powershell
 py -3 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -e .
+.\.venv\Scripts\python.exe -m pip install -e '.[training]'
 ```
 
 使用虚拟环境内的解释器运行命令即可，无需为 PowerShell 激活脚本修改执行策略。安装构建依赖可能需要网络。

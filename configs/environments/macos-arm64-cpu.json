@@ -1,0 +1,11 @@
+{
+  "scope": "2026-11-29 F1 开发环境快照；不是跨平台依赖锁",
+  "platform": "macOS arm64",
+  "python": "3.12.10",
+  "torch": "2.15.0",
+  "numpy": "2.5.5",
+  "setuptools": "84.2.1",
+  "wheel": "0.48.0",
+  "device": "cpu",
+  "training_threads": 2
+}

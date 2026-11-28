@@ -12,7 +12,28 @@
 
 ## 接下来
 
-开发集已保留棋盘、共同上下文、部分历史字段和完整行来源，下一步运行小型 F1 保存/导出/独立 CPU 推理闭环。dev 只有 11 局且和棋比例较高，指标用于开发排查，不能作为正式泛化结论。不设置正式测试集，不从行数或 loss 推断棋力。
+F1 入口、[特征语义](../../specs/features.md)、[模型格式](../../specs/model-format.md) 与小型保存/恢复/导出测试已建立；下一步执行一次真实开发训练并保存结果。dev 只有 11 局且和棋比例较高，指标用于开发排查，不能作为正式泛化结论。不设置正式测试集，不从行数或 loss 推断棋力。
+
+## 训练与推理
+
+安装主项目 training 依赖后，从主项目根目录运行；输出目录必须是新目录：
+
+```sh
+.venv/bin/python -B scripts/train_f1.py \
+  artifacts/data/katago-none-development-v1/prepared \
+  --config configs/training/f1-development-v1.json \
+  --output artifacts/runs/f1-development/f1-none-v1
+
+python3 -B scripts/predict_f1.py \
+  artifacts/runs/f1-development/f1-none-v1/model.json \
+  artifacts/data/katago-none-development-v1/prepared/dev.jsonl
+```
+
+Windows 使用 `.venv\Scripts\python.exe`，命令参数相同。第二条仅需标准库。复现时按 CLI 调整本机路径，既有产物不覆盖。原始断点、JSON 模型、train/dev 的两套逐行预测及 result.json 均保存在 artifacts/。Git 只记录小型配置、规范、环境摘要及结果证据。
+
+固定配置：1008 棋子位置特征、17 公共输入、H=64、65,859 参数，CPU 两线程，种子 1729，Adam lr=0.003，batch=256，12 epoch。没有超参数搜索、dev 选 epoch、类别重采样或数据增强。每个 batch 按原行权重平均交叉熵；指标也按行权重报告 CE、accuracy、三类平方误差之和 Brier，权重与样本数量另记。
+
+记录 epoch=0 与每轮完整 train/dev 指标，最终使用固定第 12 轮。基线为 train 加权标签先验和恒判和棋；恒判和棋的 CE 依赖记录的 1e-12 概率下限，不代表它是概率校准模型。训练步吞吐量与独立 Python 推理耗时分开记录，后者不代表 C++、量化或增量推理性能。
 
 ## 复现抽样
 

@@ -50,12 +50,14 @@ PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_katago_v201.py'
 
 9 个小用例覆盖手工局面的视角/坐标、位填充/碰撞/水域、规则/部分历史、阶段、标签/元数据、镜像族、同种多子、固定数值容器和一次端到端筛选/分组；本机约 0.02 秒。无需真实下载分片、NumPy 或 PyTorch。PowerShell 未安装包时先设置 `$env:PYTHONPATH = 'src'`。
 
-真实分片的逐行审计属于有界数据检查，用独立 CLI 按需运行，见 [报告](../docs/experiments/data-adaptation/README.md)，不把大数据扫描加入默认单元测试。规则、特征、训练和推理的算法测试尚未建立。
+真实分片的逐行审计属于有界数据检查，用独立 CLI 按需运行，见 [报告](../docs/experiments/data-adaptation/README.md)，不把大数据扫描加入默认单元测试。规则引擎的算法测试尚未建立。
 
 有限抽样：`PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_dataset_sampling.py' -v`。三个小 ZIP 用例覆盖确定性时期/字典序选择、历史核验与既有内容保护、缺少时期/大小上限失败；不读取真实 12.63 GB 数据包。
 
 开发集：`PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_development_dataset.py' -v`。三个小用例验证连接分量划分不受输入顺序影响、不能拆开唯一分量，以及一次保存来源/共同上下文/零泄漏的实际数据准备和输入变化保护。V201 数值样例复用 v201_fixtures.py，不依赖真实下载数据。
 
-后续优先验证规则与状态恢复、特征索引、数据与标签质量、模型学习能力、保存与加载、训练与推理一致性。适用阶段依实际实现确定。
+F1 特征：`.venv/bin/python -B -m unittest discover -s tests -p 'test_features.py' -v`，两个标准库用例验证手算索引/公共上下文/标签隔离与不兼容状态拒绝。F1 模型：`.venv/bin/python -B -m unittest discover -s tests -p 'test_f1_training.py' -v`，两个用例验证稀疏对照稠密计算、真实 ID 0 的填充 mask，以及小训练/断点恢复/续一步/导出/禁用 site-packages 的独立 CPU CLI。Windows 使用 .venv\Scripts\python.exe；未安装包时按上文设置 PYTHONPATH。
+
+真实 12 轮开发训练单独运行，不放入默认回归；它同时检查训练器、清单和实际观察的协作，结果见 [F1 开发闭环](../docs/experiments/f1-development/README.md)。后续按新风险补充规则与状态恢复、F2 和完整研究协议的验证。
 
 新增测试入口后，同步更新主 README 和 [状态文档](../docs/status.md)。不将规划中的测试写成已经通过。

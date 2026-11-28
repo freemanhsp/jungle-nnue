@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "run_id": "f1-none-development-v1",
+  "seed": 1729,
+  "hidden": 64,
+  "epochs": 12,
+  "batch_size": 256,
+  "learning_rate": 0.003,
+  "threads": 2,
+  "cpu_probability_tolerance": 0.00001
+}

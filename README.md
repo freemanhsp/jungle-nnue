@@ -1,6 +1,6 @@
 # 基于 NNUE 的斗兽棋局面评估方法研究与实现
 
-本项目是本科毕业设计的研究与实现仓库。当前已建立目录、文档和参考资料，以及有限分片的数据适配检查；规则引擎、特征提取、训练和推理尚未实现。
+本项目是本科毕业设计的研究与实现仓库。当前已建立数据适配、分组开发集及基础 F1 训练/导出/独立 CPU 推理入口；规则引擎、F2、搜索和正式实验尚未实现。
 
 ## 从这里开始
 
@@ -15,6 +15,7 @@
 - [参考资料下载清单](docs/references/download-plan.md)
 - [新资源优先级、数据适配与项目接入](docs/references/resource-review.md)
 - [已执行的数据适配、筛选统计与路线结论](docs/experiments/data-adaptation/README.md)
+- [F1 开发闭环、配置与复现入口](docs/experiments/f1-development/README.md)
 - [扩展资料下载器](scripts/research_download/README.md)
 - [参考仓库克隆与更新脚本](docs/references/sync.md)
 - [重要决策](docs/decisions/README.md)
@@ -26,11 +27,11 @@
 
 ```text
 jungle-nnue/
-├── src/jungle_nnue/  # Python 包；data/ 为观察数据适配与审计
+├── src/jungle_nnue/  # data/ 数据管线；F1 特征、训练和推理模块
 ├── engine/          # 引擎实现候选位置
-├── tests/           # 本地工具、数据适配测试与测试约定
+├── tests/           # 工具、数据、特征与小型模型集成检查
 ├── scripts/         # 维护与复现脚本
-├── configs/         # 有限数据审计配置；尚无训练配置
+├── configs/         # 数据与 F1 开发训练配置、环境快照
 ├── docs/            # 目标、状态、规范、决策、实验和资料
 ├── reference-sources/ # 随 Git 交付的第三方源码快照
 └── artifacts/       # 数据、权重和运行输出
@@ -42,15 +43,15 @@ jungle-nnue/
 
 ## 开发环境
 
-所有项目命令从本目录运行。`pyproject.toml` 提供最小 Python 包配置，Python 版本下限暂定为 3.10；尚未选择训练、测试依赖与锁定方式。具备 Python 与所需构建依赖后，可以使用：
+所有项目命令从本目录运行。Python 下限为 3.10；数据与独立推理只需标准库，训练需可选 training 依赖。每台设备分别建立虚拟环境：
 
 ```sh
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install -e .
+python -m pip install -e '.[training]'
 ```
 
-以上为包安装方式，尚未在独立虚拟环境验证；安装可能需要联网取得构建依赖。当前数据适配 CLI 可直接从源码运行，只使用标准库；尚无训练 CLI 或搜索程序。
+Mac arm64 的独立环境已安装验证；实际版本见 [环境快照](configs/environments/macos-arm64-cpu.json)。新环境安装需要可用的软件包来源。已有构建/训练依赖时可用 `python -m pip install --no-index --no-build-isolation --no-deps -e .` 离线安装主包。训练命令和标准库推理见 [开发闭环](docs/experiments/f1-development/README.md)。
 
 Windows 原生环境、WSL 和 Mac 分别建立虚拟环境；PowerShell 的命令与同步方式见 [跨设备说明](docs/setup.md)。
 

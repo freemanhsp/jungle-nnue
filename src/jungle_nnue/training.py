@@ -1,0 +1,243 @@
+"""Bounded CPU development training with provenance and independent inference."""
+
+from __future__ import annotations
+
+import json
+import math
+from pathlib import Path
+import platform
+import subprocess
+import tempfile
+import time
+
+import numpy
+import torch
+
+from .data.development import DATASET_SCHEMA, sha256_file
+from .features import FEATURE_SCHEMA, RULES, extract_features
+from .inference import CPUModel, MODEL_SCHEMA
+from .model import CHECKPOINT_SCHEMA, F1Network, feature_batch, load_checkpoint
+
+
+def write_json(path: Path, value: dict):
+    path.write_text(json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False) + "\n", encoding="utf-8")
+
+
+def validate_config(config: dict):
+    expected = {"schema_version", "run_id", "seed", "hidden", "epochs", "batch_size",
+                "learning_rate", "threads", "cpu_probability_tolerance"}
+    if set(config) != expected or config["schema_version"] != 1:
+        raise ValueError("unsupported training configuration")
+    for key, lower, upper in (("hidden", 1, 4096), ("epochs", 1, 100), ("batch_size", 1, 65536),
+                              ("threads", 1, 64), ("seed", 0, 2**32 - 1)):
+        if type(config[key]) is not int or not lower <= config[key] <= upper:
+            raise ValueError(f"invalid {key}")
+    for key in ("learning_rate", "cpu_probability_tolerance"):
+        if not math.isfinite(config[key]) or config[key] <= 0:
+            raise ValueError(f"invalid {key}")
+
+
+def read_split(path: Path, expected: dict) -> list[dict]:
+    if (path.stat().st_size != expected["bytes"]
+            or sha256_file(path) != expected["sha256"]):
+        raise ValueError("dataset split differs from manifest")
+    rows = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()]
+    if not rows or len(rows) != expected["rows"]:
+        raise ValueError("dataset row count differs from manifest")
+    for row in rows:
+        extract_features(row)
+        if row["target_wld"] not in ([1, 0, 0], [0, 1, 0], [0, 0, 1]):
+            raise ValueError("development targets must be hard W/L/D")
+        if not math.isfinite(row["weight"]) or row["weight"] <= 0:
+            raise ValueError("development weights must be positive and finite")
+    return rows
+
+
+def tensors(rows: list[dict]) -> tuple:
+    inputs = feature_batch([extract_features(row) for row in rows])
+    targets = torch.tensor([row["target_wld"] for row in rows], dtype=torch.float32)
+    weights = torch.tensor([row["weight"] for row in rows], dtype=torch.float32)
+    if not torch.isfinite(weights.sum()) or not torch.all(weights > 0):
+        raise ValueError("weights cannot be represented in float32")
+    return inputs, targets, weights
+
+
+def weighted_loss(logits: torch.Tensor, targets: torch.Tensor, weights: torch.Tensor) -> torch.Tensor:
+    rows = -(targets * logits.log_softmax(dim=1)).sum(dim=1)
+    return (rows * weights).sum() / weights.sum()
+
+
+def metrics(probabilities: torch.Tensor, targets: torch.Tensor, weights: torch.Tensor) -> dict:
+    # CE floor only affects deterministic baselines / extreme softmax underflow.
+    ce = -(targets * probabilities.double().clamp_min(1e-12).log()).sum(dim=1)
+    correct = (probabilities.argmax(dim=1) == targets.argmax(dim=1)).double()
+    brier = ((probabilities.double() - targets) ** 2).sum(dim=1)
+    weighted = weights.double()
+    return {"cross_entropy": float((ce * weighted).sum() / weighted.sum()),
+            "accuracy": float((correct * weighted).sum() / weighted.sum()),
+            "brier_sum_3_classes": float((brier * weighted).sum() / weighted.sum()),
+            "rows": len(targets), "weight_sum": float(weighted.sum())}
+
+
+def evaluate(model: F1Network, data: tuple) -> tuple[dict, torch.Tensor]:
+    inputs, targets, weights = data
+    model.eval()
+    with torch.no_grad():
+        probabilities = model(*inputs).softmax(dim=1)
+    return metrics(probabilities, targets, weights), probabilities
+
+
+def save_checkpoint(path: Path, model: F1Network, optimizer: torch.optim.Optimizer,
+                    config: dict, epoch: int, shuffle: torch.Generator, dataset_sha256: str):
+    torch.save({"schema": CHECKPOINT_SCHEMA, "feature_schema": FEATURE_SCHEMA,
+                "config": config, "epoch": epoch, "model": model.state_dict(),
+                "optimizer": optimizer.state_dict(), "torch_rng": torch.get_rng_state(),
+                "shuffle_rng": shuffle.get_state(), "dataset_manifest_sha256": dataset_sha256}, path)
+
+
+def export_model(path: Path, model: F1Network, provenance: dict):
+    state = model.state_dict()
+    names = {"pieces": "pieces.weight", "context": "context.weight",
+             "hidden_bias": "hidden_bias", "output": "output.weight", "output_bias": "output.bias"}
+    document = {"schema": MODEL_SCHEMA, "feature_schema": FEATURE_SCHEMA, "rules": RULES,
+                "classes": ["win", "loss", "draw"], "hidden": model.hidden,
+                "activation": "clip_0_1", "source_dtype": "float32",
+                "weights": {name: state[key].detach().cpu().tolist() for name, key in names.items()},
+                "provenance": provenance}
+    CPUModel(document)  # Refuse malformed/nonfinite exports before writing.
+    write_json(path, document)
+
+
+def code_provenance(root: Path, config_path: Path) -> dict:
+    def git(*args):
+        result = subprocess.run(["git", *args], cwd=root, capture_output=True, text=True)
+        return result.stdout.strip() if result.returncode == 0 else None
+    names = ["src/jungle_nnue/" + name + ".py"
+             for name in ("features", "model", "training", "inference")]
+    names += ["scripts/train_f1.py", "scripts/predict_f1.py", "pyproject.toml"]
+    status = git("status", "--porcelain")
+    return {"git_head": git("rev-parse", "HEAD"),
+            "git_dirty": bool(status) if status is not None else None,
+            "config_sha256": sha256_file(config_path),
+            "code_sha256": {name: sha256_file(root / name) for name in names}}
+
+
+def run_training(dataset: Path, config_path: Path, output: Path, root: Path) -> dict:
+    started = time.perf_counter()
+    if output.exists():
+        raise ValueError("output already exists; use a new run directory")
+    config = json.loads(config_path.read_text(encoding="utf-8"))
+    validate_config(config)
+    manifest_path = dataset / "manifest.json"
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    if (manifest["dataset_schema"] != DATASET_SCHEMA or manifest["config"]["profile"] != RULES
+            or any(manifest["split_overlap"].values())):
+        raise ValueError("unsupported or overlapping development dataset")
+    rows = {}
+    for name in ("train", "dev"):
+        stats = manifest["splits"][name]
+        if stats["path"] != name + ".jsonl":
+            raise ValueError("unexpected split path")
+        rows[name] = read_split(dataset / stats["path"], stats)
+    dataset_sha256 = sha256_file(manifest_path)
+    torch.set_num_threads(config["threads"])
+    torch.use_deterministic_algorithms(True)
+    torch.manual_seed(config["seed"])
+    shuffle = torch.Generator().manual_seed(config["seed"])
+    data = {name: tensors(records) for name, records in rows.items()}
+    model = F1Network(config["hidden"])
+    optimizer = torch.optim.Adam(model.parameters(), lr=config["learning_rate"])
+    history = []
+    for name in data:
+        result, _ = evaluate(model, data[name])
+        history.append({"epoch": 0, "split": name, **result})
+    training_seconds = 0.0
+    inputs, targets, weights = data["train"]
+    for epoch in range(1, config["epochs"] + 1):
+        model.train()
+        step_started = time.perf_counter()
+        order = torch.randperm(len(targets), generator=shuffle)
+        for indices in order.split(config["batch_size"]):
+            optimizer.zero_grad(set_to_none=True)
+            loss = weighted_loss(model(*(value[indices] for value in inputs)), targets[indices], weights[indices])
+            if not torch.isfinite(loss):
+                raise ValueError("nonfinite training loss")
+            loss.backward()
+            optimizer.step()
+        training_seconds += time.perf_counter() - step_started
+        for name in data:
+            result, _ = evaluate(model, data[name])
+            history.append({"epoch": epoch, "split": name, **result})
+    final = {name: evaluate(model, split) for name, split in data.items()}
+    _, train_targets, train_weights = data["train"]
+    prior = (train_targets * train_weights[:, None]).sum(dim=0) / train_weights.sum()
+    draw = torch.tensor([0, 0, 1], dtype=torch.float32)
+    baselines = {label: {name: metrics(prob.expand(len(split[1]), 3), split[1], split[2])
+                         for name, split in data.items()}
+                 for label, prob in (("training_weighted_prior", prior), ("always_draw", draw))}
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix=".jungle-f1-", dir=output.parent) as temporary:
+        staging = Path(temporary)
+        checkpoint = staging / "checkpoint.pt"
+        save_checkpoint(checkpoint, model, optimizer, config, config["epochs"], shuffle, dataset_sha256)
+        restored, saved = load_checkpoint(checkpoint)
+        restored_error = max(float((evaluate(restored, data[name])[1] - final[name][1]).abs().max())
+                             for name in data)
+        if restored_error != 0:
+            raise ValueError("checkpoint restoration changed predictions")
+        exported = staging / "model.json"
+        export_model(exported, restored, {"checkpoint_sha256": sha256_file(checkpoint),
+                                         "dataset_manifest_sha256": dataset_sha256,
+                                         "epoch": saved["epoch"]})
+        cpu = CPUModel.load(exported)
+        maximum_error = 0.0
+        for name, records in rows.items():
+            with (staging / (name + "-predictions.jsonl")).open("w", encoding="utf-8") as stream:
+                for row, reference in zip(records, final[name][1].tolist()):
+                    predicted = cpu.predict(row)
+                    error = max(abs(a - b) for a, b in zip(predicted, reference))
+                    maximum_error = max(maximum_error, error)
+                    stream.write(json.dumps({"source": row["source"], "group_id": row["group_id"],
+                                             "target_wld": row["target_wld"], "weight": row["weight"],
+                                             "torch_wld": reference, "cpu_wld": predicted},
+                                            allow_nan=False, separators=(",", ":")) + "\n")
+        if maximum_error > config["cpu_probability_tolerance"]:
+            raise ValueError("independent CPU predictions exceeded tolerance")
+        for row in rows["dev"][:20]:
+            cpu.predict(row)
+        timings = []
+        for _ in range(5):
+            tick = time.perf_counter()
+            for row in rows["dev"]:
+                cpu.predict(row)
+            timings.append((time.perf_counter() - tick) / len(rows["dev"]) * 1e6)
+        parameter_count = sum(p.numel() for p in model.parameters())
+        report = {"schema_version": 1, "run_id": config["run_id"], "config": config,
+                  "feature_schema": FEATURE_SCHEMA, "model_schema": MODEL_SCHEMA,
+                  "dataset_id": manifest["dataset_id"], "dataset_manifest_sha256": dataset_sha256,
+                  "splits": manifest["splits"], "parameter_count": parameter_count,
+                  "float32_parameter_bytes": 4 * parameter_count,
+                  "environment": {"python": platform.python_version(), "platform": platform.platform(),
+                                  "machine": platform.machine(), "torch": str(torch.__version__),
+                                  "numpy": numpy.__version__, "device": "cpu",
+                                  "threads": torch.get_num_threads(), "deterministic_algorithms": True},
+                  "provenance": code_provenance(root, config_path), "history": history,
+                  "final_metrics": {name: result[0] for name, result in final.items()},
+                  "baselines": baselines, "training_prior_wld": prior.tolist(),
+                  "metric_convention": "row-weighted CE/accuracy/Brier; CE probability floor 1e-12; fixed last epoch",
+                  "verification": {"checkpoint_max_probability_error": restored_error,
+                                   "independent_cpu_max_probability_error": maximum_error,
+                                   "compared_rows": sum(len(value) for value in rows.values())},
+                  "timing": {"training_step_seconds": training_seconds,
+                             "training_rows_per_second": len(targets) * config["epochs"] / training_seconds,
+                             "cpu_inference_microseconds_per_row_runs": timings,
+                             "cpu_inference_scope": "5 warmed dev passes, feature validation + Python float64 full sparse evaluation + softmax; excludes loading/IO",
+                             "total_seconds_excluding_process_import": time.perf_counter() - started},
+                  "artifacts": {path.name: {"sha256": sha256_file(path), "bytes": path.stat().st_size}
+                                for path in sorted(staging.iterdir())},
+                  "scope": "development loop only; no F2, true incremental updates, search, quantization or playing-strength claim"}
+        write_json(staging / "result.json", report)
+        if output.exists():
+            raise ValueError("output appeared during training")
+        staging.rename(output)
+    return report
