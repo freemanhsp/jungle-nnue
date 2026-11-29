@@ -20,4 +20,6 @@
 
 另有 [棋盘信号诊断格式](pikafish-signal.md)，只供gain/早期观测实验，不扩展生产导出接口。
 
+新的 [数据与监督研究](../experiments/data-supervision-study/plan.md) 沿用观察v1行格式，输出small/medium/dev/test及版本化manifest；联合隔离历史A/B并为新的D/C留出独立分量。
+
 规范供不同语言实现共同使用。确认后的文档需区分已决定内容与待定问题，记录版本和兼容性变化。原始规则说明是需求起点，尚未解决的歧义见 [status.md](../status.md)。

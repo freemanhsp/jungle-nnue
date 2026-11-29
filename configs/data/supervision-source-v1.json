@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "dataset_id": "katago-none-supervision-source-v1",
+  "source_revision": "b327bb2a17fffb306b01514adc2115dba9f681e4",
+  "archive_bytes": 12633119439,
+  "archive_sha256_from_prior_verification": "6dd2f24d4573ea60774b5e3b268bfa142d2a35f1a4a536e462a421de864494e1",
+  "training_steps": [
+    122406912,
+    127345664,
+    133249024,
+    138213376,
+    144166912,
+    151146496,
+    157130752,
+    162045952,
+    166983680,
+    172945408,
+    179787776,
+    185670656,
+    190645248,
+    195580928,
+    201509888,
+    208424960,
+    214323200,
+    219275264,
+    225252352,
+    230234112
+  ],
+  "files_per_period": 8,
+  "max_member_bytes": 16777216,
+  "profile": {
+    "scoring": 0,
+    "draw": "draw",
+    "loop": "none"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "experiment_id": "data-supervision-v1",
+  "sampling": {
+    "schema_version": 1,
+    "dataset_id": "katago-none-supervision-source-v1",
+    "source_revision": "b327bb2a17fffb306b01514adc2115dba9f681e4",
+    "archive_bytes": 12633119439,
+    "archive_sha256_from_prior_verification": "6dd2f24d4573ea60774b5e3b268bfa142d2a35f1a4a536e462a421de864494e1",
+    "training_steps": [
+      122406912,
+      127345664,
+      133249024,
+      138213376,
+      144166912,
+      151146496,
+      157130752,
+      162045952,
+      166983680,
+      172945408,
+      179787776,
+      185670656,
+      190645248,
+      195580928,
+      201509888,
+      208424960,
+      214323200,
+      219275264,
+      225252352,
+      230234112
+    ],
+    "files_per_period": 8,
+    "max_member_bytes": 16777216,
+    "profile": {
+      "scoring": 0,
+      "draw": "draw",
+      "loop": "none"
+    }
+  },
+  "historical_dataset": "artifacts/data/pikafish-task-v1/prepared",
+  "historical_manifest_sha256": "8a8c37f534ba439865ce34de75f7cf0e1bbb27f3e170848f3589d3d06ca48d70",
+  "legacy_dataset": "artifacts/data/katago-none-development-v1/prepared",
+  "legacy_manifest_sha256": "b3d0c1d5b51b0690f2b77087451088dd06c9f5ef9ddd4f1c4e1a6a86badda3d9",
+  "anchor_sources": [
+    {
+      "path": "artifacts/data/katago-none-research-v2/source",
+      "sha256": "009569bbd2e88d505b8a81c83a3d55940e33e1801e2e080221f56eb119c99d11"
+    },
+    {
+      "path": "artifacts/data/pikafish-task-v1/source",
+      "sha256": "f9edadd6d87f280f1ab363bb49bae03648e898fe58168961a1cf0c392bfec465"
+    }
+  ],
+  "historical_predictions": [
+    {
+      "id": "f1-seed1729",
+      "directory": "artifacts/runs/pikafish-adaptation/v1/f1-seed1729",
+      "result_sha256": "46cb2cc16be97490c7b6f381b7bee0875d760ebad0932e51e7b775ff9fa525b1"
+    },
+    {
+      "id": "f1-seed1730",
+      "directory": "artifacts/runs/pikafish-adaptation/v1/f1-seed1730",
+      "result_sha256": "6b31039e8d0d0a7b73336e5660e2c6feca58b8b86c76c0cded74a8af68d86640"
+    },
+    {
+      "id": "f1-seed1731",
+      "directory": "artifacts/runs/pikafish-adaptation/v1/f1-seed1731",
+      "result_sha256": "066e24e2007099ed17ead2a39b7b0f4d2b13b1761f8e32654606bcf47550a738"
+    },
+    {
+      "id": "context-seed1729",
+      "directory": "artifacts/runs/pikafish-adaptation/v1/context-seed1729",
+      "result_sha256": "1470683bb5b2697afabeb8a2d027b78ba25779573426760a134a076f74b77f84"
+    },
+    {
+      "id": "context-seed1730",
+      "directory": "artifacts/runs/pikafish-adaptation/v1/context-seed1730",
+      "result_sha256": "c721142256e30cc3ed6318c2b8f20ec18b700beacd0fa2cbcb7068bd6a427c21"
+    },
+    {
+      "id": "context-seed1731",
+      "directory": "artifacts/runs/pikafish-adaptation/v1/context-seed1731",
+      "result_sha256": "480778a0b606d4fd429190961a4adff8e8d2d0a650c9e6c35d5996e25e02da6f"
+    }
+  ],
+  "split_seed": 7439,
+  "period_bounds": [
+    144166912,
+    166983680,
+    190645248,
+    214323200
+  ],
+  "limits": {
+    "max_candidate_rows": 100000,
+    "max_component_games": 20,
+    "min_groups": {
+      "small": 250,
+      "medium": 550,
+      "dev": 80,
+      "test": 80
+    }
+  },
+  "scope": "160 new NPZ from 20 previously unused periods; historical candidates only graph anchors; no A/B prediction reads; C not evaluated"
+}

@@ -27,6 +27,7 @@
 - [棋盘分支尺度与早期训练诊断](docs/experiments/pikafish-signal/README.md)
 - [后续思路与完整实验背景：供无上下文AI独立复审](docs/experiments/independent-review.md)
 - [外部AI分析与评审材料](docs/external-reviews/README.md)
+- [数据覆盖、上下文与有界扩容研究](docs/experiments/data-supervision-study/plan.md)
 - [单/双视角与全量/增量计算对照](docs/experiments/incremental-comparison/README.md)
 - [增量实际结果：首层节省与完整路径成本](docs/experiments/incremental-comparison/results.md)
 - [扩展资料下载器](scripts/research_download/README.md)

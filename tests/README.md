@@ -1,5 +1,7 @@
 # 测试约定与入口
 
+数据扩容审查：设置PYTHONPATH=src后运行 python3 -B -m unittest discover -s tests -p 'test_supervision_data.py' -v，三项风险覆盖新桥接与历史隔离、手算分量权重及不依赖test文件的历史审查。
+
 稳定性候选：设置PYTHONPATH=src后，虚拟环境Python运行 unittest discover，pattern为test_stability_model.py（三项粗分档、共享修正、续训/CPU导出）和test_stability_training.py（两项非均匀加权贡献/嵌套保序、短训练轨迹/选轮/train-dev读取边界）。60次开发训练及逐轮复算单独执行，见 [探索计划](../docs/experiments/pikafish-stability/plan.md)。
 
 ## 选择测试
