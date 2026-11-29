@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "experiment_id": "data-supervision-hard-v1",
+  "dataset_manifest_sha256": "53c9831eb1273918db2870a07da33ab0be82384e230f4a6dd8c4059a09f731d1",
+  "allowed_splits": [
+    "small",
+    "medium",
+    "dev"
+  ],
+  "seeds": [
+    1729,
+    1730,
+    1731
+  ],
+  "training": {
+    "learning_rate": 0.003,
+    "batch_size": 256,
+    "threads": 2,
+    "evaluation_batch_size": 512,
+    "checkpoints": [
+      0,
+      4,
+      8,
+      16,
+      24,
+      32,
+      44,
+      66,
+      88,
+      132,
+      256,
+      384,
+      512
+    ]
+  },
+  "models": [
+    {
+      "id": "f1-h64",
+      "spec": {
+        "input": "full",
+        "hidden": 64,
+        "schema": "jungle-f1-piece-square-context-v1"
+      },
+      "levels": [
+        "small",
+        "medium"
+      ]
+    },
+    {
+      "id": "shared-h64",
+      "spec": {
+        "input": "full",
+        "hidden": 64,
+        "schema": "jungle-f2-shared-capture-context-v1"
+      },
+      "levels": [
+        "small",
+        "medium"
+      ]
+    },
+    {
+      "id": "f1-h72",
+      "spec": {
+        "input": "full",
+        "hidden": 72,
+        "schema": "jungle-f1-piece-square-context-v1"
+      },
+      "levels": [
+        "small",
+        "medium"
+      ]
+    },
+    {
+      "id": "context-linear",
+      "spec": {
+        "input": "linear_context",
+        "hidden": 64,
+        "schema": "jungle-f1-piece-square-context-v1"
+      },
+      "levels": [
+        "small"
+      ]
+    },
+    {
+      "id": "context-h64",
+      "spec": {
+        "input": "context",
+        "hidden": 64,
+        "schema": "jungle-f1-piece-square-context-v1"
+      },
+      "levels": [
+        "small"
+      ]
+    },
+    {
+      "id": "presence-h64",
+      "spec": {
+        "input": "presence",
+        "hidden": 64,
+        "schema": "jungle-f1-piece-square-context-v1"
+      },
+      "levels": [
+        "small"
+      ]
+    },
+    {
+      "id": "board-h64",
+      "spec": {
+        "input": "board",
+        "hidden": 64,
+        "schema": "jungle-f1-piece-square-context-v1"
+      },
+      "levels": [
+        "small"
+      ]
+    }
+  ],
+  "selection": "earliest minimum dev equal-group hard-label CE; no test evaluation",
+  "scope": "30 fixed trials; data size and source coverage co-vary; reused D is development evidence, no new significance claim"
+}

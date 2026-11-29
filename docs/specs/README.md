@@ -22,4 +22,6 @@
 
 新的 [数据与监督研究](../experiments/data-supervision-study/plan.md) 沿用观察v1行格式，输出small/medium/dev/test及版本化manifest；联合隔离历史A/B并为新的D/C留出独立分量。
 
+[输入消融及研究断点](../experiments/data-supervision-study/training-plan.md) 使用专用jungle-supervision-study-checkpoint-v1格式；稀疏核心保持原语义，新增仅棋盘/上下文/16项存在性控制，不扩展生产导出或续训接口。
+
 规范供不同语言实现共同使用。确认后的文档需区分已决定内容与待定问题，记录版本和兼容性变化。原始规则说明是需求起点，尚未解决的歧义见 [status.md](../status.md)。

@@ -1,5 +1,7 @@
 # 项目状态
 
+当前训练协议：[Small/Medium与输入消融](experiments/data-supervision-study/training-plan.md) 已绑定实际数据，三核心模型两档×三种子18次，Small四种控制×三种子12次，总计30次。统一512更新步、13个检查点和D选权重；代码小样例通过，待提交后运行，不使用C。
+
 最新数据：[有界扩容](experiments/data-supervision-study/data.md) 已在8b1106b干净树完成，新增160片/7,592,934行，筛得30,049候选。联合关联隔离49条旧训练行和378条历史关联新行后，Small为11,107行/334分量，Medium为31,782行/976分量，新D/C为135/144分量。覆盖改善，模型收益待固定训练；C只作结构检查。累计282个唯一NPZ、13,433,634原始行，尚余2,045片未抽取。
 
 当前执行：用户认可 [外部方案评审](experiments/external-review-assessment.md) 并授权继续，按 [0011](decisions/0011-data-supervision-study.md) 准备现有信号审查与160分片有界扩容。数据协议先固定历史隔离和新的D/C；三模型及输入消融在规模确认后冻结更新预算。详情见 [执行计划](experiments/data-supervision-study/plan.md)，尚未产生本批训练结果。
