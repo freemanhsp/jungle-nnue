@@ -1,0 +1,20 @@
+{
+  "data_manifest_sha256": "53c9831eb1273918db2870a07da33ab0be82384e230f4a6dd8c4059a09f731d1",
+  "files_checked": 4,
+  "rows_checked": 51885,
+  "small_is_subset_of_medium": true,
+  "no_cross_split_game_board_or_group_overlap": true,
+  "old_train_file_unchanged": true,
+  "retained_old_observations_and_targets_unchanged": true,
+  "removed_old_rows": 49,
+  "removed_old_group_ids": [
+    "035461ed5960505aa4cdae0a907bab8c"
+  ],
+  "removed_old_game_hashes": [
+    "5be9b02a193664c0c2fa8310ffdede4f",
+    "6d8478576de617785c5ca90800ba5304"
+  ],
+  "test_c_structural_read_only": true,
+  "test_model_evaluated": false,
+  "scope": "independent file/split/nesting checks; source-anchor graph tested in preparation, no repeat raw scan"
+}

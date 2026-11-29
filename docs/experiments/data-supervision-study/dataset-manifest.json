@@ -1,0 +1,379 @@
+{
+  "schema_version": 1,
+  "dataset_id": "data-supervision-v1",
+  "splits": {
+    "small": {
+      "path": "small.jsonl",
+      "sha256": "65750e0eb4406c178414fb4a4ee8d3d65863e26001c83a7de0e5df913fc7ac9f",
+      "bytes": 10179395,
+      "rows": 11107,
+      "games": 334,
+      "groups": 334,
+      "targets": {
+        "loss": 1898,
+        "win": 2170,
+        "draw": 7039
+      },
+      "period_rows": {
+        "120443904": 2209,
+        "148148224": 3253,
+        "176852992": 2299,
+        "205425664": 1725,
+        "232200192": 1621
+      },
+      "piece_count_rows": {
+        "2": 5,
+        "3": 10,
+        "4": 25,
+        "5": 47,
+        "6": 294,
+        "7": 411,
+        "8": 652,
+        "9": 715,
+        "10": 1258,
+        "11": 1727,
+        "12": 1420,
+        "13": 1718,
+        "14": 1304,
+        "15": 885,
+        "16": 636
+      }
+    },
+    "medium": {
+      "path": "medium.jsonl",
+      "sha256": "d060305273ffd18f57033e4813d5f6e158c5d52b5adc104b2376cc3bccc7fd78",
+      "bytes": 29143057,
+      "rows": 31782,
+      "games": 978,
+      "groups": 976,
+      "targets": {
+        "draw": 20671,
+        "loss": 5098,
+        "win": 6013
+      },
+      "period_rows": {
+        "120443904": 2209,
+        "122406912": 862,
+        "127345664": 1162,
+        "133249024": 1311,
+        "138213376": 961,
+        "144166912": 666,
+        "148148224": 3253,
+        "151146496": 1070,
+        "157130752": 1366,
+        "162045952": 831,
+        "166983680": 1303,
+        "172945408": 852,
+        "176852992": 2299,
+        "179787776": 928,
+        "185670656": 980,
+        "190645248": 1114,
+        "195580928": 1097,
+        "201509888": 1069,
+        "205425664": 1725,
+        "208424960": 1226,
+        "214323200": 995,
+        "219275264": 778,
+        "225252352": 992,
+        "230234112": 1112,
+        "232200192": 1621
+      },
+      "piece_count_rows": {
+        "2": 6,
+        "3": 29,
+        "4": 155,
+        "5": 354,
+        "6": 912,
+        "7": 1079,
+        "8": 1846,
+        "9": 2613,
+        "10": 3681,
+        "11": 4445,
+        "12": 4282,
+        "13": 4445,
+        "14": 3418,
+        "15": 2452,
+        "16": 2065
+      }
+    },
+    "dev": {
+      "path": "dev.jsonl",
+      "sha256": "829f7f9174fb638f1760069a32bea0fbe1b3725a83a534fce1c86570c398f1d8",
+      "bytes": 3943530,
+      "rows": 4312,
+      "games": 135,
+      "groups": 135,
+      "targets": {
+        "draw": 3082,
+        "loss": 557,
+        "win": 673
+      },
+      "period_rows": {
+        "122406912": 184,
+        "127345664": 350,
+        "133249024": 224,
+        "138213376": 527,
+        "144166912": 142,
+        "151146496": 290,
+        "157130752": 99,
+        "162045952": 299,
+        "166983680": 276,
+        "172945408": 318,
+        "179787776": 60,
+        "185670656": 69,
+        "190645248": 62,
+        "195580928": 254,
+        "201509888": 141,
+        "208424960": 306,
+        "214323200": 172,
+        "219275264": 142,
+        "225252352": 166,
+        "230234112": 231
+      },
+      "piece_count_rows": {
+        "3": 19,
+        "4": 21,
+        "5": 38,
+        "6": 94,
+        "7": 238,
+        "8": 285,
+        "9": 454,
+        "10": 541,
+        "11": 540,
+        "12": 565,
+        "13": 656,
+        "14": 326,
+        "15": 304,
+        "16": 231
+      }
+    },
+    "test": {
+      "path": "test.jsonl",
+      "sha256": "91ec231af1f29ca18d589c4f06815a157d583a32dd63a49f3a5988daf6a5dca0",
+      "bytes": 4285234,
+      "rows": 4684,
+      "games": 144,
+      "groups": 144,
+      "targets": {
+        "draw": 2678,
+        "win": 1084,
+        "loss": 922
+      },
+      "period_rows": {
+        "122406912": 201,
+        "127345664": 212,
+        "133249024": 280,
+        "138213376": 662,
+        "144166912": 286,
+        "151146496": 203,
+        "157130752": 64,
+        "162045952": 157,
+        "166983680": 92,
+        "172945408": 289,
+        "179787776": 264,
+        "185670656": 262,
+        "190645248": 190,
+        "195580928": 208,
+        "201509888": 195,
+        "208424960": 291,
+        "214323200": 122,
+        "219275264": 232,
+        "225252352": 166,
+        "230234112": 308
+      },
+      "piece_count_rows": {
+        "3": 31,
+        "4": 5,
+        "5": 44,
+        "6": 65,
+        "7": 68,
+        "8": 275,
+        "9": 564,
+        "10": 842,
+        "11": 609,
+        "12": 476,
+        "13": 638,
+        "14": 666,
+        "15": 264,
+        "16": 137
+      }
+    }
+  },
+  "protocol": {
+    "schema_version": 1,
+    "experiment_id": "data-supervision-v1",
+    "sampling": {
+      "schema_version": 1,
+      "dataset_id": "katago-none-supervision-source-v1",
+      "source_revision": "b327bb2a17fffb306b01514adc2115dba9f681e4",
+      "archive_bytes": 12633119439,
+      "archive_sha256_from_prior_verification": "6dd2f24d4573ea60774b5e3b268bfa142d2a35f1a4a536e462a421de864494e1",
+      "training_steps": [
+        122406912,
+        127345664,
+        133249024,
+        138213376,
+        144166912,
+        151146496,
+        157130752,
+        162045952,
+        166983680,
+        172945408,
+        179787776,
+        185670656,
+        190645248,
+        195580928,
+        201509888,
+        208424960,
+        214323200,
+        219275264,
+        225252352,
+        230234112
+      ],
+      "files_per_period": 8,
+      "max_member_bytes": 16777216,
+      "profile": {
+        "scoring": 0,
+        "draw": "draw",
+        "loop": "none"
+      }
+    },
+    "historical_dataset": "artifacts/data/pikafish-task-v1/prepared",
+    "historical_manifest_sha256": "8a8c37f534ba439865ce34de75f7cf0e1bbb27f3e170848f3589d3d06ca48d70",
+    "legacy_dataset": "artifacts/data/katago-none-development-v1/prepared",
+    "legacy_manifest_sha256": "b3d0c1d5b51b0690f2b77087451088dd06c9f5ef9ddd4f1c4e1a6a86badda3d9",
+    "anchor_sources": [
+      {
+        "path": "artifacts/data/katago-none-research-v2/source",
+        "sha256": "009569bbd2e88d505b8a81c83a3d55940e33e1801e2e080221f56eb119c99d11"
+      },
+      {
+        "path": "artifacts/data/pikafish-task-v1/source",
+        "sha256": "f9edadd6d87f280f1ab363bb49bae03648e898fe58168961a1cf0c392bfec465"
+      }
+    ],
+    "historical_predictions": [
+      {
+        "id": "f1-seed1729",
+        "directory": "artifacts/runs/pikafish-adaptation/v1/f1-seed1729",
+        "result_sha256": "46cb2cc16be97490c7b6f381b7bee0875d760ebad0932e51e7b775ff9fa525b1"
+      },
+      {
+        "id": "f1-seed1730",
+        "directory": "artifacts/runs/pikafish-adaptation/v1/f1-seed1730",
+        "result_sha256": "6b31039e8d0d0a7b73336e5660e2c6feca58b8b86c76c0cded74a8af68d86640"
+      },
+      {
+        "id": "f1-seed1731",
+        "directory": "artifacts/runs/pikafish-adaptation/v1/f1-seed1731",
+        "result_sha256": "066e24e2007099ed17ead2a39b7b0f4d2b13b1761f8e32654606bcf47550a738"
+      },
+      {
+        "id": "context-seed1729",
+        "directory": "artifacts/runs/pikafish-adaptation/v1/context-seed1729",
+        "result_sha256": "1470683bb5b2697afabeb8a2d027b78ba25779573426760a134a076f74b77f84"
+      },
+      {
+        "id": "context-seed1730",
+        "directory": "artifacts/runs/pikafish-adaptation/v1/context-seed1730",
+        "result_sha256": "c721142256e30cc3ed6318c2b8f20ec18b700beacd0fa2cbcb7068bd6a427c21"
+      },
+      {
+        "id": "context-seed1731",
+        "directory": "artifacts/runs/pikafish-adaptation/v1/context-seed1731",
+        "result_sha256": "480778a0b606d4fd429190961a4adff8e8d2d0a650c9e6c35d5996e25e02da6f"
+      }
+    ],
+    "split_seed": 7439,
+    "period_bounds": [
+      144166912,
+      166983680,
+      190645248,
+      214323200
+    ],
+    "limits": {
+      "max_candidate_rows": 100000,
+      "max_component_games": 20,
+      "min_groups": {
+        "small": 250,
+        "medium": 550,
+        "dev": 80,
+        "test": 80
+      }
+    },
+    "scope": "160 new NPZ from 20 previously unused periods; historical candidates only graph anchors; no A/B prediction reads; C not evaluated"
+  },
+  "provenance": {
+    "git_head": "8b1106b2755b7efd55f82edb6687a99d74b9eca4",
+    "git_dirty": false,
+    "protocol_sha256": "f4e26c518a741d3779d6ffaee9a23b86acb684c03c7c3a7b83d32534e72c6742",
+    "code_sha256": {
+      "src/jungle_nnue/__init__.py": "d3c6a303b6da74b382e238047948a376d3de592e9eb961bcdc7bdc6148b47b02",
+      "src/jungle_nnue/accumulators.py": "d16255c3e8e8634a3ffdb1467a8964ef2d46277696c64ae0190e273ab937aa86",
+      "src/jungle_nnue/capture_validation.py": "58bdfa18c811f3fe85c934ac1622e834fe5d27bb779f600f09b5e5935f93bb92",
+      "src/jungle_nnue/captures.py": "04b9effaa37cabd04f7405c12352a3c69a3dc1d5205ff0faa94fd4bb6f29c2c4",
+      "src/jungle_nnue/comparison.py": "8ca584cc47f310c9b811f0bc324ffd413b2fde315fc102ab3b908bcf74422805",
+      "src/jungle_nnue/features.py": "275e2e97a961d0ec1183c4af641ef06850a2970ddec4e33ee2a1874fba5cf633",
+      "src/jungle_nnue/holdout.py": "c6ac9a2e18cc623b2c58344f94c25b7f490eb01de68d2428adfa12db0c8f6ad2",
+      "src/jungle_nnue/incremental_comparison.py": "0f675ea90bbb21d5f6706c765def3340401c3d75d287d2860d42fa971f0b3cf5",
+      "src/jungle_nnue/inference.py": "85519c6c8e205601640dad5e07cf6865a52a3affd046c5971632e925adedf04f",
+      "src/jungle_nnue/model.py": "fbc1c574a484d75eba9269104e7f3b3747feafa495a910d007c6ec7ac3e44c26",
+      "src/jungle_nnue/pikafish_features.py": "f655ea324e84c2203b677e54947fbd7a08bb855629cbeab5cfe90a0bf95b99b6",
+      "src/jungle_nnue/pikafish_holdout.py": "317c101844c12416981f8e9cdc6d05b9b6777a020708ffb8b2a6a9f86e7fce47",
+      "src/jungle_nnue/pikafish_inference.py": "d6ef272f53090e01023b5d327c93acaa7a498b98e8e4ff1500038991145016ef",
+      "src/jungle_nnue/pikafish_model.py": "1652caaadb244d9e4534696d85c3be1b38a4e9572325d052cb9fb2277bd1aff5",
+      "src/jungle_nnue/pikafish_training.py": "51c5437ec2db64edfb0e80ec653f77b2581cec8e66fd65638f92b082c92a486a",
+      "src/jungle_nnue/screening.py": "e6691508598217e6f91b95cf98c2c191cb5d90c2a3bc3b838061c8c800ce824c",
+      "src/jungle_nnue/signal_diagnostics.py": "e813fa1edc005d29d051c8eee5a7df3d9b6b3b3d5d993bf3066f7e0efa3779ff",
+      "src/jungle_nnue/signal_training.py": "c0aed868b9065ee9d35f83b97105a9520834ff9e429d13e9feefe3a1493775c4",
+      "src/jungle_nnue/stability_diagnostics.py": "bd70fb41b7fed81b9978922adf6a346dcd3f4e4e0a9394ce2b469230693aeac6",
+      "src/jungle_nnue/stability_inference.py": "24390795db1577e6c76ed437907f13dfaa8085b0e44eb7366d0f1d5b2da126a1",
+      "src/jungle_nnue/stability_model.py": "a26154fd89a70781f5431ceae9017b51c3a7f14557b041eadf62aea3880653cd",
+      "src/jungle_nnue/stability_spec.py": "4ef721f1dcdc33a0114032f9d563074db770fbfefa359453630fe7019347ee7e",
+      "src/jungle_nnue/stability_training.py": "1c93db28a34b2553c7157b3dc3a7abcd4008c4f4c9d7fef23219116a6677ed76",
+      "src/jungle_nnue/training.py": "fdfb6c1135f5360c010c27969a38ab1ecbf04ae4976f1c5951c3a18159effaf6",
+      "src/jungle_nnue/data/__init__.py": "b7de7b6772c175f79021c668a99b2f596986ca466e0db24d018337ed2c8ecccb",
+      "src/jungle_nnue/data/audit.py": "b58fe084fc9d7c59fadc324bdd936f37ce757f712de2f4d3162eea7bfc9e763c",
+      "src/jungle_nnue/data/development.py": "7b12f47f5ef882870c62bbf28abfb20b48bb2cc8aa2cdb51549506e384c136d6",
+      "src/jungle_nnue/data/grouping.py": "a908af5a1b37c8ac7e76586598414f287c0a642e01760e80721a9d9822c50391",
+      "src/jungle_nnue/data/katago_v201.py": "e2dbad6d0760d16d55b57d62e62109f954bf9a64da46cf4961a0c43a5b9f30ee",
+      "src/jungle_nnue/data/pikafish_reserve.py": "0140943a13017477078cbed8271f14a2a2fb990220ec35cbd6a007a91c9b6dc9",
+      "src/jungle_nnue/data/research.py": "70f0a219f29afdc363bd850963712d59c86d9e28b48c23c3744fecf3ccd4bec8",
+      "src/jungle_nnue/data/sampling.py": "d4d0434d152e1336a947df44eb379fdf70478931485f20580d10672c07345bfe",
+      "src/jungle_nnue/data/supervision_study.py": "afebf4cc9bc267d37a1cf221974d13a71ce458a013f43eb25a990d6f22bbbc37",
+      "src/jungle_nnue/data/transitions.py": "62e8e94103cfc0da6b6915f708aff9b9602a681d3064951dee821d4f7ccae998"
+    }
+  },
+  "isolation": {
+    "overlap": {
+      "medium_dev_game": 0,
+      "medium_dev_board": 0,
+      "medium_dev_group": 0,
+      "medium_test_game": 0,
+      "medium_test_board": 0,
+      "medium_test_group": 0,
+      "dev_test_game": 0,
+      "dev_test_board": 0,
+      "dev_test_group": 0
+    },
+    "historical_anchor_games": 717,
+    "quarantined_old_train_rows": 49,
+    "excluded_new_rows_linked_to_any_history": 378,
+    "new_unseen_groups": 921,
+    "largest_new_group_games": 3,
+    "old_train_rows_identical": false,
+    "group_ids_may_change": true,
+    "scope": "joint sampled candidates only; unseen archive connections remain unknown"
+  },
+  "historical_anchor_rows_decoded": 5740700,
+  "new_rows_checked": 7592934,
+  "new_candidate_rows": 30049,
+  "filtered_nonexclusive": {
+    "other_rules": 7523660,
+    "nonstandard_inventory": 1775699,
+    "stage1": 3412546
+  },
+  "source_manifest_sha256": "428e74d12ef348740998db0da9b68baf9cb85eee77ba93354d83b9d465409563",
+  "elapsed_seconds": 690.9333519159991,
+  "test_model_evaluated": false
+}
