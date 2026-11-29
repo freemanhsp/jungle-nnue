@@ -1,0 +1,57 @@
+{
+  "as_of": "2026-11-30",
+  "git_head_at_review": "ac7987a95bdc911a3db35e983d4038237f1440c5",
+  "sources_sha256": {
+    "docs/references/dataset-verification.json": "af4ef182fa690538a7c41a02318e455ce8e8b5ae31e8cda8ec87484610ca5011",
+    "docs/references/config-analysis.json": "5e9d54bea19ef73617e9aa94f8bced34becfaa614acb47537f1d0eb64bf39f4e",
+    "docs/references/sample-extraction.json": "1cf26053c715f218f2bdd3caefe7a3ef3e39867eecf6c440a9e698722a7d935d",
+    "docs/experiments/f1-development/source-manifest.json": "468201d80cf578b4fdd60d0670c81098669e30dcd0e0d426c59ddda0f3649fcf",
+    "docs/experiments/f1-development/dataset-manifest.json": "b3d0c1d5b51b0690f2b77087451088dd06c9f5ef9ddd4f1c4e1a6a86badda3d9",
+    "docs/experiments/shared-relations/source-manifest.json": "009569bbd2e88d505b8a81c83a3d55940e33e1801e2e080221f56eb119c99d11",
+    "docs/experiments/shared-relations/dataset-manifest.json": "565889387a5e29c382d5a27108bf9e5ddd50d6bdfb2b3ccd7da2c0a703cf634d",
+    "docs/experiments/pikafish-adaptation/source-manifest.json": "f9edadd6d87f280f1ab363bb49bae03648e898fe58168961a1cf0c392bfec465",
+    "docs/experiments/pikafish-adaptation/dataset-manifest.json": "8a8c37f534ba439865ce34de75f7cf0e1bbb27f3e170848f3589d3d06ca48d70",
+    "src/jungle_nnue/data/katago_v201.py": "e2dbad6d0760d16d55b57d62e62109f954bf9a64da46cf4961a0c43a5b9f30ee"
+  },
+  "archive": {
+    "bytes": 12633119439,
+    "npz_files": 2327,
+    "config_files": 117,
+    "training_directories_with_npz": 115
+  },
+  "source_file_counts": {
+    "f1-development": 10,
+    "shared-relations": 80,
+    "pikafish-adaptation": 40
+  },
+  "unique_sampled_files": 122,
+  "unique_sampled_rows": 5840700,
+  "unique_sampled_npz_bytes": 685650684,
+  "sampled_training_directories": 11,
+  "remaining_files": 2205,
+  "sampled_file_fraction": 0.05242801890846584,
+  "recent_120_files": {
+    "checked_rows": 5740700,
+    "eligible_candidates_before_new_holdout_exclusion": 23558,
+    "candidate_fraction": 0.00410368073579877
+  },
+  "current_training": {
+    "rows": 11156,
+    "games": 336,
+    "components": 335
+  },
+  "current_dev": {
+    "rows": 1700,
+    "components": 62
+  },
+  "historical_test_rows_from_saved_manifests": {
+    "A": 2105,
+    "B": 8322
+  },
+  "extra_legacy_files_header_rows": {
+    "b10c384n_sgd-s233204736-d263512651/tdata/16FC53CA12D0514F.npz": 50000,
+    "b10c384n_sgd-s233204736-d263512651/tdata/83AE006CA8ADA1AB.npz": 50000
+  },
+  "hypothetical_all_archive_candidates_at_recent_per_file_yield": 456828.8833333333,
+  "scope": "Read saved manifests and the three required NPY headers in all 122 unique local sampled NPZs. Header sums matched prior complete audits; the extra two legacy files each declare 50000 rows. Did not read array payloads, test datasets/predictions, unsampled NPZs, or rerun archive hashing, training or inference. Extrapolation is a nonrandom-sample planning scenario, not a verified yield."
+}
