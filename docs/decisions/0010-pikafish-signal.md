@@ -1,6 +1,6 @@
 # 0010：棋盘分支尺度与早期检查的有界诊断
 
-日期：2026-11-30。状态：用户要求继续分析；按 [计划](../experiments/pikafish-signal/plan.md) 执行前固定。
+日期：2026-11-30。状态：用户要求继续分析；按 [计划](../experiments/pikafish-signal/plan.md) 在ad86e9b执行15次并复核完成，见 [结果](../experiments/pikafish-signal/results.md)。下面保留事前决定。
 
 ## 问题
 

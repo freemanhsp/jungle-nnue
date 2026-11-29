@@ -1,0 +1,3676 @@
+{
+  "result_sha256": "86c61a7b2430d6288c3974f582b4286e202e0b9f4859660be3b4bebbfbcf9cf8",
+  "training_provenance": {
+    "git_head": "ad86e9b05d41408e5caa75f65b497a51dacc0c8d",
+    "git_dirty": false,
+    "protocol_sha256": "19c1fe6596c9d5ccb3b4bd0a852130cff6f03b8f75ae1f33227559bcaa116079",
+    "dataset_manifest_sha256": "8a8c37f534ba439865ce34de75f7cf0e1bbb27f3e170848f3589d3d06ca48d70",
+    "code_sha256": {
+      "scripts/experiment_pikafish.py": "91de2031e8ff6611533b9a74b7d0c7dd49a386927b68b573dc71c177feebe869",
+      "scripts/explore_signal.py": "cf7527d2a1f4318f5fb8fbc41131e8f79b05ee810d2fc5c72a702af0dd36849b",
+      "scripts/verify_signal_results.py": "3666068f3ae7d134c2aa30f624c177b15ded810d62c39f2b6504165278bfbfb2",
+      "scripts/verify_stability_results.py": "0615ccc2fbb936c9df0b26ff019261e9bf2f8e589d88e44683633072ec1e44ba",
+      "src/jungle_nnue/accumulators.py": "d16255c3e8e8634a3ffdb1467a8964ef2d46277696c64ae0190e273ab937aa86",
+      "src/jungle_nnue/captures.py": "04b9effaa37cabd04f7405c12352a3c69a3dc1d5205ff0faa94fd4bb6f29c2c4",
+      "src/jungle_nnue/comparison.py": "8ca584cc47f310c9b811f0bc324ffd413b2fde315fc102ab3b908bcf74422805",
+      "src/jungle_nnue/data/development.py": "7b12f47f5ef882870c62bbf28abfb20b48bb2cc8aa2cdb51549506e384c136d6",
+      "src/jungle_nnue/features.py": "275e2e97a961d0ec1183c4af641ef06850a2970ddec4e33ee2a1874fba5cf633",
+      "src/jungle_nnue/pikafish_features.py": "f655ea324e84c2203b677e54947fbd7a08bb855629cbeab5cfe90a0bf95b99b6",
+      "src/jungle_nnue/pikafish_inference.py": "d6ef272f53090e01023b5d327c93acaa7a498b98e8e4ff1500038991145016ef",
+      "src/jungle_nnue/pikafish_model.py": "1652caaadb244d9e4534696d85c3be1b38a4e9572325d052cb9fb2277bd1aff5",
+      "src/jungle_nnue/pikafish_training.py": "51c5437ec2db64edfb0e80ec653f77b2581cec8e66fd65638f92b082c92a486a",
+      "src/jungle_nnue/screening.py": "e6691508598217e6f91b95cf98c2c191cb5d90c2a3bc3b838061c8c800ce824c",
+      "src/jungle_nnue/signal_diagnostics.py": "e813fa1edc005d29d051c8eee5a7df3d9b6b3b3d5d993bf3066f7e0efa3779ff",
+      "src/jungle_nnue/signal_training.py": "c0aed868b9065ee9d35f83b97105a9520834ff9e429d13e9feefe3a1493775c4",
+      "src/jungle_nnue/stability_diagnostics.py": "bd70fb41b7fed81b9978922adf6a346dcd3f4e4e0a9394ce2b469230693aeac6",
+      "src/jungle_nnue/stability_spec.py": "4ef721f1dcdc33a0114032f9d563074db770fbfefa359453630fe7019347ee7e",
+      "src/jungle_nnue/training.py": "fdfb6c1135f5360c010c27969a38ab1ecbf04ae4976f1c5951c3a18159effaf6"
+    },
+    "row_order_sha256": {
+      "train": "c6da69847ce35d4297501eeddd3756229004aaeeaf983951357acd70b8689f40",
+      "dev": "4e94e2c78b4dac85462485ed1878bfa663d4a412f4d13ac34d7aada86511ecdf"
+    }
+  },
+  "analysis_code_sha256": "9f71618834373d17c401d1cb363b36d482a95acc1af899048d1de3898eb1315b",
+  "summaries": [
+    {
+      "model_id": "f1",
+      "dense_steps": [
+        88,
+        88,
+        66
+      ],
+      "dense_dev_group_ce": 0.9558555276467612,
+      "coarse_steps": [
+        88,
+        88,
+        132
+      ],
+      "coarse_dev_group_ce": 0.9653666220661723
+    },
+    {
+      "model_id": "single",
+      "dense_steps": [
+        44,
+        44,
+        44
+      ],
+      "dense_dev_group_ce": 1.0494146533309292,
+      "coarse_steps": [
+        44,
+        44,
+        44
+      ],
+      "coarse_dev_group_ce": 1.0494146533309292
+    },
+    {
+      "model_id": "single-gain80",
+      "dense_steps": [
+        24,
+        8,
+        16
+      ],
+      "dense_dev_group_ce": 1.041274722040629,
+      "coarse_steps": [
+        0,
+        0,
+        0
+      ],
+      "coarse_dev_group_ce": 1.1134425351437038
+    },
+    {
+      "model_id": "full",
+      "dense_steps": [
+        16,
+        16,
+        16
+      ],
+      "dense_dev_group_ce": 1.0725815415652056,
+      "coarse_steps": [
+        0,
+        0,
+        0
+      ],
+      "coarse_dev_group_ce": 1.1084913634269336
+    },
+    {
+      "model_id": "full-gain80",
+      "dense_steps": [
+        16,
+        16,
+        16
+      ],
+      "dense_dev_group_ce": 1.0424756493048117,
+      "coarse_steps": [
+        0,
+        0,
+        0
+      ],
+      "coarse_dev_group_ce": 1.109082055606798
+    }
+  ],
+  "models": {
+    "f1": {
+      "selected": [
+        {
+          "seed": 1729,
+          "step": 88,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.5130584097968228,
+              "accuracy": 0.810236643958408,
+              "brier_sum_3_classes": 0.2868513325802142,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.458299242370967,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.8638326290644409,
+              "accuracy": 0.601764705882353,
+              "brier_sum_3_classes": 0.5131074760519898,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 0.9571456377335634,
+              "groups": 62
+            }
+          }
+        },
+        {
+          "seed": 1730,
+          "step": 88,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.5235923649311018,
+              "accuracy": 0.8041412692721406,
+              "brier_sum_3_classes": 0.2961510860178469,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.4702727172082325,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.8357225028452105,
+              "accuracy": 0.5970588235294118,
+              "brier_sum_3_classes": 0.5000107703926236,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 0.9576852712012097,
+              "groups": 62
+            }
+          }
+        },
+        {
+          "seed": 1731,
+          "step": 66,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.5906039099146057,
+              "accuracy": 0.7665830046611689,
+              "brier_sum_3_classes": 0.3367745401414535,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.5843532109962088,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.8108407045016018,
+              "accuracy": 0.63,
+              "brier_sum_3_classes": 0.48249431148902805,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 0.9527356740055105,
+              "groups": 62
+            }
+          }
+        }
+      ],
+      "curves": [
+        {
+          "step": 0,
+          "metrics": {
+            "train": {
+              "cross_entropy": 1.0861466380152998,
+              "accuracy": 0.3752240946575834,
+              "brier_sum_3_classes": 0.6574233246417905,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 1.0941690392345051,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.0880842158493385,
+              "accuracy": 0.37,
+              "brier_sum_3_classes": 0.6587022359924954,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.099367396611539,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.06827558840681787,
+            "context_rms": 0.2703652018241869,
+            "board_context_ratio": 0.2525368394123443,
+            "board_zero_fraction": 0.0,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.00046557150143714204,
+            "piece_grad_nonzero_fraction_active_ids": 0.8611007531483968,
+            "context_grad_rms": 0.002831625830059029,
+            "accumulator_grad_rms": 9.431918571132443e-05,
+            "mean_probability_change_without_pieces": 0.005715364059950742,
+            "max_probability_change_without_pieces": 0.02908100684483846,
+            "probe_loss_mean_train_weight": 1.1512929201126099,
+            "active_ids": 670
+          },
+          "last_update": null,
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.10925467962067435,
+            "common_ce_contribution": 0.9901127169908644,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 1,
+          "metrics": {
+            "train": {
+              "cross_entropy": 1.0515995305288244,
+              "accuracy": 0.49151428229950994,
+              "brier_sum_3_classes": 0.6341939705581704,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 1.0683863673336378,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.0533906497640977,
+              "accuracy": 0.5035294117647059,
+              "brier_sum_3_classes": 0.6350785730669226,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0870024396341575,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.0709343492944653,
+            "context_rms": 0.2702608621556159,
+            "board_context_ratio": 0.2624686497193825,
+            "board_zero_fraction": 0.0,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.0004461053388506428,
+            "piece_grad_nonzero_fraction_active_ids": 0.8636893630027771,
+            "context_grad_rms": 0.0025383940069116833,
+            "accumulator_grad_rms": 9.524899260489673e-05,
+            "mean_probability_change_without_pieces": 0.00825024108376561,
+            "max_probability_change_without_pieces": 0.039883712927500405,
+            "probe_loss_mean_train_weight": 1.1287258863449097,
+            "active_ids": 670
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0007201329280367156,
+            "context_grad_rms": 0.0034547858999910857,
+            "active_ids": 531.3333333333334,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.002623473294973416,
+            "context_update_rms": 0.0029161251358380724,
+            "piece_before_rms_active_ids": 0.019973705819334213,
+            "context_before_rms": 0.13886618169585543
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.10969862399230883,
+            "common_ce_contribution": 0.9773038156418489,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 2,
+          "metrics": {
+            "train": {
+              "cross_entropy": 1.0182697884028582,
+              "accuracy": 0.6029341460499582,
+              "brier_sum_3_classes": 0.6111451826863765,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 1.044444783580553,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.0181939410852083,
+              "accuracy": 0.6201960784313725,
+              "brier_sum_3_classes": 0.6104543383709842,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.076850599709603,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.07872972524810633,
+            "context_rms": 0.2704140563352174,
+            "board_context_ratio": 0.29114963032371366,
+            "board_zero_fraction": 0.0,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.00043385616789654344,
+            "piece_grad_nonzero_fraction_active_ids": 0.8644278645515442,
+            "context_grad_rms": 0.002271085322373484,
+            "accumulator_grad_rms": 9.734893131817478e-05,
+            "mean_probability_change_without_pieces": 0.014541253195299456,
+            "max_probability_change_without_pieces": 0.059838940699895225,
+            "probe_loss_mean_train_weight": 1.108551820119222,
+            "active_ids": 670
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0008830160765235013,
+            "context_grad_rms": 0.003811544714430783,
+            "active_ids": 524.6666666666666,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.002136530536154533,
+            "context_update_rms": 0.002494097494239283,
+            "piece_before_rms_active_ids": 0.020115540657828227,
+            "context_before_rms": 0.138879252941211
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.11095912935889857,
+            "common_ce_contribution": 0.9658914703507041,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 4,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.9670843650393923,
+              "accuracy": 0.6384307398111628,
+              "brier_sum_3_classes": 0.5749611686850847,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 1.0080565336120493,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.9648131902378715,
+              "accuracy": 0.6603921568627451,
+              "brier_sum_3_classes": 0.5720409392399011,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0647699005961915,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.10018212248113376,
+            "context_rms": 0.2710226101131268,
+            "board_context_ratio": 0.369684898559202,
+            "board_zero_fraction": 0.0,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.000423037128067033,
+            "piece_grad_nonzero_fraction_active_ids": 0.8645522395769755,
+            "context_grad_rms": 0.001856063327051758,
+            "accumulator_grad_rms": 0.00010358128794629182,
+            "mean_probability_change_without_pieces": 0.02889382521971129,
+            "max_probability_change_without_pieces": 0.09997477134068807,
+            "probe_loss_mean_train_weight": 1.079642653465271,
+            "active_ids": 670
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.000642869621643867,
+            "context_grad_rms": 0.0030438629290566403,
+            "active_ids": 532.6666666666666,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0017436302712073198,
+            "context_update_rms": 0.0020958284587408228,
+            "piece_before_rms_active_ids": 0.02077374264516124,
+            "context_before_rms": 0.13895901642301975
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.11339814249504898,
+            "common_ce_contribution": 0.9513717581011422,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 8,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.8919862087976296,
+              "accuracy": 0.6353830524680292,
+              "brier_sum_3_classes": 0.5215482337302956,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.9615245404807807,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.8847152762435704,
+              "accuracy": 0.6705882352941176,
+              "brier_sum_3_classes": 0.5129314337576474,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0659174976553047,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.14909664958485996,
+            "context_rms": 0.27336617266347835,
+            "board_context_ratio": 0.5454733783523542,
+            "board_zero_fraction": 0.0,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.00045580613044196697,
+            "piece_grad_nonzero_fraction_active_ids": 0.8598569631576538,
+            "context_grad_rms": 0.001765837740235242,
+            "accumulator_grad_rms": 0.00012093357172589508,
+            "mean_probability_change_without_pieces": 0.06230707956435961,
+            "max_probability_change_without_pieces": 0.19657460848490396,
+            "probe_loss_mean_train_weight": 1.051024039586385,
+            "active_ids": 670
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0008763016222888038,
+            "context_grad_rms": 0.0029617908978195884,
+            "active_ids": 524.6666666666666,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.001463928900674112,
+            "context_update_rms": 0.0017975199731953048,
+            "piece_before_rms_active_ids": 0.022798305374975528,
+            "context_before_rms": 0.1394172312478685
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.12081169706459412,
+            "common_ce_contribution": 0.9451058005907109,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 16,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.8378422093971565,
+              "accuracy": 0.6353531731803513,
+              "brier_sum_3_classes": 0.4884578140430217,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.9220153935007696,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.8391536166660688,
+              "accuracy": 0.6705882352941176,
+              "brier_sum_3_classes": 0.48238741754988423,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0817089504850534,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.20354795801255698,
+            "context_rms": 0.2753857505123015,
+            "board_context_ratio": 0.7393135222339831,
+            "board_zero_fraction": 0.0,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.0005624731758775204,
+            "piece_grad_nonzero_fraction_active_ids": 0.8549207051595052,
+            "context_grad_rms": 0.0028217924601628493,
+            "accumulator_grad_rms": 0.0001381073735567518,
+            "mean_probability_change_without_pieces": 0.09993541192024066,
+            "max_probability_change_without_pieces": 0.32317250967025757,
+            "probe_loss_mean_train_weight": 1.029854695002238,
+            "active_ids": 670
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0008070870407107239,
+            "context_grad_rms": 0.0031550639293850833,
+            "active_ids": 524.3333333333334,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.001112329870433677,
+            "context_update_rms": 0.0013737778494889706,
+            "piece_before_rms_active_ids": 0.027247647336862472,
+            "context_before_rms": 0.14045952448777255
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.12824037459836313,
+            "common_ce_contribution": 0.9534685758866907,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 24,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.8083989505687668,
+              "accuracy": 0.638968566989363,
+              "brier_sum_3_classes": 0.46962986445458876,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.8718528180477132,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.8393530236080285,
+              "accuracy": 0.669607843137255,
+              "brier_sum_3_classes": 0.4850703400036367,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0464163398761563,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.21481357507256216,
+            "context_rms": 0.2736434781370447,
+            "board_context_ratio": 0.7853692982604863,
+            "board_zero_fraction": 0.0,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.0005344575611365579,
+            "piece_grad_nonzero_fraction_active_ids": 0.8653062780698141,
+            "context_grad_rms": 0.0023210422318944803,
+            "accumulator_grad_rms": 0.00013815756714506987,
+            "mean_probability_change_without_pieces": 0.10395076896788345,
+            "max_probability_change_without_pieces": 0.3898941973845164,
+            "probe_loss_mean_train_weight": 0.9756800134976705,
+            "active_ids": 670
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0008544055125279906,
+            "context_grad_rms": 0.0019427339285529204,
+            "active_ids": 523.3333333333334,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0010488676929722143,
+            "context_update_rms": 0.0012288512734886482,
+            "piece_before_rms_active_ids": 0.03110820837477516,
+            "context_before_rms": 0.14124855822583718
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.12348527434269115,
+            "common_ce_contribution": 0.9229310655334654,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 32,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.7764199032511754,
+              "accuracy": 0.6594059997609657,
+              "brier_sum_3_classes": 0.4486946719200574,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.8208271833028272,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.8383229401927277,
+              "accuracy": 0.6664705882352941,
+              "brier_sum_3_classes": 0.4871297587190888,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.016608308091554,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.22392098436838084,
+            "context_rms": 0.27320433477055517,
+            "board_context_ratio": 0.8199879599406167,
+            "board_zero_fraction": 0.0,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.0005203630209608559,
+            "piece_grad_nonzero_fraction_active_ids": 0.8843516906102499,
+            "context_grad_rms": 0.0019868557096760003,
+            "accumulator_grad_rms": 0.00014072491295098573,
+            "mean_probability_change_without_pieces": 0.111786163519557,
+            "max_probability_change_without_pieces": 0.45845699310302734,
+            "probe_loss_mean_train_weight": 0.9194619059562683,
+            "active_ids": 670
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0007908599294720426,
+            "context_grad_rms": 0.002302007625408416,
+            "active_ids": 526.3333333333334,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0010274955381893542,
+            "context_update_rms": 0.001198501384476349,
+            "piece_before_rms_active_ids": 0.034951324184141735,
+            "context_before_rms": 0.1425350522835947
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.11998109044714061,
+            "common_ce_contribution": 0.8966272176444131,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 44,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.7144410992492695,
+              "accuracy": 0.703985896976216,
+              "brier_sum_3_classes": 0.41025539044988035,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.7354951920835842,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.8266358757549749,
+              "accuracy": 0.6405882352941177,
+              "brier_sum_3_classes": 0.4843654179407095,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 0.9865273584261594,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.2479649987960203,
+            "context_rms": 0.2748015926091384,
+            "board_context_ratio": 0.902856779233001,
+            "board_zero_fraction": 0.0,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.0005510533400072876,
+            "piece_grad_nonzero_fraction_active_ids": 0.9122201402982076,
+            "context_grad_rms": 0.0019009084663532791,
+            "accumulator_grad_rms": 0.00015423540471710414,
+            "mean_probability_change_without_pieces": 0.14185165968552207,
+            "max_probability_change_without_pieces": 0.5796975294748942,
+            "probe_loss_mean_train_weight": 0.8236838579177856,
+            "active_ids": 670
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0011796360325620596,
+            "context_grad_rms": 0.0032315572813105273,
+            "active_ids": 446.3333333333333,
+            "batch_rows": 148,
+            "piece_update_rms_active_ids": 0.0011029422810463483,
+            "context_update_rms": 0.0012307738425855962,
+            "piece_before_rms_active_ids": 0.04131000574255083,
+            "context_before_rms": 0.1455103054642261
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.11054719453845248,
+            "common_ce_contribution": 0.8759801638877067,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 66,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.6000470312140703,
+              "accuracy": 0.7604577506872237,
+              "brier_sum_3_classes": 0.34276435886924406,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.5817691484241235,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.8150109743802054,
+              "accuracy": 0.6217647058823529,
+              "brier_sum_3_classes": 0.48362469818617526,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 0.9581884883065547,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.29613904963931503,
+            "context_rms": 0.2817147520195976,
+            "board_context_ratio": 1.0514165858075182,
+            "board_zero_fraction": 0.0,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.0006201149513172884,
+            "piece_grad_nonzero_fraction_active_ids": 0.9300217827161154,
+            "context_grad_rms": 0.0020554787557730053,
+            "accumulator_grad_rms": 0.00017765183357352265,
+            "mean_probability_change_without_pieces": 0.21484839983127635,
+            "max_probability_change_without_pieces": 0.751335084438324,
+            "probe_loss_mean_train_weight": 0.6584534247716268,
+            "active_ids": 670
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0015518565814161144,
+            "context_grad_rms": 0.0053124024261160955,
+            "active_ids": 526.6666666666666,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0010882813928879084,
+            "context_update_rms": 0.0011722655486781735,
+            "piece_before_rms_active_ids": 0.05483672662058459,
+            "context_before_rms": 0.1536218833877822
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.1012532985801212,
+            "common_ce_contribution": 0.8569351897264336,
+            "equal_group_confident_wrong_mass": 0.004349250395036034
+          }
+        },
+        {
+          "step": 88,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.5178017372167428,
+              "accuracy": 0.8057846300944186,
+              "brier_sum_3_classes": 0.2916024166049107,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.46712983906792716,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.8431376000505459,
+              "accuracy": 0.6058823529411764,
+              "brier_sum_3_classes": 0.5011440240281314,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 0.9678624184187751,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.3229569478116296,
+            "context_rms": 0.29063903751428183,
+            "board_context_ratio": 1.1117227400566825,
+            "board_zero_fraction": 0.0,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.0005458923076962417,
+            "piece_grad_nonzero_fraction_active_ids": 0.9221315383911133,
+            "context_grad_rms": 0.002009291731931814,
+            "accumulator_grad_rms": 0.00016488469343465466,
+            "mean_probability_change_without_pieces": 0.2656989256601163,
+            "max_probability_change_without_pieces": 0.818414568901062,
+            "probe_loss_mean_train_weight": 0.5265398025512695,
+            "active_ids": 670
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0013497426976766761,
+            "context_grad_rms": 0.003751202006975036,
+            "active_ids": 449.3333333333333,
+            "batch_rows": 148,
+            "piece_update_rms_active_ids": 0.0010583305793117033,
+            "context_update_rms": 0.0009913883998167706,
+            "piece_before_rms_active_ids": 0.06605185954811284,
+            "context_before_rms": 0.16198359473907406
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.09311911962394025,
+            "common_ce_contribution": 0.8747432987948346,
+            "equal_group_confident_wrong_mass": 0.010227766991554713
+          }
+        },
+        {
+          "step": 132,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.3961620337911968,
+              "accuracy": 0.863780327476993,
+              "brier_sum_3_classes": 0.2148285468786777,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.32459642317960363,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.9173444066423265,
+              "accuracy": 0.582156862745098,
+              "brier_sum_3_classes": 0.5402496466988733,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 0.9754838243490577,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.35290634226493234,
+            "context_rms": 0.3134353935327692,
+            "board_context_ratio": 1.1263301353889592,
+            "board_zero_fraction": 0.0,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.0004472995041526063,
+            "piece_grad_nonzero_fraction_active_ids": 0.9120879968007406,
+            "context_grad_rms": 0.001657999042577903,
+            "accumulator_grad_rms": 0.0001322196081661676,
+            "mean_probability_change_without_pieces": 0.3222099364008702,
+            "max_probability_change_without_pieces": 0.9103455742200216,
+            "probe_loss_mean_train_weight": 0.3601596752802531,
+            "active_ids": 670
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0017182272094515374,
+            "context_grad_rms": 0.0060737797993936984,
+            "active_ids": 449,
+            "batch_rows": 148,
+            "piece_update_rms_active_ids": 0.000937917415120504,
+            "context_update_rms": 0.0007680782840959713,
+            "piece_before_rms_active_ids": 0.08114679166499034,
+            "context_before_rms": 0.17376778317612734
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.0827457657389045,
+            "common_ce_contribution": 0.892738058610153,
+            "equal_group_confident_wrong_mass": 0.02697744361662096
+          }
+        }
+      ]
+    },
+    "single": {
+      "selected": [
+        {
+          "seed": 1729,
+          "step": 44,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.7306606774341238,
+              "accuracy": 0.6633201864467551,
+              "brier_sum_3_classes": 0.42637313076735334,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.7872535290313171,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.8398058749743567,
+              "accuracy": 0.6705882352941176,
+              "brier_sum_3_classes": 0.48666258594561784,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0413796411782374,
+              "groups": 62
+            }
+          }
+        },
+        {
+          "seed": 1730,
+          "step": 44,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.7730377433971523,
+              "accuracy": 0.6652025815704553,
+              "brier_sum_3_classes": 0.4502462696861086,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.8325092196408327,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.8683769635570283,
+              "accuracy": 0.6705882352941176,
+              "brier_sum_3_classes": 0.50321807039543,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0482190618654574,
+              "groups": 62
+            }
+          }
+        },
+        {
+          "seed": 1731,
+          "step": 44,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.7868571251581771,
+              "accuracy": 0.6641269272140552,
+              "brier_sum_3_classes": 0.4596415600251711,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.8504429371244593,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.8619906733666729,
+              "accuracy": 0.6705882352941176,
+              "brier_sum_3_classes": 0.49917180194942906,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0586452569490925,
+              "groups": 62
+            }
+          }
+        }
+      ],
+      "curves": [
+        {
+          "step": 0,
+          "metrics": {
+            "train": {
+              "cross_entropy": 1.1360112076525546,
+              "accuracy": 0.21629616349946218,
+              "brier_sum_3_classes": 0.6978672279831514,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 1.1352264434719108,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.1190467716535868,
+              "accuracy": 0.21823529411764706,
+              "brier_sum_3_classes": 0.6875682791763604,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.1144333433062463,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.0009033125007936344,
+            "context_rms": 0.26486531856275236,
+            "board_context_ratio": 0.003411044322377408,
+            "board_zero_fraction": 0.7468719482421875,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 5.635464601116412e-06,
+            "piece_grad_nonzero_fraction_active_ids": 0.4978179335594177,
+            "context_grad_rms": 0.004913486441923526,
+            "accumulator_grad_rms": 1.9842844181006443e-06,
+            "mean_probability_change_without_pieces": 0.0001247804207701443,
+            "max_probability_change_without_pieces": 0.0011386970678965251,
+            "probe_loss_mean_train_weight": 1.1880561113357544,
+            "active_ids": 4769
+          },
+          "last_update": null,
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.11036247069711758,
+            "common_ce_contribution": 1.004070872609128,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 1,
+          "metrics": {
+            "train": {
+              "cross_entropy": 1.1159549387241048,
+              "accuracy": 0.22998087725588623,
+              "brier_sum_3_classes": 0.681840269893332,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 1.116769423177459,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.103307817460702,
+              "accuracy": 0.22470588235294117,
+              "brier_sum_3_classes": 0.6737258967109291,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.1047905041322055,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.0010464050362722322,
+            "context_rms": 0.26441552737819163,
+            "board_context_ratio": 0.003961828762598556,
+            "board_zero_fraction": 0.7367045084635416,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 6.022267987648643e-06,
+            "piece_grad_nonzero_fraction_active_ids": 0.5018784602483114,
+            "context_grad_rms": 0.0037605305391660003,
+            "accumulator_grad_rms": 2.157378024510644e-06,
+            "mean_probability_change_without_pieces": 0.00018737455926990756,
+            "max_probability_change_without_pieces": 0.0016834437847137451,
+            "probe_loss_mean_train_weight": 1.169550855954488,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 9.138411572768635e-06,
+            "context_grad_rms": 0.008233969807867215,
+            "active_ids": 2516,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.001873508020790875,
+            "context_update_rms": 0.0029666336828910486,
+            "piece_before_rms_active_ids": 0.01999389099004332,
+            "context_before_rms": 0.14012388356419858
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.10808730299530803,
+            "common_ce_contribution": 0.9967032011368976,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 2,
+          "metrics": {
+            "train": {
+              "cross_entropy": 1.1012632240869986,
+              "accuracy": 0.23027967013266404,
+              "brier_sum_3_classes": 0.6706105334138811,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 1.103616295306067,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.0918535048954903,
+              "accuracy": 0.23509803921568626,
+              "brier_sum_3_classes": 0.6644769010331646,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.1008638150230106,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.0013372459236551436,
+            "context_rms": 0.2643973213391274,
+            "board_context_ratio": 0.005071753096673923,
+            "board_zero_fraction": 0.7230580647786459,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 6.642631327023514e-06,
+            "piece_grad_nonzero_fraction_active_ids": 0.5046415130297343,
+            "context_grad_rms": 0.0031200862037431246,
+            "accumulator_grad_rms": 2.4073518895722282e-06,
+            "mean_probability_change_without_pieces": 0.0003012735412792406,
+            "max_probability_change_without_pieces": 0.0028156638145446777,
+            "probe_loss_mean_train_weight": 1.1572508811950684,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 1.3372230612337583e-05,
+            "context_grad_rms": 0.006355391113207325,
+            "active_ids": 2543.3333333333335,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0015147256604688484,
+            "context_update_rms": 0.002451760596153594,
+            "piece_before_rms_active_ids": 0.020081498471234006,
+            "context_before_rms": 0.1400126278974458
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.10721376529460733,
+            "common_ce_contribution": 0.9936500497284032,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 4,
+          "metrics": {
+            "train": {
+              "cross_entropy": 1.0830464776752562,
+              "accuracy": 0.27169236285406956,
+              "brier_sum_3_classes": 0.6582884668036094,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 1.088160661419923,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.0809091731521685,
+              "accuracy": 0.2723529411764706,
+              "brier_sum_3_classes": 0.6571182454877087,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.1017936536866895,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.002180949098231969,
+            "context_rms": 0.26466430707576916,
+            "board_context_ratio": 0.008272901086819877,
+            "board_zero_fraction": 0.6877593994140625,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 7.542627700822172e-06,
+            "piece_grad_nonzero_fraction_active_ids": 0.521370659271876,
+            "context_grad_rms": 0.002696787817548017,
+            "accumulator_grad_rms": 2.7958946499909673e-06,
+            "mean_probability_change_without_pieces": 0.0005935641658854567,
+            "max_probability_change_without_pieces": 0.005577355623245239,
+            "probe_loss_mean_train_weight": 1.1438450813293457,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 1.1781984436692379e-05,
+            "context_grad_rms": 0.005333938259835475,
+            "active_ids": 2624,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0012277756209466153,
+            "context_update_rms": 0.0019433380912831167,
+            "piece_before_rms_active_ids": 0.020368791248211452,
+            "context_before_rms": 0.14000056516031803
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.10685149988688589,
+            "common_ce_contribution": 0.9949421537998039,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 8,
+          "metrics": {
+            "train": {
+              "cross_entropy": 1.0507089102548277,
+              "accuracy": 0.4187582168041114,
+              "brier_sum_3_classes": 0.6392743001430979,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 1.0671231226575606,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.0599593831370122,
+              "accuracy": 0.4286274509803922,
+              "brier_sum_3_classes": 0.6450808534240652,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.1073927537783261,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.004169983131414082,
+            "context_rms": 0.2663815286168567,
+            "board_context_ratio": 0.015688658205578163,
+            "board_zero_fraction": 0.6205291748046875,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 1.085489483896264e-05,
+            "piece_grad_nonzero_fraction_active_ids": 0.5634348591168722,
+            "context_grad_rms": 0.003460260123933104,
+            "accumulator_grad_rms": 3.814086851558113e-06,
+            "mean_probability_change_without_pieces": 0.0010408043065884462,
+            "max_probability_change_without_pieces": 0.012223054965337118,
+            "probe_loss_mean_train_weight": 1.1274193127950032,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 1.96326532338726e-05,
+            "context_grad_rms": 0.005932314842441126,
+            "active_ids": 2618.3333333333335,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0010587213366598373,
+            "context_update_rms": 0.0014599264390833012,
+            "piece_before_rms_active_ids": 0.02107611507020724,
+            "context_before_rms": 0.14035158401934242
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.1096255314422477,
+            "common_ce_contribution": 0.9977672223360785,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 16,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.9409815590453667,
+              "accuracy": 0.6420162543324968,
+              "brier_sum_3_classes": 0.5601646993071857,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.993132188698499,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.9543349128334913,
+              "accuracy": 0.6713725490196079,
+              "brier_sum_3_classes": 0.5623468076581406,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0818572507475281,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.01381821125844207,
+            "context_rms": 0.2718788860123537,
+            "board_context_ratio": 0.05084346418103692,
+            "board_zero_fraction": 0.5251566569010416,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 1.811427210033427e-05,
+            "piece_grad_nonzero_fraction_active_ids": 0.6239209771156311,
+            "context_grad_rms": 0.0021462303886030532,
+            "accumulator_grad_rms": 5.975325777865805e-06,
+            "mean_probability_change_without_pieces": 0.002762510644566242,
+            "max_probability_change_without_pieces": 0.0314526359240214,
+            "probe_loss_mean_train_weight": 1.0688004891077678,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 2.4227056751084142e-05,
+            "context_grad_rms": 0.0038611268424481393,
+            "active_ids": 2651.3333333333335,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0010732275061654843,
+            "context_update_rms": 0.0015143293673914248,
+            "piece_before_rms_active_ids": 0.022964976508451494,
+            "context_before_rms": 0.1415785638734495
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.12019900666743091,
+            "common_ce_contribution": 0.9616582440800971,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 24,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.8507273700263077,
+              "accuracy": 0.6358312417831958,
+              "brier_sum_3_classes": 0.4995247663899167,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.95810889073516,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.8652399096206124,
+              "accuracy": 0.6705882352941176,
+              "brier_sum_3_classes": 0.49236259623312684,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.115322610780523,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.037051044843525,
+            "context_rms": 0.28181375915318285,
+            "board_context_ratio": 0.13123158248902853,
+            "board_zero_fraction": 0.4327036539713542,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 3.313296498019454e-05,
+            "piece_grad_nonzero_fraction_active_ids": 0.6814867854118347,
+            "context_grad_rms": 0.004347585220556459,
+            "accumulator_grad_rms": 1.0791793698343704e-05,
+            "mean_probability_change_without_pieces": 0.011435840258753969,
+            "max_probability_change_without_pieces": 0.12555483976999918,
+            "probe_loss_mean_train_weight": 1.060012936592102,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 5.659084786985067e-05,
+            "context_grad_rms": 0.004079526076140622,
+            "active_ids": 2562.3333333333335,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0012072587084286793,
+            "context_update_rms": 0.0014916316522789036,
+            "piece_before_rms_active_ids": 0.025940682763071658,
+            "context_before_rms": 0.14384023878581784
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.14200283344928313,
+            "common_ce_contribution": 0.9733197773312396,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 32,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.8208962477240491,
+              "accuracy": 0.6370861718656627,
+              "brier_sum_3_classes": 0.4811415774887871,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.9160118916337437,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.8567927718611871,
+              "accuracy": 0.6705882352941176,
+              "brier_sum_3_classes": 0.48908216427619744,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.095686602881593,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.06789019550266373,
+            "context_rms": 0.28005163302788105,
+            "board_context_ratio": 0.24234972090303428,
+            "board_zero_fraction": 0.346221923828125,
+            "accumulator_ge_two_fraction": 7.120768229166667e-05,
+            "piece_grad_rms_active_ids": 4.706188864121193e-05,
+            "piece_grad_nonzero_fraction_active_ids": 0.7447818319002787,
+            "context_grad_rms": 0.0036911520453901895,
+            "accumulator_grad_rms": 1.5109250808643321e-05,
+            "mean_probability_change_without_pieces": 0.021954341438484133,
+            "max_probability_change_without_pieces": 0.22765100995699564,
+            "probe_loss_mean_train_weight": 1.015710433324178,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 7.425717169775102e-05,
+            "context_grad_rms": 0.003585687419526029,
+            "active_ids": 2614,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0013114967644170556,
+            "context_update_rms": 0.0012247767182546854,
+            "piece_before_rms_active_ids": 0.029657638304356502,
+            "context_before_rms": 0.14541968711527845
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.14030560185643912,
+            "common_ce_contribution": 0.955381001025154,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 44,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.7635185153298177,
+              "accuracy": 0.6642165650770885,
+              "brier_sum_3_classes": 0.44542032015954436,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.8234018952655363,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.8567245039660193,
+              "accuracy": 0.6705882352941176,
+              "brier_sum_3_classes": 0.49635081943015896,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0494146533309292,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.1391622187264145,
+            "context_rms": 0.27412669631761194,
+            "board_context_ratio": 0.5075788663445586,
+            "board_zero_fraction": 0.2584075927734375,
+            "accumulator_ge_two_fraction": 0.0018971761067708333,
+            "piece_grad_rms_active_ids": 6.773808803443325e-05,
+            "piece_grad_nonzero_fraction_active_ids": 0.8087485631306967,
+            "context_grad_rms": 0.002000227260863493,
+            "accumulator_grad_rms": 2.302810711408941e-05,
+            "mean_probability_change_without_pieces": 0.054321616726105686,
+            "max_probability_change_without_pieces": 0.4265422523021698,
+            "probe_loss_mean_train_weight": 0.9063359498977661,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.00016175189787662433,
+            "context_grad_rms": 0.005200381110877259,
+            "active_ids": 1928.3333333333333,
+            "batch_rows": 148,
+            "piece_update_rms_active_ids": 0.001520740662949007,
+            "context_update_rms": 0.0010816231846647365,
+            "piece_before_rms_active_ids": 0.03871161920183672,
+            "context_before_rms": 0.14745426015020197
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.12506922758405717,
+            "common_ce_contribution": 0.9243454257468723,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 66,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.49821961396582526,
+              "accuracy": 0.8157344328911199,
+              "brier_sum_3_classes": 0.2793736401962637,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.523826625675927,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.8695097608876368,
+              "accuracy": 0.6237254901960785,
+              "brier_sum_3_classes": 0.5084316383995824,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0801562585423303,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.3024255352640393,
+            "context_rms": 0.26474849547954915,
+            "board_context_ratio": 1.1435365366755466,
+            "board_zero_fraction": 0.12320963541666667,
+            "accumulator_ge_two_fraction": 0.024932861328125,
+            "piece_grad_rms_active_ids": 0.00012749097915546703,
+            "piece_grad_nonzero_fraction_active_ids": 0.9058196942011515,
+            "context_grad_rms": 0.002864266949054037,
+            "accumulator_grad_rms": 4.683205490505773e-05,
+            "mean_probability_change_without_pieces": 0.1826756210733783,
+            "max_probability_change_without_pieces": 0.7381607095400492,
+            "probe_loss_mean_train_weight": 0.599885622660319,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0003993321573854863,
+            "context_grad_rms": 0.011159966542238114,
+            "active_ids": 2645.3333333333335,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0016521342967304353,
+            "context_update_rms": 0.0008557286381522266,
+            "piece_before_rms_active_ids": 0.057458338880518954,
+            "context_before_rms": 0.1503343002647172
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.12201003361319072,
+            "common_ce_contribution": 0.9581462249291403,
+            "equal_group_confident_wrong_mass": 0.03230035961300608
+          }
+        },
+        {
+          "step": 88,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.30291885817125797,
+              "accuracy": 0.894316959483686,
+              "brier_sum_3_classes": 0.1641269894658762,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.29024592903758917,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.078430647377992,
+              "accuracy": 0.5511764705882353,
+              "brier_sum_3_classes": 0.6030606824649717,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.2934118685065195,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.3999697361776342,
+            "context_rms": 0.25408856066518704,
+            "board_context_ratio": 1.5743175701794672,
+            "board_zero_fraction": 0.09598286946614583,
+            "accumulator_ge_two_fraction": 0.061612447102864586,
+            "piece_grad_rms_active_ids": 0.00011914212185572461,
+            "piece_grad_nonzero_fraction_active_ids": 0.9019066294034322,
+            "context_grad_rms": 0.0031679347980511385,
+            "accumulator_grad_rms": 4.611910210869383e-05,
+            "mean_probability_change_without_pieces": 0.2938151170216246,
+            "max_probability_change_without_pieces": 0.895369311173757,
+            "probe_loss_mean_train_weight": 0.33807315429051715,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.00036352741596854383,
+            "context_grad_rms": 0.005119083622593565,
+            "active_ids": 1945.6666666666667,
+            "batch_rows": 148,
+            "piece_update_rms_active_ids": 0.0014015536120145348,
+            "context_update_rms": 0.0006987265267867751,
+            "piece_before_rms_active_ids": 0.07467821775994116,
+            "context_before_rms": 0.14858141256257318
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.12123786592700836,
+            "common_ce_contribution": 1.1721740025795115,
+            "equal_group_confident_wrong_mass": 0.10797834157697653
+          }
+        },
+        {
+          "step": 132,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.11891920169965722,
+              "accuracy": 0.9608282538544282,
+              "brier_sum_3_classes": 0.06002030604667985,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.09581544244544135,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.4856411472652422,
+              "accuracy": 0.5566666666666666,
+              "brier_sum_3_classes": 0.6867416942077861,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.7469695912277705,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.4646052417628282,
+            "context_rms": 0.250902093926027,
+            "board_context_ratio": 1.85176429849839,
+            "board_zero_fraction": 0.07588704427083333,
+            "accumulator_ge_two_fraction": 0.10022735595703125,
+            "piece_grad_rms_active_ids": 8.996610664070922e-05,
+            "piece_grad_nonzero_fraction_active_ids": 0.8951922655105591,
+            "context_grad_rms": 0.00222457125912596,
+            "accumulator_grad_rms": 3.419288285748069e-05,
+            "mean_probability_change_without_pieces": 0.3673427825990269,
+            "max_probability_change_without_pieces": 0.9390077789624532,
+            "probe_loss_mean_train_weight": 0.11059986799955368,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0005160801023480724,
+            "context_grad_rms": 0.008978792652018171,
+            "active_ids": 1903.3333333333333,
+            "batch_rows": 148,
+            "piece_update_rms_active_ids": 0.001088857087762245,
+            "context_update_rms": 0.0005559330766369996,
+            "piece_before_rms_active_ids": 0.09054206415324281,
+            "context_before_rms": 0.14661986852321582
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.14269344697955869,
+            "common_ce_contribution": 1.604276144248212,
+            "equal_group_confident_wrong_mass": 0.20868637007795854
+          }
+        }
+      ]
+    },
+    "single-gain80": {
+      "selected": [
+        {
+          "seed": 1729,
+          "step": 24,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.5478925687108989,
+              "accuracy": 0.8052169236285407,
+              "brier_sum_3_classes": 0.3148435760450564,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.556541118120583,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.9321158001750139,
+              "accuracy": 0.5564705882352942,
+              "brier_sum_3_classes": 0.5696935372152165,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0201432071759977,
+              "groups": 62
+            }
+          }
+        },
+        {
+          "seed": 1730,
+          "step": 8,
+          "metrics": {
+            "train": {
+              "cross_entropy": 1.0016270903271751,
+              "accuracy": 0.5813015417712442,
+              "brier_sum_3_classes": 0.6053422114804269,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 1.0111304380262034,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.0424907494781332,
+              "accuracy": 0.5211764705882352,
+              "brier_sum_3_classes": 0.6322359295489869,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0711594647270053,
+              "groups": 62
+            }
+          }
+        },
+        {
+          "seed": 1731,
+          "step": 16,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.6910148084530339,
+              "accuracy": 0.7438149874506992,
+              "brier_sum_3_classes": 0.39935940347442184,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.7257919142023422,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.8598306672604634,
+              "accuracy": 0.6658823529411765,
+              "brier_sum_3_classes": 0.5019360412613758,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.032521494218884,
+              "groups": 62
+            }
+          }
+        }
+      ],
+      "curves": [
+        {
+          "step": 0,
+          "metrics": {
+            "train": {
+              "cross_entropy": 1.1353203915465961,
+              "accuracy": 0.20933428947053903,
+              "brier_sum_3_classes": 0.6972696698669952,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 1.1339784750746882,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.1180356446176702,
+              "accuracy": 0.20627450980392156,
+              "brier_sum_3_classes": 0.6867352602573875,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.1134425351437038,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.0722650000935248,
+            "context_rms": 0.26486531856275236,
+            "board_context_ratio": 0.2728835459046837,
+            "board_zero_fraction": 0.7468719482421875,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.0004446171666888582,
+            "piece_grad_nonzero_fraction_active_ids": 0.4978179335594177,
+            "context_grad_rms": 0.004827220321814635,
+            "accumulator_grad_rms": 0.0001572042558692196,
+            "mean_probability_change_without_pieces": 0.010011248385126237,
+            "max_probability_change_without_pieces": 0.09054866433143616,
+            "probe_loss_mean_train_weight": 1.1865853468577068,
+            "active_ids": 4769
+          },
+          "last_update": null,
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.11050723026770123,
+            "common_ce_contribution": 1.0029353048760028,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 1,
+          "metrics": {
+            "train": {
+              "cross_entropy": 1.1088013585881986,
+              "accuracy": 0.23177363451655314,
+              "brier_sum_3_classes": 0.6762520593215295,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 1.1089345592268889,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.0989655317392082,
+              "accuracy": 0.2443137254901961,
+              "brier_sum_3_classes": 0.6700990685993227,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0990840601512457,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.08293021334705805,
+            "context_rms": 0.2644293106003371,
+            "board_context_ratio": 0.31397709552641473,
+            "board_zero_fraction": 0.7390187581380209,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.0004544250022064763,
+            "piece_grad_nonzero_fraction_active_ids": 0.49898432691891986,
+            "context_grad_rms": 0.0032469124217331976,
+            "accumulator_grad_rms": 0.00016541914949019912,
+            "mean_probability_change_without_pieces": 0.014633378817557564,
+            "max_probability_change_without_pieces": 0.12476433316866557,
+            "probe_loss_mean_train_weight": 1.1609128316243489,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0007245465483729321,
+            "context_grad_rms": 0.008220553921453487,
+            "active_ids": 2516,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0019607908407678525,
+            "context_update_rms": 0.002965576616036535,
+            "piece_before_rms_active_ids": 0.01999389099004332,
+            "context_before_rms": 0.14012388356419858
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.10759226312091197,
+            "common_ce_contribution": 0.9914917970303339,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 2,
+          "metrics": {
+            "train": {
+              "cross_entropy": 1.091208997566381,
+              "accuracy": 0.2675391418668579,
+              "brier_sum_3_classes": 0.6639399972497783,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 1.0926971488778696,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.0876726215294525,
+              "accuracy": 0.2654901960784314,
+              "brier_sum_3_classes": 0.6619934999797801,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0938537886127344,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.10162445998323488,
+            "context_rms": 0.26440787945992217,
+            "board_context_ratio": 0.38529930151339203,
+            "board_zero_fraction": 0.7306569417317709,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.0005070699202111514,
+            "piece_grad_nonzero_fraction_active_ids": 0.49721946318944293,
+            "context_grad_rms": 0.002504559816524801,
+            "accumulator_grad_rms": 0.0001851732594498398,
+            "mean_probability_change_without_pieces": 0.021743455942163967,
+            "max_probability_change_without_pieces": 0.19026311238606772,
+            "probe_loss_mean_train_weight": 1.1448063055674236,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.000995058865561947,
+            "context_grad_rms": 0.00593363954703153,
+            "active_ids": 2543.3333333333335,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0015786076477879289,
+            "context_update_rms": 0.0024237865254257635,
+            "piece_before_rms_active_ids": 0.02008432456948724,
+            "context_before_rms": 0.14000891654818778
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.10647983467948058,
+            "common_ce_contribution": 0.9873739539332539,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 4,
+          "metrics": {
+            "train": {
+              "cross_entropy": 1.0676696001305845,
+              "accuracy": 0.3085335245607745,
+              "brier_sum_3_classes": 0.6508905209632226,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 1.0702548531189073,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.079744602745635,
+              "accuracy": 0.2633333333333333,
+              "brier_sum_3_classes": 0.6595850564568043,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.096324849791161,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.1407923064996618,
+            "context_rms": 0.2645965544447616,
+            "board_context_ratio": 0.5333090665259492,
+            "board_zero_fraction": 0.7138671875,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.0005463732339787502,
+            "piece_grad_nonzero_fraction_active_ids": 0.5014503498872122,
+            "context_grad_rms": 0.003081918156870053,
+            "accumulator_grad_rms": 0.0001948104988807113,
+            "mean_probability_change_without_pieces": 0.03055945636960031,
+            "max_probability_change_without_pieces": 0.3284173210461934,
+            "probe_loss_mean_train_weight": 1.1268139680226643,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0007685712746473896,
+            "context_grad_rms": 0.004811908695579432,
+            "active_ids": 2624,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.001263125201062456,
+            "context_update_rms": 0.0018044924953241124,
+            "piece_before_rms_active_ids": 0.02037633100185278,
+            "context_before_rms": 0.13997790119918793
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.10625690776251985,
+            "common_ce_contribution": 0.990067942028641,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 8,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.9851313368007026,
+              "accuracy": 0.5549480100394406,
+              "brier_sum_3_classes": 0.596812573531712,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.9958213986214038,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.0331741790140194,
+              "accuracy": 0.4752941176470588,
+              "brier_sum_3_classes": 0.6289165110975208,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0772149730057847,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.26727765804969084,
+            "context_rms": 0.2657875830469354,
+            "board_context_ratio": 1.0063769123820334,
+            "board_zero_fraction": 0.6825663248697916,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.0006256384367819508,
+            "piece_grad_nonzero_fraction_active_ids": 0.5173014203707377,
+            "context_grad_rms": 0.0033150792306030994,
+            "accumulator_grad_rms": 0.00022836284347872444,
+            "mean_probability_change_without_pieces": 0.04155667298376405,
+            "max_probability_change_without_pieces": 0.4858554005622864,
+            "probe_loss_mean_train_weight": 1.0633154312769573,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0012310141276188726,
+            "context_grad_rms": 0.0058652447088549985,
+            "active_ids": 2618.3333333333335,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0010642349410895893,
+            "context_update_rms": 0.0013830167162679264,
+            "piece_before_rms_active_ids": 0.021079918081672987,
+            "context_before_rms": 0.1402251516818163
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.10946468941951151,
+            "common_ce_contribution": 0.967750283586273,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 16,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.6820170884063181,
+              "accuracy": 0.7216445559937851,
+              "brier_sum_3_classes": 0.3986297776871014,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.7343566175525389,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.8400257218930295,
+              "accuracy": 0.6668627450980392,
+              "brier_sum_3_classes": 0.4895076760979796,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0593153602377547,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.9531474709219978,
+            "context_rms": 0.2707372724168757,
+            "board_context_ratio": 3.52194595742273,
+            "board_zero_fraction": 0.5968170166015625,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.0012067685365309958,
+            "piece_grad_nonzero_fraction_active_ids": 0.5621002912521362,
+            "context_grad_rms": 0.002383732371983346,
+            "accumulator_grad_rms": 0.00041243918237278654,
+            "mean_probability_change_without_pieces": 0.15930474635024439,
+            "max_probability_change_without_pieces": 0.6624325116475424,
+            "probe_loss_mean_train_weight": 0.8633617560068766,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0015898013873309436,
+            "context_grad_rms": 0.003601396953040935,
+            "active_ids": 2651.3333333333335,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.00100466210924713,
+            "context_update_rms": 0.0013857159278113254,
+            "piece_before_rms_active_ids": 0.02293889806917723,
+            "context_before_rms": 0.14131998100430868
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.12296042837806552,
+            "common_ce_contribution": 0.936354931859689,
+            "equal_group_confident_wrong_mass": 0.004096950376867129
+          }
+        },
+        {
+          "step": 24,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.527367553844583,
+              "accuracy": 0.818871758097287,
+              "brier_sum_3_classes": 0.2976538895932443,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.5511038324370373,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.9091161868303813,
+              "accuracy": 0.5833333333333334,
+              "brier_sum_3_classes": 0.5441784609003163,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0823326673621159,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 1.2964365159481364,
+            "context_rms": 0.27105605643517694,
+            "board_context_ratio": 4.787333342120729,
+            "board_zero_fraction": 0.54486083984375,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.0014579745622412788,
+            "piece_grad_nonzero_fraction_active_ids": 0.5955607493718466,
+            "context_grad_rms": 0.0017327555552740577,
+            "accumulator_grad_rms": 0.0005226977739701318,
+            "mean_probability_change_without_pieces": 0.20576677761507906,
+            "max_probability_change_without_pieces": 0.803517480691274,
+            "probe_loss_mean_train_weight": 0.6867309808731079,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.002043835397894407,
+            "context_grad_rms": 0.0032886136099307124,
+            "active_ids": 2562.3333333333335,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0009754803272849065,
+            "context_update_rms": 0.0010911884283703632,
+            "piece_before_rms_active_ids": 0.025213685722102388,
+            "context_before_rms": 0.1423631392404036
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.12228936290553166,
+            "common_ce_contribution": 0.960043304456584,
+            "equal_group_confident_wrong_mass": 0.003806985093356839
+          }
+        },
+        {
+          "step": 32,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.3590994755629597,
+              "accuracy": 0.8750746982191945,
+              "brier_sum_3_classes": 0.19603594185292073,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.38406652987542755,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.001907141251045,
+              "accuracy": 0.5925490196078431,
+              "brier_sum_3_classes": 0.5555789905978586,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.2831617198696448,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 1.640250474915308,
+            "context_rms": 0.27238545420131116,
+            "board_context_ratio": 6.029077875227284,
+            "board_zero_fraction": 0.54254150390625,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.0017589470193706681,
+            "piece_grad_nonzero_fraction_active_ids": 0.5980791846911112,
+            "context_grad_rms": 0.0027412272752775704,
+            "accumulator_grad_rms": 0.000636615975762099,
+            "mean_probability_change_without_pieces": 0.26718785590775146,
+            "max_probability_change_without_pieces": 0.8292435606320699,
+            "probe_loss_mean_train_weight": 0.5270973046620687,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.002034599491745092,
+            "context_grad_rms": 0.0023169588341430992,
+            "active_ids": 2614,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0009215244618050951,
+            "context_update_rms": 0.0010501142220162127,
+            "piece_before_rms_active_ids": 0.027439755031580953,
+            "context_before_rms": 0.1436248305865024
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.13563554741803177,
+            "common_ce_contribution": 1.147526172451613,
+            "equal_group_confident_wrong_mass": 0.06434006065852657
+          }
+        },
+        {
+          "step": 44,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.22265199634649513,
+              "accuracy": 0.928947053902235,
+              "brier_sum_3_classes": 0.11609906684527446,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.2146962440087627,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.1858339400801698,
+              "accuracy": 0.552156862745098,
+              "brier_sum_3_classes": 0.6274777642030505,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.4206789399854025,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 1.91091898893569,
+            "context_rms": 0.2707769500331833,
+            "board_context_ratio": 7.059434726035529,
+            "board_zero_fraction": 0.541656494140625,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.0007413311397972976,
+            "piece_grad_nonzero_fraction_active_ids": 0.6022336085637411,
+            "context_grad_rms": 0.0020191876168697232,
+            "accumulator_grad_rms": 0.00031971070072699684,
+            "mean_probability_change_without_pieces": 0.32097040793632914,
+            "max_probability_change_without_pieces": 0.8715198238690695,
+            "probe_loss_mean_train_weight": 0.26451918482780457,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0043016901338080345,
+            "context_grad_rms": 0.004964081873337108,
+            "active_ids": 1928.3333333333333,
+            "batch_rows": 148,
+            "piece_update_rms_active_ids": 0.000870599957709055,
+            "context_update_rms": 0.0008812562305098632,
+            "piece_before_rms_active_ids": 0.030887857478706895,
+            "context_before_rms": 0.14542492081287278
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.12708623685449263,
+            "common_ce_contribution": 1.2935927031309102,
+            "equal_group_confident_wrong_mass": 0.09043631940820247
+          }
+        },
+        {
+          "step": 66,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.09995024077344876,
+              "accuracy": 0.9683877136369069,
+              "brier_sum_3_classes": 0.05047715456685748,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.08758868140522533,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.477149062016993,
+              "accuracy": 0.5652941176470588,
+              "brier_sum_3_classes": 0.6646937569079847,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.8460295869596133,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 2.2845441273130738,
+            "context_rms": 0.273356482355587,
+            "board_context_ratio": 8.35927724438343,
+            "board_zero_fraction": 0.5265248616536459,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.0005435272393977449,
+            "piece_grad_nonzero_fraction_active_ids": 0.6289447347323099,
+            "context_grad_rms": 0.0009603196450277545,
+            "accumulator_grad_rms": 0.00021560127437174199,
+            "mean_probability_change_without_pieces": 0.37378683956063063,
+            "max_probability_change_without_pieces": 0.917549749215444,
+            "probe_loss_mean_train_weight": 0.09719282637039821,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0017881252950302565,
+            "context_grad_rms": 0.0023524994167216304,
+            "active_ids": 2645.3333333333335,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0006218345745580662,
+            "context_update_rms": 0.0004977630097218614,
+            "piece_before_rms_active_ids": 0.034628490166286406,
+            "context_before_rms": 0.14887225729092896
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.1616324800764173,
+            "common_ce_contribution": 1.6843971068831962,
+            "equal_group_confident_wrong_mass": 0.20526020177825752
+          }
+        },
+        {
+          "step": 88,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.04700431414664748,
+              "accuracy": 0.9870921477231983,
+              "brier_sum_3_classes": 0.021532360261015234,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.035668019001102835,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.6218278782651285,
+              "accuracy": 0.5484313725490196,
+              "brier_sum_3_classes": 0.703750981398156,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 2.0254720549093728,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 2.3181331512571037,
+            "context_rms": 0.2734798152202715,
+            "board_context_ratio": 8.475216512500323,
+            "board_zero_fraction": 0.5321095784505209,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.00027542011099685474,
+            "piece_grad_nonzero_fraction_active_ids": 0.6360588272412618,
+            "context_grad_rms": 0.0005381594449430037,
+            "accumulator_grad_rms": 9.466441074700345e-05,
+            "mean_probability_change_without_pieces": 0.39218288863420664,
+            "max_probability_change_without_pieces": 0.9570062359174093,
+            "probe_loss_mean_train_weight": 0.039652926847338676,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0014675811786300016,
+            "context_grad_rms": 0.0016728980705405202,
+            "active_ids": 1945.6666666666667,
+            "batch_rows": 148,
+            "piece_update_rms_active_ids": 0.0006281265453362731,
+            "context_update_rms": 0.00040454179739723463,
+            "piece_before_rms_active_ids": 0.037393915269348696,
+            "context_before_rms": 0.1502029146061604
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.15861172035398877,
+            "common_ce_contribution": 1.8668603345553834,
+            "equal_group_confident_wrong_mass": 0.2324496863105148
+          }
+        },
+        {
+          "step": 132,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.012361987589253715,
+              "accuracy": 0.9974901398350663,
+              "brier_sum_3_classes": 0.004597536777787533,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.008631271377656728,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.9500443156714666,
+              "accuracy": 0.5758823529411764,
+              "brier_sum_3_classes": 0.7102757680285143,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 2.557768803591416,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 2.4926406603904288,
+            "context_rms": 0.2788088711469486,
+            "board_context_ratio": 8.939520576280858,
+            "board_zero_fraction": 0.528228759765625,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.0001253413818955787,
+            "piece_grad_nonzero_fraction_active_ids": 0.6426989436149597,
+            "context_grad_rms": 0.0001731146250584497,
+            "accumulator_grad_rms": 3.78486537006987e-05,
+            "mean_probability_change_without_pieces": 0.39251012080631553,
+            "max_probability_change_without_pieces": 0.9795828859011332,
+            "probe_loss_mean_train_weight": 0.007704175232599179,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0006258475705853785,
+            "context_grad_rms": 0.00045631884507262455,
+            "active_ids": 1903.3333333333333,
+            "batch_rows": 148,
+            "piece_update_rms_active_ids": 0.00038782035196327643,
+            "context_update_rms": 0.00016761331753264666,
+            "piece_before_rms_active_ids": 0.04084091057175937,
+            "context_before_rms": 0.15216123007436141
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.2045874993897635,
+            "common_ce_contribution": 2.353181304201653,
+            "equal_group_confident_wrong_mass": 0.3015845457696727
+          }
+        }
+      ]
+    },
+    "full": {
+      "selected": [
+        {
+          "seed": 1729,
+          "step": 16,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.9578488029421295,
+              "accuracy": 0.5468806023664395,
+              "brier_sum_3_classes": 0.5748719836366101,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.9552845917502182,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.9281393075687873,
+              "accuracy": 0.5894117647058823,
+              "brier_sum_3_classes": 0.5486842518670855,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0691061022787598,
+              "groups": 62
+            }
+          }
+        },
+        {
+          "seed": 1730,
+          "step": 16,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.9990071896174021,
+              "accuracy": 0.5241125851559699,
+              "brier_sum_3_classes": 0.6031178143295154,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 1.0000392345857112,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.9830970331857313,
+              "accuracy": 0.5729411764705883,
+              "brier_sum_3_classes": 0.5912937505998285,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.07896138762204,
+              "groups": 62
+            }
+          }
+        },
+        {
+          "seed": 1731,
+          "step": 16,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.949728894787352,
+              "accuracy": 0.5601470060953747,
+              "brier_sum_3_classes": 0.5687099568079322,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.9532677848532187,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.9377014227778968,
+              "accuracy": 0.6082352941176471,
+              "brier_sum_3_classes": 0.553899025724966,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0696771347948166,
+              "groups": 62
+            }
+          }
+        }
+      ],
+      "curves": [
+        {
+          "step": 0,
+          "metrics": {
+            "train": {
+              "cross_entropy": 1.115871006141387,
+              "accuracy": 0.25113541293175573,
+              "brier_sum_3_classes": 0.6826133451348821,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 1.118890798911407,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.1054623942595416,
+              "accuracy": 0.24196078431372547,
+              "brier_sum_3_classes": 0.676007352471902,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.1084913634269336,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.0009093097926836988,
+            "context_rms": 0.26486531856275236,
+            "board_context_ratio": 0.003434141674857493,
+            "board_zero_fraction": 0.7472686767578125,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 5.579517858061704e-06,
+            "piece_grad_nonzero_fraction_active_ids": 0.49602248271306354,
+            "context_grad_rms": 0.0038432507209269803,
+            "accumulator_grad_rms": 2.0386281556531065e-06,
+            "mean_probability_change_without_pieces": 0.00012199623678396973,
+            "max_probability_change_without_pieces": 0.0012062489986419678,
+            "probe_loss_mean_train_weight": 1.1760389407475789,
+            "active_ids": 4769
+          },
+          "last_update": null,
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.11481501758918347,
+            "common_ce_contribution": 0.9936763458377503,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 1,
+          "metrics": {
+            "train": {
+              "cross_entropy": 1.1034451889935057,
+              "accuracy": 0.2686745547986136,
+              "brier_sum_3_classes": 0.6741189158529101,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 1.1091541707039927,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.1007176526052154,
+              "accuracy": 0.25254901960784315,
+              "brier_sum_3_classes": 0.6724888180065717,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.1088019216403182,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.0010154243599017217,
+            "context_rms": 0.264702520488883,
+            "board_context_ratio": 0.0038364621871972166,
+            "board_zero_fraction": 0.7404886881510416,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 5.709518595739589e-06,
+            "piece_grad_nonzero_fraction_active_ids": 0.5003298223018646,
+            "context_grad_rms": 0.003585639678519653,
+            "accumulator_grad_rms": 2.106193601858879e-06,
+            "mean_probability_change_without_pieces": 0.0001430100690211273,
+            "max_probability_change_without_pieces": 0.001457303762435913,
+            "probe_loss_mean_train_weight": 1.1628282070159912,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 8.884551706818143e-06,
+            "context_grad_rms": 0.005523093928819977,
+            "active_ids": 2516,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0018610194349422272,
+            "context_update_rms": 0.002961071295464617,
+            "piece_before_rms_active_ids": 0.019998519060098825,
+            "context_before_rms": 0.14012388356419858
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.11445909574885618,
+            "common_ce_contribution": 0.994342825891462,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 2,
+          "metrics": {
+            "train": {
+              "cross_entropy": 1.0922186063581052,
+              "accuracy": 0.3094299031911079,
+              "brier_sum_3_classes": 0.6664404695727655,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 1.0992158099349,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.094633019885335,
+              "accuracy": 0.2692156862745098,
+              "brier_sum_3_classes": 0.6680186346308061,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.1081730511579246,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.0011910359879492255,
+            "context_rms": 0.26465486057869125,
+            "board_context_ratio": 0.0045008161630362585,
+            "board_zero_fraction": 0.733428955078125,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 5.925182013759728e-06,
+            "piece_grad_nonzero_fraction_active_ids": 0.5038377245267233,
+            "context_grad_rms": 0.003385984968675599,
+            "accumulator_grad_rms": 2.176897402780669e-06,
+            "mean_probability_change_without_pieces": 0.00018084386182535026,
+            "max_probability_change_without_pieces": 0.0021740595499674478,
+            "probe_loss_mean_train_weight": 1.1498480240503948,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 1.1127864602373949e-05,
+            "context_grad_rms": 0.0037625093502377293,
+            "active_ids": 2543.3333333333335,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.001500389774152136,
+            "context_update_rms": 0.0022073856951217202,
+            "piece_before_rms_active_ids": 0.020044555044166967,
+            "context_before_rms": 0.14008342667353907
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.11431477470052932,
+            "common_ce_contribution": 0.993858276457395,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 4,
+          "metrics": {
+            "train": {
+              "cross_entropy": 1.0754304960515204,
+              "accuracy": 0.37262459662961633,
+              "brier_sum_3_classes": 0.6553730947459967,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 1.0820854157031805,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.0810394108733334,
+              "accuracy": 0.3488235294117647,
+              "brier_sum_3_classes": 0.6587246347859498,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.1053000590572255,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.0016869061221730663,
+            "context_rms": 0.2645549635055954,
+            "board_context_ratio": 0.006377300525533419,
+            "board_zero_fraction": 0.713287353515625,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 6.470579104357137e-06,
+            "piece_grad_nonzero_fraction_active_ids": 0.5148463050524393,
+            "context_grad_rms": 0.003162225738430011,
+            "accumulator_grad_rms": 2.3492900920390365e-06,
+            "mean_probability_change_without_pieces": 0.00029555192062010366,
+            "max_probability_change_without_pieces": 0.004454950491587321,
+            "probe_loss_mean_train_weight": 1.129456639289856,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 9.943396728217983e-06,
+            "context_grad_rms": 0.004699484805181636,
+            "active_ids": 2624,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0012245147979654703,
+            "context_update_rms": 0.0016129659779493236,
+            "piece_before_rms_active_ids": 0.02028894876274045,
+            "context_before_rms": 0.14001018707889182
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.11435468197857616,
+            "common_ce_contribution": 0.9909453770786497,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 8,
+          "metrics": {
+            "train": {
+              "cross_entropy": 1.0423696670767064,
+              "accuracy": 0.45769092864826105,
+              "brier_sum_3_classes": 0.6332841793604054,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 1.0468506889852889,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.04516889559293,
+              "accuracy": 0.47647058823529415,
+              "brier_sum_3_classes": 0.6337994629299398,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0939350718207579,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.003303694990338189,
+            "context_rms": 0.2655969496386617,
+            "board_context_ratio": 0.012438339196670901,
+            "board_zero_fraction": 0.6496124267578125,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 8.526315403952113e-06,
+            "piece_grad_nonzero_fraction_active_ids": 0.5587234497070312,
+            "context_grad_rms": 0.002915652733315675,
+            "accumulator_grad_rms": 2.9872163447940544e-06,
+            "mean_probability_change_without_pieces": 0.0006821655648915718,
+            "max_probability_change_without_pieces": 0.009901612997055054,
+            "probe_loss_mean_train_weight": 1.090935746828715,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 1.7053130738578662e-05,
+            "context_grad_rms": 0.004635751135241935,
+            "active_ids": 2618.3333333333335,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.00105047388892064,
+            "context_update_rms": 0.0013243030241721996,
+            "piece_before_rms_active_ids": 0.02101015299543775,
+            "context_before_rms": 0.14008644855255262
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.11530947237927178,
+            "common_ce_contribution": 0.9786255994414856,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 16,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.9688616291156279,
+              "accuracy": 0.5437133978725948,
+              "brier_sum_3_classes": 0.5822332515913525,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.9695305370630494,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.9496459211774718,
+              "accuracy": 0.5901960784313726,
+              "brier_sum_3_classes": 0.56462567606396,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0725815415652056,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.010378341930401021,
+            "context_rms": 0.2707357919533893,
+            "board_context_ratio": 0.03831764924945885,
+            "board_zero_fraction": 0.49359130859375,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 1.6985623140825833e-05,
+            "piece_grad_nonzero_fraction_active_ids": 0.6711946129798889,
+            "context_grad_rms": 0.002929469286270332,
+            "accumulator_grad_rms": 5.539446975380226e-06,
+            "mean_probability_change_without_pieces": 0.0024194917924534013,
+            "max_probability_change_without_pieces": 0.03571853041648865,
+            "probe_loss_mean_train_weight": 1.0234808524449666,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 2.5922937078613412e-05,
+            "context_grad_rms": 0.004670249633095104,
+            "active_ids": 2651.3333333333335,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0010688286864943986,
+            "context_update_rms": 0.0012078079471157406,
+            "piece_before_rms_active_ids": 0.022923413387348154,
+            "context_before_rms": 0.14113831475730076
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.11697779926097861,
+            "common_ce_contribution": 0.955603742304227,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 24,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.8958709411354937,
+              "accuracy": 0.6154834468746265,
+              "brier_sum_3_classes": 0.5321657864012929,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.9066581389647449,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.8675480069595746,
+              "accuracy": 0.643921568627451,
+              "brier_sum_3_classes": 0.5027338967799806,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0977825072646006,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.025996506012489283,
+            "context_rms": 0.27895543876200196,
+            "board_context_ratio": 0.09326002939797018,
+            "board_zero_fraction": 0.3629302978515625,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 3.1149887778165146e-05,
+            "piece_grad_nonzero_fraction_active_ids": 0.7627865672111511,
+            "context_grad_rms": 0.0033349123922878773,
+            "accumulator_grad_rms": 9.652315495305943e-06,
+            "mean_probability_change_without_pieces": 0.006963573543670363,
+            "max_probability_change_without_pieces": 0.09436617294947307,
+            "probe_loss_mean_train_weight": 0.9817044138908386,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 5.4631183511174876e-05,
+            "context_grad_rms": 0.0041398006911713536,
+            "active_ids": 2562.3333333333335,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0012274349731036553,
+            "context_update_rms": 0.001192060567853971,
+            "piece_before_rms_active_ids": 0.025796512053460553,
+            "context_before_rms": 0.14300255022818667
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.12152598308337223,
+            "common_ce_contribution": 0.9762565241812283,
+            "equal_group_confident_wrong_mass": 0.004301075268817205
+          }
+        },
+        {
+          "step": 32,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.8252459510470349,
+              "accuracy": 0.6504720927453089,
+              "brier_sum_3_classes": 0.4865731323459865,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.8534881176730447,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.8482536355556348,
+              "accuracy": 0.6603921568627451,
+              "brier_sum_3_classes": 0.48438872727903076,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.121001805354766,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.050933325599660594,
+            "context_rms": 0.28347852403887813,
+            "board_context_ratio": 0.17985687892394034,
+            "board_zero_fraction": 0.2585805257161458,
+            "accumulator_ge_two_fraction": 3.0517578125e-05,
+            "piece_grad_rms_active_ids": 4.573772440293363e-05,
+            "piece_grad_nonzero_fraction_active_ids": 0.8339580297470093,
+            "context_grad_rms": 0.0036193620787219913,
+            "accumulator_grad_rms": 1.4192508634949228e-05,
+            "mean_probability_change_without_pieces": 0.015779600787608514,
+            "max_probability_change_without_pieces": 0.22748238841692606,
+            "probe_loss_mean_train_weight": 0.9277466336886088,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 6.677088379512899e-05,
+            "context_grad_rms": 0.0034899845712376993,
+            "active_ids": 2614,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0013475905281965924,
+            "context_update_rms": 0.0011729161917869216,
+            "piece_before_rms_active_ids": 0.029512273158886222,
+            "context_before_rms": 0.144969427130431
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.12729532124332724,
+            "common_ce_contribution": 0.9937064841114388,
+            "equal_group_confident_wrong_mass": 0.004301075268817205
+          }
+        },
+        {
+          "step": 44,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.740549120093481,
+              "accuracy": 0.6797537946695351,
+              "brier_sum_3_classes": 0.4331100623620879,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.7617600870888664,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.8902874866381232,
+              "accuracy": 0.6668627450980392,
+              "brier_sum_3_classes": 0.5096995464045242,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.1347125848065114,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.10803582918170916,
+            "context_rms": 0.28382492806619625,
+            "board_context_ratio": 0.3807036746689839,
+            "board_zero_fraction": 0.151824951171875,
+            "accumulator_ge_two_fraction": 0.0007680257161458334,
+            "piece_grad_rms_active_ids": 6.291997938201667e-05,
+            "piece_grad_nonzero_fraction_active_ids": 0.9038429657618204,
+            "context_grad_rms": 0.0026563053191339054,
+            "accumulator_grad_rms": 2.0933531175247146e-05,
+            "mean_probability_change_without_pieces": 0.03934720316240398,
+            "max_probability_change_without_pieces": 0.39392057061195374,
+            "probe_loss_mean_train_weight": 0.8159550825754801,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.00015103191675492486,
+            "context_grad_rms": 0.005679426829054731,
+            "active_ids": 1928.3333333333333,
+            "batch_rows": 148,
+            "piece_update_rms_active_ids": 0.001552032588628194,
+            "context_update_rms": 0.0010673672226650895,
+            "piece_before_rms_active_ids": 0.03813783610922787,
+            "context_before_rms": 0.14746696397566542
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.14335584856346503,
+            "common_ce_contribution": 0.9913567362430462,
+            "equal_group_confident_wrong_mass": 0.00041987365713977513
+          }
+        },
+        {
+          "step": 66,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.5057679492301114,
+              "accuracy": 0.808742679574519,
+              "brier_sum_3_classes": 0.2845894725973894,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.49981522101962944,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.9333862128879112,
+              "accuracy": 0.6247058823529412,
+              "brier_sum_3_classes": 0.5334008961318494,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.2281756113916025,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.2746467517652301,
+            "context_rms": 0.28635488317325747,
+            "board_context_ratio": 0.9604064179057032,
+            "board_zero_fraction": 0.049906412760416664,
+            "accumulator_ge_two_fraction": 0.015696207682291668,
+            "piece_grad_rms_active_ids": 9.444461295794467e-05,
+            "piece_grad_nonzero_fraction_active_ids": 0.9608310262362162,
+            "context_grad_rms": 0.0025621916101530853,
+            "accumulator_grad_rms": 3.289482752415587e-05,
+            "mean_probability_change_without_pieces": 0.13570503882829932,
+            "max_probability_change_without_pieces": 0.7393074631690979,
+            "probe_loss_mean_train_weight": 0.5450164278348287,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0002985598911423388,
+            "context_grad_rms": 0.007827680168694276,
+            "active_ids": 2645.3333333333335,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0016270920803525093,
+            "context_update_rms": 0.0008276843116953204,
+            "piece_before_rms_active_ids": 0.05665385850637205,
+            "context_before_rms": 0.15291789621360838
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.20022934646898677,
+            "common_ce_contribution": 1.0279462649226159,
+            "equal_group_confident_wrong_mass": 0.040620509211368894
+          }
+        },
+        {
+          "step": 88,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.28765098773145215,
+              "accuracy": 0.9030715907732759,
+              "brier_sum_3_classes": 0.15546608193597142,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.2640156892556734,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.1219321907394841,
+              "accuracy": 0.600392156862745,
+              "brier_sum_3_classes": 0.5816226078560204,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.4775549666004701,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.3957784316797016,
+            "context_rms": 0.28309236266573234,
+            "board_context_ratio": 1.399907872730264,
+            "board_zero_fraction": 0.041239420572916664,
+            "accumulator_ge_two_fraction": 0.053955078125,
+            "piece_grad_rms_active_ids": 9.634801094589575e-05,
+            "piece_grad_nonzero_fraction_active_ids": 0.9466050465901693,
+            "context_grad_rms": 0.002313281986631516,
+            "accumulator_grad_rms": 3.50325500829862e-05,
+            "mean_probability_change_without_pieces": 0.23076101881136582,
+            "max_probability_change_without_pieces": 0.9207492272059122,
+            "probe_loss_mean_train_weight": 0.2914975583553314,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.000322100184642282,
+            "context_grad_rms": 0.004082208517439508,
+            "active_ids": 1945.6666666666667,
+            "batch_rows": 148,
+            "piece_update_rms_active_ids": 0.0014193653158074645,
+            "context_update_rms": 0.0007199124617582065,
+            "piece_before_rms_active_ids": 0.07547750773972803,
+            "context_before_rms": 0.15535170212976118
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.23540037204285336,
+            "common_ce_contribution": 1.2421545945576171,
+            "equal_group_confident_wrong_mass": 0.11336966680349085
+          }
+        },
+        {
+          "step": 132,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.10235163801894534,
+              "accuracy": 0.9689554201027848,
+              "brier_sum_3_classes": 0.04984710172672185,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.07926560220120962,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.4556119774000158,
+              "accuracy": 0.558235294117647,
+              "brier_sum_3_classes": 0.6706255313967573,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.8854394286282112,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.4872162855233112,
+            "context_rms": 0.2797137892850028,
+            "board_context_ratio": 1.7433427300114597,
+            "board_zero_fraction": 0.032343546549479164,
+            "accumulator_ge_two_fraction": 0.103515625,
+            "piece_grad_rms_active_ids": 6.75861315933481e-05,
+            "piece_grad_nonzero_fraction_active_ids": 0.9244677027066549,
+            "context_grad_rms": 0.0017231462626867515,
+            "accumulator_grad_rms": 2.3249825989406904e-05,
+            "mean_probability_change_without_pieces": 0.30920137842661866,
+            "max_probability_change_without_pieces": 0.990280032157898,
+            "probe_loss_mean_train_weight": 0.09226810683806737,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.000352192759260126,
+            "context_grad_rms": 0.004984683368541258,
+            "active_ids": 1903.3333333333333,
+            "batch_rows": 148,
+            "piece_update_rms_active_ids": 0.0010359189240116188,
+            "context_update_rms": 0.0005036330905095713,
+            "piece_before_rms_active_ids": 0.09325851715127659,
+            "context_before_rms": 0.15497385398685107
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.2606426453910675,
+            "common_ce_contribution": 1.6247967832371426,
+            "equal_group_confident_wrong_mass": 0.20436454669213436
+          }
+        }
+      ]
+    },
+    "full-gain80": {
+      "selected": [
+        {
+          "seed": 1729,
+          "step": 16,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.7593641787955636,
+              "accuracy": 0.6764073144496235,
+              "brier_sum_3_classes": 0.4557599404977723,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.7442952202235785,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.8675265149872448,
+              "accuracy": 0.6152941176470588,
+              "brier_sum_3_classes": 0.503022440466735,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.040212619988927,
+              "groups": 62
+            }
+          }
+        },
+        {
+          "seed": 1730,
+          "step": 16,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.7790250657740342,
+              "accuracy": 0.6661885980638221,
+              "brier_sum_3_classes": 0.46704307894471386,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.7701922822849583,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.9096131447443591,
+              "accuracy": 0.5505882352941176,
+              "brier_sum_3_classes": 0.5408435258761628,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0458235319853229,
+              "groups": 62
+            }
+          }
+        },
+        {
+          "seed": 1731,
+          "step": 16,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.7734828210197896,
+              "accuracy": 0.6713875941197562,
+              "brier_sum_3_classes": 0.45958706403904304,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.7471970241396636,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.90254078719494,
+              "accuracy": 0.6,
+              "brier_sum_3_classes": 0.5341107722867605,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0413907959401856,
+              "groups": 62
+            }
+          }
+        }
+      ],
+      "curves": [
+        {
+          "step": 0,
+          "metrics": {
+            "train": {
+              "cross_entropy": 1.1175384188802733,
+              "accuracy": 0.2460858133142106,
+              "brier_sum_3_classes": 0.6842009815660234,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 1.1190957739928495,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.1059665949475308,
+              "accuracy": 0.24196078431372547,
+              "brier_sum_3_classes": 0.6770803795753834,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.109082055606798,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.0727447834354238,
+            "context_rms": 0.26486531856275236,
+            "board_context_ratio": 0.27473133406672884,
+            "board_zero_fraction": 0.7472686767578125,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.00044576177767464753,
+            "piece_grad_nonzero_fraction_active_ids": 0.49602248271306354,
+            "context_grad_rms": 0.003857640956918092,
+            "accumulator_grad_rms": 0.00016235843076373713,
+            "mean_probability_change_without_pieces": 0.009765698871180777,
+            "max_probability_change_without_pieces": 0.09537442525227864,
+            "probe_loss_mean_train_weight": 1.1766310532887776,
+            "active_ids": 4769
+          },
+          "last_update": null,
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.11408435642937619,
+            "common_ce_contribution": 0.9949976991774214,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 1,
+          "metrics": {
+            "train": {
+              "cross_entropy": 1.0993476176537957,
+              "accuracy": 0.28549659376120473,
+              "brier_sum_3_classes": 0.6714269102913326,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 1.1043547648175793,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.1006423030843553,
+              "accuracy": 0.26254901960784316,
+              "brier_sum_3_classes": 0.6728998511913074,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.1083538163153883,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.07938034800423313,
+            "context_rms": 0.2647532578024966,
+            "board_context_ratio": 0.2998446764098317,
+            "board_zero_fraction": 0.7447916666666666,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.00044872852612056375,
+            "piece_grad_nonzero_fraction_active_ids": 0.4962714910507202,
+            "context_grad_rms": 0.0035477247880324986,
+            "accumulator_grad_rms": 0.00016530167968054475,
+            "mean_probability_change_without_pieces": 0.010904588693746418,
+            "max_probability_change_without_pieces": 0.10681952039400737,
+            "probe_loss_mean_train_weight": 1.158296783765157,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0007084489812301681,
+            "context_grad_rms": 0.005503240344180933,
+            "active_ids": 2516,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.001959934109169701,
+            "context_update_rms": 0.002962132632048966,
+            "piece_before_rms_active_ids": 0.019998519060098825,
+            "context_before_rms": 0.14012388356419858
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.11358891162664243,
+            "common_ce_contribution": 0.994764904688746,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 2,
+          "metrics": {
+            "train": {
+              "cross_entropy": 1.0826606377645782,
+              "accuracy": 0.3341699533883112,
+              "brier_sum_3_classes": 0.6598924798147896,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 1.0888136400673347,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.0941507961243884,
+              "accuracy": 0.27980392156862743,
+              "brier_sum_3_classes": 0.6681139632294942,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.1066873370692352,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.09173794840050047,
+            "context_rms": 0.26472571811168033,
+            "board_context_ratio": 0.3465828638994246,
+            "board_zero_fraction": 0.7416330973307291,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.0004550911195350523,
+            "piece_grad_nonzero_fraction_active_ids": 0.4952536424001058,
+            "context_grad_rms": 0.0033045714304991815,
+            "accumulator_grad_rms": 0.00016730619877589376,
+            "mean_probability_change_without_pieces": 0.013536699927095065,
+            "max_probability_change_without_pieces": 0.17379378279050192,
+            "probe_loss_mean_train_weight": 1.1392159859339397,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0008799307186235078,
+            "context_grad_rms": 0.003724846070515214,
+            "active_ids": 2543.3333333333335,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.00157541086138378,
+            "context_update_rms": 0.002201921277462914,
+            "piece_before_rms_active_ids": 0.020047005656885695,
+            "context_before_rms": 0.14011714650525456
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.11328300212729948,
+            "common_ce_contribution": 0.9934043349419355,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 4,
+          "metrics": {
+            "train": {
+              "cross_entropy": 1.0536261434121006,
+              "accuracy": 0.3997549898410422,
+              "brier_sum_3_classes": 0.6407355292756598,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 1.0578493863364054,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.0805218877467704,
+              "accuracy": 0.34549019607843134,
+              "brier_sum_3_classes": 0.6591850547582943,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.1026089475692147,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.12604989032549135,
+            "context_rms": 0.2646768468282952,
+            "board_context_ratio": 0.4763706605679763,
+            "board_zero_fraction": 0.730133056640625,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.0004697932359763262,
+            "piece_grad_nonzero_fraction_active_ids": 0.49921586116154987,
+            "context_grad_rms": 0.0030252332634187807,
+            "accumulator_grad_rms": 0.00017276279373413497,
+            "mean_probability_change_without_pieces": 0.020986293218609516,
+            "max_probability_change_without_pieces": 0.2761554817358653,
+            "probe_loss_mean_train_weight": 1.1067949136098225,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0007675512133140843,
+            "context_grad_rms": 0.004586248349908147,
+            "active_ids": 2624,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0012643453035867903,
+            "context_update_rms": 0.0015936851884523913,
+            "piece_before_rms_active_ids": 0.020306131899004515,
+            "context_before_rms": 0.1400750777931685
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.11292032616600597,
+            "common_ce_contribution": 0.989688621403209,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 8,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.987551031860629,
+              "accuracy": 0.5204374327716027,
+              "brier_sum_3_classes": 0.5979632347159759,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.9849636431672203,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.0391173590504175,
+              "accuracy": 0.46490196078431373,
+              "brier_sum_3_classes": 0.6321899539513789,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0836107564867012,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.22598099229734872,
+            "context_rms": 0.2657963335030769,
+            "board_context_ratio": 0.8501111081607152,
+            "board_zero_fraction": 0.68798828125,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.0005752132275027304,
+            "piece_grad_nonzero_fraction_active_ids": 0.5263354579607645,
+            "context_grad_rms": 0.002822559005430487,
+            "accumulator_grad_rms": 0.0002048296484733045,
+            "mean_probability_change_without_pieces": 0.04038189434504602,
+            "max_probability_change_without_pieces": 0.49364574750264484,
+            "probe_loss_mean_train_weight": 1.0320804913838704,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0012189761603419265,
+            "context_grad_rms": 0.004478643383626834,
+            "active_ids": 2618.3333333333335,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.001056003256129552,
+            "context_update_rms": 0.001270049254228696,
+            "piece_before_rms_active_ids": 0.02104577610109434,
+            "context_before_rms": 0.1401466188295043
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.11297960522650712,
+            "common_ce_contribution": 0.970631151260194,
+            "equal_group_confident_wrong_mass": 0.0
+          }
+        },
+        {
+          "step": 16,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.7706240218631292,
+              "accuracy": 0.6713278355444007,
+              "brier_sum_3_classes": 0.4607966944938431,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.7538948422160668,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.8932268156421813,
+              "accuracy": 0.5886274509803922,
+              "brier_sum_3_classes": 0.5259922462098862,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.0424756493048117,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 0.6551505002901653,
+            "context_rms": 0.2705265689914543,
+            "board_context_ratio": 2.4207168016211607,
+            "board_zero_fraction": 0.5753275553385416,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.001007899379141769,
+            "piece_grad_nonzero_fraction_active_ids": 0.6085766553878784,
+            "context_grad_rms": 0.0030031281596515236,
+            "accumulator_grad_rms": 0.00035834834193305314,
+            "mean_probability_change_without_pieces": 0.11447734783238654,
+            "max_probability_change_without_pieces": 0.6882623036702474,
+            "probe_loss_mean_train_weight": 0.844092865784963,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0016287592721042628,
+            "context_grad_rms": 0.004626652118308408,
+            "active_ids": 2651.3333333333335,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0010160890705336267,
+            "context_update_rms": 0.001172378279928857,
+            "piece_before_rms_active_ids": 0.02283542165490386,
+            "context_before_rms": 0.141088875342255
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.11203164298773369,
+            "common_ce_contribution": 0.9304440063170785,
+            "equal_group_confident_wrong_mass": 0.0033338133640552995
+          }
+        },
+        {
+          "step": 24,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.5199356897540572,
+              "accuracy": 0.8198577745906538,
+              "brier_sum_3_classes": 0.2923451914639968,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.5312032534479297,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.9010895451657014,
+              "accuracy": 0.6082352941176471,
+              "brier_sum_3_classes": 0.5236279320904216,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.116072676559758,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 1.0612453768659402,
+            "context_rms": 0.27467328836170374,
+            "board_context_ratio": 3.8667796454727594,
+            "board_zero_fraction": 0.5054219563802084,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.001327116767500291,
+            "piece_grad_nonzero_fraction_active_ids": 0.6626017888387045,
+            "context_grad_rms": 0.002609893558241767,
+            "accumulator_grad_rms": 0.0004809996263854797,
+            "mean_probability_change_without_pieces": 0.1916632583939241,
+            "max_probability_change_without_pieces": 0.8082437912623087,
+            "probe_loss_mean_train_weight": 0.6255000829696655,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0018733825176427109,
+            "context_grad_rms": 0.003307579726832408,
+            "active_ids": 2562.3333333333335,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0010338891432669127,
+            "context_update_rms": 0.0009663010984121499,
+            "piece_before_rms_active_ids": 0.025113855946457264,
+            "context_before_rms": 0.14234712979308142
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.11829369849946038,
+            "common_ce_contribution": 0.9977789780602971,
+            "equal_group_confident_wrong_mass": 0.016404520526203666
+          }
+        },
+        {
+          "step": 32,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.3613154313253485,
+              "accuracy": 0.8734014581092386,
+              "brier_sum_3_classes": 0.1983680785428548,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.3688480337885139,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 0.9853327670486276,
+              "accuracy": 0.5966666666666667,
+              "brier_sum_3_classes": 0.5566878667373827,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.2609565812852253,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 1.411734238063524,
+            "context_rms": 0.27817374910923476,
+            "board_context_ratio": 5.080105634776816,
+            "board_zero_fraction": 0.4659016927083333,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.0017445043835204262,
+            "piece_grad_nonzero_fraction_active_ids": 0.6933930913607279,
+            "context_grad_rms": 0.002818733496534164,
+            "accumulator_grad_rms": 0.0006016774509443332,
+            "mean_probability_change_without_pieces": 0.25017297374890607,
+            "max_probability_change_without_pieces": 0.8721434275309244,
+            "probe_loss_mean_train_weight": 0.4776432712872823,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.001804521832536552,
+            "context_grad_rms": 0.0024517952709093935,
+            "active_ids": 2614,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0010048035339622068,
+            "context_update_rms": 0.0009423540324558758,
+            "piece_before_rms_active_ids": 0.02747627551034379,
+            "context_before_rms": 0.14371837073178984
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.13888696202811976,
+            "common_ce_contribution": 1.1220696192571056,
+            "equal_group_confident_wrong_mass": 0.04355600231191515
+          }
+        },
+        {
+          "step": 44,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.21423638349534013,
+              "accuracy": 0.9322935341221465,
+              "brier_sum_3_classes": 0.11107355995884638,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.19966138862376617,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.163242998948022,
+              "accuracy": 0.5682352941176471,
+              "brier_sum_3_classes": 0.6082193387389948,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.4453486015460992,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 1.7424289601447718,
+            "context_rms": 0.28052915795690225,
+            "board_context_ratio": 6.216500678113779,
+            "board_zero_fraction": 0.4614715576171875,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.0004966596487150149,
+            "piece_grad_nonzero_fraction_active_ids": 0.6997230251630148,
+            "context_grad_rms": 0.001238455650404656,
+            "accumulator_grad_rms": 0.00019825541409251374,
+            "mean_probability_change_without_pieces": 0.30029030064472156,
+            "max_probability_change_without_pieces": 0.9268450339635214,
+            "probe_loss_mean_train_weight": 0.21968905627727509,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0037899817758688258,
+            "context_grad_rms": 0.004645958051895852,
+            "active_ids": 1928.3333333333333,
+            "batch_rows": 148,
+            "piece_update_rms_active_ids": 0.0009401215565405061,
+            "context_update_rms": 0.0007651970101674065,
+            "piece_before_rms_active_ids": 0.03126131314807009,
+            "context_before_rms": 0.1455190855922584
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.18368508495089317,
+            "common_ce_contribution": 1.2616635165952057,
+            "equal_group_confident_wrong_mass": 0.07715518094789153
+          }
+        },
+        {
+          "step": 66,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.09369309800900974,
+              "accuracy": 0.9709573323771962,
+              "brier_sum_3_classes": 0.04662739435823334,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.08316976651085031,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.4219622648681505,
+              "accuracy": 0.5762745098039216,
+              "brier_sum_3_classes": 0.6473066904217218,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 1.8676248635563752,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 2.158747826758327,
+            "context_rms": 0.28443558216512865,
+            "board_context_ratio": 7.594275263807211,
+            "board_zero_fraction": 0.4433949788411458,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.0006289897722882667,
+            "piece_grad_nonzero_fraction_active_ids": 0.7194162209828695,
+            "context_grad_rms": 0.001216211080720394,
+            "accumulator_grad_rms": 0.00025225578485697314,
+            "mean_probability_change_without_pieces": 0.3485232961456354,
+            "max_probability_change_without_pieces": 0.948068638642629,
+            "probe_loss_mean_train_weight": 0.10276210059722264,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.001690932178205869,
+            "context_grad_rms": 0.0023131696657279306,
+            "active_ids": 2645.3333333333335,
+            "batch_rows": 256,
+            "piece_update_rms_active_ids": 0.0006418080909978583,
+            "context_update_rms": 0.0005360140770198976,
+            "piece_before_rms_active_ids": 0.03535496445810513,
+            "context_before_rms": 0.14802947316463924
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.20145022371426313,
+            "common_ce_contribution": 1.666174639842112,
+            "equal_group_confident_wrong_mass": 0.20808634192804054
+          }
+        },
+        {
+          "step": 88,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.04248323604734673,
+              "accuracy": 0.9890940599976097,
+              "brier_sum_3_classes": 0.0184611632309875,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.032991775458784,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.5981932298429646,
+              "accuracy": 0.5588235294117647,
+              "brier_sum_3_classes": 0.7017968890281353,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 2.1111291293759424,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 2.2827492777534637,
+            "context_rms": 0.2864007066121807,
+            "board_context_ratio": 7.97492353990973,
+            "board_zero_fraction": 0.4510040283203125,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 0.0002287724401599135,
+            "piece_grad_nonzero_fraction_active_ids": 0.7167950868606567,
+            "context_grad_rms": 0.00040252321979317965,
+            "accumulator_grad_rms": 8.487174049955427e-05,
+            "mean_probability_change_without_pieces": 0.3679696607640229,
+            "max_probability_change_without_pieces": 0.9663921594619751,
+            "probe_loss_mean_train_weight": 0.03830082590381304,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.001680470646484418,
+            "context_grad_rms": 0.0014743046101384893,
+            "active_ids": 1945.6666666666667,
+            "batch_rows": 148,
+            "piece_update_rms_active_ids": 0.0006268880988843079,
+            "context_update_rms": 0.00043303545307094016,
+            "piece_before_rms_active_ids": 0.038313733397562534,
+            "context_before_rms": 0.1495549997530686
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.19274236267162434,
+            "common_ce_contribution": 1.9183867667043184,
+            "equal_group_confident_wrong_mass": 0.24601044727617324
+          }
+        },
+        {
+          "step": 132,
+          "metrics": {
+            "train": {
+              "cross_entropy": 0.011158227867094486,
+              "accuracy": 0.9982968806023664,
+              "brier_sum_3_classes": 0.0036301301423114895,
+              "rows": 11156,
+              "weight_sum": 11156.0,
+              "equal_group_cross_entropy": 0.009750136096513158,
+              "groups": 335
+            },
+            "dev": {
+              "cross_entropy": 1.8905270365324913,
+              "accuracy": 0.5874509803921568,
+              "brier_sum_3_classes": 0.6940514485957211,
+              "rows": 1700,
+              "weight_sum": 1700.0,
+              "equal_group_cross_entropy": 2.638015006515763,
+              "groups": 62
+            }
+          },
+          "probe": {
+            "board_rms": 2.4618094509665682,
+            "context_rms": 0.2915989534667284,
+            "board_context_ratio": 8.449139932902261,
+            "board_zero_fraction": 0.4460245768229167,
+            "accumulator_ge_two_fraction": 0.0,
+            "piece_grad_rms_active_ids": 6.450933798491686e-05,
+            "piece_grad_nonzero_fraction_active_ids": 0.7232036789258321,
+            "context_grad_rms": 7.288730814026428e-05,
+            "accumulator_grad_rms": 2.232963437817135e-05,
+            "mean_probability_change_without_pieces": 0.3738327248835276,
+            "max_probability_change_without_pieces": 0.9807853500048319,
+            "probe_loss_mean_train_weight": 0.007247660309076309,
+            "active_ids": 4769
+          },
+          "last_update": {
+            "piece_grad_rms_active_ids": 0.0007025717000449299,
+            "context_grad_rms": 0.0005697601325883998,
+            "active_ids": 1903.3333333333333,
+            "batch_rows": 148,
+            "piece_update_rms_active_ids": 0.00036328635289639726,
+            "context_update_rms": 0.00016477039391493093,
+            "piece_before_rms_active_ids": 0.04125543955690112,
+            "context_before_rms": 0.15122056856832242
+          },
+          "dev_error_parts": {
+            "rare_ce_contribution": 0.21919104458356964,
+            "common_ce_contribution": 2.4188239619321923,
+            "equal_group_confident_wrong_mass": 0.3160280787821194
+          }
+        }
+      ]
+    }
+  },
+  "paired_development_contrasts": [
+    {
+      "comparison": "single gain80 minus gain1, dense selected",
+      "seed_differences": [
+        -0.021236434002239735,
+        0.02294040286154786,
+        -0.026123762730208444
+      ],
+      "mean_difference": -0.008139931290300106
+    },
+    {
+      "comparison": "full gain80 minus gain1, dense selected",
+      "seed_differences": [
+        -0.028893482289832795,
+        -0.03313785563671723,
+        -0.028286338854631055
+      ],
+      "mean_difference": -0.03010589226039369
+    }
+  ],
+  "rare_heads_from_train": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14
+  ],
+  "elapsed_trial_seconds": 34.0856854589947,
+  "core_artifact_bytes": 171070523,
+  "scope": "Descriptive reused-dev results. Gradient/step units differ across architectures. Rare/common parts are post-hoc additive diagnostics. No test or new training."
+}

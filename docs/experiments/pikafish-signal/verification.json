@@ -1,0 +1,9 @@
+{
+  "result_sha256": "86c61a7b2430d6288c3974f582b4286e202e0b9f4859660be3b4bebbfbcf9cf8",
+  "verified_probability_vectors": 2314080,
+  "maximum_metric_difference": 8.215650382226158e-15,
+  "trials": 15,
+  "paired_initializations_and_batch_orders_match": true,
+  "test_files_opened": false,
+  "scope": "All train/dev saved vectors, hashes, earliest selection and summaries. No inference or retraining."
+}

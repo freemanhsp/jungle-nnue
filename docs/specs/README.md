@@ -18,4 +18,6 @@
 | [pikafish-adaptation.md](pikafish-adaptation.md) | 完整空间关系、条件位置、镜像、双视角乘积与分档深层 | 39次训练/新保留评价与独立复核完成；完整组合未支持收益 |
 | [pikafish-stability.md](pikafish-stability.md) | 粗分档、共享尾层/修正、缩小宽度及正则化 | 60次开发诊断与逐轮复核完成；粗档改善，正式路线未确认 |
 
+另有 [棋盘信号诊断格式](pikafish-signal.md)，只供gain/早期观测实验，不扩展生产导出接口。
+
 规范供不同语言实现共同使用。确认后的文档需区分已决定内容与待定问题，记录版本和兼容性变化。原始规则说明是需求起点，尚未解决的歧义见 [status.md](../status.md)。
