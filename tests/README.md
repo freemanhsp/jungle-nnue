@@ -1,5 +1,7 @@
 # 测试约定与入口
 
+稳定性候选：设置PYTHONPATH=src后，虚拟环境Python运行 unittest discover，pattern为test_stability_model.py（三项粗分档、共享修正、续训/CPU导出）和test_stability_training.py（两项非均匀加权贡献/嵌套保序、短训练轨迹/选轮/train-dev读取边界）。60次开发训练及逐轮复算单独执行，见 [探索计划](../docs/experiments/pikafish-stability/plan.md)。
+
 ## 选择测试
 
 测试的目标是在可接受的时间内发现影响正确性和实验可信度的错误。用例数量、测试类型比例和代码覆盖率都只是观察指标，不作为完成任务的硬指标；不要求全项目达到 100% 覆盖率。核心规则有未覆盖的关键分支时应补测试，即使总体覆盖率已经很高。
