@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "result_sha256": "464f6e4c06efb52dddf9e1e7d654cd0bcbb03311dff769866583255aec6c4be5",
+  "training_head": "233f61be038860aa4ff3fc097d6ea48967555e48",
+  "trials": 60,
+  "trajectory_probability_vectors": 2142000,
+  "selected_cpu_comparison_rows": 117360,
+  "exact_legacy_replays": 6,
+  "reused_controls": 6,
+  "maximum_metric_difference": 1.0053565535628195e-08,
+  "test_file_opened": false,
+  "model_inference_performed": false,
+  "passed": true
+}

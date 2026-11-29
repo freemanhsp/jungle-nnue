@@ -1,5 +1,7 @@
 # 实验配置
 
+[迁移稳定性v1](experiments/pikafish-stability-v1.json) 绑定20组×3种子、原train/dev、嵌套分量和历史重放/控制哈希，60次已完成。结果及更新/检查预算的局限见 [报告](../docs/experiments/pikafish-stability/results.md)。
+
 当前已有 [V201 有限审计](data/katago-v201-audit.json)、[开发数据](data/development-v1.json)、[F1 短训练](training/f1-development-v1.json) 和 [F2 九次开发比较](experiments/f2-development-v1.json) 配置。数据含义见 [适配规范](../docs/specs/katago-v201-adapter.md)，机器路径由 CLI 传入；环境摘要另存 environments/，不是跨平台依赖锁。
 
 配置应明确规则、特征、数据版本、标签视角、模型结构、随机种子、运行预算以及输出位置。机器路径由运行参数或本地配置传入。

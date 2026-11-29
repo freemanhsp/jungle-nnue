@@ -2,6 +2,8 @@
 
 explore_stability.py 按提交的20组×3种子协议诊断宽度、分档、共享尾层、正则和嵌套规模；只读取train/dev。verify_stability_results.py 在禁用site-packages下独立重算保存的21轮dev预测、分档CE贡献、选轮、来源/产物哈希与六份精确重放，不加载模型。见 [稳定性探索](../docs/experiments/pikafish-stability/README.md)。
 
+analyze_stability_results.py 在验证结果/数据/各trial哈希后，从保存指标产生分档贡献曲线、种子配对开发差值和各训练规模的常量基线；标准库运行，不训练或载入模型。它是结果解释入口，不能把复用dev升级为确认性证据。
+
 `sync_references.py` 根据参考 manifest 克隆、更新外层仓库并导入内层源码快照。默认一个命令执行两个步骤，`--update` 显式推进版本，`--dry-run` 只预览。参数、清单维护和测试命令见 [参考同步说明](../docs/references/sync.md)。
 
 `init_workspace.py` 用主仓库内的模板初始化外层导航和参考缓存目录，使用 Python 标准库，可重复执行且保留已有文件。默认定位主仓库的父目录，`--dry-run` 只预览。新设备用法见 [跨设备说明](../docs/setup.md)。

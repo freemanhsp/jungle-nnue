@@ -16,6 +16,6 @@
 | [reserved-evaluation.md](reserved-evaluation.md) | 已提交协议、冻结权重与标准库保留测试评分 | dev 核对、首次 test 与保存预测独立复算已完成 |
 | [accumulators.md](accumulators.md) | 双固定视角未激活缓存、观察转移与撤销 | 五个风险用例、十二份权重及 2,496 个转移对照通过；Python 完整路径未加速 |
 | [pikafish-adaptation.md](pikafish-adaptation.md) | 完整空间关系、条件位置、镜像、双视角乘积与分档深层 | 39次训练/新保留评价与独立复核完成；完整组合未支持收益 |
-| [pikafish-stability.md](pikafish-stability.md) | 粗分档、共享尾层/修正、缩小宽度及正则化 | 新版本已实现；固定开发探索待执行 |
+| [pikafish-stability.md](pikafish-stability.md) | 粗分档、共享尾层/修正、缩小宽度及正则化 | 60次开发诊断与逐轮复核完成；粗档改善，正式路线未确认 |
 
 规范供不同语言实现共同使用。确认后的文档需区分已决定内容与待定问题，记录版本和兼容性变化。原始规则说明是需求起点，尚未解决的歧义见 [status.md](../status.md)。

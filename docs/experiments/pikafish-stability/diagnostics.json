@@ -1,0 +1,1671 @@
+{
+  "schema_version": 1,
+  "result_sha256": "464f6e4c06efb52dddf9e1e7d654cd0bcbb03311dff769866583255aec6c4be5",
+  "training_head": "233f61be038860aa4ff3fc097d6ea48967555e48",
+  "analysis_code_sha256": "e5fb351a3ab79a4e7666aedaf79674e4eca34b8db6235ad08992110f3b6f125d",
+  "model_diagnostics": {
+    "i1-h16": {
+      "epochs": {
+        "0": {
+          "equal_group_cross_entropy": 1.1018723079336545,
+          "rare_ce_contribution": 0.10738834314649433,
+          "common_ce_contribution": 0.9944839647871601,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.4069973790440005,
+          "equal_group_error_rate": 0.6049811925988705,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "1": {
+          "equal_group_cross_entropy": 1.0544476807175072,
+          "rare_ce_contribution": 0.12454626482217701,
+          "common_ce_contribution": 0.9299014158953302,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.5708594699372846,
+          "equal_group_error_rate": 0.5645161290322569,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "2": {
+          "equal_group_cross_entropy": 1.1643658960937644,
+          "rare_ce_contribution": 0.11772955667943528,
+          "common_ce_contribution": 1.0466363394143292,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.6437932315611866,
+          "equal_group_error_rate": 0.5132316321116517,
+          "equal_group_confident_wrong_mass": 0.05058806266044821
+        },
+        "5": {
+          "equal_group_cross_entropy": 2.237626071831118,
+          "rare_ce_contribution": 0.17419038741012324,
+          "common_ce_contribution": 2.063435684420995,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.8836066157395933,
+          "equal_group_error_rate": 0.48863910585603265,
+          "equal_group_confident_wrong_mass": 0.28925633738657974
+        },
+        "20": {
+          "equal_group_cross_entropy": 3.6533779509595212,
+          "rare_ce_contribution": 0.27528019841668516,
+          "common_ce_contribution": 3.378097752542836,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.9487542565986997,
+          "equal_group_error_rate": 0.49478259405837816,
+          "equal_group_confident_wrong_mass": 0.3932493915071713
+        }
+      },
+      "selected": {
+        "equal_group_cross_entropy": 1.0539175682694832,
+        "rare_ce_contribution": 0.12274253386831471,
+        "common_ce_contribution": 0.9311750344011686,
+        "rare_group_mass": 0.09749969452590419,
+        "equal_group_mean_confidence": 0.5841594781815425,
+        "equal_group_error_rate": 0.5627583966987476,
+        "equal_group_confident_wrong_mass": 0.009338636382405894
+      },
+      "train_group_ce": {
+        "0": 1.1093531794545288,
+        "1": 0.8791128832449586,
+        "2": 0.4473858213458972,
+        "5": 0.02850221941942456,
+        "20": 0.00030106950668151456
+      }
+    },
+    "i4-h16": {
+      "epochs": {
+        "0": {
+          "equal_group_cross_entropy": 1.1142059280064829,
+          "rare_ce_contribution": 0.10117861110914565,
+          "common_ce_contribution": 1.0130273168973374,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.4106348016500941,
+          "equal_group_error_rate": 0.6888660084983359,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "1": {
+          "equal_group_cross_entropy": 1.0411759230138415,
+          "rare_ce_contribution": 0.08523282864216312,
+          "common_ce_contribution": 0.9559430943716785,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.587153202870569,
+          "equal_group_error_rate": 0.5191780547362521,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "2": {
+          "equal_group_cross_entropy": 1.1690615118891994,
+          "rare_ce_contribution": 0.0853874139528976,
+          "common_ce_contribution": 1.0836740979363018,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.6610975220799037,
+          "equal_group_error_rate": 0.5161623135963002,
+          "equal_group_confident_wrong_mass": 0.05722545809197271
+        },
+        "5": {
+          "equal_group_cross_entropy": 2.3334144753767223,
+          "rare_ce_contribution": 0.14843722156485428,
+          "common_ce_contribution": 2.184977253811868,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.8967615400583359,
+          "equal_group_error_rate": 0.47646922720816126,
+          "equal_group_confident_wrong_mass": 0.3011746322363532
+        },
+        "20": {
+          "equal_group_cross_entropy": 3.7298135718944643,
+          "rare_ce_contribution": 0.23778458876110672,
+          "common_ce_contribution": 3.4920289831333577,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.9516858076580498,
+          "equal_group_error_rate": 0.47839674081256117,
+          "equal_group_confident_wrong_mass": 0.3896896180365869
+        }
+      },
+      "selected": {
+        "equal_group_cross_entropy": 1.0411759230138415,
+        "rare_ce_contribution": 0.08523282864216312,
+        "common_ce_contribution": 0.9559430943716785,
+        "rare_group_mass": 0.09749969452590419,
+        "equal_group_mean_confidence": 0.587153202870569,
+        "equal_group_error_rate": 0.5191780547362521,
+        "equal_group_confident_wrong_mass": 0.0
+      },
+      "train_group_ce": {
+        "0": 1.1083050737148252,
+        "1": 0.8697195981778214,
+        "2": 0.43600228338319613,
+        "5": 0.03502099457255468,
+        "20": 0.0003720929494193352
+      }
+    },
+    "i16-h16": {
+      "epochs": {
+        "0": {
+          "equal_group_cross_entropy": 1.1133428118625228,
+          "rare_ce_contribution": 0.10997120381740048,
+          "common_ce_contribution": 1.0033716080451223,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.4175622966925053,
+          "equal_group_error_rate": 0.6672437683804044,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "1": {
+          "equal_group_cross_entropy": 1.0902861292285695,
+          "rare_ce_contribution": 0.11848616216793069,
+          "common_ce_contribution": 0.9717999670606388,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.5998300482991158,
+          "equal_group_error_rate": 0.5616387666992508,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "2": {
+          "equal_group_cross_entropy": 1.2444491769186403,
+          "rare_ce_contribution": 0.17080513531410135,
+          "common_ce_contribution": 1.073644041604539,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.6698761091337738,
+          "equal_group_error_rate": 0.5337166519733044,
+          "equal_group_confident_wrong_mass": 0.0634143251419634
+        },
+        "5": {
+          "equal_group_cross_entropy": 2.3693873813344495,
+          "rare_ce_contribution": 0.23721597472181172,
+          "common_ce_contribution": 2.1321714066126374,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.8706319418254811,
+          "equal_group_error_rate": 0.5269670626322105,
+          "equal_group_confident_wrong_mass": 0.2795508424431104
+        },
+        "20": {
+          "equal_group_cross_entropy": 3.801314415608097,
+          "rare_ce_contribution": 0.3077647206229379,
+          "common_ce_contribution": 3.493549694985159,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.9409203191953829,
+          "equal_group_error_rate": 0.535629827428183,
+          "equal_group_confident_wrong_mass": 0.415436791193889
+        }
+      },
+      "selected": {
+        "equal_group_cross_entropy": 1.0902861292285695,
+        "rare_ce_contribution": 0.11848616216793069,
+        "common_ce_contribution": 0.9717999670606388,
+        "rare_group_mass": 0.09749969452590419,
+        "equal_group_mean_confidence": 0.5998300482991158,
+        "equal_group_error_rate": 0.5616387666992508,
+        "equal_group_confident_wrong_mass": 0.0
+      },
+      "train_group_ce": {
+        "0": 1.1345375982533428,
+        "1": 0.8733786720165759,
+        "2": 0.4845896133967928,
+        "5": 0.03670086221073765,
+        "20": 0.00030783453883407284
+      }
+    },
+    "i1-h32": {
+      "epochs": {
+        "0": {
+          "equal_group_cross_entropy": 1.1029362748396123,
+          "rare_ce_contribution": 0.10564159230754151,
+          "common_ce_contribution": 0.9972946825320708,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.4032825280280525,
+          "equal_group_error_rate": 0.6810188912325343,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "1": {
+          "equal_group_cross_entropy": 1.059167741060029,
+          "rare_ce_contribution": 0.12583141952756074,
+          "common_ce_contribution": 0.9333363215324683,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.5691321469294748,
+          "equal_group_error_rate": 0.5646195202646804,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "2": {
+          "equal_group_cross_entropy": 1.224203096691889,
+          "rare_ce_contribution": 0.10887940063659628,
+          "common_ce_contribution": 1.1153236960552928,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.6786929317153413,
+          "equal_group_error_rate": 0.48490222176768394,
+          "equal_group_confident_wrong_mass": 0.0792459825242558
+        },
+        "5": {
+          "equal_group_cross_entropy": 2.4956387603441366,
+          "rare_ce_contribution": 0.1625861091800723,
+          "common_ce_contribution": 2.3330526511640644,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.8905456741427591,
+          "equal_group_error_rate": 0.4911196478173147,
+          "equal_group_confident_wrong_mass": 0.30232813107916634
+        },
+        "20": {
+          "equal_group_cross_entropy": 3.9780170727411632,
+          "rare_ce_contribution": 0.2858804616425716,
+          "common_ce_contribution": 3.6921366110985914,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.9441238852335689,
+          "equal_group_error_rate": 0.5125670770590008,
+          "equal_group_confident_wrong_mass": 0.4018117900648482
+        }
+      },
+      "selected": {
+        "equal_group_cross_entropy": 1.059167741060029,
+        "rare_ce_contribution": 0.12583141952756074,
+        "common_ce_contribution": 0.9333363215324683,
+        "rare_group_mass": 0.09749969452590419,
+        "equal_group_mean_confidence": 0.5691321469294748,
+        "equal_group_error_rate": 0.5646195202646804,
+        "equal_group_confident_wrong_mass": 0.0
+      },
+      "train_group_ce": {
+        "0": 1.1152649555999925,
+        "1": 0.8614260912210395,
+        "2": 0.356364146829888,
+        "5": 0.021271968386413296,
+        "20": 0.0002182576467301561
+      }
+    },
+    "i4-h32": {
+      "epochs": {
+        "0": {
+          "equal_group_cross_entropy": 1.1167713695930928,
+          "rare_ce_contribution": 0.10959244436644662,
+          "common_ce_contribution": 1.007178925226646,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.40641641271944434,
+          "equal_group_error_rate": 0.6923246961289111,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "1": {
+          "equal_group_cross_entropy": 1.0346161970092314,
+          "rare_ce_contribution": 0.08599061933140471,
+          "common_ce_contribution": 0.9486255776778267,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.575561336658087,
+          "equal_group_error_rate": 0.5325853152276171,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "2": {
+          "equal_group_cross_entropy": 1.2173236124614077,
+          "rare_ce_contribution": 0.0891337281960763,
+          "common_ce_contribution": 1.1281898842653313,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.691227612030807,
+          "equal_group_error_rate": 0.4855292679587578,
+          "equal_group_confident_wrong_mass": 0.08310953876343133
+        },
+        "5": {
+          "equal_group_cross_entropy": 2.396520335187426,
+          "rare_ce_contribution": 0.1464737288319671,
+          "common_ce_contribution": 2.250046606355459,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.8922630891700714,
+          "equal_group_error_rate": 0.47462952941254777,
+          "equal_group_confident_wrong_mass": 0.29794633603224174
+        },
+        "20": {
+          "equal_group_cross_entropy": 3.8267363451732215,
+          "rare_ce_contribution": 0.2510791038719837,
+          "common_ce_contribution": 3.5756572413012377,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.9510250008936736,
+          "equal_group_error_rate": 0.4812985665427347,
+          "equal_group_confident_wrong_mass": 0.39581160029664203
+        }
+      },
+      "selected": {
+        "equal_group_cross_entropy": 1.0346161970092314,
+        "rare_ce_contribution": 0.08599061933140471,
+        "common_ce_contribution": 0.9486255776778267,
+        "rare_group_mass": 0.09749969452590419,
+        "equal_group_mean_confidence": 0.575561336658087,
+        "equal_group_error_rate": 0.5325853152276171,
+        "equal_group_confident_wrong_mass": 0.0
+      },
+      "train_group_ce": {
+        "0": 1.118599616144929,
+        "1": 0.8533858617545177,
+        "2": 0.36509291794666554,
+        "5": 0.022333961743267548,
+        "20": 0.00017407320030895365
+      }
+    },
+    "i16-h32": {
+      "epochs": {
+        "0": {
+          "equal_group_cross_entropy": 1.1325580404370759,
+          "rare_ce_contribution": 0.10489199528749842,
+          "common_ce_contribution": 1.0276660451495774,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.4093171444450869,
+          "equal_group_error_rate": 0.7436552085221557,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "1": {
+          "equal_group_cross_entropy": 1.1116288804723657,
+          "rare_ce_contribution": 0.12395443297525727,
+          "common_ce_contribution": 0.9876744474971085,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.6010793387189522,
+          "equal_group_error_rate": 0.5583296052354988,
+          "equal_group_confident_wrong_mass": 0.004301075268817205
+        },
+        "2": {
+          "equal_group_cross_entropy": 1.3443570557892015,
+          "rare_ce_contribution": 0.21006716212745027,
+          "common_ce_contribution": 1.1342898936617514,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.6955395780950442,
+          "equal_group_error_rate": 0.5280165974585118,
+          "equal_group_confident_wrong_mass": 0.08999823592231339
+        },
+        "5": {
+          "equal_group_cross_entropy": 2.5598058599643188,
+          "rare_ce_contribution": 0.28451219713616405,
+          "common_ce_contribution": 2.275293662828155,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.8837550858506338,
+          "equal_group_error_rate": 0.5311089256433486,
+          "equal_group_confident_wrong_mass": 0.3249719061699283
+        },
+        "20": {
+          "equal_group_cross_entropy": 3.853466693827816,
+          "rare_ce_contribution": 0.39585577431104224,
+          "common_ce_contribution": 3.457610919516774,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.9399343292970206,
+          "equal_group_error_rate": 0.5478551800430399,
+          "equal_group_confident_wrong_mass": 0.4181998899701607
+        }
+      },
+      "selected": {
+        "equal_group_cross_entropy": 1.1116288804723657,
+        "rare_ce_contribution": 0.12395443297525727,
+        "common_ce_contribution": 0.9876744474971085,
+        "rare_group_mass": 0.09749969452590419,
+        "equal_group_mean_confidence": 0.6010793387189522,
+        "equal_group_error_rate": 0.5583296052354988,
+        "equal_group_confident_wrong_mass": 0.004301075268817205
+      },
+      "train_group_ce": {
+        "0": 1.1175366540280947,
+        "1": 0.8234893310755872,
+        "2": 0.35947701588599773,
+        "5": 0.018072871864491736,
+        "20": 0.00018089771822329018
+      }
+    },
+    "i1-h64": {
+      "epochs": {
+        "0": {
+          "equal_group_cross_entropy": 1.1144333433062457,
+          "rare_ce_contribution": 0.11036247069711758,
+          "common_ce_contribution": 1.004070872609128,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.4086905473935843,
+          "equal_group_error_rate": 0.6826779172571371,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "1": {
+          "equal_group_cross_entropy": 1.0494146533309294,
+          "rare_ce_contribution": 0.12506922758405717,
+          "common_ce_contribution": 0.9243454257468723,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.5760227253317911,
+          "equal_group_error_rate": 0.5645161290322569,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "2": {
+          "equal_group_cross_entropy": 1.29341186850652,
+          "rare_ce_contribution": 0.12123786592700836,
+          "common_ce_contribution": 1.1721740025795115,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.7026108130706429,
+          "equal_group_error_rate": 0.4947040715371207,
+          "equal_group_confident_wrong_mass": 0.10797834157697653
+        },
+        "5": {
+          "equal_group_cross_entropy": 2.5447713255484183,
+          "rare_ce_contribution": 0.19243773161594346,
+          "common_ce_contribution": 2.352333593932475,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.8942964131594097,
+          "equal_group_error_rate": 0.4937968513635689,
+          "equal_group_confident_wrong_mass": 0.31534092565115196
+        },
+        "20": {
+          "equal_group_cross_entropy": 3.88102288167274,
+          "rare_ce_contribution": 0.31773034176413667,
+          "common_ce_contribution": 3.5632925399086033,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.9473750855076318,
+          "equal_group_error_rate": 0.49728899574890933,
+          "equal_group_confident_wrong_mass": 0.38422007291670196
+        }
+      },
+      "selected": {
+        "equal_group_cross_entropy": 1.0494146533309294,
+        "rare_ce_contribution": 0.12506922758405717,
+        "common_ce_contribution": 0.9243454257468723,
+        "rare_group_mass": 0.09749969452590419,
+        "equal_group_mean_confidence": 0.5760227253317911,
+        "equal_group_error_rate": 0.5645161290322569,
+        "equal_group_confident_wrong_mass": 0.0
+      },
+      "train_group_ce": {
+        "0": 1.1352264434719108,
+        "1": 0.8234018952655363,
+        "2": 0.29024592903758917,
+        "5": 0.01517432809962726,
+        "20": 0.00010204433561598955
+      }
+    },
+    "i4-h64": {
+      "epochs": {
+        "0": {
+          "equal_group_cross_entropy": 1.1335593694955461,
+          "rare_ce_contribution": 0.10592880330023172,
+          "common_ce_contribution": 1.0276305661953145,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.414430005416821,
+          "equal_group_error_rate": 0.7103200506711523,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "1": {
+          "equal_group_cross_entropy": 1.0255718505135059,
+          "rare_ce_contribution": 0.08248943466544084,
+          "common_ce_contribution": 0.9430824158480651,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.5777269309857209,
+          "equal_group_error_rate": 0.5361416627374122,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "2": {
+          "equal_group_cross_entropy": 1.2999596069407766,
+          "rare_ce_contribution": 0.09428588961161108,
+          "common_ce_contribution": 1.2056737173291654,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.7250617518297405,
+          "equal_group_error_rate": 0.4919716634504353,
+          "equal_group_confident_wrong_mass": 0.10612032034318555
+        },
+        "5": {
+          "equal_group_cross_entropy": 2.538916847081264,
+          "rare_ce_contribution": 0.15965921685436288,
+          "common_ce_contribution": 2.3792576302269013,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.9006974809303415,
+          "equal_group_error_rate": 0.4766013491591146,
+          "equal_group_confident_wrong_mass": 0.31369382965590725
+        },
+        "20": {
+          "equal_group_cross_entropy": 3.8574471260064214,
+          "rare_ce_contribution": 0.24475382307265905,
+          "common_ce_contribution": 3.6126933029337622,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.9500160528284068,
+          "equal_group_error_rate": 0.48401248868646685,
+          "equal_group_confident_wrong_mass": 0.3875549468013166
+        }
+      },
+      "selected": {
+        "equal_group_cross_entropy": 1.0255718505135059,
+        "rare_ce_contribution": 0.08248943466544084,
+        "common_ce_contribution": 0.9430824158480651,
+        "rare_group_mass": 0.09749969452590419,
+        "equal_group_mean_confidence": 0.5777269309857209,
+        "equal_group_error_rate": 0.5361416627374122,
+        "equal_group_confident_wrong_mass": 0.0
+      },
+      "train_group_ce": {
+        "0": 1.1406195542146167,
+        "1": 0.80014648487592,
+        "2": 0.27857141390727025,
+        "5": 0.01717975745847404,
+        "20": 0.0001960343156925814
+      }
+    },
+    "i16-h64": {
+      "epochs": {
+        "0": {
+          "equal_group_cross_entropy": 1.1084913634269338,
+          "rare_ce_contribution": 0.11481501758918347,
+          "common_ce_contribution": 0.9936763458377503,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.3935027708169903,
+          "equal_group_error_rate": 0.7011397042283464,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "1": {
+          "equal_group_cross_entropy": 1.1347125848065112,
+          "rare_ce_contribution": 0.14335584856346503,
+          "common_ce_contribution": 0.9913567362430462,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.6052558977903025,
+          "equal_group_error_rate": 0.5309861845435947,
+          "equal_group_confident_wrong_mass": 0.00041987365713977513
+        },
+        "2": {
+          "equal_group_cross_entropy": 1.4775549666004706,
+          "rare_ce_contribution": 0.23540037204285336,
+          "common_ce_contribution": 1.2421545945576171,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.7291492537938655,
+          "equal_group_error_rate": 0.5290739485908829,
+          "equal_group_confident_wrong_mass": 0.11336966680349085
+        },
+        "5": {
+          "equal_group_cross_entropy": 2.5927433608952444,
+          "rare_ce_contribution": 0.29109558734692775,
+          "common_ce_contribution": 2.3016477735483165,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.8833148727481153,
+          "equal_group_error_rate": 0.5255319139224749,
+          "equal_group_confident_wrong_mass": 0.3137816798212273
+        },
+        "20": {
+          "equal_group_cross_entropy": 3.8647429455185933,
+          "rare_ce_contribution": 0.40053051467396256,
+          "common_ce_contribution": 3.464212430844631,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.9360786225015033,
+          "equal_group_error_rate": 0.5448164374532798,
+          "equal_group_confident_wrong_mass": 0.40700320795609335
+        }
+      },
+      "selected": {
+        "equal_group_cross_entropy": 1.1084913634269338,
+        "rare_ce_contribution": 0.11481501758918347,
+        "common_ce_contribution": 0.9936763458377503,
+        "rare_group_mass": 0.09749969452590419,
+        "equal_group_mean_confidence": 0.3935027708169903,
+        "equal_group_error_rate": 0.7011397042283464,
+        "equal_group_confident_wrong_mass": 0.0
+      },
+      "train_group_ce": {
+        "0": 1.118890798911407,
+        "1": 0.7617600870888664,
+        "2": 0.2640156892556734,
+        "5": 0.013686368212018534,
+        "20": 0.00016690833324374522
+      }
+    },
+    "shared16-h32": {
+      "epochs": {
+        "0": {
+          "equal_group_cross_entropy": 1.1029362748396123,
+          "rare_ce_contribution": 0.10564159230754151,
+          "common_ce_contribution": 0.9972946825320708,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.4032825280280525,
+          "equal_group_error_rate": 0.6810188912325343,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "1": {
+          "equal_group_cross_entropy": 1.068483090885406,
+          "rare_ce_contribution": 0.12425355885096186,
+          "common_ce_contribution": 0.9442295320344442,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.5786445167705356,
+          "equal_group_error_rate": 0.5626245183359562,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "2": {
+          "equal_group_cross_entropy": 1.2402750510003862,
+          "rare_ce_contribution": 0.11784477851444795,
+          "common_ce_contribution": 1.122430272485938,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.6849306788423046,
+          "equal_group_error_rate": 0.4796883634514013,
+          "equal_group_confident_wrong_mass": 0.07452653704767626
+        },
+        "5": {
+          "equal_group_cross_entropy": 2.508090453240712,
+          "rare_ce_contribution": 0.18028119195618783,
+          "common_ce_contribution": 2.327809261284524,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.8925448478890152,
+          "equal_group_error_rate": 0.49343920066246033,
+          "equal_group_confident_wrong_mass": 0.31250482267050017
+        },
+        "20": {
+          "equal_group_cross_entropy": 4.0647039914616485,
+          "rare_ce_contribution": 0.2935174972408061,
+          "common_ce_contribution": 3.7711864942208426,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.9518077506881099,
+          "equal_group_error_rate": 0.49937724805899825,
+          "equal_group_confident_wrong_mass": 0.39649370825363867
+        }
+      },
+      "selected": {
+        "equal_group_cross_entropy": 1.0680421871184491,
+        "rare_ce_contribution": 0.11800142535930244,
+        "common_ce_contribution": 0.9500407617591468,
+        "rare_group_mass": 0.09749969452590419,
+        "equal_group_mean_confidence": 0.511192004398804,
+        "equal_group_error_rate": 0.5703370214543936,
+        "equal_group_confident_wrong_mass": 0.0
+      },
+      "train_group_ce": {
+        "0": 1.1152649555999925,
+        "1": 0.8171531963449533,
+        "2": 0.3087010778962982,
+        "5": 0.01973663582284931,
+        "20": 0.00012416557429007784
+      }
+    },
+    "shared16-h64": {
+      "epochs": {
+        "0": {
+          "equal_group_cross_entropy": 1.1144333433062457,
+          "rare_ce_contribution": 0.11036247069711758,
+          "common_ce_contribution": 1.004070872609128,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.4086905473935843,
+          "equal_group_error_rate": 0.6826779172571371,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "1": {
+          "equal_group_cross_entropy": 1.0751962426952415,
+          "rare_ce_contribution": 0.12837029267664846,
+          "common_ce_contribution": 0.946825950018593,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.5925783910111655,
+          "equal_group_error_rate": 0.5461278839467149,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "2": {
+          "equal_group_cross_entropy": 1.3442474281484664,
+          "rare_ce_contribution": 0.1465534881526271,
+          "common_ce_contribution": 1.1976939399958395,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.7255036031365206,
+          "equal_group_error_rate": 0.5068082106600802,
+          "equal_group_confident_wrong_mass": 0.11397056276115242
+        },
+        "5": {
+          "equal_group_cross_entropy": 2.5825202449823363,
+          "rare_ce_contribution": 0.22319830076354244,
+          "common_ce_contribution": 2.3593219442187943,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.8919303702178292,
+          "equal_group_error_rate": 0.5050325349504172,
+          "equal_group_confident_wrong_mass": 0.32332371146462646
+        },
+        "20": {
+          "equal_group_cross_entropy": 4.039190852970908,
+          "rare_ce_contribution": 0.3376191167394205,
+          "common_ce_contribution": 3.701571736231487,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.944999596810718,
+          "equal_group_error_rate": 0.5049204265437635,
+          "equal_group_confident_wrong_mass": 0.39634068099172864
+        }
+      },
+      "selected": {
+        "equal_group_cross_entropy": 1.0751962426952415,
+        "rare_ce_contribution": 0.12837029267664846,
+        "common_ce_contribution": 0.946825950018593,
+        "rare_group_mass": 0.09749969452590419,
+        "equal_group_mean_confidence": 0.5925783910111655,
+        "equal_group_error_rate": 0.5461278839467149,
+        "equal_group_confident_wrong_mass": 0.0
+      },
+      "train_group_ce": {
+        "0": 1.1352264434719108,
+        "1": 0.7624991275640103,
+        "2": 0.23738129846626063,
+        "5": 0.013926145387062053,
+        "20": 9.124374695441898e-05
+      }
+    },
+    "i1-h64-decay": {
+      "epochs": {
+        "0": {
+          "equal_group_cross_entropy": 1.1144333433062457,
+          "rare_ce_contribution": 0.11036247069711758,
+          "common_ce_contribution": 1.004070872609128,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.4086905473935843,
+          "equal_group_error_rate": 0.6826779172571371,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "1": {
+          "equal_group_cross_entropy": 1.0487473256384472,
+          "rare_ce_contribution": 0.12494964531118613,
+          "common_ce_contribution": 0.9237976803272611,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.5756656206551323,
+          "equal_group_error_rate": 0.5645161290322569,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "2": {
+          "equal_group_cross_entropy": 1.2895116795174848,
+          "rare_ce_contribution": 0.12091961249220917,
+          "common_ce_contribution": 1.1685920670252756,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.7005306189426355,
+          "equal_group_error_rate": 0.4941983944185404,
+          "equal_group_confident_wrong_mass": 0.10530680668706477
+        },
+        "5": {
+          "equal_group_cross_entropy": 2.458354495848641,
+          "rare_ce_contribution": 0.18581630744896568,
+          "common_ce_contribution": 2.2725381883996754,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.8886610289090292,
+          "equal_group_error_rate": 0.4944157220667232,
+          "equal_group_confident_wrong_mass": 0.30943406812239
+        },
+        "20": {
+          "equal_group_cross_entropy": 3.248016890893988,
+          "rare_ce_contribution": 0.23000797130728515,
+          "common_ce_contribution": 3.0180089195867033,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.9246708006767907,
+          "equal_group_error_rate": 0.49322881650687805,
+          "equal_group_confident_wrong_mass": 0.34855293346972344
+        }
+      },
+      "selected": {
+        "equal_group_cross_entropy": 1.0487473256384472,
+        "rare_ce_contribution": 0.12494964531118613,
+        "common_ce_contribution": 0.9237976803272611,
+        "rare_group_mass": 0.09749969452590419,
+        "equal_group_mean_confidence": 0.5756656206551323,
+        "equal_group_error_rate": 0.5645161290322569,
+        "equal_group_confident_wrong_mass": 0.0
+      },
+      "train_group_ce": {
+        "0": 1.1352264434719108,
+        "1": 0.8244821064130711,
+        "2": 0.29352400339934404,
+        "5": 0.017146364140373318,
+        "20": 0.00033809974703636177
+      }
+    },
+    "i16-h64-decay": {
+      "epochs": {
+        "0": {
+          "equal_group_cross_entropy": 1.1084913634269338,
+          "rare_ce_contribution": 0.11481501758918347,
+          "common_ce_contribution": 0.9936763458377503,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.3935027708169903,
+          "equal_group_error_rate": 0.7011397042283464,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "1": {
+          "equal_group_cross_entropy": 1.1315110884381117,
+          "rare_ce_contribution": 0.14217546544893297,
+          "common_ce_contribution": 0.9893356229891788,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.6042954696837164,
+          "equal_group_error_rate": 0.5316080765690556,
+          "equal_group_confident_wrong_mass": 0.00018942388783470376
+        },
+        "2": {
+          "equal_group_cross_entropy": 1.4643060399689625,
+          "rare_ce_contribution": 0.22956141807665986,
+          "common_ce_contribution": 1.2347446218923028,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.7267641322161338,
+          "equal_group_error_rate": 0.5287942333918128,
+          "equal_group_confident_wrong_mass": 0.11127913892055039
+        },
+        "5": {
+          "equal_group_cross_entropy": 2.513519792506596,
+          "rare_ce_contribution": 0.273496144943758,
+          "common_ce_contribution": 2.240023647562838,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.8768508321753449,
+          "equal_group_error_rate": 0.5247070543840424,
+          "equal_group_confident_wrong_mass": 0.3063043783570535
+        },
+        "20": {
+          "equal_group_cross_entropy": 3.1293520237592656,
+          "rare_ce_contribution": 0.3005476031719766,
+          "common_ce_contribution": 2.828804420587289,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.9069003920642117,
+          "equal_group_error_rate": 0.53190993767474,
+          "equal_group_confident_wrong_mass": 0.3511337181609184
+        }
+      },
+      "selected": {
+        "equal_group_cross_entropy": 1.1084913634269338,
+        "rare_ce_contribution": 0.11481501758918347,
+        "common_ce_contribution": 0.9936763458377503,
+        "rare_group_mass": 0.09749969452590419,
+        "equal_group_mean_confidence": 0.3935027708169903,
+        "equal_group_error_rate": 0.7011397042283464,
+        "equal_group_confident_wrong_mass": 0.0
+      },
+      "train_group_ce": {
+        "0": 1.118890798911407,
+        "1": 0.7635805275035739,
+        "2": 0.268431340868648,
+        "5": 0.014532976919342383,
+        "20": 0.0004621808965250422
+      }
+    },
+    "i16-h64-smooth": {
+      "epochs": {
+        "0": {
+          "equal_group_cross_entropy": 1.1084913634269338,
+          "rare_ce_contribution": 0.11481501758918347,
+          "common_ce_contribution": 0.9936763458377503,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.3935027708169903,
+          "equal_group_error_rate": 0.7011397042283464,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "1": {
+          "equal_group_cross_entropy": 1.1085847227311008,
+          "rare_ce_contribution": 0.13958264431212453,
+          "common_ce_contribution": 0.9690020784189763,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.5786873750540199,
+          "equal_group_error_rate": 0.5304201734937125,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "2": {
+          "equal_group_cross_entropy": 1.2154054695160457,
+          "rare_ce_contribution": 0.17221724714744674,
+          "common_ce_contribution": 1.0431882223685989,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.6705406040145889,
+          "equal_group_error_rate": 0.521853610902315,
+          "equal_group_confident_wrong_mass": 0.05375754177350456
+        },
+        "5": {
+          "equal_group_cross_entropy": 1.4045896139117964,
+          "rare_ce_contribution": 0.15881248280815694,
+          "common_ce_contribution": 1.2457771311036394,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.7670458158558642,
+          "equal_group_error_rate": 0.5141502223994097,
+          "equal_group_confident_wrong_mass": 0.1515583436664492
+        },
+        "20": {
+          "equal_group_cross_entropy": 1.425256399234034,
+          "rare_ce_contribution": 0.15845890618714237,
+          "common_ce_contribution": 1.2667974930468915,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.7818239876022309,
+          "equal_group_error_rate": 0.5367876735457436,
+          "equal_group_confident_wrong_mass": 0.1854789829321846
+        }
+      },
+      "selected": {
+        "equal_group_cross_entropy": 1.1050661584222843,
+        "rare_ce_contribution": 0.13185255715921979,
+        "common_ce_contribution": 0.9732136012630647,
+        "rare_group_mass": 0.09749969452590419,
+        "equal_group_mean_confidence": 0.5202897227258604,
+        "equal_group_error_rate": 0.5871979806848079,
+        "equal_group_confident_wrong_mass": 0.0
+      },
+      "train_group_ce": {
+        "0": 1.118890798911407,
+        "1": 0.770428229380524,
+        "2": 0.29859707243379935,
+        "5": 0.08158835532590118,
+        "20": 0.06921082199240464
+      }
+    },
+    "i16-h64-joint": {
+      "epochs": {
+        "0": {
+          "equal_group_cross_entropy": 1.1084913634269338,
+          "rare_ce_contribution": 0.11481501758918347,
+          "common_ce_contribution": 0.9936763458377503,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.3935027708169903,
+          "equal_group_error_rate": 0.7011397042283464,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "1": {
+          "equal_group_cross_entropy": 1.1060679504065216,
+          "rare_ce_contribution": 0.1385284320937002,
+          "common_ce_contribution": 0.9675395183128214,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.5775988001241623,
+          "equal_group_error_rate": 0.5304201734937125,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "2": {
+          "equal_group_cross_entropy": 1.2111329056299314,
+          "rare_ce_contribution": 0.17097103294894064,
+          "common_ce_contribution": 1.0401618726809907,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.6686593023363249,
+          "equal_group_error_rate": 0.5227132629335437,
+          "equal_group_confident_wrong_mass": 0.05374954126147179
+        },
+        "5": {
+          "equal_group_cross_entropy": 1.390109039852844,
+          "rare_ce_contribution": 0.15651522197877266,
+          "common_ce_contribution": 1.2335938178740713,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.7622850885665019,
+          "equal_group_error_rate": 0.5170712468261659,
+          "equal_group_confident_wrong_mass": 0.1466341531742397
+        },
+        "20": {
+          "equal_group_cross_entropy": 1.3623291147757233,
+          "rare_ce_contribution": 0.147858382143728,
+          "common_ce_contribution": 1.2144707326319952,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.7622673943431109,
+          "equal_group_error_rate": 0.5214055392694668,
+          "equal_group_confident_wrong_mass": 0.1601475352057366
+        }
+      },
+      "selected": {
+        "equal_group_cross_entropy": 1.1033232921607745,
+        "rare_ce_contribution": 0.1311765647408027,
+        "common_ce_contribution": 0.972146727419972,
+        "rare_group_mass": 0.09749969452590419,
+        "equal_group_mean_confidence": 0.5196090287786955,
+        "equal_group_error_rate": 0.5871979806848079,
+        "equal_group_confident_wrong_mass": 0.0
+      },
+      "train_group_ce": {
+        "0": 1.118890798911407,
+        "1": 0.77244002356846,
+        "2": 0.30330774874628946,
+        "5": 0.08331468604268327,
+        "20": 0.06897348862076755
+      }
+    },
+    "shared16-h64-joint": {
+      "epochs": {
+        "0": {
+          "equal_group_cross_entropy": 1.1144333433062457,
+          "rare_ce_contribution": 0.11036247069711758,
+          "common_ce_contribution": 1.004070872609128,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.4086905473935843,
+          "equal_group_error_rate": 0.6826779172571371,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "1": {
+          "equal_group_cross_entropy": 1.051810694500334,
+          "rare_ce_contribution": 0.12429411634929302,
+          "common_ce_contribution": 0.927516578151041,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.5645689849575968,
+          "equal_group_error_rate": 0.5432008789371744,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "2": {
+          "equal_group_cross_entropy": 1.1483727573180398,
+          "rare_ce_contribution": 0.1323691527855012,
+          "common_ce_contribution": 1.0160036045325387,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.6661396774106133,
+          "equal_group_error_rate": 0.5033906005694871,
+          "equal_group_confident_wrong_mass": 0.03876405202887114
+        },
+        "5": {
+          "equal_group_cross_entropy": 1.3472196829147773,
+          "rare_ce_contribution": 0.12513850222332623,
+          "common_ce_contribution": 1.222081180691451,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.7767128876731177,
+          "equal_group_error_rate": 0.4987842150464003,
+          "equal_group_confident_wrong_mass": 0.15765242174225355
+        },
+        "20": {
+          "equal_group_cross_entropy": 1.3440355187350492,
+          "rare_ce_contribution": 0.11670516331597654,
+          "common_ce_contribution": 1.2273303554190726,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.7957581830269657,
+          "equal_group_error_rate": 0.493417824557591,
+          "equal_group_confident_wrong_mass": 0.18874060324626962
+        }
+      },
+      "selected": {
+        "equal_group_cross_entropy": 1.051810694500334,
+        "rare_ce_contribution": 0.12429411634929302,
+        "common_ce_contribution": 0.927516578151041,
+        "rare_group_mass": 0.09749969452590419,
+        "equal_group_mean_confidence": 0.5645689849575968,
+        "equal_group_error_rate": 0.5432008789371744,
+        "equal_group_confident_wrong_mass": 0.0
+      },
+      "train_group_ce": {
+        "0": 1.1352264434719108,
+        "1": 0.7730313110900716,
+        "2": 0.2814916341290379,
+        "5": 0.08694938898074413,
+        "20": 0.07000618714880058
+      }
+    },
+    "i16-h64-small": {
+      "epochs": {
+        "0": {
+          "equal_group_cross_entropy": 1.1084913634269338,
+          "rare_ce_contribution": 0.11481501758918347,
+          "common_ce_contribution": 0.9936763458377503,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.3935027708169903,
+          "equal_group_error_rate": 0.7011397042283464,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "1": {
+          "equal_group_cross_entropy": 1.0822961673018305,
+          "rare_ce_contribution": 0.12015488765281139,
+          "common_ce_contribution": 0.962141279649019,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.45719282456450533,
+          "equal_group_error_rate": 0.5509434102697616,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "2": {
+          "equal_group_cross_entropy": 1.1816067339073888,
+          "rare_ce_contribution": 0.16275793557283003,
+          "common_ce_contribution": 1.0188487983345587,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.6150372048948897,
+          "equal_group_error_rate": 0.5368762640189613,
+          "equal_group_confident_wrong_mass": 0.03931015221337802
+        },
+        "5": {
+          "equal_group_cross_entropy": 1.9460918395441438,
+          "rare_ce_contribution": 0.3309967783425542,
+          "common_ce_contribution": 1.6150950612015895,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.8140261649817876,
+          "equal_group_error_rate": 0.5261898514528554,
+          "equal_group_confident_wrong_mass": 0.18271099252751605
+        },
+        "20": {
+          "equal_group_cross_entropy": 2.9824166028291663,
+          "rare_ce_contribution": 0.4116815513008518,
+          "common_ce_contribution": 2.570735051528315,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.9033651635380898,
+          "equal_group_error_rate": 0.5238351497923237,
+          "equal_group_confident_wrong_mass": 0.333209051803341
+        }
+      },
+      "selected": {
+        "equal_group_cross_entropy": 1.0822961673018305,
+        "rare_ce_contribution": 0.12015488765281139,
+        "common_ce_contribution": 0.962141279649019,
+        "rare_group_mass": 0.09749969452590419,
+        "equal_group_mean_confidence": 0.45719282456450533,
+        "equal_group_error_rate": 0.5509434102697616,
+        "equal_group_confident_wrong_mass": 0.0
+      },
+      "train_group_ce": {
+        "0": 1.1021254262747973,
+        "1": 0.9148245734997578,
+        "2": 0.7006855350190784,
+        "5": 0.056546883452379834,
+        "20": 0.00038518490488867067
+      }
+    },
+    "shared16-h64-joint-small": {
+      "epochs": {
+        "0": {
+          "equal_group_cross_entropy": 1.1144333433062457,
+          "rare_ce_contribution": 0.11036247069711758,
+          "common_ce_contribution": 1.004070872609128,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.4086905473935843,
+          "equal_group_error_rate": 0.6826779172571371,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "1": {
+          "equal_group_cross_entropy": 1.0793117118992104,
+          "rare_ce_contribution": 0.12967570305796963,
+          "common_ce_contribution": 0.9496360088412407,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.531258667655263,
+          "equal_group_error_rate": 0.5468524724218069,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "2": {
+          "equal_group_cross_entropy": 1.0909951464509027,
+          "rare_ce_contribution": 0.13383723460420768,
+          "common_ce_contribution": 0.9571579118466951,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.5638143009048053,
+          "equal_group_error_rate": 0.5637241749677909,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "5": {
+          "equal_group_cross_entropy": 1.234743345497802,
+          "rare_ce_contribution": 0.13384561719918134,
+          "common_ce_contribution": 1.1008977282986208,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.7033895659128437,
+          "equal_group_error_rate": 0.5217221236216842,
+          "equal_group_confident_wrong_mass": 0.05391954794107499
+        },
+        "20": {
+          "equal_group_cross_entropy": 1.2981864298309755,
+          "rare_ce_contribution": 0.12968476045362978,
+          "common_ce_contribution": 1.1685016693773456,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.7261240688376885,
+          "equal_group_error_rate": 0.5364293987348199,
+          "equal_group_confident_wrong_mass": 0.09635429721362962
+        }
+      },
+      "selected": {
+        "equal_group_cross_entropy": 1.0793117118992104,
+        "rare_ce_contribution": 0.12967570305796963,
+        "common_ce_contribution": 0.9496360088412407,
+        "rare_group_mass": 0.09749969452590419,
+        "equal_group_mean_confidence": 0.531258667655263,
+        "equal_group_error_rate": 0.5468524724218069,
+        "equal_group_confident_wrong_mass": 0.0
+      },
+      "train_group_ce": {
+        "0": 1.1215526475943012,
+        "1": 0.8893043890156329,
+        "2": 0.7153746504845773,
+        "5": 0.11087444445488687,
+        "20": 0.06952538485625441
+      }
+    },
+    "i16-h64-medium": {
+      "epochs": {
+        "0": {
+          "equal_group_cross_entropy": 1.1084913634269338,
+          "rare_ce_contribution": 0.11481501758918347,
+          "common_ce_contribution": 0.9936763458377503,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.3935027708169903,
+          "equal_group_error_rate": 0.7011397042283464,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "1": {
+          "equal_group_cross_entropy": 1.1303222691549655,
+          "rare_ce_contribution": 0.12970505429065488,
+          "common_ce_contribution": 1.0006172148643107,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.558525194752393,
+          "equal_group_error_rate": 0.5127872137440938,
+          "equal_group_confident_wrong_mass": 0.003763440860215054
+        },
+        "2": {
+          "equal_group_cross_entropy": 1.3049685427409596,
+          "rare_ce_contribution": 0.23222040427571064,
+          "common_ce_contribution": 1.072748138465249,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.6602335055832245,
+          "equal_group_error_rate": 0.5431771659124377,
+          "equal_group_confident_wrong_mass": 0.05521117693638108
+        },
+        "5": {
+          "equal_group_cross_entropy": 2.4070603378856164,
+          "rare_ce_contribution": 0.33509331136349463,
+          "common_ce_contribution": 2.0719670265221217,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.8628139747593722,
+          "equal_group_error_rate": 0.5374339004667511,
+          "equal_group_confident_wrong_mass": 0.2771980794467223
+        },
+        "20": {
+          "equal_group_cross_entropy": 3.665454520471641,
+          "rare_ce_contribution": 0.45443742117364805,
+          "common_ce_contribution": 3.2110170992979934,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.9302256871489544,
+          "equal_group_error_rate": 0.5319203685947234,
+          "equal_group_confident_wrong_mass": 0.39105777007221576
+        }
+      },
+      "selected": {
+        "equal_group_cross_entropy": 1.1078794548858646,
+        "rare_ce_contribution": 0.11610197496571625,
+        "common_ce_contribution": 0.9917774799201483,
+        "rare_group_mass": 0.09749969452590419,
+        "equal_group_mean_confidence": 0.4431934956831338,
+        "equal_group_error_rate": 0.6213392204193543,
+        "equal_group_confident_wrong_mass": 0.0005376344086021505
+      },
+      "train_group_ce": {
+        "0": 1.114912053074796,
+        "1": 0.8539261054074342,
+        "2": 0.46067200197141017,
+        "5": 0.019274605333569717,
+        "20": 0.00025563191129325655
+      }
+    },
+    "shared16-h64-joint-medium": {
+      "epochs": {
+        "0": {
+          "equal_group_cross_entropy": 1.1144333433062457,
+          "rare_ce_contribution": 0.11036247069711758,
+          "common_ce_contribution": 1.004070872609128,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.4086905473935843,
+          "equal_group_error_rate": 0.6826779172571371,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "1": {
+          "equal_group_cross_entropy": 1.0890038264957305,
+          "rare_ce_contribution": 0.1311935955225496,
+          "common_ce_contribution": 0.957810230973181,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.5397313434460917,
+          "equal_group_error_rate": 0.5623791936957747,
+          "equal_group_confident_wrong_mass": 0.0
+        },
+        "2": {
+          "equal_group_cross_entropy": 1.0656860648225939,
+          "rare_ce_contribution": 0.13170278837730293,
+          "common_ce_contribution": 0.9339832764452909,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.5987110109808902,
+          "equal_group_error_rate": 0.537018366292144,
+          "equal_group_confident_wrong_mass": 0.005527011793270898
+        },
+        "5": {
+          "equal_group_cross_entropy": 1.262142864117882,
+          "rare_ce_contribution": 0.11872581748302218,
+          "common_ce_contribution": 1.1434170466348599,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.7281932185389838,
+          "equal_group_error_rate": 0.49348500959432773,
+          "equal_group_confident_wrong_mass": 0.09388612450451082
+        },
+        "20": {
+          "equal_group_cross_entropy": 1.3041493159447681,
+          "rare_ce_contribution": 0.10337239782816379,
+          "common_ce_contribution": 1.2007769181166044,
+          "rare_group_mass": 0.09749969452590419,
+          "equal_group_mean_confidence": 0.7662024430994216,
+          "equal_group_error_rate": 0.4952606449935722,
+          "equal_group_confident_wrong_mass": 0.1372225313786309
+        }
+      },
+      "selected": {
+        "equal_group_cross_entropy": 1.064952611375301,
+        "rare_ce_contribution": 0.1325392477853454,
+        "common_ce_contribution": 0.9324133635899554,
+        "rare_group_mass": 0.09749969452590419,
+        "equal_group_mean_confidence": 0.5740338865436652,
+        "equal_group_error_rate": 0.5376095665869487,
+        "equal_group_confident_wrong_mass": 0.003432839056538328
+      },
+      "train_group_ce": {
+        "0": 1.133376925937529,
+        "1": 0.8619367987092152,
+        "2": 0.4686106514081771,
+        "5": 0.09436829060124703,
+        "20": 0.06906020502283308
+      }
+    }
+  },
+  "seed_paired_development_contrasts": [
+    {
+      "left": "i4-h16",
+      "right": "i1-h16",
+      "per_seed_dev_ce_difference": [
+        -0.035739494725959275,
+        9.116627948890788e-05,
+        -0.002576607320455837
+      ],
+      "mean": -0.012741645255642068
+    },
+    {
+      "left": "i4-h32",
+      "right": "i1-h32",
+      "per_seed_dev_ce_difference": [
+        -0.037660340577948315,
+        -0.014510664238648774,
+        -0.021483627335795674
+      ],
+      "mean": -0.024551544050797586
+    },
+    {
+      "left": "i4-h64",
+      "right": "i1-h64",
+      "per_seed_dev_ce_difference": [
+        -0.01673103388024888,
+        -0.034449470292278406,
+        -0.020347904279741647
+      ],
+      "mean": -0.023842802817422976
+    },
+    {
+      "left": "i16-h16",
+      "right": "i4-h16",
+      "per_seed_dev_ce_difference": [
+        0.054023249961579145,
+        0.040009839510829925,
+        0.053297529171776326
+      ],
+      "mean": 0.04911020621472847
+    },
+    {
+      "left": "i16-h32",
+      "right": "i4-h32",
+      "per_seed_dev_ce_difference": [
+        0.08289981860472118,
+        0.09291380472159805,
+        0.0552244270630835
+      ],
+      "mean": 0.07701268346313424
+    },
+    {
+      "left": "i16-h64",
+      "right": "i4-h64",
+      "per_seed_dev_ce_difference": [
+        0.09961087268716606,
+        0.08819604198041753,
+        0.060951624072698385
+      ],
+      "mean": 0.08291951291342732
+    },
+    {
+      "left": "shared16-h64",
+      "right": "i16-h64",
+      "per_seed_dev_ce_difference": [
+        -0.03649223441948224,
+        -0.040719189279789125,
+        -0.02267393849580479
+      ],
+      "mean": -0.03329512073169205
+    },
+    {
+      "left": "shared16-h64",
+      "right": "i1-h64",
+      "per_seed_dev_ce_difference": [
+        0.046387604387434944,
+        0.013027382408349997,
+        0.017929781297151948
+      ],
+      "mean": 0.025781589364312296
+    },
+    {
+      "left": "i1-h64-decay",
+      "right": "i1-h64",
+      "per_seed_dev_ce_difference": [
+        -0.0007632345025572196,
+        -0.0006845355646929452,
+        -0.000554213010196758
+      ],
+      "mean": -0.0006673276924823076
+    },
+    {
+      "left": "i16-h64-decay",
+      "right": "i16-h64",
+      "per_seed_dev_ce_difference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean": 0.0
+    },
+    {
+      "left": "i16-h64-smooth",
+      "right": "i16-h64",
+      "per_seed_dev_ce_difference": [
+        -0.005900360484492051,
+        -0.00437525452945553,
+        0.0
+      ],
+      "mean": -0.0034252050046491935
+    },
+    {
+      "left": "i16-h64-joint",
+      "right": "i16-h64",
+      "per_seed_dev_ce_difference": [
+        -0.008536163115277606,
+        -0.006968050683198834,
+        0.0
+      ],
+      "mean": -0.0051680712661588135
+    },
+    {
+      "left": "shared16-h64-joint",
+      "right": "shared16-h64",
+      "per_seed_dev_ce_difference": [
+        -0.031651039860431496,
+        -0.02024928317705288,
+        -0.018256321547237553
+      ],
+      "mean": -0.023385548194907308
+    },
+    {
+      "left": "shared16-h64-joint",
+      "right": "i1-h64",
+      "per_seed_dev_ce_difference": [
+        0.014736564527003448,
+        -0.0072219007687028824,
+        -0.00032654025008560517
+      ],
+      "mean": 0.002396041169404987
+    }
+  ],
+  "baselines": {
+    "small": {
+      "targets": {
+        "win": 764,
+        "loss": 693,
+        "draw": 2393
+      },
+      "row_prior": [
+        0.19844155844155845,
+        0.18,
+        0.6215584415584415
+      ],
+      "group_prior": [
+        0.23901933382904184,
+        0.25647616166645365,
+        0.5045045045045045
+      ],
+      "row_prior_dev_metrics": {
+        "cross_entropy": 0.8674045508669903,
+        "accuracy": 0.6705882352941176,
+        "brier_sum_3_classes": 0.4997228101157819,
+        "equal_group_cross_entropy": 1.1454651557633015,
+        "rows": 1700,
+        "weight_sum": 1700.0,
+        "groups": 62
+      },
+      "group_prior_dev_metrics": {
+        "cross_entropy": 0.9188567458957737,
+        "accuracy": 0.6705882352941176,
+        "brier_sum_3_classes": 0.5376861294129398,
+        "equal_group_cross_entropy": 1.0875249935720166,
+        "rows": 1700,
+        "weight_sum": 1700.0,
+        "groups": 62
+      },
+      "updates_per_epoch": 16
+    },
+    "medium": {
+      "targets": {
+        "win": 1582,
+        "loss": 1328,
+        "draw": 4458
+      },
+      "row_prior": [
+        0.21471226927252987,
+        0.18023887079261672,
+        0.6050488599348535
+      ],
+      "group_prior": [
+        0.270372758028582,
+        0.24083800430325653,
+        0.48878923766816146
+      ],
+      "row_prior_dev_metrics": {
+        "cross_entropy": 0.8720314491518497,
+        "accuracy": 0.6705882352941176,
+        "brier_sum_3_classes": 0.5028899008099599,
+        "equal_group_cross_entropy": 1.1328880431751494,
+        "rows": 1700,
+        "weight_sum": 1700.0,
+        "groups": 62
+      },
+      "group_prior_dev_metrics": {
+        "cross_entropy": 0.9295908773494155,
+        "accuracy": 0.6705882352941176,
+        "brier_sum_3_classes": 0.5458940936218676,
+        "equal_group_cross_entropy": 1.0802284178725332,
+        "rows": 1700,
+        "weight_sum": 1700.0,
+        "groups": 62
+      },
+      "updates_per_epoch": 29
+    },
+    "full": {
+      "targets": {
+        "loss": 1898,
+        "win": 2170,
+        "draw": 7088
+      },
+      "row_prior": [
+        0.19451416278235928,
+        0.17013266403728936,
+        0.6353531731803513
+      ],
+      "group_prior": [
+        0.2451784340846441,
+        0.22049320770640068,
+        0.5343283582089552
+      ],
+      "row_prior_dev_metrics": {
+        "cross_entropy": 0.8651556471362888,
+        "accuracy": 0.6705882352941176,
+        "brier_sum_3_classes": 0.49807143588471536,
+        "equal_group_cross_entropy": 1.1566707568130916,
+        "rows": 1700,
+        "weight_sum": 1700.0,
+        "groups": 62
+      },
+      "group_prior_dev_metrics": {
+        "cross_entropy": 0.9005308637450616,
+        "accuracy": 0.6705882352941176,
+        "brier_sum_3_classes": 0.5240649674633775,
+        "equal_group_cross_entropy": 1.0941641189098663,
+        "rows": 1700,
+        "weight_sum": 1700.0,
+        "groups": 62
+      },
+      "updates_per_epoch": 44
+    }
+  },
+  "original_full_ce_growth": {
+    "1": {
+      "equal_group_cross_entropy": 0.026221221379577386,
+      "rare_ce_contribution": 0.02854083097428156,
+      "common_ce_contribution": -0.0023196095947041195,
+      "rare_share_of_net_ce_growth": 1.088463064367811,
+      "common_share_of_net_ce_growth": -0.08846306436780883
+    },
+    "20": {
+      "equal_group_cross_entropy": 2.7562515820916595,
+      "rare_ce_contribution": 0.28571549708477906,
+      "common_ce_contribution": 2.4705360850068807,
+      "rare_share_of_net_ce_growth": 0.1036608918217675,
+      "common_share_of_net_ce_growth": 0.8963391081782326
+    }
+  },
+  "original_full_per_head_ce_contributions": {
+    "0": [
+      0.0,
+      0.004538665124267841,
+      0.012331114796571743,
+      0.006725169567392282,
+      0.004588366241953623,
+      0.09360910413118989,
+      0.019716187155126488,
+      0.207854166395727,
+      0.007887537267836876,
+      0.012859368468837666,
+      0.0,
+      0.007253092884717454,
+      0.0055162958602576325,
+      0.22822482356292068,
+      0.03339922022222186,
+      0.4639882517479127
+    ],
+    "1": [
+      0.0,
+      0.005410982113939598,
+      0.033835318241665684,
+      0.00317059112668084,
+      0.006621890529253061,
+      0.10202894283760366,
+      0.019250667251285998,
+      0.2180201486489178,
+      0.004921740569415842,
+      0.014776812193773694,
+      0.0,
+      0.012673894199434136,
+      0.002045380645249543,
+      0.2312755256035479,
+      0.040648571692766644,
+      0.44003211915297685
+    ],
+    "2": [
+      0.0,
+      0.00875858864329471,
+      0.07067230862260511,
+      0.0024625391850648885,
+      0.00984309104434842,
+      0.11059943276649893,
+      0.04117382923795831,
+      0.2643215980743,
+      0.0030793605282153956,
+      0.0301042194734158,
+      0.0,
+      0.013340308359306868,
+      0.00027790504749561763,
+      0.2780943438226519,
+      0.05568822190114822,
+      0.5891392198941664
+    ],
+    "5": [
+      0.0,
+      0.013336207739728174,
+      0.09274834619890192,
+      0.0012418861477025945,
+      0.01779852605263889,
+      0.20975699030578032,
+      0.05308787590823681,
+      0.5518350700649345,
+      0.0071242980355301225,
+      0.04113029204878269,
+      0.0,
+      0.007670083328504951,
+      1.1236360134056656e-05,
+      0.5811458658875964,
+      0.05694683552676754,
+      0.9589098472900053
+    ],
+    "20": [
+      0.0,
+      0.01915304396310474,
+      0.11540463645044284,
+      0.0015245605038151388,
+      0.02463515049239275,
+      0.32078418378527324,
+      0.0770903280020582,
+      0.8157097224083757,
+      0.013650449121182209,
+      0.053688251198101423,
+      0.0,
+      0.007821123308200425,
+      1.022243490643901e-06,
+      0.8883597196150949,
+      0.08756194939117415,
+      1.4393588050358872
+    ]
+  },
+  "dev_draw_constant_row_accuracy": 0.6705882352941176,
+  "total_artifact_bytes": 4763746585,
+  "scope": "Descriptive reused-dev diagnosis. Per-epoch schedule changes update count with train size; no confirmatory CI or beyond-data extrapolation."
+}

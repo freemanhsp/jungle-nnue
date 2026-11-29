@@ -2,6 +2,8 @@
 
 2026-11-30。保留 [迁移v1](pikafish-adaptation.md) 的输入、双视角乘积、带符号平方/裁剪和直接通路，另建版本，不修改已冻结的v1模块或模型。
 
+60次固定开发诊断与逐轮独立复核已完成，实际收益与边界见 [结果](../experiments/pikafish-stability/results.md)。粗分档改善原16头，尚未支持相对F1的主指标收益。
+
 模型规范为 features、hidden、tail=16、head_layout、head_mode。完整空间输入仍为36,912维，公共上下文17维；本轮比较首层每视角H16/H32/H64。
 
 ## 分档如何对应？

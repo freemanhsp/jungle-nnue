@@ -1,6 +1,6 @@
 # 基于 NNUE 的斗兽棋局面评估方法研究与实现
 
-本项目是本科毕业设计的研究与实现仓库。已完成观察数据适配、F1/F2与共享筛选、首层增量，以及Pikafish特征/网络39次迁移训练与新的独立保留检验。完整16头组合未支持收益，若干部件/单头方案有诊断价值；增量Python完整路径未加速。完整规则引擎、局部关系更新和搜索尚未实现。
+本项目是本科毕业设计的研究与实现仓库。已完成观察数据适配、F1/F2与共享筛选、首层增量、Pikafish39次迁移/独立保留检验及60次稳定性开发诊断。粗分档改善了原16头方案，但全部新组dev主CE仍高于基础F1；增量Python完整路径未加速。完整规则引擎、局部关系更新和搜索尚未实现。
 
 ## 从这里开始
 
@@ -23,6 +23,7 @@
 - [首次冻结测试：结果、判断与后续路线](docs/experiments/shared-relations/holdout-results.md)
 - [Pikafish 完整执行链路与斗兽棋迁移](docs/references/pikafish-strategy.md)
 - [Pikafish特征与网络迁移：39次训练及独立评价结果](docs/experiments/pikafish-adaptation/results.md)
+- [60次稳定性探索：分档、共享、正则与学习曲线](docs/experiments/pikafish-stability/results.md)
 - [单/双视角与全量/增量计算对照](docs/experiments/incremental-comparison/README.md)
 - [增量实际结果：首层节省与完整路径成本](docs/experiments/incremental-comparison/results.md)
 - [扩展资料下载器](scripts/research_download/README.md)
