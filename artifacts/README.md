@@ -1,9 +1,33 @@
 # 数据、模型与运行输出
 
-本机已有 `runs/data-adaptation/` 的有限数据审计输出，轻量记录归档到 [数据适配报告](../docs/experiments/data-adaptation/README.md)。运行目录与详细样例默认由 Git 忽略，不随 clone 提供；后续按需要建立 `data/`、`models/` 和其他 `runs/<experiment-id>/`。
+更新日期：2026-11-30。以下是本机文件清单的大小快照，按文件字节数求和，1 GB = 1,000,000,000 字节；磁盘实际分配空间可能不同。表中路径相对于主项目根目录。
 
-原始大数据、处理后的数据、checkpoint、模型权重和完整运行日志放在此处。它们仍需要持久保存与备份，Git 忽略不等于可以丢弃。存储及备份方式后续确定。
+## 当前保存位置
 
-实验配置维护在 `configs/`。支撑论文结果的轻量记录，如代码与数据版本、环境摘要、指标表、模型索引和分析，保存到 `docs/experiments/<experiment-id>/`。记录应包含原始产物的相对位置和必要校验值，形成可追溯关系。
+| 路径 | 内容 | 大小 | Git 状态 |
+|---|---|---:|---|
+| `artifacts/data/` | 从来源抽取的 NPZ 分片、处理后的 JSONL、划分清单与审计 | 1.708 GB | 忽略 |
+| `artifacts/runs/` | 模型权重/训练断点、预测、曲线、计时与完整复核记录 | 7.963 GB | 忽略 |
+| `../references/research/datasets/katago-animalchess-2025/selfplay.zip` | 外部自弈原始数据压缩包 | 12.633 GB | 位于主仓库外 |
 
-不同实验使用不同 ID，恢复运行与最佳评估模型应能明确区分。具体产物格式在训练器实现时确定。
+`data/` 与 `runs/` 合计 9.672 GB，其中 `runs/pikafish-stability/` 为 4.764 GB，`runs/pikafish-adaptation/` 为 2.424 GB。这些大小包含中间权重与保存预测，不能当作单个最终模型的大小；外部原始压缩包来自下载，训练没有重新生成该包。
+
+最近一轮 [数据与监督研究](../docs/experiments/data-supervision-study/results.md) 的文件是上述总量的子集：
+
+| 路径 | 内容 | 字节数 |
+|---|---|---:|
+| `artifacts/data/data-supervision-v1/source/` | 新抽取的 160 个 NPZ 分片与来源清单 | 891,392,782 |
+| `artifacts/data/data-supervision-v1/prepared/` | Small、Medium、开发 D、保留 C 及划分/审计记录 | 47,664,137 |
+| `artifacts/runs/data-supervision/hard-v1/` | 30 次训练的权重、预测和完整运行证据 | 62,526,781 |
+
+本轮三处合计 1,001,583,700 字节，约 1.002 GB。核对大小只读取文件元信息，没有读取保留集内容或重新训练。
+
+## Git 与跨设备保存
+
+[忽略规则](../.gitignore) 排除了 `/artifacts/*`，仅放行本文件 `artifacts/README.md`。截至上述日期，`git ls-files -- artifacts` 只有本文件，`artifacts/data/` 与 `artifacts/runs/` 在当前跟踪及本地可达提交历史中均无记录。
+
+Git 保存代码、`configs/` 中的配置，以及 `docs/experiments/<experiment-id>/` 中适量的版本清单、环境摘要、指标表、校验值与分析。本轮 `docs/experiments/data-supervision-study/` 共 12 个文件、340,340 字节（约 340 KB），这些轻量证据已随 Git 管理；它们记录原始产物的位置与哈希，不能替代原始权重和预测。
+
+换机器时，克隆仓库可取得代码、配置和报告。复用现有数据、模型或详细预测，还需另行复制相应的 `artifacts/` 子目录；重新抽取数据需要上述外部原始包，或按来源清单重新取得它。各平台环境分别重建，见 [跨设备说明](../docs/setup.md)。这些本机产物需要单独持久保存与备份，当前尚未建立自动备份。
+
+每次实验使用独立 ID，数据放在 `data/<dataset-id>/`，运行产物放在 `runs/<experiment-id>/`；保留各版本及其轻量索引，区分训练恢复断点与最终选定权重。
