@@ -112,13 +112,15 @@ def fit(model,data,groups,settings,seed,observe):
     return order_hash.hexdigest()
 
 
-def train_trial(rows,spec,seed,settings,folder,run_provenance):
+def train_trial(rows,spec,seed,settings,folder,run_provenance,*,
+                model_factory=StudyNetwork,numpy_forward=numpy_probabilities,
+                checkpoint_schema='jungle-supervision-study-checkpoint-v1'):
     folder.mkdir(parents=True)
     tick=time.perf_counter()
     data={s:tensors(r,spec['schema']) for s,r in rows.items()}
     groups={s:[r['group_id'] for r in rlist] for s,rlist in rows.items()}
     torch.manual_seed(seed)
-    model=StudyNetwork(spec)
+    model=model_factory(spec)
     initial=digest_state(model)
     history=[]
     best=None
@@ -137,11 +139,13 @@ def train_trial(rows,spec,seed,settings,folder,run_provenance):
             history.append(entry)
         order_hash=fit(model,data['train'],groups['train'],settings,seed,observe)
     model.load_state_dict(best['state'])
-    checkpoint={'schema':'jungle-supervision-study-checkpoint-v1','spec':spec,'state':best['state'],
+    checkpoint={'schema':checkpoint_schema,'spec':spec,'state':best['state'],
                 'selected_step':best['step'],'provenance':run_provenance}
     torch.save(checkpoint,folder/'selected.pt')
     loaded=torch.load(folder/'selected.pt',map_location='cpu',weights_only=True)
-    restored=StudyNetwork(loaded['spec'])
+    if loaded['schema']!=checkpoint_schema:
+        raise ValueError('checkpoint schema mismatch')
+    restored=model_factory(loaded['spec'])
     restored.load_state_dict(loaded['state'])
     final={}
     max_numpy_error=restore_error=0.0
@@ -149,7 +153,7 @@ def train_trial(rows,spec,seed,settings,folder,run_provenance):
         score,p=evaluate(model,data[split],groups[split],settings['evaluation_batch_size'])
         again=evaluate(restored,data[split],groups[split],settings['evaluation_batch_size'])[1]
         restore_error=max(restore_error,float((p-again).abs().max()))
-        reference=numpy_probabilities(model,data[split][0])
+        reference=numpy_forward(model,data[split][0])
         max_numpy_error=max(max_numpy_error,float(np.abs(reference-p.numpy()).max()))
         final[split]=score
         with gzip.open(folder/(split+'-selected.jsonl.gz'),'wt') as stream:

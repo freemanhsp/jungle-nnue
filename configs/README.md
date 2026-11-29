@@ -1,5 +1,9 @@
 # 实验配置
 
+更新日期：2026-11-30。
+
+[棋种共享v1](experiments/piece-sharing-v1.json) 固定五组两档、三个种子、512步及13个检查点，绑定既有数据和历史结果哈希；计划见 [事前协议](../docs/experiments/piece-sharing/plan.md)。
+
 [迁移稳定性v1](experiments/pikafish-stability-v1.json) 绑定20组×3种子、原train/dev、嵌套分量和历史重放/控制哈希，60次已完成。结果及更新/检查预算的局限见 [报告](../docs/experiments/pikafish-stability/results.md)。
 
 当前已有 [V201 有限审计](data/katago-v201-audit.json)、[开发数据](data/development-v1.json)、[F1 短训练](training/f1-development-v1.json) 和 [F2 九次开发比较](experiments/f2-development-v1.json) 配置。数据含义见 [适配规范](../docs/specs/katago-v201-adapter.md)，机器路径由 CLI 传入；环境摘要另存 environments/，不是跨平台依赖锁。

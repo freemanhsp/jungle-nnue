@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "experiment_id": "piece-sharing-v1",
+  "dataset_manifest_sha256": "53c9831eb1273918db2870a07da33ab0be82384e230f4a6dd8c4059a09f731d1",
+  "allowed_splits": [
+    "small",
+    "medium",
+    "dev"
+  ],
+  "reference_result": {
+    "path": "artifacts/runs/data-supervision/hard-v1/result.json",
+    "sha256": "5203cb8e97928ed4abd12f63a808735ea832ed096840100353b49d617e706ffe"
+  },
+  "seeds": [
+    1729,
+    1730,
+    1731
+  ],
+  "training": {
+    "learning_rate": 0.003,
+    "batch_size": 256,
+    "threads": 2,
+    "evaluation_batch_size": 512,
+    "checkpoints": [
+      0,
+      4,
+      8,
+      16,
+      24,
+      32,
+      44,
+      66,
+      88,
+      132,
+      256,
+      384,
+      512
+    ]
+  },
+  "models": [
+    {
+      "id": "f1-h64",
+      "spec": {
+        "input": "full",
+        "hidden": 64,
+        "schema": "jungle-f1-piece-square-context-v1"
+      }
+    },
+    {
+      "id": "presence-h64",
+      "spec": {
+        "input": "presence",
+        "hidden": 64,
+        "schema": "jungle-f1-piece-square-context-v1"
+      }
+    },
+    {
+      "id": "presence-board-h64",
+      "spec": {
+        "input": "presence_board",
+        "hidden": 64,
+        "schema": "jungle-f1-piece-square-context-v1"
+      }
+    },
+    {
+      "id": "f1-tied-init-h64",
+      "spec": {
+        "input": "tied_init",
+        "hidden": 64,
+        "schema": "jungle-f1-piece-square-context-v1"
+      }
+    },
+    {
+      "id": "factorized-h64",
+      "spec": {
+        "input": "factorized",
+        "hidden": 64,
+        "schema": "jungle-f1-piece-square-context-v1"
+      }
+    }
+  ],
+  "comparisons": [
+    [
+      [
+        "small",
+        "presence-h64"
+      ],
+      [
+        "small",
+        "f1-h64"
+      ]
+    ],
+    [
+      [
+        "small",
+        "presence-board-h64"
+      ],
+      [
+        "small",
+        "presence-h64"
+      ]
+    ],
+    [
+      [
+        "small",
+        "f1-tied-init-h64"
+      ],
+      [
+        "small",
+        "presence-h64"
+      ]
+    ],
+    [
+      [
+        "small",
+        "factorized-h64"
+      ],
+      [
+        "small",
+        "presence-h64"
+      ]
+    ],
+    [
+      [
+        "small",
+        "factorized-h64"
+      ],
+      [
+        "small",
+        "f1-tied-init-h64"
+      ]
+    ],
+    [
+      [
+        "medium",
+        "presence-h64"
+      ],
+      [
+        "medium",
+        "f1-h64"
+      ]
+    ],
+    [
+      [
+        "medium",
+        "presence-board-h64"
+      ],
+      [
+        "medium",
+        "presence-h64"
+      ]
+    ],
+    [
+      [
+        "medium",
+        "f1-tied-init-h64"
+      ],
+      [
+        "medium",
+        "presence-h64"
+      ]
+    ],
+    [
+      [
+        "medium",
+        "factorized-h64"
+      ],
+      [
+        "medium",
+        "presence-h64"
+      ]
+    ],
+    [
+      [
+        "medium",
+        "factorized-h64"
+      ],
+      [
+        "medium",
+        "f1-tied-init-h64"
+      ]
+    ],
+    [
+      [
+        "medium",
+        "f1-h64"
+      ],
+      [
+        "small",
+        "f1-h64"
+      ]
+    ],
+    [
+      [
+        "medium",
+        "presence-h64"
+      ],
+      [
+        "small",
+        "presence-h64"
+      ]
+    ],
+    [
+      [
+        "medium",
+        "presence-board-h64"
+      ],
+      [
+        "small",
+        "presence-board-h64"
+      ]
+    ],
+    [
+      [
+        "medium",
+        "f1-tied-init-h64"
+      ],
+      [
+        "small",
+        "f1-tied-init-h64"
+      ]
+    ],
+    [
+      [
+        "medium",
+        "factorized-h64"
+      ],
+      [
+        "small",
+        "factorized-h64"
+      ]
+    ]
+  ],
+  "selection": "earliest minimum dev D equal-group hard-label CE; no test evaluation",
+  "scope": "30 trials, including 9 exact historical controls; no extra sweep after results",
+  "slices": [
+    "pieces 01-08/09-12/13-16",
+    "own piece-count balance fewer/equal/more",
+    "turn index 000-063/064-127/128+",
+    "group rows 001-016/017-064/065+",
+    "source training period"
+  ]
+}

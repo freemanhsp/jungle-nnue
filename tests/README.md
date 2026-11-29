@@ -1,5 +1,9 @@
 # 测试约定与入口
 
+更新日期：2026-11-30。
+
+棋种共享与位置修正：虚拟环境Python运行 `-B -m unittest discover -s tests -p 'test_piece_sharing.py' -v`，四项用例覆盖手算输入/填充、相同初始预测与未见格梯度、专用断点/折叠前向、无test文件及哈希拒绝。原两项supervision训练用例回归通过；30次真实训练独立执行，见 [协议](../docs/experiments/piece-sharing/plan.md)。
+
 数据扩容审查：设置PYTHONPATH=src后运行 python3 -B -m unittest discover -s tests -p 'test_supervision_data.py' -v，三项风险覆盖新桥接与历史隔离、手算分量权重及不依赖test文件的历史审查。
 
 输入控制与训练选择：虚拟环境Python运行 unittest discover -s tests -p 'test_supervision_training.py' -v，两项风险覆盖五种输入的手算输出、独立前向及短训练/保存/恢复。30次真实对照与标准库概率复算单独运行，见 [训练协议](../docs/experiments/data-supervision-study/training-plan.md)。

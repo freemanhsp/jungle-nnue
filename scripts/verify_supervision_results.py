@@ -57,7 +57,7 @@ def class_errors(rows,probabilities):
                'error_rate_within_class':v[2]/v[0],'high_confidence_wrong_mass':v[3]} for k,v in classes.items()}
 
 
-def verify(run,dataset,output):
+def verify(run,dataset,output,*,pairs=None,quiet=False):
     tick=time.perf_counter()
     result=json.loads((run/'result.json').read_text())
     if sha(dataset/'manifest.json')!=result['protocol']['dataset_manifest_sha256']:
@@ -101,13 +101,14 @@ def verify(run,dataset,output):
                 selected_class_errors[trial['directory']]=class_errors(rows['dev'],p)
     if max_error>1e-7: raise ValueError(f'metric difference {max_error}')
     comparisons=[]
-    pairs=[]
-    for level in ('small','medium'):
-        pairs.extend([((level,'shared-h64'),(level,'f1-h64')),((level,'shared-h64'),(level,'f1-h72'))])
-    for model in ('f1-h64','shared-h64','f1-h72'):
-        pairs.append((('medium',model),('small',model)))
-    for model in ('context-linear','context-h64','presence-h64','board-h64'):
-        pairs.append((('small',model),('small','f1-h64')))
+    if pairs is None:
+        pairs=[]
+        for level in ('small','medium'):
+            pairs.extend([((level,'shared-h64'),(level,'f1-h64')),((level,'shared-h64'),(level,'f1-h72'))])
+        for model in ('f1-h64','shared-h64','f1-h72'):
+            pairs.append((('medium',model),('small',model)))
+        for model in ('context-linear','context-h64','presence-h64','board-h64'):
+            pairs.append((('small',model),('small','f1-h64')))
     groups=sorted({r['group_id'] for r in rows['dev']})
     for first,second in pairs:
         seed_diffs=[]
@@ -126,7 +127,8 @@ def verify(run,dataset,output):
             'comparisons':comparisons,'selected_dev_class_errors':selected_class_errors,'scope':'reused dev D, intervals descriptive after selection; no test C reading',
             'test_files_opened':False,'elapsed_seconds':time.perf_counter()-tick}
     output.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
-    print({k:v for k,v in report.items() if k!='comparisons'})
+    if not quiet:
+        print({k:v for k,v in report.items() if k!='comparisons'})
     return report
 
 
