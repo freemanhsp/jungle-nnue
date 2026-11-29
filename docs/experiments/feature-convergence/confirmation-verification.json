@@ -1,0 +1,10 @@
+{
+  "result_sha256": "faf9d35225011c21a877ab324c7284cc4859d4e4eb9c85b8ed7d66c6991e875e",
+  "dataset_manifest_sha256": "53c9831eb1273918db2870a07da33ab0be82384e230f4a6dd8c4059a09f731d1",
+  "test_sha256": "91ec231af1f29ca18d589c4f06815a157d583a32dd63a49f3a5988daf6a5dca0",
+  "trials_checked": 9,
+  "probability_vectors_checked": 42156,
+  "max_metric_difference": 2.7755575615628914e-17,
+  "primary_family_recomputed": true,
+  "scope": "saved C predictions and hashes only; no model inference/retraining"
+}

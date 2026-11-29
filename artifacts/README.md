@@ -7,12 +7,14 @@
 | 路径 | 内容 | 大小 | Git 状态 |
 |---|---|---:|---|
 | `artifacts/data/` | 从来源抽取的 NPZ 分片、处理后的 JSONL、划分清单与审计 | 1.708 GB | 忽略 |
-| `artifacts/runs/` | 模型权重/训练断点、预测、曲线、计时与完整复核记录 | 8.019 GB | 忽略 |
+| `artifacts/runs/` | 模型权重/训练断点、预测、曲线、计时与完整复核记录 | 8.060 GB | 忽略 |
 | `../references/research/datasets/katago-animalchess-2025/selfplay.zip` | 外部自弈原始数据压缩包 | 12.633 GB | 位于主仓库外 |
 
-`data/` 与 `runs/` 合计 9.728 GB，其中 `runs/pikafish-stability/` 为 4.764 GB，`runs/pikafish-adaptation/` 为 2.424 GB。这些大小包含中间权重与保存预测，不能当作单个最终模型的大小；外部原始压缩包来自下载，训练没有重新生成该包。
+`data/` 与 `runs/` 合计 9,768,164,833 字节，约9.768 GB，其中 `runs/pikafish-stability/` 为 4.764 GB，`runs/pikafish-adaptation/` 为 2.424 GB。这些大小包含中间权重与保存预测，不能当作单个最终模型的大小；外部原始压缩包来自下载，训练没有重新生成该包。
 
-最新 [棋种共享与位置对照](../docs/experiments/piece-sharing/results.md) 复用原数据，新增 `artifacts/runs/piece-sharing/v1/` 共55,994,005字节（约55.99 MB），已计入上表；两份轻量JSON合计507,816字节归档到 `docs/experiments/piece-sharing/` 随Git管理。
+最新 [共同预算与首次C评价](../docs/experiments/feature-convergence/results.md) 复用原数据，新增 `artifacts/runs/feature-convergence/budget-v1/` 共39,118,162字节，`confirmation-v1/` 共1,508,420字节，合计约40.63 MB，已计入上表。C已完成首次评价，原始权重和保存预测留在这些目录；轻量结果与复核副本在 `docs/experiments/feature-convergence/` 随Git管理。
+
+此前 [棋种共享与位置对照](../docs/experiments/piece-sharing/results.md) 复用原数据，新增 `artifacts/runs/piece-sharing/v1/` 共55,994,005字节（约55.99 MB），已计入上表；两份轻量JSON合计507,816字节归档到 `docs/experiments/piece-sharing/` 随Git管理。
 
 此前一轮 [数据与监督研究](../docs/experiments/data-supervision-study/results.md) 的文件也是上述总量的子集：
 

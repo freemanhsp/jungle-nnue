@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-30",
+  "result_sha256": "faf9d35225011c21a877ab324c7284cc4859d4e4eb9c85b8ed7d66c6991e875e",
+  "scope": "saved C predictions only; independent per-group normalization with math.fsum; predefined slices and sample seed deviation, no inference or model selection",
+  "probability_vectors_checked": 42156,
+  "max_diagnostic_difference": 1.3766765505351941e-14,
+  "seed_sample_std_verified": true,
+  "seed_mean_diagnostics": {
+    "class": {
+      "draw": {
+        "rows": 2678,
+        "group_mass": 0.4583333333333333,
+        "models": {
+          "f1-h64": 0.584336608043063,
+          "presence-h64": 0.5432405971245173,
+          "presence-board-h64": 0.5732263400665037
+        }
+      },
+      "win": {
+        "rows": 1084,
+        "group_mass": 0.29799126112214114,
+        "models": {
+          "f1-h64": 1.182059743103605,
+          "presence-h64": 0.930679418425378,
+          "presence-board-h64": 1.0923498203034907
+        }
+      },
+      "loss": {
+        "rows": 922,
+        "group_mass": 0.24367540554452552,
+        "models": {
+          "f1-h64": 1.1863781883213964,
+          "presence-h64": 1.3545451627783007,
+          "presence-board-h64": 1.3891855534391624
+        }
+      }
+    },
+    "group_rows": {
+      "017-064": {
+        "rows": 2804,
+        "group_mass": 0.548611111111111,
+        "models": {
+          "f1-h64": 0.8885725467662914,
+          "presence-h64": 0.8384106317883356,
+          "presence-board-h64": 0.8927185536080428
+        }
+      },
+      "001-016": {
+        "rows": 380,
+        "group_mass": 0.3472222222222222,
+        "models": {
+          "f1-h64": 0.8896216762655919,
+          "presence-h64": 0.7858819473700798,
+          "presence-board-h64": 0.8959308061947974
+        }
+      },
+      "065+": {
+        "rows": 1500,
+        "group_mass": 0.10416666666666667,
+        "models": {
+          "f1-h64": 1.0826728083488806,
+          "presence-h64": 1.18609809316333,
+          "presence-board-h64": 1.2087109416777218
+        }
+      }
+    }
+  }
+}
