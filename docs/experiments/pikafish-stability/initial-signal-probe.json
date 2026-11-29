@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "diagnostic": "initial-board-context-forward-scale",
+  "git_head": "cfff2fe41f42a8fb3014b0a68d0d92b4152142f3",
+  "git_dirty": false,
+  "scope": "Fixed first256 source-order train observations, at random initialization; five existing specs x three seeds. Targets are parsed with records but never used for calculation or selection. No gradients, training, dev/test reading. Board-mask zeroing preserves actual head IDs and context. Descriptive branch scale, not proof of optimization or generalization failure.",
+  "train_sha256": "22abc79f736431fbe4320f7d24b52c9e0fd644a3e283f9fc53eaec907e41a442",
+  "protocol_sha256": "e78dafc4c3f2b0057e02c6eb0db37fbc840a26c13768b54b5c5807ad84de2a08",
+  "rows": 256,
+  "seeds": [
+    1729,
+    1730,
+    1731
+  ],
+  "code_sha256": {
+    "src/jungle_nnue/pikafish_model.py": "1652caaadb244d9e4534696d85c3be1b38a4e9572325d052cb9fb2277bd1aff5",
+    "src/jungle_nnue/pikafish_features.py": "f655ea324e84c2203b677e54947fbd7a08bb855629cbeab5cfe90a0bf95b99b6"
+  },
+  "environment": {
+    "python": "3.12.10",
+    "torch": "2.15.0",
+    "threads": 2
+  },
+  "trials": [
+    {
+      "model": "f1",
+      "seed": 1729,
+      "board_signal_rms_before_context": 0.06592807387162589,
+      "context_projection_rms": 0.2671848604832369,
+      "board_context_rms_ratio": 0.24675078427867056,
+      "board_signal_zero_fraction": 0.0,
+      "mean_probability_change_when_board_branch_zeroed": 0.004618927157328774,
+      "maximum_probability_change_when_board_branch_zeroed": 0.02479475736618042
+    },
+    {
+      "model": "f1",
+      "seed": 1730,
+      "board_signal_rms_before_context": 0.0678408522824715,
+      "context_projection_rms": 0.27314413600394855,
+      "board_context_rms_ratio": 0.24837015824308525,
+      "board_signal_zero_fraction": 0.0,
+      "mean_probability_change_when_board_branch_zeroed": 0.005303698708303273,
+      "maximum_probability_change_when_board_branch_zeroed": 0.029792100191116333
+    },
+    {
+      "model": "f1",
+      "seed": 1731,
+      "board_signal_rms_before_context": 0.06694170321824312,
+      "context_projection_rms": 0.27132446314384057,
+      "board_context_rms_ratio": 0.2467219595409445,
+      "board_signal_zero_fraction": 0.0,
+      "mean_probability_change_when_board_branch_zeroed": 0.006322894943878055,
+      "maximum_probability_change_when_board_branch_zeroed": 0.027575939893722534
+    },
+    {
+      "model": "combo_features",
+      "seed": 1729,
+      "board_signal_rms_before_context": 0.07872480101527252,
+      "context_projection_rms": 0.26842138260818577,
+      "board_context_rms_ratio": 0.2932881138243259,
+      "board_signal_zero_fraction": 0.0,
+      "mean_probability_change_when_board_branch_zeroed": 0.006750326215599974,
+      "maximum_probability_change_when_board_branch_zeroed": 0.026561379432678223
+    },
+    {
+      "model": "combo_features",
+      "seed": 1730,
+      "board_signal_rms_before_context": 0.07934060978367569,
+      "context_projection_rms": 0.27110685343780927,
+      "board_context_rms_ratio": 0.2926543861860581,
+      "board_signal_zero_fraction": 0.0,
+      "mean_probability_change_when_board_branch_zeroed": 0.006131963261092703,
+      "maximum_probability_change_when_board_branch_zeroed": 0.032653987407684326
+    },
+    {
+      "model": "combo_features",
+      "seed": 1731,
+      "board_signal_rms_before_context": 0.0794577205129145,
+      "context_projection_rms": 0.2707642700493271,
+      "board_context_rms_ratio": 0.29345718509476565,
+      "board_signal_zero_fraction": 0.0,
+      "mean_probability_change_when_board_branch_zeroed": 0.00570040710348015,
+      "maximum_probability_change_when_board_branch_zeroed": 0.021885573863983154
+    },
+    {
+      "model": "combo_product",
+      "seed": 1729,
+      "board_signal_rms_before_context": 0.0007934848170490334,
+      "context_projection_rms": 0.26842138260818577,
+      "board_context_rms_ratio": 0.002956116272626767,
+      "board_signal_zero_fraction": 0.74847412109375,
+      "mean_probability_change_when_board_branch_zeroed": 9.537319419905543e-05,
+      "maximum_probability_change_when_board_branch_zeroed": 0.0005609095096588135
+    },
+    {
+      "model": "combo_product",
+      "seed": 1730,
+      "board_signal_rms_before_context": 0.0009046094456298374,
+      "context_projection_rms": 0.27110685343780927,
+      "board_context_rms_ratio": 0.00333672658643191,
+      "board_signal_zero_fraction": 0.7596435546875,
+      "mean_probability_change_when_board_branch_zeroed": 8.356006583198905e-05,
+      "maximum_probability_change_when_board_branch_zeroed": 0.0005424022674560547
+    },
+    {
+      "model": "combo_product",
+      "seed": 1731,
+      "board_signal_rms_before_context": 0.0008713193416316714,
+      "context_projection_rms": 0.2707642700493271,
+      "board_context_rms_ratio": 0.0032179997068037696,
+      "board_signal_zero_fraction": 0.75323486328125,
+      "mean_probability_change_when_board_branch_zeroed": 8.970244865243633e-05,
+      "maximum_probability_change_when_board_branch_zeroed": 0.000667870044708252
+    },
+    {
+      "model": "combo_tail",
+      "seed": 1729,
+      "board_signal_rms_before_context": 0.000840360836493538,
+      "context_projection_rms": 0.26842138260818577,
+      "board_context_rms_ratio": 0.003130752208814196,
+      "board_signal_zero_fraction": 0.73992919921875,
+      "mean_probability_change_when_board_branch_zeroed": 0.0001220949343405664,
+      "maximum_probability_change_when_board_branch_zeroed": 0.001307070255279541
+    },
+    {
+      "model": "combo_tail",
+      "seed": 1730,
+      "board_signal_rms_before_context": 0.0007886876874810572,
+      "context_projection_rms": 0.27110685343780927,
+      "board_context_rms_ratio": 0.0029091396159115494,
+      "board_signal_zero_fraction": 0.7506103515625,
+      "mean_probability_change_when_board_branch_zeroed": 0.00010145752457901835,
+      "maximum_probability_change_when_board_branch_zeroed": 0.0008369684219360352
+    },
+    {
+      "model": "combo_tail",
+      "seed": 1731,
+      "board_signal_rms_before_context": 0.0008684278523502535,
+      "context_projection_rms": 0.2707642700493271,
+      "board_context_rms_ratio": 0.0032073207155140725,
+      "board_signal_zero_fraction": 0.75311279296875,
+      "mean_probability_change_when_board_branch_zeroed": 0.00012085121124982834,
+      "maximum_probability_change_when_board_branch_zeroed": 0.0010203719139099121
+    },
+    {
+      "model": "combo_full",
+      "seed": 1729,
+      "board_signal_rms_before_context": 0.0008125755346375335,
+      "context_projection_rms": 0.26842138260818577,
+      "board_context_rms_ratio": 0.003027238466406563,
+      "board_signal_zero_fraction": 0.749755859375,
+      "mean_probability_change_when_board_branch_zeroed": 0.00010901237449919184,
+      "maximum_probability_change_when_board_branch_zeroed": 0.0008010566234588623
+    },
+    {
+      "model": "combo_full",
+      "seed": 1730,
+      "board_signal_rms_before_context": 0.0008418034806593452,
+      "context_projection_rms": 0.27110685343780927,
+      "board_context_rms_ratio": 0.0031050616020389587,
+      "board_signal_zero_fraction": 0.73602294921875,
+      "mean_probability_change_when_board_branch_zeroed": 0.00010586933543284734,
+      "maximum_probability_change_when_board_branch_zeroed": 0.0008699893951416016
+    },
+    {
+      "model": "combo_full",
+      "seed": 1731,
+      "board_signal_rms_before_context": 0.0008467225568821555,
+      "context_projection_rms": 0.2707642700493271,
+      "board_context_rms_ratio": 0.0031271576442781827,
+      "board_signal_zero_fraction": 0.73846435546875,
+      "mean_probability_change_when_board_branch_zeroed": 0.0001242956107792755,
+      "maximum_probability_change_when_board_branch_zeroed": 0.001101672649383545
+    }
+  ],
+  "test_file_opened": false
+}
