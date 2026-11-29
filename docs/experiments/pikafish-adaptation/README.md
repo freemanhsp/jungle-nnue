@@ -4,6 +4,7 @@
 
 - [固定问题、对照与施工计划](plan.md)
 - [实际新数据与隔离](data.md)
+- [首次新保留评价与冻结权重](evaluation.md)
 - [输入、网络与导出规范](../../specs/pikafish-adaptation.md)
 - [采用决策](../../decisions/0008-pikafish-adaptation.md)
 - [原源码特征信息](../../references/pikafish-features.md)

@@ -1,0 +1,10 @@
+{
+  "training_result_sha256": "3f1e623bfab502b1592b9493a94cc89f7cc46f80df10706ad706470e4fe729fd",
+  "holdout_result_sha256": null,
+  "training_trials": 39,
+  "dev_prediction_rows_recomputed": 66300,
+  "test_prediction_rows_recomputed": 0,
+  "maximum_metric_difference": 3.5099701811702744e-08,
+  "maximum_cpu_torch_probability_difference": 6.376663206353328e-07,
+  "scope": "saved predictions/curves/artifact identities independently recomputed; no model load, inference or training; test only after holdout argument"
+}
