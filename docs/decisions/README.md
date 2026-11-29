@@ -13,4 +13,4 @@
 | [0005 共享捕获关系与扩大对局筛选](0005-shared-relations-screening.md) | 已采用本轮边界；先开发筛选再冻结协议 |
 | [0006 对齐训练与主评价统计权重](0006-align-group-training.md) | 一次有界共同修订；旧 24 次结果保留 |
 | [0007 冻结观察任务三组保留测试](0007-frozen-observation-holdout.md) | 已按冻结内容执行；未满足共同收益条件，保留全部结果 |
-| [0008 Pikafish 特征与网络迁移](0008-pikafish-adaptation.md) | 已采用：13 组固定开发对照与新的独立保留样本 |
+| [0008 Pikafish 特征与网络迁移](0008-pikafish-adaptation.md) | 已执行39次训练与新保留检验；完整组合未支持收益 |

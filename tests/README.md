@@ -62,6 +62,8 @@ F1 特征：`.venv/bin/python -B -m unittest discover -s tests -p 'test_features
 
 新增测试入口后，同步更新主 README 和 [状态文档](../docs/status.md)。不将规划中的测试写成已经通过。
 
+Pikafish迁移：设置PYTHONPATH=src后，分别用虚拟环境Python运行 unittest discover，pattern为 test_pikafish_adaptation.py（6项语义/运算/恢复）、test_pikafish_protocol.py（2项图桥接/所选状态）、test_pikafish_holdout.py（1项冻结门禁与小完整评价）。共9个独立风险检查已通过，只用小夹具与短优化步；不依赖真实大数据或联网。39次训练、真实保留集评分与计时为独立研究实验，见 [结果](../docs/experiments/pikafish-adaptation/results.md)，不加入默认测试。
+
 增量缓存与数据边界：`PYTHONPATH=src python3 -B -S -m unittest discover -s tests -p 'test_accumulators.py' -v`。五个用例分别验证未裁剪隐藏值与换方的手算 softmax、吃子/上下文/分支/坏输入恢复、鼠解除远处跳河捕获关系及两种关系 ID、来源两阶段转移与错误几何、去重并且没有 test 文件也能读取 train/dev。只用标准库，不训练。真实状态差分与计时使用 [独立实验入口](../docs/experiments/incremental-comparison/README.md)，不放入日常测试。
 
 F2 捕获与索引：`.venv/bin/python -B -m unittest discover -s tests -p 'test_capture_features.py' -v`。四个标准库用例验证来源规则的独立分支、旗标去重/索引和方向转换。可选真实来源差分用 `python3 -B scripts/check_capture_reference.py artifacts/data/katago-none-development-v1/prepared --output artifacts/runs/f2-development/new-capture-check`，需本机 C++17 编译器及固定快照；不联网、不修改来源。当前 Mac 的 5,568 个棋盘/367,524 个异方捕获对检查通过；编译检查不加入默认回归，范围见 [规范](../docs/specs/potential-captures.md)。

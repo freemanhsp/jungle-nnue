@@ -43,3 +43,5 @@ research_download/ 保存用户提供下载包的维护副本，默认下载到�
 import_reference_archive.py 将已核验官方 ZIP 首次导入内层源码快照，适用于 Git 克隆不可用的环境；要求完整 commit 和归档校验记录，保护已有内容。用法与测试见 [同步说明](../docs/references/sync.md)。
 
 research_download/inspect_research_npz.py 是 V201 分片的有限格式检查器，读取数值数组并统计阶段、规则与目标，不是正式训练数据管线。实际检查记录由 [参考索引](../docs/references/README.md) 导航。
+
+prepare_pikafish_task.py 建立所有历史候选与新来源的保护图，剔除历史关联新行并检查旧train/dev新桥接；experiment_pikafish.py 在提交的固定协议上运行13组×3种子，仅读train/dev，支持相同版本/来源的未完成输出恢复。evaluate_pikafish.py 在另行冻结39份权重后首次评价新test，check-only不打开test；verify_pikafish_results.py 只重算保存预测/曲线与哈希，不载入模型。参数、版本及复现边界见 [迁移实验](../docs/experiments/pikafish-adaptation/README.md)。
