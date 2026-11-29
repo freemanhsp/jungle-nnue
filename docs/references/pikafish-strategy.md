@@ -27,6 +27,8 @@ flowchart LR
 
 ## 2. 输入到底是什么，和当前 F1/F2 一样吗
 
+2026-11-30 用户澄清重点为特征设计。详细字段、现有 F2 的简化、同方几何联系的语义与迁移顺序见 [专门的特征分析](pikafish-features.md)。上一轮增量实现是独立的计算实验，不代表已完成 FullThreats 特征迁移。
+
 当前快照在 [nnue_architecture.h](../../reference-sources/pikafish/src/nnue/nnue_architecture.h#L38) 组合 K6H4 与 FullThreats。
 
 | 输入 | 此版本的实际含义 | 迁移边界 |

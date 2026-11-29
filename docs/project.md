@@ -42,6 +42,8 @@
 
 [论文实验路线与阶段复盘](experiments/roadmap.md) 已同步观察任务冻结检验与后续实现边界。用户认可继续对照后，依据 [Pikafish 执行链路](references/pikafish-strategy.md) 完成 [十二份权重的增量对照](experiments/incremental-comparison/results.md)：2,496 个 train/dev 转移输出与恢复通过，首层权重行运算减少约 60%～65%，完整前进路径仍慢约 3%～6%。没有新训练或再读取 test；完整状态/规则与对弈仍待推进。
 
+2026-11-30 用户澄清当前重点为 Pikafish 的特征内容及能否迁移。已补充 [字段与斗兽棋候选分析](references/pikafish-features.md)，建议先研究保留起终点的异方关系，再单独讨论同方几何联系与条件化位置；候选尚未实现/训练，增量结果独立保留。
+
 重新审查原规划后的问题与候选调整见 [实验方案审查](experiments/plan-review.md)，尚未将这些建议确认为正式实验协议。
 
 1. 消化已冻结三组检验，明确个人贡献、负面/混合结果的解释与导师验收范围。

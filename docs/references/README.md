@@ -10,6 +10,8 @@
 
 [Pikafish 完整执行链路与迁移分析](pikafish-strategy.md) 深入固定快照的 K6H4/FullThreats、整数网络、双视角/刷新缓存、规则和 Alpha-beta/PVS 搜索；说明可迁移机制及发布模型训练配方缺口。对应 [增量计算对照](../experiments/incremental-comparison/README.md) 使用本项目既有模型，未运行第三方引擎。
 
+[Pikafish 特征信息与斗兽棋迁移候选](pikafish-features.md) 专门回答输入包含什么、原 F2/共享 F2 简化了什么，以及如何迁移带位置的攻击/同方几何关系与局面条件化。2026-11-30 用户澄清重点为特征设计；文中候选尚未实现或训练。
+
 随后新增的实际资料包补回三个发布包/引擎、逆向分析源码归档和一篇学位论文，见 [补回资源审查](recovered-resource-review.md) 与 [核验清单](recovered-resources.json)。原清单保留最初下载结果，当前可得性须结合补回记录。论文、配置与说明已整理到内层，发布二进制仍在外层，尚未运行。
 
 ## 已有资料

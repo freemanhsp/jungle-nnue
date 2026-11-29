@@ -1,6 +1,8 @@
 # 项目状态
 
-更新日期：2026-11-29。当前阶段：F1/F2、共享关系开发筛选、[首次冻结保留测试](experiments/shared-relations/holdout-results.md) 及 [观察转移增量对照](experiments/incremental-comparison/results.md) 已完成。可靠共享收益尚未确认；增量输出与恢复一致，但当前 Python 完整前进路径仍慢约 3%～6%。完整规则、局部关系更新和对弈尚未实现。
+更新日期：2026-11-30。当前阶段：F1/F2、共享关系开发筛选、[首次冻结保留测试](experiments/shared-relations/holdout-results.md) 及 [观察转移增量对照](experiments/incremental-comparison/results.md) 已完成。可靠共享收益尚未确认；增量输出与恢复一致，但当前 Python 完整前进路径仍慢约 3%～6%。完整规则、局部关系更新和对弈尚未实现。
+
+最新澄清：用户希望优先参考 Pikafish 的特征设计，而非继续优化累加器。已定向核对 K6H4 的将/子力条件、FullThreats 的双方棋种/起终点与同方几何联系，和现有 F2 的信息压缩差异，见 [专门分析](references/pikafish-features.md)。迁移候选尚未实现/训练，本轮只补充源码事实与讨论路线，不读取已观察 test。
 
 用户同意继续对照与路线积累后，已完成 [Pikafish 完整链路分析](references/pikafish-strategy.md)、[双固定视角缓存与转移](specs/accumulators.md) 和十二份权重/四种方式的 [固定比较](experiments/incremental-comparison/README.md)。9867c4a 干净工作树上完成 2,496 个 train/dev 转移、十二份全部权重和三轮计时，最大概率差 0；首层运算减少约 60%～65%，完整路径未加速。保存轨迹独立复算通过；无新训练或 test 读取。
 
@@ -48,6 +50,8 @@
 - 主项目 C++ 构建入口、跨平台训练验证、依赖锁定、完整第三方引擎/训练流程的运行验证和适用性审查；可选来源捕获子集适配器已有编译运行证据。
 
 ## 下一步
+
+当前优先消化 [Pikafish 特征迁移候选](references/pikafish-features.md)，明确保留起终点的异方关系、同方几何联系及条件化位置的独立研究问题；先定义、统计 train/dev 覆盖与参数成本，再确定新对照和独立评价。此前两套简化 F2 的结果不等同于完整关系表示已失败，候选也不预设有效。以下工程扩展按实际交付需求安排。
 
 [论文实验路线与阶段复盘](experiments/roadmap.md) 已同步冻结测试及本轮增量正确性/成本。先消化预测质量与首层节省被维护成本抵消的结果，明确导师验收与时间。若继续优化速度，编译实现、长路径摊销或局部关系更新另立对照；建立完整状态/规则/走子撤销后再研究真实搜索负载。对弈若成为必需，接共同搜索与预算，不直接搬用象棋剪枝参数。本轮到此收束，不追加特征或训练，同一已观察 test 不再用于选择新方案。
 
