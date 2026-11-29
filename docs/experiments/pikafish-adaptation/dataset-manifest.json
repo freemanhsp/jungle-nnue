@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "dataset_id": "pikafish-task-v1",
+  "dataset_schema": "jungle-observation-wld-v1",
+  "splits": {
+    "train": {
+      "path": "train.jsonl",
+      "sha256": "22abc79f736431fbe4320f7d24b52c9e0fd644a3e283f9fc53eaec907e41a442",
+      "bytes": 10223959,
+      "rows": 11156,
+      "games": 336,
+      "groups": 335,
+      "targets": {
+        "loss": 1898,
+        "win": 2170,
+        "draw": 7088
+      },
+      "period_rows": {
+        "120443904": 2209,
+        "148148224": 3263,
+        "176852992": 2299,
+        "205425664": 1764,
+        "232200192": 1621
+      },
+      "piece_count_rows": {
+        "2": 5,
+        "3": 10,
+        "4": 25,
+        "5": 47,
+        "6": 294,
+        "7": 411,
+        "8": 652,
+        "9": 715,
+        "10": 1258,
+        "11": 1727,
+        "12": 1420,
+        "13": 1718,
+        "14": 1304,
+        "15": 885,
+        "16": 685
+      }
+    },
+    "dev": {
+      "path": "dev.jsonl",
+      "sha256": "586a68d1c50e86d496447ce21ca393dfc25ce6ff129ff2c3cd14f39d40a54e39",
+      "bytes": 1563089,
+      "rows": 1700,
+      "games": 62,
+      "groups": 62,
+      "targets": {
+        "draw": 1140,
+        "win": 285,
+        "loss": 275
+      },
+      "period_rows": {
+        "120443904": 424,
+        "148148224": 348,
+        "176852992": 264,
+        "205425664": 254,
+        "232200192": 410
+      },
+      "piece_count_rows": {
+        "3": 16,
+        "4": 20,
+        "5": 43,
+        "6": 1,
+        "7": 55,
+        "8": 84,
+        "9": 157,
+        "10": 189,
+        "11": 233,
+        "12": 347,
+        "13": 200,
+        "14": 231,
+        "15": 41,
+        "16": 83
+      }
+    },
+    "test": {
+      "path": "test.jsonl",
+      "sha256": "f5b414a71430be6ab5c080488b97dd557af46cf197391aad7ec0f951b4e71e21",
+      "bytes": 7626270,
+      "rows": 8322,
+      "games": 229,
+      "groups": 229,
+      "targets": {
+        "draw": 5449,
+        "loss": 1427,
+        "win": 1446
+      },
+      "period_rows": {
+        "121424896": 1556,
+        "149131264": 1560,
+        "177855488": 1618,
+        "206433280": 1756,
+        "231217152": 1832
+      },
+      "piece_count_rows": {
+        "3": 1,
+        "4": 40,
+        "5": 28,
+        "6": 236,
+        "7": 303,
+        "8": 748,
+        "9": 861,
+        "10": 997,
+        "11": 1227,
+        "12": 1139,
+        "13": 842,
+        "14": 987,
+        "15": 430,
+        "16": 483
+      }
+    }
+  },
+  "split_overlap": {
+    "train_dev_games": 0,
+    "train_dev_boards": 0,
+    "train_dev_groups": 0,
+    "train_test_games": 0,
+    "train_test_boards": 0,
+    "train_test_groups": 0,
+    "dev_test_games": 0,
+    "dev_test_boards": 0,
+    "dev_test_groups": 0
+  },
+  "historical_anchor_games": 480,
+  "historical_rows_checked": 3821501,
+  "new_rows_checked": 1919199,
+  "new_candidate_rows": 8597,
+  "new_filtered_counts": {
+    "other_rules": 1899820,
+    "stage1": 862177,
+    "nonstandard_inventory": 441704
+  },
+  "excluded_new_rows_linked_to_history": 275,
+  "new_graph_known_train_dev_bridge_components": [],
+  "bridge_rows_removed": {
+    "train": 0,
+    "dev": 0
+  },
+  "parent_manifest_sha256": "565889387a5e29c382d5a27108bf9e5ddd50d6bdfb2b3ccd7da2c0a703cf634d",
+  "legacy_manifest_sha256": "b3d0c1d5b51b0690f2b77087451088dd06c9f5ef9ddd4f1c4e1a6a86badda3d9",
+  "old_source_manifest_sha256": "009569bbd2e88d505b8a81c83a3d55940e33e1801e2e080221f56eb119c99d11",
+  "new_source_manifest_sha256": "f9edadd6d87f280f1ab363bb49bae03648e898fe58168961a1cf0c392bfec465",
+  "historical_test_file_opened": false,
+  "reserved_model_evaluated": false,
+  "scope": "known source-game/board-reflection graph isolation; historical candidates only anchors; no guarantee about unseen archive connections",
+  "provenance": {
+    "git_head": "a8349b888211c1adbadc846c10aab5bf4903cd79",
+    "git_dirty": false,
+    "code_sha256": {
+      "src/jungle_nnue/data/pikafish_reserve.py": "0140943a13017477078cbed8271f14a2a2fb990220ec35cbd6a007a91c9b6dc9",
+      "src/jungle_nnue/data/development.py": "7b12f47f5ef882870c62bbf28abfb20b48bb2cc8aa2cdb51549506e384c136d6",
+      "src/jungle_nnue/data/research.py": "70f0a219f29afdc363bd850963712d59c86d9e28b48c23c3744fecf3ccd4bec8",
+      "src/jungle_nnue/data/katago_v201.py": "e2dbad6d0760d16d55b57d62e62109f954bf9a64da46cf4961a0c43a5b9f30ee",
+      "scripts/prepare_pikafish_task.py": "17c91bf63b1d240c043f66382c4d0cb18d1bc9901c0bc05c38418bf8f24ab1aa"
+    }
+  }
+}

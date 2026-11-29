@@ -3,6 +3,7 @@
 本轮直接回答用户的问题：尽量组合 Pikafish 中适合斗兽棋的输入与 NNUE 机制，效果究竟如何？
 
 - [固定问题、对照与施工计划](plan.md)
+- [实际新数据与隔离](data.md)
 - [输入、网络与导出规范](../../specs/pikafish-adaptation.md)
 - [采用决策](../../decisions/0008-pikafish-adaptation.md)
 - [原源码特征信息](../../references/pikafish-features.md)

@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "experiment_id": "pikafish-adaptation-v1",
+  "dataset_id": "pikafish-task-v1",
+  "dataset_manifest_sha256": "8a8c37f534ba439865ce34de75f7cf0e1bbb27f3e170848f3589d3d06ca48d70",
+  "allowed_splits": [
+    "train",
+    "dev"
+  ],
+  "seeds": [
+    1729,
+    1730,
+    1731
+  ],
+  "training": {
+    "epochs": 20,
+    "batch_size": 256,
+    "learning_rate": 0.003,
+    "threads": 2,
+    "evaluation_batch_size": 512,
+    "cpu_probability_tolerance": 1e-05,
+    "train_probe_rows": 256,
+    "timing_rows": 128,
+    "timing_repeats": 3
+  },
+  "models": [
+    {
+      "id": "f1",
+      "spec": {
+        "features": {
+          "relations": "none",
+          "position_buckets": false,
+          "mirror": false
+        },
+        "architecture": "single",
+        "hidden": 64,
+        "tail": 16,
+        "heads": 1
+      },
+      "parameter_count": 65859
+    },
+    {
+      "id": "shared",
+      "spec": {
+        "features": {
+          "relations": "shared",
+          "position_buckets": false,
+          "mirror": false
+        },
+        "architecture": "single",
+        "hidden": 64,
+        "tail": 16,
+        "heads": 1
+      },
+      "parameter_count": 74051
+    },
+    {
+      "id": "enemy",
+      "spec": {
+        "features": {
+          "relations": "enemy",
+          "position_buckets": false,
+          "mirror": false
+        },
+        "architecture": "single",
+        "hidden": 64,
+        "tail": 16,
+        "heads": 1
+      },
+      "parameter_count": 915779
+    },
+    {
+      "id": "both",
+      "spec": {
+        "features": {
+          "relations": "both",
+          "position_buckets": false,
+          "mirror": false
+        },
+        "architecture": "single",
+        "hidden": 64,
+        "tail": 16,
+        "heads": 1
+      },
+      "parameter_count": 2170179
+    },
+    {
+      "id": "stage",
+      "spec": {
+        "features": {
+          "relations": "none",
+          "position_buckets": true,
+          "mirror": false
+        },
+        "architecture": "single",
+        "hidden": 64,
+        "tail": 16,
+        "heads": 1
+      },
+      "parameter_count": 259395
+    },
+    {
+      "id": "mirror",
+      "spec": {
+        "features": {
+          "relations": "none",
+          "position_buckets": false,
+          "mirror": true
+        },
+        "architecture": "single",
+        "hidden": 64,
+        "tail": 16,
+        "heads": 1
+      },
+      "parameter_count": 65859
+    },
+    {
+      "id": "combo_features",
+      "spec": {
+        "features": {
+          "relations": "both",
+          "position_buckets": true,
+          "mirror": true
+        },
+        "architecture": "single",
+        "hidden": 64,
+        "tail": 16,
+        "heads": 1
+      },
+      "parameter_count": 2363715
+    },
+    {
+      "id": "combo_dual",
+      "spec": {
+        "features": {
+          "relations": "both",
+          "position_buckets": true,
+          "mirror": true
+        },
+        "architecture": "dual_clip",
+        "hidden": 64,
+        "tail": 16,
+        "heads": 1
+      },
+      "parameter_count": 2364995
+    },
+    {
+      "id": "combo_product",
+      "spec": {
+        "features": {
+          "relations": "both",
+          "position_buckets": true,
+          "mirror": true
+        },
+        "architecture": "dual_product",
+        "hidden": 64,
+        "tail": 16,
+        "heads": 1
+      },
+      "parameter_count": 2363715
+    },
+    {
+      "id": "combo_tail",
+      "spec": {
+        "features": {
+          "relations": "both",
+          "position_buckets": true,
+          "mirror": true
+        },
+        "architecture": "pika_tail",
+        "hidden": 64,
+        "tail": 16,
+        "heads": 1
+      },
+      "parameter_count": 2365283
+    },
+    {
+      "id": "combo_full",
+      "spec": {
+        "features": {
+          "relations": "both",
+          "position_buckets": true,
+          "mirror": true
+        },
+        "architecture": "pika_tail",
+        "hidden": 64,
+        "tail": 16,
+        "heads": 16
+      },
+      "parameter_count": 2391728
+    },
+    {
+      "id": "f1_capacity",
+      "spec": {
+        "features": {
+          "relations": "none",
+          "position_buckets": false,
+          "mirror": false
+        },
+        "architecture": "single",
+        "hidden": 2324,
+        "tail": 16,
+        "heads": 1
+      },
+      "parameter_count": 2391399
+    },
+    {
+      "id": "context",
+      "spec": {
+        "features": {
+          "relations": "none",
+          "position_buckets": false,
+          "mirror": false
+        },
+        "architecture": "context_linear",
+        "hidden": 64,
+        "tail": 16,
+        "heads": 1
+      },
+      "parameter_count": 54
+    }
+  ],
+  "selection": "earliest strict minimum dev equal_group_cross_entropy, including epoch0",
+  "primary_holdout_comparisons": [
+    [
+      "combo_full",
+      "f1"
+    ],
+    [
+      "combo_full",
+      "f1_capacity"
+    ]
+  ],
+  "scope": "fixed 39 train/dev trials; fresh reserved evaluation separately frozen"
+}

@@ -1,0 +1,361 @@
+{
+  "schema_version": 1,
+  "dataset_id": "katago-none-pika-reserve-v1",
+  "source_revision": "b327bb2a17fffb306b01514adc2115dba9f681e4",
+  "archive_bytes": 12633119439,
+  "prior_archive_sha256": "6dd2f24d4573ea60774b5e3b268bfa142d2a35f1a4a536e462a421de864494e1",
+  "whole_archive_sha256_recomputed": false,
+  "selection": "specified periods, lexicographic first NPZ members; no target inspection",
+  "config": {
+    "schema_version": 1,
+    "dataset_id": "katago-none-pika-reserve-v1",
+    "source_revision": "b327bb2a17fffb306b01514adc2115dba9f681e4",
+    "archive_bytes": 12633119439,
+    "archive_sha256_from_prior_verification": "6dd2f24d4573ea60774b5e3b268bfa142d2a35f1a4a536e462a421de864494e1",
+    "training_steps": [
+      121424896,
+      149131264,
+      177855488,
+      206433280,
+      231217152
+    ],
+    "files_per_period": 8,
+    "max_member_bytes": 16777216,
+    "profile": {
+      "scoring": 0,
+      "draw": "draw",
+      "loop": "none"
+    }
+  },
+  "members": [
+    {
+      "training_step": 121424896,
+      "archive_member": "b10c384n_sgd-s121424896-d153620324/tdata/0305839B8657315E.npz",
+      "path": "npz/0305839B8657315E.npz",
+      "bytes": 5869164,
+      "sha256": "c9ce65c30ae4cece8972e9eadf8ed4c38edab61d32c1b5dd150ca26e9c4518c6",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 121424896,
+      "archive_member": "b10c384n_sgd-s121424896-d153620324/tdata/0445089C55FF4FEA.npz",
+      "path": "npz/0445089C55FF4FEA.npz",
+      "bytes": 5848897,
+      "sha256": "3c081e52a3bceee5c5c86081fc0fea0124b0b5cf05ac9431d789d1283b51c9ca",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 121424896,
+      "archive_member": "b10c384n_sgd-s121424896-d153620324/tdata/065621B951B0FF26.npz",
+      "path": "npz/065621B951B0FF26.npz",
+      "bytes": 5823928,
+      "sha256": "1dfe6d5c3221163c6b61cba31b5e280d8376b361cecff3d1a107305f837102ea",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 121424896,
+      "archive_member": "b10c384n_sgd-s121424896-d153620324/tdata/0F91F775573F624C.npz",
+      "path": "npz/0F91F775573F624C.npz",
+      "bytes": 5865770,
+      "sha256": "ee2155ca89e65788c82a29cf02f6197db40ee6d9ade129b0ff8a71223272a920",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 121424896,
+      "archive_member": "b10c384n_sgd-s121424896-d153620324/tdata/12ACE7FF11437430.npz",
+      "path": "npz/12ACE7FF11437430.npz",
+      "bytes": 5847003,
+      "sha256": "a884c5557e2e92f256d95b59671d000708aedbedc3509d574780994478f1dcca",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 121424896,
+      "archive_member": "b10c384n_sgd-s121424896-d153620324/tdata/4665D831B23258CA.npz",
+      "path": "npz/4665D831B23258CA.npz",
+      "bytes": 5839011,
+      "sha256": "dc83b661ae7d5e5b591296623f6192b4ccd4682593e658096c8b6505db2419a2",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 121424896,
+      "archive_member": "b10c384n_sgd-s121424896-d153620324/tdata/5968452A439412D5.npz",
+      "path": "npz/5968452A439412D5.npz",
+      "bytes": 5881512,
+      "sha256": "564dfb5e5059e0e02fa2ce0202e82889c2a1d4335aa464c75f747e762c8d27f7",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 121424896,
+      "archive_member": "b10c384n_sgd-s121424896-d153620324/tdata/617B106501B8E875.npz",
+      "path": "npz/617B106501B8E875.npz",
+      "bytes": 5871626,
+      "sha256": "1e7f9b671e289eb7ebd40273a819c9fd239fe1082e05e70f9d7abc4a1a26dd97",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 149131264,
+      "archive_member": "b10c384n_sgd-s149131264-d179948042/tdata/2B624DC4E1B0B043.npz",
+      "path": "npz/2B624DC4E1B0B043.npz",
+      "bytes": 5852055,
+      "sha256": "bed95ab48b19d307aa49c8991b0baf92fc73f0ca6dff5b74e3331af2f3e6c81b",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 149131264,
+      "archive_member": "b10c384n_sgd-s149131264-d179948042/tdata/3053E1B5AD0ADD9D.npz",
+      "path": "npz/3053E1B5AD0ADD9D.npz",
+      "bytes": 5808975,
+      "sha256": "cce41f31e357c99c84d92257d6ae7904c7c3c7729139209c5c62783684a3c6d2",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 149131264,
+      "archive_member": "b10c384n_sgd-s149131264-d179948042/tdata/393924C3DDC994BF.npz",
+      "path": "npz/393924C3DDC994BF.npz",
+      "bytes": 5821787,
+      "sha256": "c9eeb9c8f08ebc6abe9dbb903f2ed207771b6caa337c812c6c341bb91f2e83f0",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 149131264,
+      "archive_member": "b10c384n_sgd-s149131264-d179948042/tdata/51AB57200B006D6D.npz",
+      "path": "npz/51AB57200B006D6D.npz",
+      "bytes": 5871679,
+      "sha256": "dffda46788a8ecd5cb101b12ef703b2e965a644793ace077fe28a989a07a85ba",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 149131264,
+      "archive_member": "b10c384n_sgd-s149131264-d179948042/tdata/59B64C66C6ADA281.npz",
+      "path": "npz/59B64C66C6ADA281.npz",
+      "bytes": 5850118,
+      "sha256": "afd4c03a04f729b7f45b2f2efbb68ae7d95af747a7c024aebd52365cfe268d6f",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 149131264,
+      "archive_member": "b10c384n_sgd-s149131264-d179948042/tdata/600C723B4143E2B1.npz",
+      "path": "npz/600C723B4143E2B1.npz",
+      "bytes": 2921668,
+      "sha256": "e6c4f190a501e833d7c5ebf310aa437c0abafc1205ddae6f134134fd05b9fece",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 149131264,
+      "archive_member": "b10c384n_sgd-s149131264-d179948042/tdata/626024AA9E9BDA87.npz",
+      "path": "npz/626024AA9E9BDA87.npz",
+      "bytes": 5834340,
+      "sha256": "72ffb89934b758fc7c9578575f58f7f161420b186a704cba7598419e038f8bbb",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 149131264,
+      "archive_member": "b10c384n_sgd-s149131264-d179948042/tdata/65A98C95A42EA22A.npz",
+      "path": "npz/65A98C95A42EA22A.npz",
+      "bytes": 4876814,
+      "sha256": "8312499ae716dcccd4769c1a6edab20507556bcdab0c8828e1a689d21ae4dd48",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 177855488,
+      "archive_member": "b10c384n_sgd-s177855488-d208231061/tdata/0B0AC0648442DC5B.npz",
+      "path": "npz/0B0AC0648442DC5B.npz",
+      "bytes": 5835814,
+      "sha256": "5eac98084e44721f05db0b8e814a7c7134bc8e82f6f21e942dc48020851e0d17",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 177855488,
+      "archive_member": "b10c384n_sgd-s177855488-d208231061/tdata/0C4319FE4A9B438B.npz",
+      "path": "npz/0C4319FE4A9B438B.npz",
+      "bytes": 5086289,
+      "sha256": "df24f16d5eb5f0144752195ae90065a7700f078fd2cfa3cbcc1070ab61dba63c",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 177855488,
+      "archive_member": "b10c384n_sgd-s177855488-d208231061/tdata/1CA59A7A37890AFB.npz",
+      "path": "npz/1CA59A7A37890AFB.npz",
+      "bytes": 5833199,
+      "sha256": "f9493b9c5518b24e3010104e78574df4486144b6b9e2717e1c6a2058255bf2fa",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 177855488,
+      "archive_member": "b10c384n_sgd-s177855488-d208231061/tdata/20AE7AB49F80B83E.npz",
+      "path": "npz/20AE7AB49F80B83E.npz",
+      "bytes": 5833869,
+      "sha256": "44a05d2dcc4266eadf446b6394aad8d2f633c9649d7a95e946efd9d3887f2a22",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 177855488,
+      "archive_member": "b10c384n_sgd-s177855488-d208231061/tdata/3931F3615B1DECF5.npz",
+      "path": "npz/3931F3615B1DECF5.npz",
+      "bytes": 3317670,
+      "sha256": "85da803ba0d848f1ab6042a2774746d13c1ff70dabd38b8a4cd648ec19990336",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 177855488,
+      "archive_member": "b10c384n_sgd-s177855488-d208231061/tdata/51B437D309222E02.npz",
+      "path": "npz/51B437D309222E02.npz",
+      "bytes": 5860349,
+      "sha256": "04ae46debf4f95814ded4bc2416524afc44ac119d54d00ebd65985e64e6feb18",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 177855488,
+      "archive_member": "b10c384n_sgd-s177855488-d208231061/tdata/5E6679D59A0A4A0B.npz",
+      "path": "npz/5E6679D59A0A4A0B.npz",
+      "bytes": 5843517,
+      "sha256": "23e0bd46c7367f57eb3d379ab54fb9356e964b48ca414378f8ac3b6b72929d38",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 177855488,
+      "archive_member": "b10c384n_sgd-s177855488-d208231061/tdata/6559C568263DE1C3.npz",
+      "path": "npz/6559C568263DE1C3.npz",
+      "bytes": 5835359,
+      "sha256": "16cbde475a401aa5a5e0d5ae26abc6fb594cd935c5b240debf243545fdf94e6b",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 206433280,
+      "archive_member": "b10c384n_sgd-s206433280-d236461126/tdata/0F2C262F6A807099.npz",
+      "path": "npz/0F2C262F6A807099.npz",
+      "bytes": 5922580,
+      "sha256": "3460b4ef17cb6e791d323429d30472c76a608cdaf71e39527d48567e77d3697c",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 206433280,
+      "archive_member": "b10c384n_sgd-s206433280-d236461126/tdata/1E4511953AC4BA7B.npz",
+      "path": "npz/1E4511953AC4BA7B.npz",
+      "bytes": 5925513,
+      "sha256": "3cf3064b78cb2d1098cc5d03bb243822130f1b227082679120fde0d7fbbfa33d",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 206433280,
+      "archive_member": "b10c384n_sgd-s206433280-d236461126/tdata/23EF28588431AE6F.npz",
+      "path": "npz/23EF28588431AE6F.npz",
+      "bytes": 5919915,
+      "sha256": "bb4fdab5e2e70a5e0bbe5a51e4c2397772c28449503f279df7fcc099b355d6df",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 206433280,
+      "archive_member": "b10c384n_sgd-s206433280-d236461126/tdata/2E1C951663C46DD9.npz",
+      "path": "npz/2E1C951663C46DD9.npz",
+      "bytes": 5937215,
+      "sha256": "39dbee5f55bab2cca51230a0181442c33e2854808c32a6783930107f9e447a9b",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 206433280,
+      "archive_member": "b10c384n_sgd-s206433280-d236461126/tdata/2F064387F990D7AE.npz",
+      "path": "npz/2F064387F990D7AE.npz",
+      "bytes": 5922128,
+      "sha256": "142c93cf8c64a28e2ab263fb86aec3aa2ddf76bd4b093093c47ac56a433c032b",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 206433280,
+      "archive_member": "b10c384n_sgd-s206433280-d236461126/tdata/33A2BB9D725CA948.npz",
+      "path": "npz/33A2BB9D725CA948.npz",
+      "bytes": 5928437,
+      "sha256": "dcd2bc084e308f5dfd8e8eedcd7aa1f16e6fc30edf1626c6c82b9c0350bb7750",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 206433280,
+      "archive_member": "b10c384n_sgd-s206433280-d236461126/tdata/35DA36A5BB1FBB35.npz",
+      "path": "npz/35DA36A5BB1FBB35.npz",
+      "bytes": 5924706,
+      "sha256": "bdd1ea8689372cbe579132926a85fe167342c725b5ab6c2bab7865fda6b86ae3",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 206433280,
+      "archive_member": "b10c384n_sgd-s206433280-d236461126/tdata/72DCD948EA70B12A.npz",
+      "path": "npz/72DCD948EA70B12A.npz",
+      "bytes": 5941349,
+      "sha256": "0f98eeded9c93aa38f4c4fb715571e7d18b990df70fbcf0cf0f16bd0598aca52",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 231217152,
+      "archive_member": "b10c384n_sgd-s231217152-d261505587/tdata/032BB7FC986F0B97.npz",
+      "path": "npz/032BB7FC986F0B97.npz",
+      "bytes": 5930023,
+      "sha256": "1f5ff916a545a979b85ea7c68afd267dca6799d984b9518aa118f0b165a6435f",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 231217152,
+      "archive_member": "b10c384n_sgd-s231217152-d261505587/tdata/0492A132BC72C638.npz",
+      "path": "npz/0492A132BC72C638.npz",
+      "bytes": 3570844,
+      "sha256": "7739871cd7b9a24a170eb1f04b1d15039a9a56218329384a173759786c5c860b",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 231217152,
+      "archive_member": "b10c384n_sgd-s231217152-d261505587/tdata/07A4AEB1E5F4FE9E.npz",
+      "path": "npz/07A4AEB1E5F4FE9E.npz",
+      "bytes": 5939198,
+      "sha256": "ff16905a1c3caa2366d4dff746796741cc34d401b962358f2cfc53f56f2963fa",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 231217152,
+      "archive_member": "b10c384n_sgd-s231217152-d261505587/tdata/146C2F40DC3EE689.npz",
+      "path": "npz/146C2F40DC3EE689.npz",
+      "bytes": 5935781,
+      "sha256": "e5c15084a052e243eeed4e3d6be7a473c573ee24948cf72e15e7c5f0ed97cc49",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 231217152,
+      "archive_member": "b10c384n_sgd-s231217152-d261505587/tdata/2581CCBF3633FD24.npz",
+      "path": "npz/2581CCBF3633FD24.npz",
+      "bytes": 5937797,
+      "sha256": "8a2f6020d2d7ca5badacf1dc07de55104e51dea8a149658d6461f4809acb90b6",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 231217152,
+      "archive_member": "b10c384n_sgd-s231217152-d261505587/tdata/469F81D9B16D1477.npz",
+      "path": "npz/469F81D9B16D1477.npz",
+      "bytes": 5952404,
+      "sha256": "2ec47f9d080953b2cfa8f54da636394b19a0dc646036e676ec85ce1403007b95",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 231217152,
+      "archive_member": "b10c384n_sgd-s231217152-d261505587/tdata/5C021B2AA84761CF.npz",
+      "path": "npz/5C021B2AA84761CF.npz",
+      "bytes": 5960895,
+      "sha256": "3eb6668cff6198ebfad961a1a015256e92066e0cf7fbcc1165473e5127e871d3",
+      "crc32_checked": true
+    },
+    {
+      "training_step": 231217152,
+      "archive_member": "b10c384n_sgd-s231217152-d261505587/tdata/5F743DCFA1C7E7FA.npz",
+      "path": "npz/5F743DCFA1C7E7FA.npz",
+      "bytes": 5929418,
+      "sha256": "2f21ebb0e3554eba02570ffd7060ee207138d465e6ef8c24fcce88c4fb7ce4be",
+      "crc32_checked": true
+    }
+  ],
+  "sample_bytes": 225708616,
+  "run": {
+    "git_head": "a8349b888211c1adbadc846c10aab5bf4903cd79",
+    "config_sha256": "95d49f796abef93e2d176021cf0dc9a609387f21c79d77582063299e9c1214b2",
+    "code_sha256": {
+      "src/jungle_nnue/data/sampling.py": "d4d0434d152e1336a947df44eb379fdf70478931485f20580d10672c07345bfe",
+      "scripts/sample_dataset.py": "a5c82bb38afc0b40dc3648a14a3795c394d4578de3f4902a33a8f7ec1c47dd2a"
+    }
+  }
+}
