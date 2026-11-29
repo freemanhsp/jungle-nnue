@@ -6,6 +6,7 @@
 
 ## 从这里开始
 
+- [当前特征路线收束：共同预算与首次C确认](docs/experiments/feature-convergence/plan.md)
 - [棋种共享与位置细节：30次结果、解释与下一步](docs/experiments/piece-sharing/results.md)
 - [项目目标与待定范围](docs/project.md)
 - [真实进展与下一步](docs/status.md)

@@ -57,14 +57,14 @@ def class_errors(rows,probabilities):
                'error_rate_within_class':v[2]/v[0],'high_confidence_wrong_mass':v[3]} for k,v in classes.items()}
 
 
-def verify(run,dataset,output,*,pairs=None,quiet=False):
+def verify(run,dataset,output,*,pairs=None,quiet=False,splits=('small','medium','dev')):
     tick=time.perf_counter()
     result=json.loads((run/'result.json').read_text())
     if sha(dataset/'manifest.json')!=result['protocol']['dataset_manifest_sha256']:
         raise ValueError('dataset manifest mismatch')
     manifest=json.loads((dataset/'manifest.json').read_text())
     rows={}
-    for split in ('small','medium','dev'):
+    for split in splits:
         p=dataset/(split+'.jsonl')
         if sha(p)!=manifest['splits'][split]['sha256']: raise ValueError('data changed')
         rows[split]=[json.loads(s) for s in p.read_text().splitlines()]

@@ -2,6 +2,8 @@
 
 更新日期：2026-11-30。
 
+`converge_features.py` 分budget/freeze/evaluate执行三组共同预算、生成具体冻结清单和首次C评价；freeze/evaluate及 `verify_convergence.py` 复核可在禁用site-packages下运行。命令和C前提交要求见 [收束协议](../docs/experiments/feature-convergence/plan.md)。
+
 `run_piece_sharing.py` 按已提交协议执行棋种/位置五组两档共30次短训练，包含九次旧控制重放；`verify_piece_sharing.py` 在禁用site-packages下复算保存概率、初值匹配、历史控制和预定开发切片，不读取C。入口见 [协议](../docs/experiments/piece-sharing/plan.md)。
 
 prepare_supervision_study.py 完成历史信号审查和有界扩容的联合隔离；run_supervision_study.py 按已提交协议运行三模型两档与Small输入消融；verify_supervision_results.py 用标准库重算保存的开发概率及分量配对诊断，不打开C或加载模型。命令及范围见 [数据计划](../docs/experiments/data-supervision-study/plan.md)、[训练协议](../docs/experiments/data-supervision-study/training-plan.md) 和 [结果](../docs/experiments/data-supervision-study/results.md)。

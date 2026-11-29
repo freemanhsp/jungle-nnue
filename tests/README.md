@@ -2,6 +2,8 @@
 
 更新日期：2026-11-30。
 
+路线收束：虚拟环境Python运行 `-B -m unittest discover -s tests -p 'test_convergence.py' -v`，两项风险覆盖存在性±上下文的F1展开导出/手算概率，以及无C文件的冻结核验、篡改拒绝、分量等权评价与首次结果保护。真实预算检查及C评价单独执行，见 [协议](../docs/experiments/feature-convergence/plan.md)。
+
 棋种共享与位置修正：虚拟环境Python运行 `-B -m unittest discover -s tests -p 'test_piece_sharing.py' -v`，四项用例覆盖手算输入/填充、相同初始预测与未见格梯度、专用断点/折叠前向、无test文件及哈希拒绝。原两项supervision训练用例回归通过；30次真实训练独立执行，见 [协议](../docs/experiments/piece-sharing/plan.md)。
 
 数据扩容审查：设置PYTHONPATH=src后运行 python3 -B -m unittest discover -s tests -p 'test_supervision_data.py' -v，三项风险覆盖新桥接与历史隔离、手算分量权重及不依赖test文件的历史审查。

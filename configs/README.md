@@ -2,6 +2,8 @@
 
 更新日期：2026-11-30。
 
+[路线收束预算](experiments/feature-convergence-budget-v1.json) 固定三组九次4096步及C的两项主比较、家族区间和停止条件；具体九份权重在预算检查后另行冻结。
+
 [棋种共享v1](experiments/piece-sharing-v1.json) 固定五组两档、三个种子、512步及13个检查点，绑定既有数据和历史结果哈希；计划见 [事前协议](../docs/experiments/piece-sharing/plan.md)。
 
 [迁移稳定性v1](experiments/pikafish-stability-v1.json) 绑定20组×3种子、原train/dev、嵌套分量和历史重放/控制哈希，60次已完成。结果及更新/检查预算的局限见 [报告](../docs/experiments/pikafish-stability/results.md)。
