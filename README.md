@@ -6,6 +6,7 @@
 
 ## 从这里开始
 
+- [完整实验复盘：每一步的目的、发现与论文边界](docs/experiments/2026-11-30-experiment-retrospective.md)
 - [本批收束结果：共同预算、首次C评价与结论边界](docs/experiments/feature-convergence/results.md)
 - [棋种共享与位置细节：30次结果、解释与下一步](docs/experiments/piece-sharing/results.md)
 - [项目目标与待定范围](docs/project.md)

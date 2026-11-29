@@ -36,6 +36,8 @@
 
 ## 接下来需要讨论
 
+先用 [完整实验复盘](experiments/2026-11-30-experiment-retrospective.md) 共同消化各阶段的问题、发现与限制。当前可整理外部自弈数据下的特征共享/泛化与成本比较，不预设必须有新特征胜出，也不将这批离线结果等同于完整毕业交付。
+
 [已执行的数据适配](experiments/data-adaptation/README.md) 表明 100,000 行可还原为观察，完整附件历史不能恢复。用户现已认可先做外部规则下的离线特征比较，开发口径固定为 scoring=0、DRAW、NONE，见 [0003 决策](decisions/0003-offline-development-task.md)。跨时期补抽、分组开发集及 [F1 小闭环](experiments/f1-development/results.md) 已验收；特殊历史规则后续需扩展状态与对应数据，不保证只加开关即可。
 
 [F2 开发比较](experiments/f2-development/results.md) 已按 [0004 决策](decisions/0004-f2-development-comparison.md) 完成九次固定短训练。逐行概率误差略低，但准确率、每局等权 CE 与捕获子集没有改善，成本上升，尚不支持可靠收益。[入门说明](experiments/f2-development/purpose.md) 解释 F1/F2 实验目的与对照。
