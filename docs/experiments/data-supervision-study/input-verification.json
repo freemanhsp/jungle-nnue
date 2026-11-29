@@ -1,0 +1,10 @@
+{
+  "rows_checked": 15419,
+  "splits": [
+    "small",
+    "dev"
+  ],
+  "presence_indices_match_direct_piece_inventory": true,
+  "definition": "side*8 + abs(piece)-1, occupied squares only; no label/source/teacher input",
+  "scope": "additional real-input semantic check motivated by large observed presence gain; no new model run"
+}

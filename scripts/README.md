@@ -1,5 +1,7 @@
 # 维护与复现脚本
 
+prepare_supervision_study.py 完成历史信号审查和有界扩容的联合隔离；run_supervision_study.py 按已提交协议运行三模型两档与Small输入消融；verify_supervision_results.py 用标准库重算保存的开发概率及分量配对诊断，不打开C或加载模型。命令及范围见 [数据计划](../docs/experiments/data-supervision-study/plan.md)、[训练协议](../docs/experiments/data-supervision-study/training-plan.md) 和 [结果](../docs/experiments/data-supervision-study/results.md)。
+
 explore_stability.py 按提交的20组×3种子协议诊断宽度、分档、共享尾层、正则和嵌套规模；只读取train/dev。verify_stability_results.py 在禁用site-packages下独立重算保存的21轮dev预测、分档CE贡献、选轮、来源/产物哈希与六份精确重放，不加载模型。见 [稳定性探索](../docs/experiments/pikafish-stability/README.md)。
 
 analyze_stability_results.py 在验证结果/数据/各trial哈希后，从保存指标产生分档贡献曲线、种子配对开发差值和各训练规模的常量基线；标准库运行，不训练或载入模型。它是结果解释入口，不能把复用dev升级为确认性证据。

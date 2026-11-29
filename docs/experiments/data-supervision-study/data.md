@@ -1,5 +1,7 @@
 # 数据审查与扩容结果
 
+后续已完成 [30次训练与解释](results.md)；本文保留数据准备阶段的事实与判断。
+
 日期：2026-11-30。按[事前计划](plan.md)在8b1106b干净树执行。原规则和最终W/L/D标签保持不变，新数据版本为data-supervision-v1；[来源](source-manifest.json)、[数据清单](dataset-manifest.json)、[历史审查](historical-audit.json)、[新开发材料审查](development-audit.json)和[结构复核](structure-verification.json)均已保存。
 
 ## 扩容是否可行？
