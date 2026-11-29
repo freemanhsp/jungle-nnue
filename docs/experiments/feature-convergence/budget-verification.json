@@ -1,0 +1,259 @@
+{
+  "max_metric_difference": 2.6423307986078726e-14,
+  "probability_vectors_checked": 1062198,
+  "trials_checked": 9,
+  "result_sha256": "2291c26277724dc6e2dd6c778ee56ae1964c47299e2697e027d3bb527ec476c1",
+  "dataset_manifest_sha256": "53c9831eb1273918db2870a07da33ab0be82384e230f4a6dd8c4059a09f731d1",
+  "comparisons": [
+    {
+      "first": [
+        "medium",
+        "presence-h64"
+      ],
+      "second": [
+        "medium",
+        "f1-h64"
+      ],
+      "difference": -0.18902936020240532,
+      "seed_differences": [
+        -0.19680150633967303,
+        -0.17676881710698972,
+        -0.1935177571605532
+      ],
+      "exploratory_dev_95_interval": [
+        -0.28771690401744815,
+        -0.08953360133611506
+      ]
+    },
+    {
+      "first": [
+        "medium",
+        "presence-board-h64"
+      ],
+      "second": [
+        "medium",
+        "f1-h64"
+      ],
+      "difference": -0.15193719038728074,
+      "seed_differences": [
+        -0.15291567427727507,
+        -0.1356015388096557,
+        -0.16729435807491147
+      ],
+      "exploratory_dev_95_interval": [
+        -0.2702725331250266,
+        -0.0289183381755401
+      ]
+    },
+    {
+      "first": [
+        "medium",
+        "presence-board-h64"
+      ],
+      "second": [
+        "medium",
+        "presence-h64"
+      ],
+      "difference": 0.03709216981512457,
+      "seed_differences": [
+        0.043885832062397954,
+        0.04116727829733403,
+        0.026223399085641724
+      ],
+      "exploratory_dev_95_interval": [
+        -0.02856294990138995,
+        0.10304861596021284
+      ]
+    }
+  ],
+  "selected_dev_class_errors": {
+    "medium-f1-h64-seed1729": {
+      "draw": {
+        "group_mass": 0.4888888888888975,
+        "ce_within_class": 0.6606504330572842,
+        "error_rate_within_class": 0.30519270697571355,
+        "high_confidence_wrong_mass": 0.00011396011396011397
+      },
+      "loss": {
+        "group_mass": 0.2115981473041694,
+        "ce_within_class": 1.138835650203705,
+        "error_rate_within_class": 0.5146223087945431,
+        "high_confidence_wrong_mass": 0.0007797270955165692
+      },
+      "win": {
+        "group_mass": 0.299512963806941,
+        "ce_within_class": 1.1867452624968013,
+        "error_rate_within_class": 0.6727314822522116,
+        "high_confidence_wrong_mass": 0.0005510388437217706
+      }
+    },
+    "medium-f1-h64-seed1730": {
+      "draw": {
+        "group_mass": 0.4888888888888975,
+        "ce_within_class": 0.5940481982566438,
+        "error_rate_within_class": 0.2640232905994354,
+        "high_confidence_wrong_mass": 0.0
+      },
+      "loss": {
+        "group_mass": 0.2115981473041694,
+        "ce_within_class": 1.1510242161948907,
+        "error_rate_within_class": 0.5690465737844774,
+        "high_confidence_wrong_mass": 0.0019050150629098001
+      },
+      "win": {
+        "group_mass": 0.299512963806941,
+        "ce_within_class": 1.2502606312282107,
+        "error_rate_within_class": 0.6736372393044873,
+        "high_confidence_wrong_mass": 0.0010043259767886046
+      }
+    },
+    "medium-f1-h64-seed1731": {
+      "draw": {
+        "group_mass": 0.4888888888888975,
+        "ce_within_class": 0.5256171622528978,
+        "error_rate_within_class": 0.1568285508684095,
+        "high_confidence_wrong_mass": 0.0
+      },
+      "loss": {
+        "group_mass": 0.2115981473041694,
+        "ce_within_class": 1.2615914247811615,
+        "error_rate_within_class": 0.761021786196907,
+        "high_confidence_wrong_mass": 0.0003877809433364989
+      },
+      "win": {
+        "group_mass": 0.299512963806941,
+        "ce_within_class": 1.3137177238818454,
+        "error_rate_within_class": 0.7314032139081073,
+        "high_confidence_wrong_mass": 0.00010288065843621399
+      }
+    },
+    "medium-presence-h64-seed1729": {
+      "draw": {
+        "group_mass": 0.4888888888888975,
+        "ce_within_class": 0.5359430477788527,
+        "error_rate_within_class": 0.23348635561059666,
+        "high_confidence_wrong_mass": 0.0019654320987654308
+      },
+      "loss": {
+        "group_mass": 0.2115981473041694,
+        "ce_within_class": 1.0375488245569557,
+        "error_rate_within_class": 0.49086152101626035,
+        "high_confidence_wrong_mass": 0.00285918110479514
+      },
+      "win": {
+        "group_mass": 0.299512963806941,
+        "ce_within_class": 0.8047873491984995,
+        "error_rate_within_class": 0.2677697730099877,
+        "high_confidence_wrong_mass": 0.0012926142516785793
+      }
+    },
+    "medium-presence-h64-seed1730": {
+      "draw": {
+        "group_mass": 0.4888888888888975,
+        "ce_within_class": 0.5026851356761465,
+        "error_rate_within_class": 0.17286969931978696,
+        "high_confidence_wrong_mass": 0.0
+      },
+      "loss": {
+        "group_mass": 0.2115981473041694,
+        "ce_within_class": 0.9504417084921023,
+        "error_rate_within_class": 0.48905966478003693,
+        "high_confidence_wrong_mass": 0.00028490028490028494
+      },
+      "win": {
+        "group_mass": 0.299512963806941,
+        "ce_within_class": 0.9509095019636288,
+        "error_rate_within_class": 0.4352919463581251,
+        "high_confidence_wrong_mass": 0.0004927442061944986
+      }
+    },
+    "medium-presence-h64-seed1731": {
+      "draw": {
+        "group_mass": 0.4888888888888975,
+        "ce_within_class": 0.48652843830035747,
+        "error_rate_within_class": 0.1776322746037107,
+        "high_confidence_wrong_mass": 0.0
+      },
+      "loss": {
+        "group_mass": 0.2115981473041694,
+        "ce_within_class": 1.0868464807202618,
+        "error_rate_within_class": 0.5844025750799765,
+        "high_confidence_wrong_mass": 0.0010733743189883542
+      },
+      "win": {
+        "group_mass": 0.299512963806941,
+        "ce_within_class": 0.8548661063143405,
+        "error_rate_within_class": 0.401773826862044,
+        "high_confidence_wrong_mass": 0.0009963179553822829
+      }
+    },
+    "medium-presence-board-h64-seed1729": {
+      "draw": {
+        "group_mass": 0.4888888888888975,
+        "ce_within_class": 0.5163973708709224,
+        "error_rate_within_class": 0.16495804050767876,
+        "high_confidence_wrong_mass": 0.0
+      },
+      "loss": {
+        "group_mass": 0.2115981473041694,
+        "ce_within_class": 1.0650269871631717,
+        "error_rate_within_class": 0.5760008337215204,
+        "high_confidence_wrong_mass": 0.0
+      },
+      "win": {
+        "group_mass": 0.299512963806941,
+        "ce_within_class": 0.9638027301166963,
+        "error_rate_within_class": 0.4608707126034545,
+        "high_confidence_wrong_mass": 0.0
+      }
+    },
+    "medium-presence-board-h64-seed1730": {
+      "draw": {
+        "group_mass": 0.4888888888888975,
+        "ce_within_class": 0.4529986670299282,
+        "error_rate_within_class": 0.13108131231724932,
+        "high_confidence_wrong_mass": 0.0
+      },
+      "loss": {
+        "group_mass": 0.2115981473041694,
+        "ce_within_class": 1.0194519396378603,
+        "error_rate_within_class": 0.5647515668787187,
+        "high_confidence_wrong_mass": 0.0
+      },
+      "win": {
+        "group_mass": 0.299512963806941,
+        "ce_within_class": 1.1207051697194403,
+        "error_rate_within_class": 0.5370448187665172,
+        "high_confidence_wrong_mass": 0.0
+      }
+    },
+    "medium-presence-board-h64-seed1731": {
+      "draw": {
+        "group_mass": 0.4888888888888975,
+        "ce_within_class": 0.5211709540334141,
+        "error_rate_within_class": 0.20064413527451,
+        "high_confidence_wrong_mass": 0.00023894862604540026
+      },
+      "loss": {
+        "group_mass": 0.2115981473041694,
+        "ce_within_class": 1.0572120968991479,
+        "error_rate_within_class": 0.5333934982476601,
+        "high_confidence_wrong_mass": 0.0
+      },
+      "win": {
+        "group_mass": 0.299512963806941,
+        "ce_within_class": 0.9068092294963738,
+        "error_rate_within_class": 0.5018851873853597,
+        "high_confidence_wrong_mass": 0.0
+      }
+    }
+  },
+  "scope": "reused dev D, intervals descriptive after selection; no test C reading",
+  "test_files_opened": false,
+  "elapsed_seconds": 2.281335167004727,
+  "budget_sources_verified": true,
+  "exact_prefix_replays": 9,
+  "portable_probability_max_error": 3.06974882846589e-07,
+  "portable_metric_max_error": 0.0,
+  "portable_probability_vectors_checked": 38808
+}

@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "experiment_id": "feature-convergence-confirmation-v1",
+  "dataset_manifest_sha256": "53c9831eb1273918db2870a07da33ab0be82384e230f4a6dd8c4059a09f731d1",
+  "test_split": {
+    "path": "test.jsonl",
+    "sha256": "91ec231af1f29ca18d589c4f06815a157d583a32dd63a49f3a5988daf6a5dca0",
+    "bytes": 4285234,
+    "rows": 4684,
+    "games": 144,
+    "groups": 144,
+    "targets": {
+      "draw": 2678,
+      "win": 1084,
+      "loss": 922
+    },
+    "period_rows": {
+      "122406912": 201,
+      "127345664": 212,
+      "133249024": 280,
+      "138213376": 662,
+      "144166912": 286,
+      "151146496": 203,
+      "157130752": 64,
+      "162045952": 157,
+      "166983680": 92,
+      "172945408": 289,
+      "179787776": 264,
+      "185670656": 262,
+      "190645248": 190,
+      "195580928": 208,
+      "201509888": 195,
+      "208424960": 291,
+      "214323200": 122,
+      "219275264": 232,
+      "225252352": 166,
+      "230234112": 308
+    },
+    "piece_count_rows": {
+      "3": 31,
+      "4": 5,
+      "5": 44,
+      "6": 65,
+      "7": 68,
+      "8": 275,
+      "9": 564,
+      "10": 842,
+      "11": 609,
+      "12": 476,
+      "13": 638,
+      "14": 666,
+      "15": 264,
+      "16": 137
+    }
+  },
+  "models": [
+    {
+      "model_id": "f1-h64",
+      "seed": 1729,
+      "directory": "medium-f1-h64-seed1729",
+      "spec": {
+        "input": "full",
+        "hidden": 64,
+        "schema": "jungle-f1-piece-square-context-v1"
+      },
+      "selected_step": 132,
+      "result_sha256": "7aabf86c00b361a450a5691d26cee57543c6f7bd6f2e31446e1b484aaa1e1ebb",
+      "checkpoint_sha256": "266b3371ec39427613d6435a84024f5635c547b7ef2a790806afba84f2022d12",
+      "model_sha256": "536df6064f51c17a29dc25b1deb8729e8b2a9cfd8059fc93dc38878f80c5c4ae"
+    },
+    {
+      "model_id": "f1-h64",
+      "seed": 1730,
+      "directory": "medium-f1-h64-seed1730",
+      "spec": {
+        "input": "full",
+        "hidden": 64,
+        "schema": "jungle-f1-piece-square-context-v1"
+      },
+      "selected_step": 132,
+      "result_sha256": "8b61eaa362983baf2e57d5e8ceec8c373fa5c7ec78f51a54f937b1379feca93d",
+      "checkpoint_sha256": "e5b7a868f722f0075fdcd0c72d290da300ea59f731bb3c40bbf5fd1e4114773a",
+      "model_sha256": "db79c67c928ff55b0ccc24b11cca5625b1fee415c53721c0eb0b3ea5a35edc39"
+    },
+    {
+      "model_id": "f1-h64",
+      "seed": 1731,
+      "directory": "medium-f1-h64-seed1731",
+      "spec": {
+        "input": "full",
+        "hidden": 64,
+        "schema": "jungle-f1-piece-square-context-v1"
+      },
+      "selected_step": 88,
+      "result_sha256": "1bd64318173c2ca6f0ab28e2b9a1dff112f093d8eb73cc28736bd77cbeb3e103",
+      "checkpoint_sha256": "3d836e7f61c1ba90371bdc79df4d0020b0c335c59cff8a8768dc2119e58d2b6b",
+      "model_sha256": "98d2a0b149d435075f056a139976554de584d5e3a9a052ec2b55a33da99821d9"
+    },
+    {
+      "model_id": "presence-h64",
+      "seed": 1729,
+      "directory": "medium-presence-h64-seed1729",
+      "spec": {
+        "input": "presence",
+        "hidden": 64,
+        "schema": "jungle-f1-piece-square-context-v1"
+      },
+      "selected_step": 1024,
+      "result_sha256": "8237884e5c5a26718b93b477c868fa1332987325f3382601672aa82bab55032e",
+      "checkpoint_sha256": "46c39647cdc2436fd2e07445b5f61d77a5ccc958ae5844a8294a99e81ce37e1e",
+      "model_sha256": "4c5eb94beacb0ac1a7610dbf8e8981c5343cbb5c2069bcd3bb680a6234f55e39"
+    },
+    {
+      "model_id": "presence-h64",
+      "seed": 1730,
+      "directory": "medium-presence-h64-seed1730",
+      "spec": {
+        "input": "presence",
+        "hidden": 64,
+        "schema": "jungle-f1-piece-square-context-v1"
+      },
+      "selected_step": 384,
+      "result_sha256": "403e7180a095b398cfa43adbafe1adce76c7d8ba78d649d9eae57d5ac1a68528",
+      "checkpoint_sha256": "52fa3c6e82d9ac8a6b623c6a3262a3b5f65bc3293dee7d4f69a03e1c41a8a453",
+      "model_sha256": "b744fce9da232c28b9ed372cc0d5c06c95ed07c80c9a82107543262d293d0069"
+    },
+    {
+      "model_id": "presence-h64",
+      "seed": 1731,
+      "directory": "medium-presence-h64-seed1731",
+      "spec": {
+        "input": "presence",
+        "hidden": 64,
+        "schema": "jungle-f1-piece-square-context-v1"
+      },
+      "selected_step": 384,
+      "result_sha256": "3ec330cf01e3ad260a78ae6bf62d039dc3a87cee4f4b8834696487786110bb4a",
+      "checkpoint_sha256": "06d12843163d002a8753b092548707ebc7ee362d503a24a5e2b42faa92ef79df",
+      "model_sha256": "ec53b395f4e17968621290fa39de4b37800bae0ffe3405af2af7ac44ff800e82"
+    },
+    {
+      "model_id": "presence-board-h64",
+      "seed": 1729,
+      "directory": "medium-presence-board-h64-seed1729",
+      "spec": {
+        "input": "presence_board",
+        "hidden": 64,
+        "schema": "jungle-f1-piece-square-context-v1"
+      },
+      "selected_step": 3072,
+      "result_sha256": "0c4220e4efb0fd1a304f7f6ceeece304353732c2d8a85a4fe4f05e7950e6151a",
+      "checkpoint_sha256": "8ac59a41143cbe1badc6a36d2acdf2f9a49ba02b032fed728aed5b505514f443",
+      "model_sha256": "c30ac6798d7b7f47c846b8baf7ad732363563268ad8f26af849d5c8c02bbd04e"
+    },
+    {
+      "model_id": "presence-board-h64",
+      "seed": 1730,
+      "directory": "medium-presence-board-h64-seed1730",
+      "spec": {
+        "input": "presence_board",
+        "hidden": 64,
+        "schema": "jungle-f1-piece-square-context-v1"
+      },
+      "selected_step": 1536,
+      "result_sha256": "55723cf5a1aa0ef2b59399b688cb0d06eac0518433d9de719a1a876703414683",
+      "checkpoint_sha256": "69d30836f4ee22670cf2e47dce38ea3923d5934540ebd434610d4c46f503506f",
+      "model_sha256": "df1c6e21f278537db10e485f7385557e55378d0c854883f84ee1652f053e4b65"
+    },
+    {
+      "model_id": "presence-board-h64",
+      "seed": 1731,
+      "directory": "medium-presence-board-h64-seed1731",
+      "spec": {
+        "input": "presence_board",
+        "hidden": 64,
+        "schema": "jungle-f1-piece-square-context-v1"
+      },
+      "selected_step": 3072,
+      "result_sha256": "ef5830d9471b6eee6e83f97d56037ce570187539d0d9af09e4d4e989121e4746",
+      "checkpoint_sha256": "151c358a0a7724744bd63276e8bc644d3a74d96ded88581b00a1f692a924b918",
+      "model_sha256": "988a8340d22fbc69df57a3b73930276d8db2a07b11135a3bd7ebcdf64f2abb6e"
+    }
+  ],
+  "training_result_sha256": "2291c26277724dc6e2dd6c778ee56ae1964c47299e2697e027d3bb527ec476c1",
+  "training_verification_sha256": "eadada54ea03eff7e7ab858a67859566f10743d65ea32582ad788809ba80ce79",
+  "confirmation": {
+    "primary_metric": "equal_group_cross_entropy",
+    "secondary_metrics": [
+      "cross_entropy",
+      "accuracy",
+      "brier_sum_3_classes"
+    ],
+    "primary_comparisons": [
+      [
+        "presence-h64",
+        "f1-h64"
+      ],
+      [
+        "presence-board-h64",
+        "f1-h64"
+      ]
+    ],
+    "secondary_comparisons": [
+      [
+        "presence-board-h64",
+        "presence-h64"
+      ]
+    ],
+    "bootstrap": {
+      "resamples": 10000,
+      "seed": 2632,
+      "unit": "paired connected-component losses averaged over the three fixed seeds",
+      "family_indices": [
+        124,
+        9874
+      ],
+      "descriptive_indices": [
+        249,
+        9749
+      ]
+    },
+    "decision": "report both primary effects; both upper 97.5% bounds below zero supports both presence variants under approximate Bonferroni family coverage; otherwise record mixed or inconclusive evidence",
+    "baselines": [
+      "uniform",
+      "medium_row_prior",
+      "medium_group_prior"
+    ],
+    "diagnostics": [
+      "class win/loss/draw",
+      "group_rows 001-016/017-064/065+"
+    ],
+    "stop": "after first frozen C evaluation and saved-prediction audit, close this research batch regardless of result; no C-driven retraining"
+  },
+  "no_retraining": true
+}
