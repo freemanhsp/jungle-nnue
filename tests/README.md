@@ -71,3 +71,5 @@ Pikafish迁移：设置PYTHONPATH=src后，分别用虚拟环境Python运行 uni
 F2 捕获与索引：`.venv/bin/python -B -m unittest discover -s tests -p 'test_capture_features.py' -v`。四个标准库用例验证来源规则的独立分支、旗标去重/索引和方向转换。可选真实来源差分用 `python3 -B scripts/check_capture_reference.py artifacts/data/katago-none-development-v1/prepared --output artifacts/runs/f2-development/new-capture-check`，需本机 C++17 编译器及固定快照；不联网、不修改来源。当前 Mac 的 5,568 个棋盘/367,524 个异方捕获对检查通过；编译检查不加入默认回归，范围见 [规范](../docs/specs/potential-captures.md)。
 
 F2 模型：`.venv/bin/python -B -m unittest discover -s tests -p 'test_f2_model.py' -v`。一个小用例验证新增旗标索引/32 项 padding 的稠密对照、F2 断点/JSON 恢复与混用模型 schema 拒绝。共享训练接口修改后，原 F1 特征及两项模型测试已回归通过；九次真实开发训练单独运行并保留结果，不加入默认回归。
+
+棋盘信号诊断：设置PYTHONPATH=src后，用虚拟环境Python运行 unittest discover，pattern为 test_signal_diagnostics.py。三个用例覆盖gain1原版梯度兼容、手算分支尺度、观测对训练/RNG的隔离与部分小批次/选点。真实15次短实验独立运行，见 [计划](../docs/experiments/pikafish-signal/plan.md)。

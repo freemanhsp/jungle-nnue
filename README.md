@@ -24,6 +24,7 @@
 - [Pikafish 完整执行链路与斗兽棋迁移](docs/references/pikafish-strategy.md)
 - [Pikafish特征与网络迁移：39次训练及独立评价结果](docs/experiments/pikafish-adaptation/results.md)
 - [60次稳定性探索：分档、共享、正则与学习曲线](docs/experiments/pikafish-stability/results.md)
+- [棋盘分支尺度与早期训练诊断](docs/experiments/pikafish-signal/README.md)
 - [后续思路与完整实验背景：供无上下文AI独立复审](docs/experiments/independent-review.md)
 - [单/双视角与全量/增量计算对照](docs/experiments/incremental-comparison/README.md)
 - [增量实际结果：首层节省与完整路径成本](docs/experiments/incremental-comparison/results.md)

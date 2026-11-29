@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "experiment_id": "pikafish-signal-v1",
+  "allowed_splits": [
+    "train",
+    "dev"
+  ],
+  "dataset_manifest_sha256": "8a8c37f534ba439865ce34de75f7cf0e1bbb27f3e170848f3589d3d06ca48d70",
+  "seeds": [
+    1729,
+    1730,
+    1731
+  ],
+  "training": {
+    "batch_size": 256,
+    "learning_rate": 0.003,
+    "threads": 2,
+    "evaluation_batch_size": 512,
+    "checkpoints": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      24,
+      32,
+      44,
+      66,
+      88,
+      132
+    ],
+    "coarse_checkpoints": [
+      0,
+      44,
+      88,
+      132
+    ],
+    "probe_seed": 6281,
+    "probe_rows": 1024
+  },
+  "models": [
+    {
+      "id": "f1",
+      "legacy_model_id": "f1",
+      "gain": 1,
+      "spec": {
+        "features": {
+          "relations": "none",
+          "position_buckets": false,
+          "mirror": false
+        },
+        "architecture": "single",
+        "hidden": 64,
+        "tail": 16,
+        "heads": 1
+      },
+      "parameter_count": 65859
+    },
+    {
+      "id": "single",
+      "legacy_model_id": "combo_tail",
+      "gain": 1,
+      "spec": {
+        "features": {
+          "relations": "both",
+          "position_buckets": true,
+          "mirror": true
+        },
+        "architecture": "pika_tail",
+        "hidden": 64,
+        "tail": 16,
+        "heads": 1
+      },
+      "parameter_count": 2365283
+    },
+    {
+      "id": "single-gain80",
+      "legacy_model_id": "combo_tail",
+      "gain": 80,
+      "spec": {
+        "features": {
+          "relations": "both",
+          "position_buckets": true,
+          "mirror": true
+        },
+        "architecture": "pika_tail",
+        "hidden": 64,
+        "tail": 16,
+        "heads": 1
+      },
+      "parameter_count": 2365283
+    },
+    {
+      "id": "full",
+      "legacy_model_id": "combo_full",
+      "gain": 1,
+      "spec": {
+        "features": {
+          "relations": "both",
+          "position_buckets": true,
+          "mirror": true
+        },
+        "architecture": "pika_tail",
+        "hidden": 64,
+        "tail": 16,
+        "heads": 16
+      },
+      "parameter_count": 2391728
+    },
+    {
+      "id": "full-gain80",
+      "legacy_model_id": "combo_full",
+      "gain": 80,
+      "spec": {
+        "features": {
+          "relations": "both",
+          "position_buckets": true,
+          "mirror": true
+        },
+        "architecture": "pika_tail",
+        "hidden": 64,
+        "tail": 16,
+        "heads": 16
+      },
+      "parameter_count": 2391728
+    }
+  ],
+  "legacy_results": [
+    {
+      "model_id": "f1",
+      "seed": 1729,
+      "path": "artifacts/runs/pikafish-adaptation/v1/f1-seed1729/result.json",
+      "sha256": "46cb2cc16be97490c7b6f381b7bee0875d760ebad0932e51e7b775ff9fa525b1"
+    },
+    {
+      "model_id": "f1",
+      "seed": 1730,
+      "path": "artifacts/runs/pikafish-adaptation/v1/f1-seed1730/result.json",
+      "sha256": "6b31039e8d0d0a7b73336e5660e2c6feca58b8b86c76c0cded74a8af68d86640"
+    },
+    {
+      "model_id": "f1",
+      "seed": 1731,
+      "path": "artifacts/runs/pikafish-adaptation/v1/f1-seed1731/result.json",
+      "sha256": "066e24e2007099ed17ead2a39b7b0f4d2b13b1761f8e32654606bcf47550a738"
+    },
+    {
+      "model_id": "combo_tail",
+      "seed": 1729,
+      "path": "artifacts/runs/pikafish-adaptation/v1/combo_tail-seed1729/result.json",
+      "sha256": "33786d590b5be8bef8414bfa78cb6ed6bdb993821d705ee4c6e84790a4dc7da3"
+    },
+    {
+      "model_id": "combo_tail",
+      "seed": 1730,
+      "path": "artifacts/runs/pikafish-adaptation/v1/combo_tail-seed1730/result.json",
+      "sha256": "8f3da79f184b06d8a068978dc7a32fd8f20aca15e7df329c25d648950eed7ecb"
+    },
+    {
+      "model_id": "combo_tail",
+      "seed": 1731,
+      "path": "artifacts/runs/pikafish-adaptation/v1/combo_tail-seed1731/result.json",
+      "sha256": "ca117f517edf207de82960a33ae0643fa79ea0ae14a50b52cc32e1c7f8556e94"
+    },
+    {
+      "model_id": "combo_full",
+      "seed": 1729,
+      "path": "artifacts/runs/pikafish-adaptation/v1/combo_full-seed1729/result.json",
+      "sha256": "6bbee387da1e2e1ef46dd31f5fe1a822b7420737682e2c1c8434287dd54ceb5b"
+    },
+    {
+      "model_id": "combo_full",
+      "seed": 1730,
+      "path": "artifacts/runs/pikafish-adaptation/v1/combo_full-seed1730/result.json",
+      "sha256": "e748bb68dd857e35c42b6f71cec2aa78e8c7bd6e87bc93b0d33f08e7878a9513"
+    },
+    {
+      "model_id": "combo_full",
+      "seed": 1731,
+      "path": "artifacts/runs/pikafish-adaptation/v1/combo_full-seed1731/result.json",
+      "sha256": "f0f3e595d3fb568ccfbe892c2f6b83f114cb2a4ffc3a49b9453ee23be4ad20ac"
+    }
+  ]
+}
