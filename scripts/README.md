@@ -6,6 +6,8 @@
 
 `run_standard_teacher_subset.py`在原主批成本停止后，按另行提交的v2元信息子包运行/分析/复核；复用原试跑，不改旧协议或按标签挑样本。
 
+`check_standard_teacher_stability.py`对已观察差最大的三对补充32档评分，verify只复核已保存输出/预算换方与排序。属于探索性诊断，预算和入口见同一方案。
+
 `run_teacher_interface.py`离线构建本地V201原生桥、核对完整状态并运行有界GPU试跑；`verify_teacher_interface.py`只复核已保存输入/输出，包含0018认输PV验证修复的单次恢复入口。资源、预算与Mac限制见[结果](../docs/experiments/teacher-interface/results.md)。
 
 `run_cnn_matches.py`按已提交配置分probe/matches执行冻结CNN的前向/成本与12局共同搜索，`verify_cnn_matches.py`用独立规则/PV/终局证明复核；不训练或重新读取D/E。实际完整两层结果与复现命令见[报告](../docs/experiments/cnn-common-search/results.md)和[方案](../docs/experiments/cnn-common-search/plan.md)。

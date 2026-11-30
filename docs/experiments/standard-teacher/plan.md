@@ -33,3 +33,10 @@ python3 -B -S scripts/run_standard_teacher_subset.py verify
 ```
 
 完整生成/试跑复核只运行一次；子包再以全起终点规则复核追加61请求及原试跑响应、PV与标签，不重新调用教师。单独一项子包测试检查所有锚点保留/仅预定进度的备选评分，避免按观察标签筛选。
+
+同日子包执行后新增小型预算诊断：18对同子力分支的64档差中，最大三对另取32档，合计6个新增请求，60秒封顶。它们按已观察分数选择，明确为探索性稳定性诊断，不称独立确认；不重算64档，不改变原6状态的元信息稳定性试跑。总教师时间与文件仍在原660秒/50MB包络内。新增standard_teacher_stability.py及薄入口只组装既有教师与独立复核函数，真实保存输出核验替代重复的转发/算术单元用例。
+
+```sh
+python3 -B -S scripts/check_standard_teacher_stability.py run
+python3 -B -S scripts/check_standard_teacher_stability.py verify
+```

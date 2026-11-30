@@ -1,0 +1,14 @@
+{
+  "schema": "jungle-standard-teacher-stability-v3",
+  "date": "2026-12-01",
+  "inputs": {
+    "subset_protocol": {"path": "configs/experiments/standard-teacher-subset-v2.json", "sha256": "9818b421d2fe88224700886e7d6da7c9f448fbcda84877e54f67e0bf6a7cb579"},
+    "analysis": {"path": "artifacts/runs/standard-teacher/v2/analysis.json", "sha256": "7d28c65c0bf1ad6590b8e1325051acea2a9aa85b3534fe23f4b74a4c97f679e8"},
+    "verification": {"path": "artifacts/runs/standard-teacher/v2/verification.json", "sha256": "2a9d1368a494556d7f776b8f401f2ceca28b256e709a6f27c21ff58ec0063a31"}
+  },
+  "pairs": 3,
+  "visits_per_stage": 32,
+  "seconds": 60,
+  "output": "artifacts/runs/standard-teacher/v3",
+  "scope": "six new requests for top-three observed branch gaps; exploratory budget stability, no new labels selected for training; within original 660s total teacher and 50MB artifact envelope"
+}
