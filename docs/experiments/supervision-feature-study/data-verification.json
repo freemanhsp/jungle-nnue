@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "dataset_manifest_sha256": "f9187cdc84fa83189c3d398841882555b2d2ef50347e0a5beaf0c65c2ab6733c",
+  "verified_rows": 50553,
+  "graph_edges": 52153,
+  "numeric_normalization_max_error": 0,
+  "npz_reread": false,
+  "model_inference": false,
+  "e_quality_analysis": false,
+  "split_groups": {
+    "train": 968,
+    "dev": 135,
+    "e": 446
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "experiment_date": "2026-11-30",
+  "dataset_manifest_sha256": "f9187cdc84fa83189c3d398841882555b2d2ef50347e0a5beaf0c65c2ab6733c",
+  "previous_result_sha256": "2291c26277724dc6e2dd6c778ee56ae1964c47299e2697e027d3bb527ec476c1",
+  "prediction_files": [
+    {
+      "path": "artifacts/runs/feature-convergence/budget-v1/medium-f1-h64-seed1729/dev-selected.jsonl.gz",
+      "sha256": "501626fadbe3c3987408934b7b286442d29b3737ba3cf127d06f38e02417bc78"
+    },
+    {
+      "path": "artifacts/runs/feature-convergence/budget-v1/medium-f1-h64-seed1730/dev-selected.jsonl.gz",
+      "sha256": "50194664ebe5268039c5a6257ae5430098904bddf7cdcf3b93fdba785b1a6def"
+    },
+    {
+      "path": "artifacts/runs/feature-convergence/budget-v1/medium-f1-h64-seed1731/dev-selected.jsonl.gz",
+      "sha256": "12bfff1fedd91b98e16d73b18eee332ed3860bb5944a5d782351bfd648ea549f"
+    }
+  ],
+  "axes": {
+    "all": {
+      "supported_inventory_stratum_buckets": 33,
+      "rows": 966,
+      "groups": 48,
+      "D_group_mass": 0.22266120922013016,
+      "within_bucket_teacher_wl_sd": 0.18155261862067337,
+      "f1_seed_mean_hard_wl_mse": 0.22891647282129385
+    },
+    "source": {
+      "supported_inventory_stratum_buckets": 6,
+      "rows": 148,
+      "groups": 8,
+      "D_group_mass": 0.04532345679012346,
+      "within_bucket_teacher_wl_sd": 0.08276940895278499,
+      "f1_seed_mean_hard_wl_mse": 0.0630281362438492
+    },
+    "phase": {
+      "supported_inventory_stratum_buckets": 47,
+      "rows": 762,
+      "groups": 48,
+      "D_group_mass": 0.18949264469683627,
+      "within_bucket_teacher_wl_sd": 0.1290621029105112,
+      "f1_seed_mean_hard_wl_mse": 0.17461428436690024
+    },
+    "utility_context": {
+      "supported_inventory_stratum_buckets": 23,
+      "rows": 821,
+      "groups": 33,
+      "D_group_mass": 0.18269670753644243,
+      "within_bucket_teacher_wl_sd": 0.1521291190581136,
+      "f1_seed_mean_hard_wl_mse": 0.1484140008209005
+    },
+    "joint": {
+      "supported_inventory_stratum_buckets": 4,
+      "rows": 22,
+      "groups": 4,
+      "D_group_mass": 0.01407209348385819,
+      "within_bucket_teacher_wl_sd": 0.007578870331161483,
+      "f1_seed_mean_hard_wl_mse": 0.008327111018316518
+    },
+    "exact_context": {
+      "supported_inventory_stratum_buckets": 0,
+      "rows": 0,
+      "groups": 0,
+      "D_group_mass": 0,
+      "within_bucket_teacher_wl_sd": null,
+      "f1_seed_mean_hard_wl_mse": null
+    }
+  },
+  "model_inference": false,
+  "new_training": false,
+  "e_opened": false,
+  "interpretation": "same signed inventory with distinct boards and >=2 components; weighted variance is positional clue, not causal proof or sibling move ranking; coarse strata do not equate all inputs",
+  "provenance": {
+    "git_head": "7e15625bff99d6a83d060cade5d9061fca098c00",
+    "git_dirty": true,
+    "module_sha256": "7e11263efe2ce42c0047544d13cc7e6e428601a738d90b0ff24c3a3f1a6367c2",
+    "scope": "saved D diagnostic executed during implementation; no new model inference, selection or E reading"
+  }
+}
