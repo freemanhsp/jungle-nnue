@@ -1,0 +1,73 @@
+{
+  "independent_audits": 14,
+  "replayed_turns": 486,
+  "pv_halfmoves": 303,
+  "batch_sha256": "8e7a773bc5f216b5aef54d4fd2ee75f2fcf9798542b7dc1ec5865c1decec9d02",
+  "elapsed_seconds": 30.383302875008667,
+  "gpu": true,
+  "comparisons": [
+    {
+      "id": "path0-random-ply16",
+      "max_label_delta": 0.0,
+      "root_seconds": 2.668529249,
+      "recommend_seconds": 3.4095592919999995,
+      "recommend_action": {
+        "kind": "move"
+      }
+    },
+    {
+      "id": "path0-random-ply64",
+      "max_label_delta": 0.0,
+      "root_seconds": 2.145134792,
+      "recommend_seconds": 3.327164626,
+      "recommend_action": {
+        "kind": "move"
+      }
+    },
+    {
+      "id": "path0-random-ply16-alt0",
+      "max_label_delta": 0.0,
+      "root_seconds": 2.6091655830000002,
+      "recommend_seconds": 3.830474667,
+      "recommend_action": {
+        "kind": "move"
+      }
+    },
+    {
+      "id": "path3-hand-epsilon-ply64",
+      "max_label_delta": 0.0,
+      "root_seconds": 2.1463636249999998,
+      "recommend_seconds": 3.790544501,
+      "recommend_action": {
+        "kind": "move"
+      }
+    },
+    {
+      "id": "deep-deep-opening0-swap1-turn82",
+      "max_label_delta": 0.0,
+      "root_seconds": 2.3155131659999997,
+      "recommend_seconds": 2.9862696669999997,
+      "recommend_action": {
+        "kind": "move"
+      }
+    },
+    {
+      "id": "near-no-capture-limit",
+      "max_label_delta": 0.0,
+      "root_seconds": 0.126255458,
+      "recommend_seconds": 0.126260001,
+      "recommend_action": {
+        "kind": "move"
+      }
+    },
+    {
+      "id": "draw-count-limit",
+      "max_label_delta": 0.0,
+      "root_seconds": 0,
+      "recommend_seconds": 0,
+      "recommend_action": null
+    }
+  ],
+  "root_max_seconds": 2.668529249,
+  "recommend_max_seconds": 3.830474667
+}

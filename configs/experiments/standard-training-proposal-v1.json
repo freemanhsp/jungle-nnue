@@ -1,0 +1,86 @@
+{
+  "schema": "jungle-standard-teacher-training-proposal-v1",
+  "record_date": "2026-12-01",
+  "status": "pending-user-review",
+  "inputs": {
+    "manifest": {
+      "path": "artifacts/runs/standard-dataset/v1/prepared/manifest.json",
+      "sha256": "10e89e2b3499f3e18a358fef54e79704662b86701955b5ef6e39df0b3ecb10c0"
+    },
+    "audit": {
+      "path": "artifacts/runs/standard-dataset/v1/audit.json",
+      "sha256": "d96303fed90a165847bc8ce9f5a53900c3fd1f8e2055421e409a3ff3609c4d1f"
+    },
+    "additional_audit": {
+      "path": "artifacts/runs/standard-dataset/v1/additional-audit.json",
+      "sha256": "7c03803fcbe5c0f911d86ff8defe1841ed51986baa0f2de6c6e6a8176fbfec43"
+    },
+    "input_check": {
+      "path": "artifacts/runs/standard-dataset/v1/input-check.json",
+      "sha256": "85805384c42a8ac2b442f9ec63c62d677163b4cf8e4ac78106a1f877922cfb59"
+    },
+    "decisions": {
+      "path": "artifacts/runs/standard-dataset/v1/prepared/decisions.json",
+      "sha256": "12e4c88ea0823a52040b3d0135fea8f4bc8847cfd25fc8071132ecb51f6d6da1"
+    },
+    "code0": {
+      "path": "src/jungle_nnue/standard_training.py",
+      "sha256": "c066e71566dc5c7d8622449b15395f34ae69017551cb412ba80a0431048ff176"
+    },
+    "code1": {
+      "path": "src/jungle_nnue/data/standard_training_inputs.py",
+      "sha256": "ce5270d9373c4f0c58d6ad84f0ecf73e16fe09bb63c40051a1f8184ccf23093d"
+    },
+    "code2": {
+      "path": "src/jungle_nnue/supervision_training.py",
+      "sha256": "8c1e555df370eefb6ab21165301e852284483847d93092172ecb3f7bab34d481"
+    },
+    "code3": {
+      "path": "src/jungle_nnue/training.py",
+      "sha256": "fdfb6c1135f5360c010c27969a38ab1ecbf04ae4976f1c5951c3a18159effaf6"
+    },
+    "code4": {
+      "path": "src/jungle_nnue/model.py",
+      "sha256": "fbc1c574a484d75eba9269104e7f3b3747feafa495a910d007c6ec7ac3e44c26"
+    },
+    "code5": {
+      "path": "src/jungle_nnue/features.py",
+      "sha256": "275e2e97a961d0ec1183c4af641ef06850a2970ddec4e33ee2a1874fba5cf633"
+    },
+    "code6": {
+      "path": "src/jungle_nnue/captures.py",
+      "sha256": "04b9effaa37cabd04f7405c12352a3c69a3dc1d5205ff0faa94fd4bb6f29c2c4"
+    }
+  },
+  "conditions": [
+    "presence-h64",
+    "f1-h64",
+    "shared-h64",
+    "capacity-f1-h72"
+  ],
+  "seeds": [
+    1729,
+    1730,
+    1731
+  ],
+  "training": {
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "checkpoints": [
+      0,
+      16,
+      32,
+      64,
+      128,
+      256,
+      512
+    ]
+  },
+  "limits": {
+    "seconds": 600,
+    "artifact_bytes": 1000000000
+  },
+  "output": "artifacts/runs/standard-training/v1",
+  "selection": "dev equal-component teacher KL, earliest strict minimum; no confirmation reads",
+  "initialization": "shared piece vectors expanded to positions, zero additional relations, common H64 trunk and initial function"
+}

@@ -1,0 +1,24 @@
+{
+  "response_count": 560,
+  "independent_generation_turns": 4592,
+  "certified_replayed_turns": 56882,
+  "independent_pv_halfmoves": 11070,
+  "rows_audited": 548,
+  "gates": {
+    "components": true,
+    "labeled_rows": true,
+    "decision_groups": true,
+    "position_discrimination": true,
+    "sparse_coverage": true,
+    "complete_terminal_coverage": true,
+    "local_budget_stability": true,
+    "split_and_history_audit": true,
+    "new_training_not_started": true
+  },
+  "ready_for_user_review": true,
+  "manifest_sha256": "10e89e2b3499f3e18a358fef54e79704662b86701955b5ef6e39df0b3ecb10c0",
+  "protocol_sha256": "7d4c67732d8c363c74db11c51bff866a0923d46d174f78bd8f5914bf95887b26",
+  "new_training": false,
+  "confirmation_teacher_scored": false,
+  "confirmation_candidate_predicted": false
+}

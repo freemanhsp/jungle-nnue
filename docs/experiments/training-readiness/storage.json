@@ -1,0 +1,28 @@
+{
+  "record_date": "2026-12-01",
+  "new_artifact_bytes": {
+    "teacher_v2": 44357035,
+    "dataset": 7035762
+  },
+  "new_total_bytes": 51392797,
+  "all_data_and_runs_bytes": {
+    "data": 2236090700,
+    "runs": 8417456350
+  },
+  "total_data_and_runs_bytes": 10653547050,
+  "tracked_evidence_sha256": {
+    "generation.json": "f9d01fafcc90cc7fbb15185e34d1cdc74d2a64c6a927e38429d59f7898c52e93",
+    "preparation.json": "2ad796990ee33d61c3c5c0838c393dfaa24dd4ed64c0716963115315e3cbd8cc",
+    "audit.json": "d96303fed90a165847bc8ce9f5a53900c3fd1f8e2055421e409a3ff3609c4d1f",
+    "additional-audit.json": "7c03803fcbe5c0f911d86ff8defe1841ed51986baa0f2de6c6e6a8176fbfec43",
+    "input-check.json": "85805384c42a8ac2b442f9ec63c62d677163b4cf8e4ac78106a1f877922cfb59",
+    "stability.json": "2e4fb648195e73ebf1f4ff59b8cd012f2267c314c348dfdb40b6794d84c4c6e6",
+    "cost-gate.json": "0994f6b89be7ee29fe200e70a1efadb7ca8738562f7fac9e5fa6873f30d0e5d5",
+    "coverage-analysis.json": "f12410736385ca0bc204f91d9b17b8a6754adfa3b919e627f07af8919fa1e980",
+    "manifest.json": "10e89e2b3499f3e18a358fef54e79704662b86701955b5ef6e39df0b3ecb10c0",
+    "teacher-pilot.json": "a7800edbb17f985107c30864fb3ca630a1984664f26135273f2613484c6d049e",
+    "teacher-inspect.json": "0d77edb8117d326ebde104c41a6f4519e0bede2c780b1d9dc3741217134d8c01"
+  },
+  "training_steps": 0,
+  "large_files_in_git": false
+}

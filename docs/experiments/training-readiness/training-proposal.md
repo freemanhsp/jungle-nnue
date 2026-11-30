@@ -17,7 +17,7 @@
 
 主指标为KL：学生分布相对教师分布的额外误差，完美拟合教师时为0。同时保存软CE及教师熵、W−L效用MSE，并在非终局、效用差≥0.05的决策组报告选着遗憾与排序。子状态已换方，比较走法时使用子P(负)−P(胜)；预测并列按各并列走法的平均真实教师效用计分。教师不是胜负真值，不能用KL推出普通人棋力。
 
-配置为configs/experiments/standard-training-proposal-v1.json，入口为scripts/run_standard_training.py。上限10分钟CPU时间、1GB产物；实际断点、曲线、独立NumPy概率、浮点导出及哈希落入artifacts/runs/standard-training/v1。训练入口复用既有fit，不读取确认文件；准备阶段只检查初始化/输入/度量，没有执行优化循环。完整断点恢复和训练曲线需在获准后的首轮验收。
+配置为configs/experiments/standard-training-proposal-v1.json，入口为scripts/run_standard_training.py。CPU2线程、总运行上限10分钟、1GB产物；实际断点、曲线、独立NumPy概率、浮点导出及哈希落入artifacts/runs/standard-training/v1。训练入口复用既有fit，不读取确认文件；准备阶段只检查初始化/输入/度量，没有执行优化循环。完整断点恢复和训练曲线需在获准后的首轮验收。
 
 本轮确认材料规模仅4盘/4分量，开发也只有4分量，适合筛查路线，无法支撑细小差值的稳健论文结论。下一阶段在全部权重冻结后，另冻一次确认教师评分/局面选择评价及共同搜索对局协议。若该轮仍出现纯子力较好、位置过拟合或关系不改善，应保留失败结果，先分析数据覆盖与预算，不马上再加深层、多头和大型Pikafish组合。
 

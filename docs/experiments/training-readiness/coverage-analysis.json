@@ -1,0 +1,42 @@
+{
+  "manifest_sha256": "10e89e2b3499f3e18a358fef54e79704662b86701955b5ef6e39df0b3ecb10c0",
+  "nonterminal_decision_groups": 120,
+  "nonterminal_gap_ge_0.05": 40,
+  "nonterminal_gap_ge_0.1": 33,
+  "same_inventory_nonterminal_groups": 111,
+  "same_inventory_gap_ge_0.05": 37,
+  "same_inventory_gap_ge_0.1": 31,
+  "added_recommendation_nonterminal_groups": 105,
+  "recommendation_more_than_0.05_below_best": 0,
+  "root_vs_best_child_median_delta": 0.0008615463710026482,
+  "root_vs_best_child_max_delta": 0.10268924899665755,
+  "complete_state_duplicates_within_episodes": 25,
+  "label_class_counts_by_split": {
+    "train": {
+      "draw": 176,
+      "loss": 79,
+      "win": 144
+    },
+    "dev": {
+      "draw": 25,
+      "win": 52,
+      "loss": 25
+    }
+  },
+  "interpretation": "development diagnostics only; same inventory excludes terminal children; recommendation comparisons concern newly added recommendations only",
+  "nonterminal_rows": 501,
+  "unique_nonterminal_complete_states": 496,
+  "nonterminal_state_aliases": 5,
+  "anchor_action_counts": {
+    "move": 140,
+    "terminal": 20
+  },
+  "all_recommendation_nonterminal_groups": 120,
+  "all_recommendation_gap_over_0.05": 0,
+  "all_recommendation_max_regret": 0.012349877437435541,
+  "all_native_action_counts": {
+    "move": 140,
+    "terminal": 47,
+    "source": 373
+  }
+}

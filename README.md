@@ -2,6 +2,8 @@
 
 更新日期：2026-12-01。
 
+最新[新一轮训练前验收清单](docs/experiments/training-readiness/review-checklist.md)已完成：24盘完整比赛、548教师标签；排除终局后训练399/开发102行，另4盘确认未评分。37组同子力非终局备选有明显效用差，6组预算排序及560响应独立复核通过。四模型训练入口/提案已准备，优化步数0；按用户要求等待评审，再决定启动。
+
 最新[标准开局分支教师核验](docs/experiments/standard-teacher/results.md)已完成：91可达状态/67标签/79响应复核通过，同子力分支有位置差，三对预算排序保持；覆盖/分组尚不足直接训练。完整包约27.37MB忽略，下一步完善多策略采集与隔离，无新权重。
 
 最新[外部教师完整状态接口](docs/experiments/teacher-interface/results.md)与[冻结CNN共同搜索](docs/experiments/cnn-common-search/results.md)已完成：原V201本机可运行；CNN75状态前向与12局完整两层复核通过，对手工4和、对F1为3和1负，尚未确认架构棋力优势。下一候选先核验新标准开局分支与固定教师监督的小包，不重用旧E继续选择。
@@ -18,6 +20,7 @@
 
 ## 从这里开始
 
+- [新一轮训练前清单：已做什么、检查结果、限制和待评审提案](docs/experiments/training-readiness/review-checklist.md)
 - [冻结CNN实战对照：结果、教师参照与下一步](docs/experiments/cnn-common-search/results.md)
 - [外部教师新完整状态：原生接口、计步/历史和成本](docs/experiments/teacher-interface/results.md)
 - [完整深度诊断结果：搜索截断、镜像不一致与下一步](docs/experiments/fixed-depth-decisions/results.md)

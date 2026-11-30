@@ -2,6 +2,8 @@
 
 更新日期：2026-12-01。
 
+[新标准完整对局教师数据](standard-teacher-dataset.md)规定24盘、多策略/分支、公开前缀例外、整盘/历史族隔离、固定根WLD与非终局优化权重。0021已通过准备门槛，实际[清单](../experiments/training-readiness/review-checklist.md)等待用户评审，无新训练。
+
 [标准开局分支教师试验包](standard-teacher-pilot.md)规定完整可达历史、候选/镜像/关联、缺失标签、WLD换方、32/64预算变化与分支差；当前只做开发可行性，不建新训练划分。
 
 [外部教师完整状态接口](teacher-interface.md)记录V201原生桥、两阶段转换、计数/历史、WLD视角、来源认输分支及当前Mac/根认输限制。冻结小CNN复用既有22平面和共同搜索契约，实际对局见[0019](../experiments/cnn-common-search/results.md)。

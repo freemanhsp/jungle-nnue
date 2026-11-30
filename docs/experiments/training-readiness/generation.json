@@ -1,0 +1,69 @@
+{
+  "git_head": "6f375c3c9cbd5993b058008c163e127a1d6da64a",
+  "protocol_sha256": "9f315f80c32c28f48d8859d62c468c84ce46af8a8090d02646fec98e563f163f",
+  "code_sha256": {
+    "src/jungle_nnue/data/standard_dataset.py": "25338b0ca034d738e927989776d02f4fb3ee6574dcdce77644a7c34af659bb95",
+    "src/jungle_nnue/data/standard_dataset_audit.py": "28d5bde404dd70eba68f8ee8379cd7c7c9e41c868443390b1ffb7df1ba4cfc3e",
+    "src/jungle_nnue/engine/__init__.py": "8f8a63ff4a6854fa5330587653d545c3e4b0885b31f899aaaa6c27964429df52",
+    "src/jungle_nnue/engine/cnn.py": "ca668c63090794be3cec86dcc353f5a85a5694a5ffca004d7c28140b60cf7951",
+    "src/jungle_nnue/engine/cnn_match.py": "4a05c20818eb363138202a8a0e3a212dd198ab3cf6d19ed0ec10be6dd017215d",
+    "src/jungle_nnue/engine/cnn_match_verification.py": "b69085bd6727859e26ea72ab8363132fef91f53c3479f4c12befa773bd6b8dff",
+    "src/jungle_nnue/engine/context.py": "284374bad1671a9f7ec01411c4313ebe61a8eed2cc71e152e2df73ddfa92835d",
+    "src/jungle_nnue/engine/decision_diagnostic.py": "2c169ccad30f16e917704cac32482ee73b2ef7dfd865dde5dc10c0dd48448e7f",
+    "src/jungle_nnue/engine/decision_verification.py": "edac3a253359ecec9b8ecce0d95f60b68965b72a2f25507919af586ec7ccba22",
+    "src/jungle_nnue/engine/depth_match.py": "4fe94957b99b65609bc8454e4ea6b0934d2d1c6409da2fc147e024221a5425fa",
+    "src/jungle_nnue/engine/depth_match_verification.py": "5fef7bcdf20e5b0816038b9e1569af3c2d134ea4330f60168cd437a55d8aa638",
+    "src/jungle_nnue/engine/diagnostic.py": "b6187d8770923a35cb8097cd6c1034e4a9cb4638f90838f6811a001103b4e399",
+    "src/jungle_nnue/engine/evaluation.py": "987cdf5e2ee6222f86c4e0a9fb66909266a21b5557bce4922feaa7b17c487644",
+    "src/jungle_nnue/engine/export.py": "66db3b66f3231712592b12f104504531183f2bf51fce6af5b536a8d9287405f6",
+    "src/jungle_nnue/engine/game.py": "b4e34d075167578213f9947e50e7ee73de5bb6f4a17454143f1e011acdb4e29f",
+    "src/jungle_nnue/engine/reference_check.py": "ad58b7f6c3389a577171895bc67ab7efdb22901491576dc7c9a8290589f42d00",
+    "src/jungle_nnue/engine/rules.py": "b179ee76f99bd20749524ec0c9b9381ebdc22391505c7d2060804ded26ac27f3",
+    "src/jungle_nnue/engine/search.py": "6253f5c55a403a03333a2d365eef0af39dae7160aba17dcd845184ae8b08ec7b",
+    "src/jungle_nnue/engine/teacher.py": "6df2f3d9ea609b5d0a1302216bc1d4c8f48c6575cb7d5d9df197c4a9404a2410",
+    "src/jungle_nnue/engine/teacher_v2.py": "6514ba43b4bc68de788bca3d1a5dc933e4ef351961c6c627ef443fc2488185ed",
+    "src/jungle_nnue/engine/teacher_verification.py": "c4d05cfc1342e6049d35d0e2dacdcd1c550a5a828596c9c118451b2a99663d3c",
+    "src/jungle_nnue/engine/verification.py": "f4e57f0f89f5834ac54542c73838b6acbe2c4999fde2642e655f393071c7f602"
+  },
+  "package_sha256": "3ae99a96b86d18460fdda1dc2a6f6791f5ffb7b47877ef227111e751161bd72f",
+  "elapsed_seconds": 7.809872708981857,
+  "games": 24,
+  "independent_turns": 4592,
+  "terminals": {
+    "max_plies": 5,
+    "den": 19
+  },
+  "candidate_piece_counts": {
+    "16": 145,
+    "15": 141,
+    "14": 41,
+    "12": 82,
+    "11": 29,
+    "9": 7,
+    "8": 35,
+    "7": 14,
+    "13": 7,
+    "6": 22,
+    "10": 25,
+    "4": 7
+  },
+  "roles": {
+    "train": {
+      "episodes": 16,
+      "components": 16,
+      "families": 2713
+    },
+    "dev": {
+      "episodes": 4,
+      "components": 4,
+      "families": 776
+    },
+    "confirmation": {
+      "episodes": 4,
+      "components": 4,
+      "families": 799
+    }
+  },
+  "quarantined": {},
+  "training_started": false
+}

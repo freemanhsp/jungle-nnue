@@ -1,0 +1,89 @@
+{
+  "metadata_optimum_checks": [
+    {
+      "episode_id": "p1-g0",
+      "ply": 16,
+      "policy": "hand",
+      "best_value": -0.013332543266059059
+    },
+    {
+      "episode_id": "p1-g0",
+      "ply": 139,
+      "policy": "hand",
+      "best_value": 9999.0
+    },
+    {
+      "episode_id": "p2-g0",
+      "ply": 16,
+      "policy": "f1",
+      "best_value": -0.06211979786397527
+    },
+    {
+      "episode_id": "p2-g0",
+      "ply": 306,
+      "policy": "f1",
+      "best_value": -9998.0
+    },
+    {
+      "episode_id": "p2-g0",
+      "ply": 19,
+      "policy": "hand",
+      "best_value": -0.0466328196077002
+    },
+    {
+      "episode_id": "p2-g0",
+      "ply": 303,
+      "policy": "hand",
+      "best_value": 0.27290508056313273
+    },
+    {
+      "episode_id": "p3-g0",
+      "ply": 17,
+      "policy": "f1",
+      "best_value": 0.2033106472967007
+    },
+    {
+      "episode_id": "p3-g0",
+      "ply": 79,
+      "policy": "f1",
+      "best_value": -9998.0
+    },
+    {
+      "episode_id": "p3-g0",
+      "ply": 16,
+      "policy": "hand",
+      "best_value": -0.013332543266059059
+    },
+    {
+      "episode_id": "p3-g0",
+      "ply": 74,
+      "policy": "hand",
+      "best_value": 0.7778880665771849
+    }
+  ],
+  "independent_full_move_sets": 560,
+  "training_rows": {
+    "train": 399,
+    "dev": 102
+  },
+  "confirmation_structural_rows": 115,
+  "teacher_seconds_including_pilot": 1357.4875164170517,
+  "batch_seconds": {
+    "anchors": 431.7917053340061,
+    "children": 879.9819963750197,
+    "stability": 15.330511833017226
+  },
+  "artifact_bytes": {
+    "native": 44357035,
+    "dataset": 7031622
+  },
+  "resource_gates": {
+    "teacher_time": true,
+    "artifact_storage": true
+  },
+  "model_asset_hashes_verified": true,
+  "input_check_sha256": "85805384c42a8ac2b442f9ec63c62d677163b4cf8e4ac78106a1f877922cfb59",
+  "code_sha256": "aad6701cb113b43150b36d35a4e99083fe6acd852165f05f7317b7a7f79b5bfc",
+  "new_training": false,
+  "confirmation_teacher_or_candidate_scored": false
+}

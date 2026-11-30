@@ -1,0 +1,98 @@
+{
+  "trainable_rows": {
+    "train": 399,
+    "dev": 102
+  },
+  "terminal_rows_excluded": 47,
+  "common_initial_probability_max_error": 0.0,
+  "models": [
+    {
+      "name": "presence-h64",
+      "parameters": 2371,
+      "initial_sha256": "083c30644d3e14be2f261b8b0a3520da20d546d547d725911bf57092daa448f2",
+      "initial_forward_max_error": 5.540584924190739e-08,
+      "input_shapes": [
+        [
+          501,
+          16
+        ],
+        [
+          501,
+          16
+        ],
+        [
+          501,
+          17
+        ]
+      ],
+      "label_metadata_excluded": true
+    },
+    {
+      "name": "f1-h64",
+      "parameters": 65859,
+      "initial_sha256": "804ff960e28178a41cd1d3ee68da3ea9feaab945a0c812756046fdc6339a83e4",
+      "initial_forward_max_error": 5.540584924190739e-08,
+      "input_shapes": [
+        [
+          501,
+          16
+        ],
+        [
+          501,
+          16
+        ],
+        [
+          501,
+          17
+        ]
+      ],
+      "label_metadata_excluded": true
+    },
+    {
+      "name": "shared-h64",
+      "parameters": 74051,
+      "initial_sha256": "fdc991b1a2faa551782899f9ed898fdee31769142f59c5779e5b0b910e34b172",
+      "initial_forward_max_error": 5.540584924190739e-08,
+      "input_shapes": [
+        [
+          501,
+          80
+        ],
+        [
+          501,
+          80
+        ],
+        [
+          501,
+          17
+        ]
+      ],
+      "label_metadata_excluded": true
+    },
+    {
+      "name": "capacity-f1-h72",
+      "parameters": 74091,
+      "initial_sha256": "20237c29a92a6aa8c4a5af6f4569a215db00e0b8877df9fd71c3c1d4402e149d",
+      "initial_forward_max_error": 4.456789398643579e-08,
+      "input_shapes": [
+        [
+          501,
+          16
+        ],
+        [
+          501,
+          16
+        ],
+        [
+          501,
+          17
+        ]
+      ],
+      "label_metadata_excluded": true
+    }
+  ],
+  "manifest_sha256": "10e89e2b3499f3e18a358fef54e79704662b86701955b5ef6e39df0b3ecb10c0",
+  "training_started": false,
+  "optimization_steps": 0,
+  "confirmation_opened": false
+}

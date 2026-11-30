@@ -1,0 +1,112 @@
+{
+  "pairs": [
+    {
+      "parent_id": "p0-g1-t151",
+      "ids": [
+        "p0-g1-t151-b1",
+        "p0-g1-t151-b0"
+      ],
+      "utilities64": [
+        -0.11225161074733353,
+        -0.03624118528419487
+      ],
+      "utilities32": [
+        -0.12069106725974915,
+        -0.03598872491997397
+      ],
+      "ordering_kept": true,
+      "max_utility_shift": 0.008439456512415622
+    },
+    {
+      "parent_id": "p0-g1-t74",
+      "ids": [
+        "p0-g1-t74-b0",
+        "p0-g1-t74-teacher"
+      ],
+      "utilities64": [
+        0.024891769686892287,
+        0.9997985255716081
+      ],
+      "utilities32": [
+        0.024652869603971724,
+        0.9997432253401015
+      ],
+      "ordering_kept": true,
+      "max_utility_shift": 0.000238900082920563
+    },
+    {
+      "parent_id": "p0-g2-t135",
+      "ids": [
+        "p0-g2-t135-b1",
+        "p0-g2-t135-teacher"
+      ],
+      "utilities64": [
+        -0.910261232780512,
+        -0.7758622462323013
+      ],
+      "utilities32": [
+        -0.8948790118963605,
+        -0.7386460225937257
+      ],
+      "ordering_kept": true,
+      "max_utility_shift": 0.037216223638575574
+    },
+    {
+      "parent_id": "p0-g2-t156",
+      "ids": [
+        "p0-g2-t156-b1",
+        "p0-g2-t156-b0"
+      ],
+      "utilities64": [
+        0.585617052156483,
+        0.9921042881182085
+      ],
+      "utilities32": [
+        0.5604643807929961,
+        0.9906504647193859
+      ],
+      "ordering_kept": true,
+      "max_utility_shift": 0.025152671363486867
+    },
+    {
+      "parent_id": "p0-g2-t348",
+      "ids": [
+        "p0-g2-t348-b1",
+        "p0-g2-t348-teacher"
+      ],
+      "utilities64": [
+        -0.9991571180445296,
+        0.9183098437598722
+      ],
+      "utilities32": [
+        -0.9990595176742234,
+        0.8801090989607986
+      ],
+      "ordering_kept": true,
+      "max_utility_shift": 0.03820074479907365
+    },
+    {
+      "parent_id": "p0-g3-t17",
+      "ids": [
+        "p0-g3-t17-b1",
+        "p0-g3-t17-teacher"
+      ],
+      "utilities64": [
+        -0.9950831804121635,
+        -0.9143961726221308
+      ],
+      "utilities32": [
+        -0.9937833938480416,
+        -0.8983242194408245
+      ],
+      "ordering_kept": true,
+      "max_utility_shift": 0.016071953181306275
+    }
+  ],
+  "requests": 12,
+  "ordering_kept": 6,
+  "elapsed_seconds": 15.330511833017226,
+  "batch_path": "artifacts/runs/teacher-v2/v1/standard-dataset-v1-stability",
+  "batch_sha256": "b03cc7014f41c58377213683c6d409e226bece92daa8b10b81927251894e9fd3",
+  "scope": "observed train/dev diagnostic only, first six metadata IDs with gap>=.05; extreme64 pair selected, no general stability claim"
+}

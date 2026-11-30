@@ -2,6 +2,8 @@
 
 更新日期：2026-12-01。
 
+0021已执行[教师v2](experiments/teacher-v2-v1.json)、[24盘完整采集](experiments/standard-dataset-v1.json)、[实际包/成本绑定v2](experiments/standard-dataset-labels-v2.json)，实际[训练前清单](../docs/experiments/training-readiness/review-checklist.md)已就绪。[四模型训练提案](experiments/standard-training-proposal-v1.json)绑定501非终局行/审计/输入及代码哈希，4×3种子、512更新、10分钟/1GB；当前待用户评审，未执行。
+
 [标准分支教师小包](experiments/standard-teacher-v1.json)固定6轨迹、取样/备选走法、教师32/64预算、成本门槛与50MB上限；无新训练，见[施工方案](../docs/experiments/standard-teacher/plan.md)。
 
 原主批645.13秒预测触发停止；[有界子包v2](experiments/standard-teacher-subset-v2.json)保留全部锚点及三个进度的备选，67状态/61新增请求预测463.37秒，64 visits和480秒上限保持。

@@ -1,0 +1,8 @@
+{
+  "independent_audits": 14,
+  "replayed_turns": 1024,
+  "pv_halfmoves": 0,
+  "batch_sha256": "975124f961955dede5653870634a866ef4c35163cdb3f76986b013820b2ab46c",
+  "elapsed_seconds": 0.710467917000642,
+  "gpu": false
+}
