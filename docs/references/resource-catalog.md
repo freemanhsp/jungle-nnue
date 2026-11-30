@@ -1,8 +1,8 @@
 # 全部本地资源描述表
 
-更新日期：2026-11-29。范围：内层主仓库已归档的资料，以及当前外层 references/ 实际存在的源码、数据、发布包和下载记录。正文按资源编目，同一份资料的 ZIP、解压目录、内层副本和提取文本不重复算作独立研究成果。
+更新日期：2026-12-01。范围：内层主仓库已归档的资料，以及当前外层 references/ 实际存在的源码、数据、发布包和下载记录。正文按资源编目，同一份资料的 ZIP、解压目录、内层副本和提取文本不重复算作独立研究成果。
 
-当前已执行两份分片的小规模语义适配，见 [结论](../experiments/data-adaptation/README.md)；尚无第三方引擎的本机运行验证、我们的训练结果或棋力结果。下表的用途是研究建议，不能将“文件完整”解释为“适合直接采用”。
+后续训练、规则搜索和开发对弈已推进，当前事实见[项目状态](../status.md)。最新[0018](../experiments/teacher-interface/results.md)已在Mac离线构建S04，加载M02并通过14状态/1,024转移与两阶段MCTS验证；[0019](../experiments/cnn-common-search/results.md)完成冻结小CNN的12局共同搜索。其他资源的运行状态分别列出；下表用途仍是研究建议，“文件完整”不能直接解释为适用或已证明人类棋力。
 
 ## 1. 怎样理解位置与查验状态
 
@@ -34,14 +34,14 @@
 
 ## 3. 七份内层正式源码快照
 
-七份共 **851 个源文件、29,403,263 字节，约 29.40 MB**，不含 provenance 文件及文件系统开销。均有完整 commit、逐文件 SHA256、排除与许可入口记录；此前工作区及 Git 暂存内容核对通过。全部尚未在本项目编译、运行、训练或完成适用性验证。
+七份共 **851 个源文件、29,403,263 字节，约 29.40 MB**，不含 provenance 文件及文件系统开销。均有完整 commit、逐文件 SHA256、排除与许可入口记录；此前工作区及 Git 暂存内容核对通过。S04已完成规则/输入差分及0018原生加载，其他快照仍保持各自静态阅读/未运行边界；没有修改快照。
 
 | 编号 / 仓库与固定版本 | 阅读入口 | 主要用途 / 优先级 | 已阅读与许可观察 | 仍待调查 |
 |---|---|---|---|---|
 | S01 Pikafish，3063a28667d1 | [README](../../reference-sources/pikafish/README.md)、[累加器](../../reference-sources/pikafish/src/nnue/nnue_accumulator.cpp) | NNUE 推理、动态攻击关系、增量更新与搜索接入；主参考 | 已定位 FullThreats、评估/搜索接口；根 GPL v3，组件复用另审 | 中国象棋规则和网络不能直接给斗兽棋评分；发布网络的完整数据/配方未还原 |
 | S02 nnue-pytorch，33f19756ec2d | [README](../../reference-sources/nnue-pytorch/README.md)、[模型](../../reference-sources/nnue-pytorch/model/nnue.py) | 稀疏训练、标签映射、损失、导出；主参考 | 已核对 score/outcome 混合目标、关系特征和验证设置；根 GPL v3 | 加载器面向国际象棋；斗兽棋接口需要适配；完整生产流程仍缺 nettest |
 | S03 scikie/doushouqi-engine，272378eb0b19 | [README](../../reference-sources/doushouqi-engine/README.md)、[特征](../../reference-sources/doushouqi-engine/src/nnue_features.py) | 查看小型 NNUE 流程和已有问题；对照参考 | 静态检查发现训练/推理特征、标签视角、划分和激活不一致；README 声称 MIT，未见完整许可 | 规则也与附件冲突，教师受本机权重影响；当前不作为可信训练器或规则基准 |
-| S04 KataGomo AnimalChess2025，f7743af9e29b | [README](../../reference-sources/katago-animalchess/README.md)、[输入](../../reference-sources/katago-animalchess/cpp/neuralnet/nninputs.cpp)、[目标](../../reference-sources/katago-animalchess/cpp/dataio/trainingwrite.cpp) | 现成数据适配、规则变体、CNN/MCTS 标签解释；当前重点 | 已核对 V201、上下翻转、同种多子、主对局/旁路目标和公共上下文；MIT，内置组件有独立许可 | 已实现观察适配与候选筛选；完整附件历史不可恢复，正式效用/规则与划分尚未冻结；不是 NNUE 实现 |
+| S04 KataGomo AnimalChess2025，f7743af9e29b | [README](../../reference-sources/katago-animalchess/README.md)、[输入](../../reference-sources/katago-animalchess/cpp/neuralnet/nninputs.cpp)、[目标](../../reference-sources/katago-animalchess/cpp/dataio/trainingwrite.cpp) | 现成数据适配、规则变体、CNN/MCTS 标签解释；当前重点 | 已核对V201及来源语义；scoring0/DRAW/NONE规则/输入差分通过，0018原生OpenCL加载和完整状态分析通过；MIT，内置组件有独立许可 | 完整附件历史仍不可恢复；根认输输出尚未支持，Windows/WSL本机桥与批量监督未验证；不是NNUE实现 |
 | S05 MistyJungle，3b2babb54391 | [README](../../reference-sources/misty-jungle/README.md)、[评估/搜索](../../reference-sources/misty-jungle/jungle_rust/src/engine.rs)、[CLI](../../reference-sources/misty-jungle/jungle-engine/src/main.rs) | 手工教师、带分数搜索接口、小残局参考；当前重点 | 已读 eval_hand/可选 eval_net、节点与深度接口、残局功能；根 MIT | 规则、计步和完整循环历史不同；须固定 no-net/no-tablebase 等配置并运行核验 |
 | S06 gaieepo/doushouqi，3dee20adcd0a | [README](../../reference-sources/doushouqi-alphazero/README.md)、[Position](../../reference-sources/doushouqi-alphazero/cpp/core/position.h) | Bagheera 派生 C++ 状态、do/undo、Python 桥接；次级参考 | 已初读状态与 AlphaZero 接口；未找到根许可证 | 不等于已取得 Bagheera 原版；代码复用许可、规则和运行仍未确认 |
 | S07 netcan/AnimalChess，3db39ceb4fae | [README](../../reference-sources/netcan-animalchess/README.md)、[棋盘](../../reference-sources/netcan-animalchess/core/src/board.rs) | Rust 规则/搜索与 policy-value 接口比较；次级参考 | 已初读结构；根 MIT | nightly/旧依赖、规则、数据和训练配方未验证；不作为当前实现基础 |
@@ -111,7 +111,7 @@ D01 完整 SHA256：`6dd2f24d4573ea60774b5e3b268bfa142d2a35f1a4a536e462a421de864
 | 编号 / 发布资源 | 原包位置 | 内容与用途 | 已查验 | 仍待调查 |
 |---|---|---|---|---|
 | E01 KataGo AnimalChess 2.1Pro，AnimalChess20250216 | [58.69 MB ZIP](../../../references/jungle-chess-recovered-resources/engines/Dandelion_KataGo_Animalchess_2.1Pro.zip) | Windows 引擎/GUI、较小 CNN 权重、CPU/GPU 配置；早期教师/对手候选 | 包大小、随包哈希、ZIP 全部成员 CRC；读取模型头、配置、说明和 GUI 的 GTP 调用 | 没有官方资产哈希对照；未加载模型或运行；不是 V201 的同一输入语义 |
-| E02 Dandelion 3.1，v3.1 | [197.63 MB ZIP](../../../references/jungle-chess-recovered-resources/engines/Dandelion-3.1.zip) | Windows 引擎/GUI、V201 主模型、两个旧模型与配置；优先教师/对手候选 | 完整包 CRC；SHA256 与此前官方资产记录一致；已读主/旧模型头、规则及启动说明 | 规则、输出视角、预算和历史适配待做；还不是已确认教师，不能代替 W01 的 Dandelion 4 |
+| E02 Dandelion 3.1，v3.1 | [197.63 MB ZIP](../../../references/jungle-chess-recovered-resources/engines/Dandelion-3.1.zip) | Windows 引擎/GUI、V201 主模型、两个旧模型与配置；优先教师/对手候选 | 完整包CRC/官方记录SHA256一致；M02主权重已在S04原生Mac OpenCL加载，14状态/视角/计步/历史与有界成本通过，见0018 | Windows发布程序/GUI未运行；未复现发布参数或人类棋力，不能代替W01的Dandelion 4 |
 | E03 Misty v0.0.7 二进制 | [jungle-engine](../../../references/jungle-chess-recovered-resources/engines/misty-jungle-v0.0.7/jungle-engine) | 手工搜索基线/教师运行候选；492,600 字节 | SHA256 与此前官方记录一致；file 确认为 Linux x86-64 动态链接 ELF | 当前机器为 macOS arm64，不能直接运行该二进制；Windows/WSL/Linux 依赖和协议仍未实测 |
 
 “教师”表示标签来源：可以调用已有引擎，不要求再训练一个大教师。CNN 权重不能直接转换为 NNUE 权重。源码、程序、模型格式和规则都必须对应；持有发布包不代表已具备已验证的标签管线。
@@ -123,7 +123,7 @@ D01 完整 SHA256：`6dd2f24d4573ea60774b5e3b268bfa142d2a35f1a4a536e462a421de864
 | 编号 / 容器和成员 | 模型格式 / 输入数 | 作用 | 未确认事项 |
 |---|---|---|---|
 | M01 E01：Dandelion_KataGo_Animalchess_2.1Pro/b10c192nbt.bin.gz | 格式 11；空间 40、全局 28；animalchess1-b10c192n-s87982080-d183728196 | 较早较小模型候选 | 精确训练来源、运行规则和输出适配 |
-| M02 E02：3.1/resource/engine/b10c384nbt.bin.gz | 格式 201；空间 48、全局 64；animalchessV3-b10c384n_sgd-s233204736-d263512651 | 与 D01/D02 输入数量对应的主模型候选 | 命名关联不等于确认生成数据的精确权重，也不等于已经能监督 NNUE |
+| M02 E02：3.1/resource/engine/b10c384nbt.bin.gz | 格式201；空间48、全局64；animalchessV3-b10c384n_sgd-s233204736-d263512651 | [0018](../experiments/teacher-interface/results.md)已验证新完整状态NN/MCTS，提取54,910,859字节权重，保留在artifacts；可作后续教师候选 | 未确认是D01的精确生成权重；尚未生产/训练新监督，也未证明发布棋力 |
 | M03 E02：3.1/resource/others/weights_old/b10c192nbt.bin.gz | 格式 11；40/28；animalchess-b10c192n-s134199808-d414840670 | E02 CPU 启动说明建议替换使用的旧小模型 | 与 M02 容量、格式、训练来源不同；不能把默认 CPU/GPU 启动当相同模型对照 |
 | M04 E02：3.1/resource/others/weights_old/b10c384nbt.bin.gz | 格式 11；40/28；animalchess-b10c384n-s120759296-d414840670 | 旧大模型备查 | 未运行或与 M01/M02/M03 比较，当前不必同时研究四份 |
 

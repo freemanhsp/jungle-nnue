@@ -2,7 +2,9 @@
 
 更新日期：2026-12-01。
 
-最新[浅/深搜索交叉对局](docs/experiments/search-depth-matches/results.md)已完成：32份棋谱及57状态独立复核通过。只加深F1为4胜3和1负，双方完整四层仍1胜1和6负；预算改善不能替代评价器/数据改进。下一步优先教师新状态接口和冻结CNN实战参照。
+最新[外部教师完整状态接口](docs/experiments/teacher-interface/results.md)与[冻结CNN共同搜索](docs/experiments/cnn-common-search/results.md)已完成：原V201本机可运行；CNN75状态前向与12局完整两层复核通过，对手工4和、对F1为3和1负，尚未确认架构棋力优势。下一候选先核验新标准开局分支与固定教师监督的小包，不重用旧E继续选择。
+
+此前[浅/深搜索交叉对局](docs/experiments/search-depth-matches/results.md)已完成：32份棋谱及57状态独立复核通过。只加深F1为4胜3和1负，双方完整四层仍1胜1和6负；预算改善不能替代评价器/数据改进。其教师/CNN参照建议已由0018/0019推进。
 
 此前 [完整深度失败棋谱诊断](docs/experiments/fixed-depth-decisions/results.md) 已完成：40状态/376表独立复核通过，三处原两层选择会允许四层强制入穴，冻结软F1完整四层可避开。左右镜像一致性仍有问题；完整四层比赛建议已由0017执行，没有新训练。
 
@@ -10,10 +12,12 @@
 
 本项目是本科毕业设计的研究与实现仓库。已完成观察数据适配、F1/F2与共享筛选、首层增量、Pikafish迁移及诊断、数据扩容和棋种共享对照。共同预算与首次C评价现已收束：存在性＋上下文平均误差较低，但两项主区间均含零，尚未确认可靠胜出特征。完整来源规则与Python共同搜索已实现，局部关系更新与原生搜索仍待推进，Python完整增量路径尚未加速。
 
-此前 [监督×特征与固定CNN结果](docs/experiments/supervision-feature-study/results.md) 已完成30条件和首次独立E：软监督改善F1，固定CNN软训练优于F1软训练；共享关系未满足双对照，存在性平均误差仍更低。完整来源规则／搜索随后由0015补齐，CNN搜索对弈与最终棋力仍待验证。
+此前 [监督×特征与固定CNN结果](docs/experiments/supervision-feature-study/results.md) 已完成30条件和首次独立E：软监督改善F1，固定CNN软训练优于F1软训练；共享关系未满足双对照，存在性平均误差仍更低。完整来源规则／搜索随后由0015补齐，CNN共同搜索初步对局由0019完成，最终棋力仍待验证。
 
 ## 从这里开始
 
+- [冻结CNN实战对照：结果、教师参照与下一步](docs/experiments/cnn-common-search/results.md)
+- [外部教师新完整状态：原生接口、计步/历史和成本](docs/experiments/teacher-interface/results.md)
 - [完整深度诊断结果：搜索截断、镜像不一致与下一步](docs/experiments/fixed-depth-decisions/results.md)
 - [完整规则与共同搜索：施工及诊断计划](docs/experiments/rules-search-baseline/plan.md)
 - [已执行的方案：监督×特征、固定CNN与独立确认](docs/experiments/supervision-feature-study/plan.md)

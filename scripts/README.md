@@ -2,6 +2,10 @@
 
 更新日期：2026-12-01。
 
+`run_teacher_interface.py`离线构建本地V201原生桥、核对完整状态并运行有界GPU试跑；`verify_teacher_interface.py`只复核已保存输入/输出，包含0018认输PV验证修复的单次恢复入口。资源、预算与Mac限制见[结果](../docs/experiments/teacher-interface/results.md)。
+
+`run_cnn_matches.py`按已提交配置分probe/matches执行冻结CNN的前向/成本与12局共同搜索，`verify_cnn_matches.py`用独立规则/PV/终局证明复核；不训练或重新读取D/E。实际完整两层结果与复现命令见[报告](../docs/experiments/cnn-common-search/results.md)和[方案](../docs/experiments/cnn-common-search/plan.md)。
+
 完整深度诊断入口：python3 -B -S scripts/run_decision_diagnostic.py 按已提交协议提取失利状态/完整历史及镜像，并计算所有根走法的完整1至4层排序；python3 -B -S scripts/verify_decision_diagnostic.py --output artifacts/runs/fixed-depth-decisions/v1/verification.json 复核保存证据。输出拒绝覆盖，不训练或追加对局。范围与预算见 [事前方案](../docs/experiments/fixed-depth-decisions/plan.md)。
 
 完整规则/共同搜索入口：check_engine_reference.py（可选本地源码差分）、export_engine_models.py（冻结权重导出）、search_position.py（完整局面选着）、run_engine_diagnostic.py（已提交协议的关键局面/成对比赛）、verify_engine_diagnostic.py（保存棋谱的独立复核）。运行方式与边界见 [事前计划](../docs/experiments/rules-search-baseline/plan.md) 和 [搜索接口](../docs/specs/engine-search.md)。

@@ -1,0 +1,576 @@
+{
+  "schema": "jungle-cnn-common-search-analysis-v1",
+  "record_date": "2026-12-01",
+  "result_sha256": "b5b0b73b7b70bf257d909efcdfb8579537c1ab688517b02dfceb192e8022bfd0",
+  "git_head": "c924927815c52e5b5c3ed7b0adf0c1cc36e36af0",
+  "complete": true,
+  "common_depth": 2,
+  "games": [
+    {
+      "id": "pair0-opening0-swap0",
+      "pair": [
+        "cnn-h64-soft",
+        "handcrafted"
+      ],
+      "opening_index": 0,
+      "swap": 0,
+      "path": "artifacts/runs/cnn-common-search/v1/matches/pair0-opening0-swap0.json",
+      "sha256": "8f60a49e88a630bc3929ba8a416af5753eeb211f215bce6fe01da64f6d05db62",
+      "black": "handcrafted",
+      "white": "cnn-h64-soft",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 274,
+      "nodes": 26135,
+      "seconds": 1.3198158751183655,
+      "completed_depth_counts": {
+        "2": 274
+      }
+    },
+    {
+      "id": "pair0-opening0-swap1",
+      "pair": [
+        "cnn-h64-soft",
+        "handcrafted"
+      ],
+      "opening_index": 0,
+      "swap": 1,
+      "path": "artifacts/runs/cnn-common-search/v1/matches/pair0-opening0-swap1.json",
+      "sha256": "89c5aaa1235f637bfd9670e8267dc7b1133651083334458b897692d5f6a246d6",
+      "black": "cnn-h64-soft",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 192,
+      "nodes": 18173,
+      "seconds": 1.015797671949258,
+      "completed_depth_counts": {
+        "2": 192
+      }
+    },
+    {
+      "id": "pair0-opening1-swap0",
+      "pair": [
+        "cnn-h64-soft",
+        "handcrafted"
+      ],
+      "opening_index": 1,
+      "swap": 0,
+      "path": "artifacts/runs/cnn-common-search/v1/matches/pair0-opening1-swap0.json",
+      "sha256": "0c57d8fb08b9407de4a4d847b4f84ebcc0afde23d255ba0da051f802dcdb6fec",
+      "black": "handcrafted",
+      "white": "cnn-h64-soft",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 257,
+      "nodes": 24199,
+      "seconds": 1.2392730017600115,
+      "completed_depth_counts": {
+        "2": 257
+      }
+    },
+    {
+      "id": "pair0-opening1-swap1",
+      "pair": [
+        "cnn-h64-soft",
+        "handcrafted"
+      ],
+      "opening_index": 1,
+      "swap": 1,
+      "path": "artifacts/runs/cnn-common-search/v1/matches/pair0-opening1-swap1.json",
+      "sha256": "3dbc55895bae32d3d7706202caf47e63f4f613fc67ec2d83644db3cb8feaabf0",
+      "black": "cnn-h64-soft",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 266,
+      "nodes": 24184,
+      "seconds": 1.2656517881259788,
+      "completed_depth_counts": {
+        "2": 266
+      }
+    },
+    {
+      "id": "pair1-opening0-swap0",
+      "pair": [
+        "cnn-h64-soft",
+        "f1-h64-soft"
+      ],
+      "opening_index": 0,
+      "swap": 0,
+      "path": "artifacts/runs/cnn-common-search/v1/matches/pair1-opening0-swap0.json",
+      "sha256": "b120101f14c61204fe4627fc8e4c20d3cdb3a612e7af68997416842bdc063c74",
+      "black": "f1-h64-soft",
+      "white": "cnn-h64-soft",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 392,
+      "nodes": 44308,
+      "seconds": 3.3535295070614666,
+      "completed_depth_counts": {
+        "2": 392
+      }
+    },
+    {
+      "id": "pair1-opening0-swap1",
+      "pair": [
+        "cnn-h64-soft",
+        "f1-h64-soft"
+      ],
+      "opening_index": 0,
+      "swap": 1,
+      "path": "artifacts/runs/cnn-common-search/v1/matches/pair1-opening0-swap1.json",
+      "sha256": "967de80f9a6599e98612861458c3014e2379b048d472ad1e1a70df6e49430d28",
+      "black": "cnn-h64-soft",
+      "white": "f1-h64-soft",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 192,
+      "nodes": 26095,
+      "seconds": 2.103617780172499,
+      "completed_depth_counts": {
+        "2": 192
+      }
+    },
+    {
+      "id": "pair1-opening1-swap0",
+      "pair": [
+        "cnn-h64-soft",
+        "f1-h64-soft"
+      ],
+      "opening_index": 1,
+      "swap": 0,
+      "path": "artifacts/runs/cnn-common-search/v1/matches/pair1-opening1-swap0.json",
+      "sha256": "8449ae1c74fe59ede97dd6a43ee3208d7ad0b77c47698a6fab4ed41533c9aa56",
+      "black": "f1-h64-soft",
+      "white": "cnn-h64-soft",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 188,
+      "nodes": 27898,
+      "seconds": 2.2452183722052723,
+      "completed_depth_counts": {
+        "2": 188
+      }
+    },
+    {
+      "id": "pair1-opening1-swap1",
+      "pair": [
+        "cnn-h64-soft",
+        "f1-h64-soft"
+      ],
+      "opening_index": 1,
+      "swap": 1,
+      "path": "artifacts/runs/cnn-common-search/v1/matches/pair1-opening1-swap1.json",
+      "sha256": "2382bfaaf4d7b5f78c5ffcfd5345b137932923e27b782f7e4a26e631f13cbf97",
+      "black": "cnn-h64-soft",
+      "white": "f1-h64-soft",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 204,
+      "nodes": 24145,
+      "seconds": 1.8785055808839388,
+      "completed_depth_counts": {
+        "2": 203,
+        "1": 1
+      }
+    },
+    {
+      "id": "pair2-opening0-swap0",
+      "pair": [
+        "f1-h64-soft",
+        "handcrafted"
+      ],
+      "opening_index": 0,
+      "swap": 0,
+      "path": "artifacts/runs/cnn-common-search/v1/matches/pair2-opening0-swap0.json",
+      "sha256": "9c564658ab636d12833a4eb4335900e287ff9bbe650a787e27f28a8b38fadb37",
+      "black": "handcrafted",
+      "white": "f1-h64-soft",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 43,
+      "nodes": 4993,
+      "seconds": 0.2818317471246701,
+      "completed_depth_counts": {
+        "2": 42,
+        "1": 1
+      }
+    },
+    {
+      "id": "pair2-opening0-swap1",
+      "pair": [
+        "f1-h64-soft",
+        "handcrafted"
+      ],
+      "opening_index": 0,
+      "swap": 1,
+      "path": "artifacts/runs/cnn-common-search/v1/matches/pair2-opening0-swap1.json",
+      "sha256": "584a5e870701ab06f81531d7760e07a37cae1fbb8b057f74d1480f6573fd6034",
+      "black": "f1-h64-soft",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 248,
+      "nodes": 36017,
+      "seconds": 2.075194588804152,
+      "completed_depth_counts": {
+        "2": 248
+      }
+    },
+    {
+      "id": "pair2-opening1-swap0",
+      "pair": [
+        "f1-h64-soft",
+        "handcrafted"
+      ],
+      "opening_index": 1,
+      "swap": 0,
+      "path": "artifacts/runs/cnn-common-search/v1/matches/pair2-opening1-swap0.json",
+      "sha256": "ba5f86bfff2374942a85ad81d5f3fae122ab811e2a8cdbdff0ac08ec4f9bb3e4",
+      "black": "handcrafted",
+      "white": "f1-h64-soft",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 388,
+      "nodes": 40967,
+      "seconds": 2.1927268753643148,
+      "completed_depth_counts": {
+        "2": 388
+      }
+    },
+    {
+      "id": "pair2-opening1-swap1",
+      "pair": [
+        "f1-h64-soft",
+        "handcrafted"
+      ],
+      "opening_index": 1,
+      "swap": 1,
+      "path": "artifacts/runs/cnn-common-search/v1/matches/pair2-opening1-swap1.json",
+      "sha256": "a526a1a6051a0bb557c8405b53573d9b563401b7fd1c6bca00e48bb88d155e56",
+      "black": "f1-h64-soft",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 294,
+      "nodes": 17776,
+      "seconds": 0.7949054251075722,
+      "completed_depth_counts": {
+        "2": 294
+      }
+    }
+  ],
+  "summary": {
+    "cnn-h64-soft / handcrafted": {
+      "games": 4,
+      "wins": 0,
+      "draws": 4,
+      "losses": 0,
+      "score_fraction": 0.5
+    },
+    "cnn-h64-soft / f1-h64-soft": {
+      "games": 4,
+      "wins": 0,
+      "draws": 3,
+      "losses": 1,
+      "score_fraction": 0.375
+    },
+    "f1-h64-soft / handcrafted": {
+      "games": 4,
+      "wins": 0,
+      "draws": 3,
+      "losses": 1,
+      "score_fraction": 0.375
+    }
+  },
+  "nodes": 314890,
+  "elapsed_seconds": 21.517935707990546,
+  "label_stats": {
+    "handcrafted": {
+      "turns": 982,
+      "nodes": 81539,
+      "evaluations": 62791,
+      "seconds": 1.464625411608722,
+      "depths": {
+        "2": 981,
+        "1": 1
+      }
+    },
+    "cnn-h64-soft": {
+      "turns": 982,
+      "nodes": 116943,
+      "evaluations": 100790,
+      "seconds": 9.020375549909659,
+      "depths": {
+        "2": 982
+      }
+    },
+    "f1-h64-soft": {
+      "turns": 974,
+      "nodes": 116408,
+      "evaluations": 100793,
+      "seconds": 9.281067252159119,
+      "depths": {
+        "2": 973,
+        "1": 1
+      }
+    }
+  },
+  "terminal_reasons": {
+    "no_capture": 8,
+    "max_plies": 2,
+    "den": 2
+  },
+  "board_side_repeats": 1903,
+  "teacher_state_comparison": [
+    {
+      "id": "standard-black",
+      "position_sha256": "464abc4e803a75f3627fa45f9ba45c0b3c2d2102cb1e19ae52aadd2e20580441",
+      "teacher_wld": [
+        0.0015192629070952535,
+        0.00028354281676001847,
+        0.9981971979141235
+      ],
+      "F1_wld": [
+        0.21131214622838562,
+        0.15174740661670397,
+        0.6369404471549104
+      ],
+      "CNN_wld": [
+        0.3902381307816316,
+        0.04756158453021649,
+        0.5622002846881519
+      ]
+    },
+    {
+      "id": "standard-white",
+      "position_sha256": "ef1e9902aa2fbee25d824e4ec0c854afccee35b1662385235d17ff1d52a3b4b4",
+      "teacher_wld": [
+        0.002036426914855838,
+        0.00032351521076634526,
+        0.997640073299408
+      ],
+      "F1_wld": [
+        0.17413040682679262,
+        0.22707535892535938,
+        0.5987942342478481
+      ],
+      "CNN_wld": [
+        0.1478274841599439,
+        0.14841353954235456,
+        0.7037589762977016
+      ]
+    },
+    {
+      "id": "deep-deep-opening0-swap0-turn169",
+      "position_sha256": "a791b36d020b92774b74dc89203a63b75d4f96fc59f115b99c5922aa34d89641",
+      "teacher_wld": [
+        0.03306804969906807,
+        0.7220306992530823,
+        0.24490122497081757
+      ],
+      "F1_wld": [
+        0.8869371667578171,
+        0.07338620461839614,
+        0.03967662862378687
+      ],
+      "CNN_wld": [
+        0.017130870939969862,
+        0.7708538978244699,
+        0.21201523123556018
+      ]
+    },
+    {
+      "id": "deep-deep-opening0-swap0-turn393",
+      "position_sha256": "afcfd79564501e43a01bd4254387ef5aca80feef7a7ba65c149cfc96d6b928c3",
+      "teacher_wld": [
+        0.5618039965629578,
+        0.0071005322970449924,
+        0.4310954809188843
+      ],
+      "F1_wld": [
+        0.6253963540199343,
+        0.06890945069844656,
+        0.305694195281619
+      ],
+      "CNN_wld": [
+        0.23932040701636167,
+        0.012923929126120726,
+        0.7477556638575177
+      ]
+    },
+    {
+      "id": "deep-deep-opening0-swap1-turn82",
+      "position_sha256": "0ad024cec966090472cf02c1dd5aa647995b83a2c683c8343746158b55f45f22",
+      "teacher_wld": [
+        0.0021248406264930964,
+        0.9600622653961182,
+        0.03781290352344513
+      ],
+      "F1_wld": [
+        0.34591746498761194,
+        0.024107854386915966,
+        0.6299746806254721
+      ],
+      "CNN_wld": [
+        0.05963328078267127,
+        0.18868926318621163,
+        0.7516774560311172
+      ]
+    },
+    {
+      "id": "deep-deep-opening0-swap1-turn364",
+      "position_sha256": "b7aaceb6afc8845fb8696521faa05d8d5c0d43496ba4da537ee77ba7f8112d69",
+      "teacher_wld": [
+        0.00017416212358511984,
+        0.9995231032371521,
+        0.0003027100465260446
+      ],
+      "F1_wld": [
+        0.2519522267577448,
+        0.06080670528329905,
+        0.6872410679589561
+      ],
+      "CNN_wld": [
+        0.08586222714018589,
+        0.051259137645721535,
+        0.8628786352140926
+      ]
+    },
+    {
+      "id": "capture-reset",
+      "position_sha256": "e4a4c52c5295c9b15661da064e06d76f1b75d53db98b2c107930c64f5cb6b878",
+      "teacher_wld": [
+        0.00020487300935201347,
+        0.9995225667953491,
+        0.0002725843514781445
+      ],
+      "F1_wld": [
+        0.009678208886153807,
+        0.6295092202942468,
+        0.3608125708195993
+      ],
+      "CNN_wld": [
+        0.024546854475154867,
+        0.8905008715353676,
+        0.08495227398947751
+      ]
+    },
+    {
+      "id": "jump-river",
+      "position_sha256": "aa3d118d178bd8761628e9325e48c6da6a32e1f436fc5919816c77486cff8439",
+      "teacher_wld": [
+        0.0004372352559585124,
+        0.9990701675415039,
+        0.0004925763350911438
+      ],
+      "F1_wld": [
+        0.23788045392398682,
+        0.5319437510608791,
+        0.23017579501513405
+      ],
+      "CNN_wld": [
+        0.03697029570825621,
+        0.7610170832881663,
+        0.2020126210035774
+      ]
+    },
+    {
+      "id": "rat-blocks-jump",
+      "position_sha256": "1b10cdec18b6e62a21c2fa9773072c8ea9ad91e779a01f8eb376b5e0c251d182",
+      "teacher_wld": [
+        0.23152674734592438,
+        0.35090842843055725,
+        0.41756483912467957
+      ],
+      "F1_wld": [
+        0.046015899641280486,
+        0.8355590840787193,
+        0.11842501628000035
+      ],
+      "CNN_wld": [
+        0.18501142093322853,
+        0.49317468298534467,
+        0.32181389608142685
+      ]
+    },
+    {
+      "id": "repeat-none",
+      "position_sha256": "6b3ba6a101f30a74e4761763eb9b36152e1cc2ef13351ab3a037e61c41a624cf",
+      "teacher_wld": [
+        0.997660756111145,
+        0.0021733688190579414,
+        0.0001658766996115446
+      ],
+      "F1_wld": [
+        0.14387908863020954,
+        0.6397190701663465,
+        0.2164018412034439
+      ],
+      "CNN_wld": [
+        0.29794738602682774,
+        0.385570859391517,
+        0.3164817545816553
+      ]
+    },
+    {
+      "id": "near-no-capture-limit",
+      "position_sha256": "46d8a045a6b2a917583456be5a54a2a2b425475e865754b352bdd6d8529b307a",
+      "teacher_wld": [
+        6.004325405228883e-05,
+        6.483324978034943e-05,
+        0.9998751282691956
+      ],
+      "F1_wld": [
+        3.0062180873348635e-05,
+        0.015172306279576211,
+        0.9847976315395504
+      ],
+      "CNN_wld": [
+        0.0045309896458441915,
+        0.00442630588034038,
+        0.9910427044738156
+      ]
+    }
+  ],
+  "artifact_bytes": 2776647,
+  "new_training": false,
+  "old_D_E_opened": false
+}

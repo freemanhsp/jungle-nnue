@@ -2,6 +2,8 @@
 
 更新日期：2026-12-01。
 
+[外部教师完整状态接口](teacher-interface.md)记录V201原生桥、两阶段转换、计数/历史、WLD视角、来源认输分支及当前Mac/根认输限制。冻结小CNN复用既有22平面和共同搜索契约，实际对局见[0019](../experiments/cnn-common-search/results.md)。
+
 [共同搜索与冻结评价接口](engine-search.md) 规定评分换方、终局优先、完整加深结果、节点/时间截止和已有权重导出。
 
 [完整来源规则](ruleset-v1.md) 与 [完整局面/重放格式](position-format.md) 已由0015固定；实现和实际验收见项目状态。

@@ -2,6 +2,8 @@
 
 更新日期：2026-12-01。
 
+最新外部教师与冻结CNN验证位于runs/teacher-interface/v1（63,360,509字节，约63.36MB）和runs/cnn-common-search/v1（2,776,647字节，约2.78MB）。前者提取本机原模型并保存原生构建/14状态传输；后者只读已有CNN断点，保存75状态前向、成本与12棋谱/复核。合计新增66,137,156字节，没有新训练数据或权重，均被Git忽略；轻量证据随docs/experiments对应目录保存。
+
 最新浅/深交叉对局位于runs/search-depth-matches：cost-v1.json及v1的24份新棋谱、进度、57状态/表、结果和复核，共5,321,393字节，约5.32MB；原8份浅/浅棋谱按哈希引用，没有复制。大产物被Git忽略，轻量结果/成本/分析在docs/experiments/search-depth-matches随Git保存。本轮没有训练权重或训练集。
 
 此前完整深度诊断位于 runs/fixed-depth-decisions/v1：完整来源历史/镜像状态、376张根走法表、运行结果及独立复核，共1,168,210字节，约1.17MB；均被Git忽略。轻量来源、结果、案例和分析在docs/experiments/fixed-depth-decisions随Git保存。本轮没有新权重或训练数据。
@@ -15,10 +17,10 @@
 | 路径 | 内容 | 大小 | Git 状态 |
 |---|---|---:|---|
 | `artifacts/data/` | 从来源抽取的 NPZ 分片、处理后的 JSONL、划分清单与审计 | 2.236 GB | 忽略 |
-| `artifacts/runs/` | 模型权重/训练断点、预测、曲线、计时与完整复核记录 | 8.273 GB | 忽略 |
+| `artifacts/runs/` | 模型权重/训练断点、预测、曲线、计时与完整复核记录 | 8.339 GB | 忽略 |
 | `../references/research/datasets/katago-animalchess-2025/selfplay.zip` | 外部自弈原始数据压缩包 | 12.633 GB | 位于主仓库外 |
 
-`data/` 与 `runs/` 合计 10,508,643,349 字节，约10.509 GB，其中 `runs/pikafish-stability/` 为 4.764 GB，`runs/pikafish-adaptation/` 为 2.424 GB。这些大小包含中间权重与保存预测，不能当作单个最终模型的大小；外部原始压缩包来自下载，训练没有重新生成该包。
+`data/` 与 `runs/` 合计 10,574,780,505 字节，约10.575 GB，其中 `runs/pikafish-stability/` 为 4.764 GB，`runs/pikafish-adaptation/` 为 2.424 GB。这些大小包含中间权重与保存预测，不能当作单个最终模型的大小；外部原始压缩包来自下载，训练没有重新生成该包。
 
 最新 [来源参照诊断](../docs/experiments/source-values/results.md) 复用既有数据与F1预测，新增 `artifacts/runs/source-values/v1/` 共1,016,432字节（约1.02MB），已计入上表；没有新权重或训练数据。匹配行保留在该目录，三份轻量JSON共142,346字节在 `docs/experiments/source-values/` 随Git管理。
 
