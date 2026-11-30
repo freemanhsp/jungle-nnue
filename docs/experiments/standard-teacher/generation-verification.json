@@ -1,0 +1,18 @@
+{
+  "schema": "jungle-standard-teacher-verification-v1",
+  "analysis_sha256": "4bcc1dae785f042fe82c424427a67b4e7b34da4626a2a84a30ee74ef0fba8679",
+  "generation_turns": 768,
+  "candidate_history_turns": 6108,
+  "teacher_history_turns": 832,
+  "pv_halfmoves": 296,
+  "candidate_rows": 91,
+  "labels64": 6,
+  "status_counts": {
+    "ok": 12
+  },
+  "max_label_math_error": 5.421010862427522e-20,
+  "split_created": false,
+  "new_training": false,
+  "old_D_E_opened": false,
+  "scope": "independent all-target replay, generation RNG/exhaustive optimum, native full moves/PVs and WLD/stability/contrast math; descriptive coverage is not statistical independence"
+}

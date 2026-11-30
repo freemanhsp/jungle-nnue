@@ -2,6 +2,8 @@
 
 方案日期：2026-12-01。研究问题与停止边界见[0020](../../decisions/0020-standard-teacher-pilot.md)，[配置](../../../configs/experiments/standard-teacher-v1.json)在运行前提交。
 
+本轮已收束，原主批成本停止、子包与预算诊断完成；实际结果和下一步见[报告](results.md)。以下保留实施前方案与分阶段成本修订。
+
 创建src/jungle_nnue/data/standard_teacher.py，负责确定性标准轨迹/子分支、去重/覆盖/关联审查、复用已有教师资产、有界批次、成本门槛与描述性标签分析。创建同目录standard_teacher_verification.py，以已有另一套全起终点规则重放所有历史，独立穷举检查生成手工搜索的最优值、审查原生两阶段/完整走法/PV，再独立换算标签/稳定性/分支差。
 
 scripts/run_standard_teacher.py只转发generate/pilot/main/analyze；verify_standard_teacher.py只复核保存产物，不调用GPU。新规范在docs/specs，实际轻量证据在本目录，完整包/传输在artifacts/runs/standard-teacher/v1。旧模型、旧数据和参考快照不改。三个新增快速用例覆盖共享根导致伪独立、计数去重/视角，以及批次失败后保留前缀/续跑和初始化失败语义；真实6轨迹/教师评分另行执行。

@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-01",
+  "artifact_bytes_by_version": {
+    "v1": 5872786,
+    "v2": 19624355,
+    "v3": 1876607
+  },
+  "new_artifact_bytes": 27373748,
+  "data_bytes": 2236090700,
+  "runs_bytes": 8366063553,
+  "data_runs_bytes": 10602154253,
+  "only_artifact_readme_tracked": true,
+  "new_weights": false
+}

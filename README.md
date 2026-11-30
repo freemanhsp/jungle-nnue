@@ -2,7 +2,7 @@
 
 更新日期：2026-12-01。
 
-下一批[标准开局分支教师核验](docs/experiments/standard-teacher/plan.md)先检查新局面的覆盖、标签预算变化、关联隔离与成本；入口run_standard_teacher.py/verify_standard_teacher.py，无新训练。
+最新[标准开局分支教师核验](docs/experiments/standard-teacher/results.md)已完成：91可达状态/67标签/79响应复核通过，同子力分支有位置差，三对预算排序保持；覆盖/分组尚不足直接训练。完整包约27.37MB忽略，下一步完善多策略采集与隔离，无新权重。
 
 最新[外部教师完整状态接口](docs/experiments/teacher-interface/results.md)与[冻结CNN共同搜索](docs/experiments/cnn-common-search/results.md)已完成：原V201本机可运行；CNN75状态前向与12局完整两层复核通过，对手工4和、对F1为3和1负，尚未确认架构棋力优势。下一候选先核验新标准开局分支与固定教师监督的小包，不重用旧E继续选择。
 

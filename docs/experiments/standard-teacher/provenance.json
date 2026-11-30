@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-01",
+  "teacher_source_revision": "f7743af9e29bdc27c1dcef17e42086edf07cb076",
+  "model_sha256": "8cb07eff56893f1d93115cbbc7925a0f97c80343af5bd6022812f07eee6b2b20",
+  "model_name": "animalchessV3-b10c384n_sgd-s233204736-d263512651",
+  "source_license": "MIT; vendored components retain their own licenses; provenance is documented in 0018",
+  "files": {
+    "configs/experiments/standard-teacher-v1.json": {
+      "sha256": "a558625540d839ec2950ca9e39f239290b60174e03d0123062a7e0fa23249dc4",
+      "bytes": 1769
+    },
+    "configs/experiments/standard-teacher-subset-v2.json": {
+      "sha256": "9818b421d2fe88224700886e7d6da7c9f448fbcda84877e54f67e0bf6a7cb579",
+      "bytes": 1573
+    },
+    "configs/experiments/standard-teacher-stability-v3.json": {
+      "sha256": "0a3c2fcd0e0c556caacf8cada85e837845dcc171edf5d0b27dcefe52537d30ae",
+      "bytes": 886
+    },
+    "artifacts/runs/standard-teacher/v1/package.json": {
+      "sha256": "6b9a5383183354877c54270d88f66c73072291a54949fe7eaf15c65946f4134c",
+      "bytes": 1932150
+    },
+    "artifacts/runs/standard-teacher/v1/generation.json": {
+      "sha256": "9950fb6e6f8c8ad65357163ec4917b8dad5767df1487cf67c187389b3f2dd64e",
+      "bytes": 7608
+    },
+    "artifacts/runs/standard-teacher/v1/pilot/result.json": {
+      "sha256": "36ca1bc31ce3f302e941c9109ab8ce111720fec9992ee4b0086d7484ed60cd13",
+      "bytes": 3269100
+    },
+    "artifacts/runs/standard-teacher/v1/cost-decision.json": {
+      "sha256": "c98e04d4f15ea27bfa1b3e9333c7b3f5b13101705b689fc6c04aed27eeea925f",
+      "bytes": 3616
+    },
+    "artifacts/runs/standard-teacher/v1/analysis.json": {
+      "sha256": "4bcc1dae785f042fe82c424427a67b4e7b34da4626a2a84a30ee74ef0fba8679",
+      "bytes": 13561
+    },
+    "artifacts/runs/standard-teacher/v1/verification.json": {
+      "sha256": "aea518ef38c7cc12fea28d6e3430f2961e5a087bb217a264b780b0646ead7e1e",
+      "bytes": 659
+    },
+    "artifacts/runs/standard-teacher/v2/main/result.json": {
+      "sha256": "0670df0271487d6582c0bdc0a088095c740caa9e63ecb2316fafedbe3bc89193",
+      "bytes": 16340205
+    },
+    "artifacts/runs/standard-teacher/v2/execution.json": {
+      "sha256": "2846574d5e8303a0a96aa0373553ddd5d87ecdd1c625dc84e6da3a1ef4f2980b",
+      "bytes": 5616
+    },
+    "artifacts/runs/standard-teacher/v2/analysis.json": {
+      "sha256": "7d28c65c0bf1ad6590b8e1325051acea2a9aa85b3534fe23f4b74a4c97f679e8",
+      "bytes": 39093
+    },
+    "artifacts/runs/standard-teacher/v2/verification.json": {
+      "sha256": "2a9d1368a494556d7f776b8f401f2ceca28b256e709a6f27c21ff58ec0063a31",
+      "bytes": 522
+    },
+    "artifacts/runs/standard-teacher/v3/batch/result.json": {
+      "sha256": "4c75fa87b4fe1d3ec5f1cff754a79ffecbf33e067da6d547989dcffe8c1b7d17",
+      "bytes": 1557675
+    },
+    "artifacts/runs/standard-teacher/v3/execution.json": {
+      "sha256": "ffdd2e379bf895df500358662769c55fbca1e859b95daebb048d3feecf6e80aa",
+      "bytes": 3541
+    },
+    "artifacts/runs/standard-teacher/v3/analysis.json": {
+      "sha256": "c36f00b13ed813144878148014f624cfd5018a35d5c0f8b622e78d901b1b411b",
+      "bytes": 5428
+    }
+  },
+  "new_training": false,
+  "old_D_E_opened": false
+}

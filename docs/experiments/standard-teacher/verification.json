@@ -1,0 +1,17 @@
+{
+  "schema": "jungle-standard-subset-verification-v1",
+  "analysis_sha256": "7d28c65c0bf1ad6590b8e1325051acea2a9aa85b3534fe23f4b74a4c97f679e8",
+  "base_verification_sha256": "aea518ef38c7cc12fea28d6e3430f2961e5a087bb217a264b780b0646ead7e1e",
+  "selected_states": 67,
+  "new_teacher_requests": 61,
+  "labels64": 67,
+  "teacher_history_turns": 4964,
+  "pv_halfmoves": 2176,
+  "max_label_math_error": 0.0,
+  "status_counts": {
+    "ok": 73
+  },
+  "new_training": false,
+  "old_D_E_opened": false,
+  "split_created": false
+}

@@ -1,0 +1,110 @@
+{
+  "git_head": "636fe32a2411bc8980cba4b3cb93c3c6f68d848f",
+  "protocol_path": "configs/experiments/standard-teacher-stability-v3.json",
+  "protocol_sha256": "0a3c2fcd0e0c556caacf8cada85e837845dcc171edf5d0b27dcefe52537d30ae",
+  "date_utc": "2026-11-30T19:20:56.151719+00:00",
+  "code_sha256": {
+    "src/jungle_nnue/data/standard_teacher.py": "fa299e494b82ff6e3491cd9a4b69f92946427a6aa63cbddab1773b2b120df237",
+    "src/jungle_nnue/data/standard_teacher_verification.py": "aa0843e301784697911446e79a9a1ca1ab934451e1106f6b17b5005db57742fd",
+    "engine/teacher_bridge.cpp": "dee476289095c889114552377a4da870b4cc98af24ac5786b8dc228d4e7bf861",
+    "src/jungle_nnue/captures.py": "04b9effaa37cabd04f7405c12352a3c69a3dc1d5205ff0faa94fd4bb6f29c2c4",
+    "src/jungle_nnue/data/grouping.py": "a908af5a1b37c8ac7e76586598414f287c0a642e01760e80721a9d9822c50391",
+    "src/jungle_nnue/data/development.py": "7b12f47f5ef882870c62bbf28abfb20b48bb2cc8aa2cdb51549506e384c136d6",
+    "src/jungle_nnue/data/supervision_study.py": "afebf4cc9bc267d37a1cf221974d13a71ce458a013f43eb25a990d6f22bbbc37",
+    "src/jungle_nnue/engine/__init__.py": "8f8a63ff4a6854fa5330587653d545c3e4b0885b31f899aaaa6c27964429df52",
+    "src/jungle_nnue/engine/cnn.py": "ca668c63090794be3cec86dcc353f5a85a5694a5ffca004d7c28140b60cf7951",
+    "src/jungle_nnue/engine/cnn_match.py": "4a05c20818eb363138202a8a0e3a212dd198ab3cf6d19ed0ec10be6dd017215d",
+    "src/jungle_nnue/engine/cnn_match_verification.py": "b69085bd6727859e26ea72ab8363132fef91f53c3479f4c12befa773bd6b8dff",
+    "src/jungle_nnue/engine/context.py": "284374bad1671a9f7ec01411c4313ebe61a8eed2cc71e152e2df73ddfa92835d",
+    "src/jungle_nnue/engine/decision_diagnostic.py": "2c169ccad30f16e917704cac32482ee73b2ef7dfd865dde5dc10c0dd48448e7f",
+    "src/jungle_nnue/engine/decision_verification.py": "edac3a253359ecec9b8ecce0d95f60b68965b72a2f25507919af586ec7ccba22",
+    "src/jungle_nnue/engine/depth_match.py": "4fe94957b99b65609bc8454e4ea6b0934d2d1c6409da2fc147e024221a5425fa",
+    "src/jungle_nnue/engine/depth_match_verification.py": "5fef7bcdf20e5b0816038b9e1569af3c2d134ea4330f60168cd437a55d8aa638",
+    "src/jungle_nnue/engine/diagnostic.py": "b6187d8770923a35cb8097cd6c1034e4a9cb4638f90838f6811a001103b4e399",
+    "src/jungle_nnue/engine/evaluation.py": "987cdf5e2ee6222f86c4e0a9fb66909266a21b5557bce4922feaa7b17c487644",
+    "src/jungle_nnue/engine/export.py": "66db3b66f3231712592b12f104504531183f2bf51fce6af5b536a8d9287405f6",
+    "src/jungle_nnue/engine/game.py": "b4e34d075167578213f9947e50e7ee73de5bb6f4a17454143f1e011acdb4e29f",
+    "src/jungle_nnue/engine/reference_check.py": "ad58b7f6c3389a577171895bc67ab7efdb22901491576dc7c9a8290589f42d00",
+    "src/jungle_nnue/engine/rules.py": "b179ee76f99bd20749524ec0c9b9381ebdc22391505c7d2060804ded26ac27f3",
+    "src/jungle_nnue/engine/search.py": "6253f5c55a403a03333a2d365eef0af39dae7160aba17dcd845184ae8b08ec7b",
+    "src/jungle_nnue/engine/teacher.py": "6df2f3d9ea609b5d0a1302216bc1d4c8f48c6575cb7d5d9df197c4a9404a2410",
+    "src/jungle_nnue/engine/teacher_verification.py": "c4d05cfc1342e6049d35d0e2dacdcd1c550a5a828596c9c118451b2a99663d3c",
+    "src/jungle_nnue/engine/verification.py": "f4e57f0f89f5834ac54542c73838b6acbe2c4999fde2642e655f393071c7f602"
+  },
+  "stability_code_sha256": "5d9b4e6462ae210cb1b91b53c6f13dcba7bd28341e7ca882a3f6400bebee6234",
+  "selected_parents": [
+    "path4-hand-epsilon-ply64",
+    "path2-random-ply64",
+    "path5-hand-epsilon-ply64"
+  ],
+  "batch_sha256": "4c75fa87b4fe1d3ec5f1cff754a79ffecbf33e067da6d547989dcffe8c1b7d17",
+  "pairs": [
+    {
+      "parent_id": "path4-hand-epsilon-ply64",
+      "children": [
+        "path4-hand-epsilon-ply64-alt0",
+        "path4-hand-epsilon-ply64-alt1"
+      ],
+      "mover_utilities32": [
+        0.6723352116439555,
+        0.4128995541420979
+      ],
+      "mover_utilities64": [
+        0.7358501637345065,
+        0.49660974219044823
+      ],
+      "gap32": 0.2594356575018576,
+      "gap64": 0.23924042154405828,
+      "ranking_changed": false,
+      "max_child_utility_change": 0.08371018804835034
+    },
+    {
+      "parent_id": "path2-random-ply64",
+      "children": [
+        "path2-random-ply64-alt0",
+        "path2-random-ply64-alt1"
+      ],
+      "mover_utilities32": [
+        -0.16901645553483957,
+        0.02116847667454498
+      ],
+      "mover_utilities64": [
+        -0.1442476579815266,
+        0.01922928476522151
+      ],
+      "gap32": 0.19018493220938454,
+      "gap64": 0.16347694274674812,
+      "ranking_changed": false,
+      "max_child_utility_change": 0.02476879755331296
+    },
+    {
+      "parent_id": "path5-hand-epsilon-ply64",
+      "children": [
+        "path5-hand-epsilon-ply64-alt0",
+        "path5-hand-epsilon-ply64-alt1"
+      ],
+      "mover_utilities32": [
+        0.29597203768266334,
+        0.23911464555366513
+      ],
+      "mover_utilities64": [
+        0.39083973559885843,
+        0.29379242843030684
+      ],
+      "gap32": 0.05685739212899821,
+      "gap64": 0.09704730716855159,
+      "ranking_changed": false,
+      "max_child_utility_change": 0.09486769791619509
+    }
+  ],
+  "elapsed_seconds": 9.813256791007007,
+  "status_counts": {
+    "ok": 6
+  },
+  "teacher_history_turns": 390,
+  "pv_halfmoves": 126,
+  "max_independent_math_error": 0.0,
+  "selection": "top three previously observed 64-budget gaps, exploratory stability diagnostic, not confirmation",
+  "new_training": false,
+  "old_D_E_opened": false
+}
