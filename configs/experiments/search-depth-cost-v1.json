@@ -1,0 +1,29 @@
+{
+  "schema": "jungle-search-depth-cost-protocol-v1",
+  "inputs": {
+    "previous_result": {
+      "path": "docs/experiments/fixed-depth-decisions/results.json",
+      "sha256": "e6a648c2481824c3f9554c7ff8319b39da4b31a8bef825e23e1b76b73aa89d92"
+    },
+    "cases": {
+      "path": "artifacts/runs/fixed-depth-decisions/v1/cases.json",
+      "sha256": "7756a4adce64fa20ee29ccf20228f13da138013515b5bab70c4083383ad99cc4"
+    },
+    "openings": {
+      "path": "artifacts/runs/rules-search-baseline/v1/openings.json",
+      "sha256": "805259da5a5c119b9f830814d5136f378ebccfcee5f0a53ae63d035ec624c5bc"
+    },
+    "exports": {
+      "path": "artifacts/runs/rules-search-baseline/exports-v1/manifest.json",
+      "sha256": "798621d59dd82012f59ee83691d898fa76b85feb40fc8b1f54f905f1b9307226"
+    }
+  },
+  "evaluators": [
+    "handcrafted",
+    "f1-h64-soft"
+  ],
+  "depth": 4,
+  "max_nodes": 250000,
+  "runtime_limit_seconds": 120,
+  "output": "artifacts/runs/search-depth-matches/cost-v1.json"
+}
