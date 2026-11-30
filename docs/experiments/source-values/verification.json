@@ -1,0 +1,11 @@
+{
+  "rows_checked": 4312,
+  "groups_checked": 135,
+  "max_metric_difference": 4.1466829969749597e-14,
+  "result_sha256": "e325222c8822328503214766b1233218facb77e5e52343c0aa625cb60b630309",
+  "matched_sha256": "cca9815623aa36f48029e0eccee98cc67fe9d49905aa49d1a9bea998cdd95212",
+  "prediction_order_verified": true,
+  "slices_and_wld_verified": true,
+  "test_files_opened": false,
+  "raw_source_note": "collection validated NPZ hashes and decoded identities; verification reuses saved matched evidence"
+}

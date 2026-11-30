@@ -1,0 +1,28 @@
+{
+  "matched_sha256": "cca9815623aa36f48029e0eccee98cc67fe9d49905aa49d1a9bea998cdd95212",
+  "rows": 4312,
+  "preanalysis_global_counts": [
+    {
+      "values": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rows": 4312
+    }
+  ],
+  "network_changed_rows": 0,
+  "networks_behind_latest_nonzero_rows": 0,
+  "nonzero_start_turn_rows": 2715,
+  "start_turn_range": [
+    0,
+    42
+  ],
+  "raw_value_range": [
+    -0.9998282194137573,
+    0.9998015761375427
+  ],
+  "scope": "descriptive stdlib counts from saved evidence; preanalysis spatial plane 39 not stored here; no raw NPZ rescan or C read"
+}
