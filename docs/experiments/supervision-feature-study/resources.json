@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-30",
+  "added_artifacts": {
+    "artifacts/data/paired-supervision-v1": 527605051,
+    "artifacts/runs/paired-supervision": 197266086
+  },
+  "log_bytes": 7435,
+  "training_elapsed_seconds_conservative_bound": 1400.7705677100166,
+  "preparation_seconds": 22.63840362499468,
+  "first_e_evaluation_seconds": 12.384915666014422,
+  "optimization_attempts": 36,
+  "final_scientific_conditions": 30,
+  "additional_probe_updates": 128,
+  "new_NPZ_members": 80,
+  "cumulative_unique_NPZ_members": 362,
+  "remaining_unextracted_archive_NPZ_members": 1965,
+  "artifact_limit_bytes": 2000000000,
+  "training_limit_seconds": 7200,
+  "total_added_artifact_bytes": 724878572,
+  "verification": {
+    "data": "97bfbd7981ba9673aef9e23a94ca1bdf967e7857847c23e4b4a3e6bc86646d01",
+    "training": "6ce16be6cd3b33bfa0e2772206e681ad598b54d273560a8371669be6fd630b8a",
+    "E": "efbbcf195518a841f0141379164ef913c6acd0f3f42365cfe16691e430fe9057"
+  }
+}

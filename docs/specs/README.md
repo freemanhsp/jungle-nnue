@@ -2,7 +2,7 @@
 
 更新日期：2026-11-30。
 
-[双目标观察与独立 E 准备](paired-supervision.md) 规定搜索／终局标签并存、hint 排除、来源信息核验与历史关联图隔离；实际门槛结果将在准备后记录。
+[双目标观察与独立 E 准备](paired-supervision.md) 规定搜索／终局标签并存、hint 排除、来源信息核验与历史关联图隔离；实际门槛及首次E结果见[本批报告](../experiments/supervision-feature-study/results.md)。
 
 [双监督 NNUE／CNN 接口](paired-value-models.md) 固定两类目标的优化／硬结果选点分离、CNN 通道与独立前向、研究断点和成本口径。
 

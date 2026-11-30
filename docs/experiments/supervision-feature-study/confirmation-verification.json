@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "evaluation_result_sha256": "fc9e2a1959b0c8a698276c7471782d179cb1e3348702c29835b321bb36a6d3e8",
+  "freeze_sha256": "d79f3af81ff2b0d8f92f01c54b3fc24fdd62305258b646f4573b9a0c87555a46",
+  "saved_prediction_rows": 438330,
+  "effects_verified": 6,
+  "bootstrap_resamples": 10000,
+  "max_metric_error": 1.1102230246251565e-16,
+  "model_inference": false,
+  "new_training": false,
+  "npz_read": false,
+  "verifier_sha256": "44f7074fbb44adc9c2300646da0f5c7b1bd448fb77f38caa8805b64d7e0f297a"
+}

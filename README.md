@@ -4,9 +4,11 @@
 
 本项目是本科毕业设计的研究与实现仓库。已完成观察数据适配、F1/F2与共享筛选、首层增量、Pikafish迁移及诊断、数据扩容和棋种共享对照。共同预算与首次C评价现已收束：存在性＋上下文平均误差较低，但两项主区间均含零，尚未确认可靠胜出特征。完整规则引擎、局部关系更新和搜索尚未实现，Python完整增量路径尚未加速。
 
+最新 [监督×特征与固定CNN结果](docs/experiments/supervision-feature-study/results.md) 已完成30条件和首次独立E：软监督改善F1，固定CNN软训练优于F1软训练；共享关系未满足双对照，存在性平均误差仍更低。完整规则／搜索与棋力证据仍待推进。
+
 ## 从这里开始
 
-- [下一轮执行方案：监督×特征、固定CNN与独立确认](docs/experiments/supervision-feature-study/plan.md)
+- [已执行的方案：监督×特征、固定CNN与独立确认](docs/experiments/supervision-feature-study/plan.md)
 - [探索清单：做过什么、还缺什么、下一步哪些值得试](docs/experiments/2026-11-30-exploration-map.md)
 - [来源网络、搜索与F1的同局面误差：结果与下一步](docs/experiments/source-values/results.md)
 - [完整实验复盘：每一步的目的、发现与论文边界](docs/experiments/2026-11-30-experiment-retrospective.md)
