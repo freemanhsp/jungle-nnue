@@ -61,6 +61,15 @@ def verify(folder,frozen_path):
         for a,b in zip(interval,stored['family_interval']): compare(a,b)
         assert stored['supports_negative_effect']==(interval[1]<0)
     assert result['shared_improvement_confirmed']==(result['primary_effects']['shared_vs_f1_soft']['supports_negative_effect'] and result['primary_effects']['shared_vs_capacity_soft']['supports_negative_effect'])
+    train_path=dataset/'train.jsonl'
+    assert sha256_file(train_path)==manifest['splits']['train']['sha256']
+    train=[json.loads(line) for line in train_path.read_text().splitlines()]
+    mass=defaultdict(float)
+    for r in train: mass[r['group_id']]+=r['weight']
+    for kind in ('row','group'):
+        weights=[r['weight'] if kind=='row' else r['weight']/mass[r['group_id']] for r in train]
+        for c in range(3):
+            compare(sum(w*r['target_wld'][c] for w,r in zip(weights,train))/sum(weights),result['training_priors'][kind][c])
     for name,p in {**result['training_priors'],'uniform':[1/3]*3}.items():
         values=auxiliary(rows,[p]*len(rows))
         for kind in values:

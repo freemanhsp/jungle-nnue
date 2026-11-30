@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 import random
 import statistics
+import subprocess
 import time
 import torch
 from .data.development import sha256_file
@@ -88,6 +89,9 @@ def primary_effects(group_losses,confirmation):
 
 def evaluate(root,protocol,freeze_path):
     cfg=committed_config(root,protocol)
+    relative=freeze_path.resolve().relative_to(root.resolve()).as_posix()
+    if subprocess.check_output(['git','show','HEAD:'+relative],cwd=root)!=freeze_path.read_bytes():
+        raise ValueError('freeze must be committed before first E access')
     frozen=json.loads(freeze_path.read_text())
     if frozen['schema']!=FREEZE_SCHEMA or frozen['protocol']!=cfg or frozen['e_opened']:
         raise ValueError('freeze/protocol mismatch')
