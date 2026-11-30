@@ -2,6 +2,8 @@
 
 更新日期：2026-12-01。
 
+新标准包：PYTHONPATH=src python3 -B -S -m unittest discover -s tests -p 'test_standard_dataset.py' -v。两项新风险检查公开前缀后的跨角色关联必须隔离整局、历史命中隔离，以及锚点不读标签/不进入前缀。真实24盘、教师transport、分组/标签/特征前向检查单独运行，见[施工](../docs/experiments/training-readiness/plan.md)。
+
 训练前教师v2：
 
 PYTHONPATH=src python3 -B -S -m unittest discover -s tests -p 'test_teacher*.py' -v。新增两项风险检查根评分不冒充完整走法、负索引拒绝，以及认输绑定落点阶段的已选棋子；不启动训练或GPU。真实14状态检查和根/推荐成本试跑见[0021](../docs/decisions/0021-training-readiness.md)。
