@@ -23,3 +23,13 @@ python3 -B -S scripts/verify_standard_teacher.py
 ```
 
 验收先看覆盖和失败，再看标签分布、相同子力分支差、32/64预算变化和成本。没有自动训练步骤；下一轮应根据真实覆盖/关联/预算问题确定生成策略及新的隔离协议。
+
+实际v1成本门槛未通过，main未运行。新增standard_teacher_subset.py和run_standard_teacher_subset.py读取已冻结/独立复核的v1证据，按v2元信息保留67状态，预测463.37秒；固定协议另提交后运行：
+
+```sh
+python3 -B -S scripts/run_standard_teacher_subset.py run
+python3 -B -S scripts/run_standard_teacher_subset.py analyze
+python3 -B -S scripts/run_standard_teacher_subset.py verify
+```
+
+完整生成/试跑复核只运行一次；子包再以全起终点规则复核追加61请求及原试跑响应、PV与标签，不重新调用教师。单独一项子包测试检查所有锚点保留/仅预定进度的备选评分，避免按观察标签筛选。

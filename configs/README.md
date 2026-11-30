@@ -4,6 +4,8 @@
 
 [标准分支教师小包](experiments/standard-teacher-v1.json)固定6轨迹、取样/备选走法、教师32/64预算、成本门槛与50MB上限；无新训练，见[施工方案](../docs/experiments/standard-teacher/plan.md)。
 
+原主批645.13秒预测触发停止；[有界子包v2](experiments/standard-teacher-subset-v2.json)保留全部锚点及三个进度的备选，67状态/61新增请求预测463.37秒，64 visits和480秒上限保持。
+
 [教师接口](experiments/teacher-interface-v1.json)与[64 visits批次](experiments/teacher-analysis-v1.json)固定原V201模型/源码、14状态和原生预算；[冻结CNN成本](experiments/cnn-search-cost-v1.json)与[完整两层12局](experiments/cnn-common-matches-v1.json)绑定已有权重和新开局，已执行并复核。没有新训练配置，后续数据方向仍待另立协议。
 
 [来源参照配置](experiments/source-values-v1.json) 绑定 D、来源分片与三份冻结 F1 预测，限制为既有文件、100 分片/600 MB；只作 W−L 来源诊断，不重训或读取 C。

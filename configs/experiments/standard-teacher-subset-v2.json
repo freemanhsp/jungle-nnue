@@ -1,0 +1,40 @@
+{
+  "schema": "jungle-standard-teacher-subset-v2",
+  "date": "2026-12-01",
+  "inputs": {
+    "protocol": {
+      "path": "configs/experiments/standard-teacher-v1.json",
+      "sha256": "a558625540d839ec2950ca9e39f239290b60174e03d0123062a7e0fa23249dc4"
+    },
+    "cost": {
+      "path": "artifacts/runs/standard-teacher/v1/cost-decision.json",
+      "sha256": "c98e04d4f15ea27bfa1b3e9333c7b3f5b13101705b689fc6c04aed27eeea925f"
+    },
+    "pilot": {
+      "path": "artifacts/runs/standard-teacher/v1/pilot/result.json",
+      "sha256": "36ca1bc31ce3f302e941c9109ab8ce111720fec9992ee4b0086d7484ed60cd13"
+    },
+    "base_analysis": {
+      "path": "artifacts/runs/standard-teacher/v1/analysis.json",
+      "sha256": "4bcc1dae785f042fe82c424427a67b4e7b34da4626a2a84a30ee74ef0fba8679"
+    },
+    "base_verification": {
+      "path": "artifacts/runs/standard-teacher/v1/verification.json",
+      "sha256": "aea518ef38c7cc12fea28d6e3430f2961e5a087bb217a264b780b0646ead7e1e"
+    }
+  },
+  "alternative_parent_plies": [
+    16,
+    64,
+    128
+  ],
+  "selected_states": 67,
+  "new_requests": 61,
+  "selection": "all original anchors and standard root; only alternatives at parent plies 16/64/128; labels do not select individual cases",
+  "teacher_visits_per_stage": 64,
+  "forecast_seconds": 463.3688388700512,
+  "main_seconds": 480,
+  "artifact_bytes_total_v1_v2": 50000000,
+  "output": "artifacts/runs/standard-teacher/v2",
+  "scope": "original v1 main stopped at cost gate; new bounded subset reuses six pilot64 outputs; 24 alternatives not scored; no new training or splits"
+}

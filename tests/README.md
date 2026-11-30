@@ -4,6 +4,8 @@
 
 标准分支教师小包：`PYTHONPATH=src python3 -B -S -m unittest discover -s tests -p test_standard_teacher.py -v`。三个用例覆盖共享根/计数去重、WLD视角/精确终局、进程失败保留前缀并续尾/初始化失败。实际生成/教师成本与保存输出独立复核单独执行，见[方案](../docs/experiments/standard-teacher/plan.md)。
 
+成本子包另有test_standard_teacher_subset.py一项元信息选择风险：保留所有锚点，只保留事前指定进度的备选，不按标签过滤。入口同上，pattern改为该文件名。
+
 冻结CNN接入：`.venv/bin/python -B -m unittest discover -s tests -p test_cnn_engine.py -v`。两项风险覆盖白方22平面坐标/WLD尺度及共同深度中断不落子；原14项引擎回归通过。75状态前向、六状态成本与真实配对比赛单独执行，见[方案](../docs/experiments/cnn-common-search/plan.md)。
 
 外部教师适配：`PYTHONPATH=src python3 -B -S -m unittest discover -s tests -p test_teacher_interface.py -v`。三项风险覆盖完整状态/历史输入、原生响应中丢失计数/两阶段/白方棋子平面，以及半步PV非法/终局后继续；不构建或运行GPU。真实原生接口和小批模型成本单独执行，见[方案](../docs/experiments/teacher-interface/plan.md)。
