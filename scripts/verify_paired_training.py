@@ -23,7 +23,10 @@ def auxiliary(rows,p):
         soft=r['search_wld']; y=r['target_wld']; w=r['weight']; v=pred[0]-pred[1]
         entropy=-sum(q*math.log(q) for q in soft if q)
         ce=-sum(q*math.log(max(x,1e-12)) for q,x in zip(soft,pred))
-        values={'hard_wl_mse':(v-y[0]+y[1])**2,'soft_ce':ce,'teacher_kl':ce-entropy,
+        values={'hard_ce':-sum(q*math.log(max(x,1e-12)) for q,x in zip(y,pred)),
+                'accuracy':float(max(range(3),key=lambda c:pred[c])==y.index(1)),
+                'brier':sum((q-x)**2 for q,x in zip(y,pred)),
+                'hard_wl_mse':(v-y[0]+y[1])**2,'soft_ce':ce,'teacher_kl':ce-entropy,
                 'teacher_wl_mse':(v-soft[0]+soft[1])**2}
         cell=cells[r['group_id']]; cell[0]+=w
         for k,x in values.items(): cell[1][k]+=w*x
@@ -77,6 +80,16 @@ def verify(folder):
         assert len({t['minibatch_order_sha256'] for t in result['trials'] if t['seed']==seed})==1
         for model in cfg['models']:
             assert len({t['initial_state_sha256'] for t in result['trials'] if t['seed']==seed and t['model_id']==model['id']})==1
+    for summary in result['summaries']:
+        chosen=[t for t in result['trials'] if t['model_id']+'-'+t['target']==summary['condition']]
+        assert summary['steps']==[t['selected_step'] for t in chosen]
+        for s in ('train','dev'):
+            for kind in ('group','row'):
+                for k,v in summary['metrics'][s][kind].items():
+                    compare(v,sum(t['paired_metrics'][s][kind][k] for t in chosen)/3)
+    eligible=[s for s in result['summaries'] if s['condition'].startswith(('f1-','shared-'))]
+    selected=min(eligible,key=lambda s:(s['metrics']['dev']['group']['hard_ce'],s['condition']))['condition']
+    assert result['D_selected_nnue_condition']==selected
     for name,digest in result['provenance']['code_sha256'].items(): assert sha256_file(ROOT/name)==digest
     audit={'passed':True,'training_result_sha256':sha256_file(folder/'result.json'),
            'verified_trials':30,'saved_curve_prediction_rows':curve_rows,'selected_prediction_rows':selected_rows,
