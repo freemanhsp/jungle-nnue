@@ -66,7 +66,7 @@ def verify(folder):
         split_groups[split] = seen; fingerprints[split] = h.hexdigest()
         total_rows += len(rows)
         if split != 'e': assert h.hexdigest() == report['fingerprints'][split]['paired']
-    assert not any(split_groups[a] & split_groups[b] for a,b in (('train','dev'),('train','e'),('dev','e'))
+    assert not any(split_groups[a] & split_groups[b] for a,b in (('train','dev'),('train','e'),('dev','e')))
     for split in ('train','dev'):
         cfg = report['protocol']; original = ROOT / cfg['development_dataset'] / ('medium.jsonl' if split=='train' else 'dev.jsonl')
         h=hashlib.sha256()
