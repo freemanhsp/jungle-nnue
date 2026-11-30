@@ -2,7 +2,7 @@
 
 更新日期：2026-12-01。
 
-浅/深交叉对局：PYTHONPATH=src python3 -B -S -m unittest discover -s tests -p test_depth_matches.py -v。4项新风险检查深档中断不落子/保留证据、三层已证明胜例外、颜色/档位及配对得分、独立PV/深度审计拒绝伪证据；14项既有引擎快速回归通过。真实24盘新增对局及威胁证明单独执行，见[计划](../docs/experiments/search-depth-matches/plan.md)。
+浅/深交叉对局：PYTHONPATH=src python3 -B -S -m unittest discover -s tests -p test_depth_matches.py -v。4项新风险检查深档中断不落子/保留证据、三层已证明胜例外、颜色/档位及配对得分、独立PV/深度审计拒绝伪证据；14项既有引擎快速回归通过。真实24盘新增/8盘复用及57状态证明已独立复核，见[结果](../docs/experiments/search-depth-matches/results.md)；不加入默认测试。
 
 完整深度走法诊断：PYTHONPATH=src python3 -B -S -m unittest discover -s tests -p test_decision_diagnostic.py -v。4项独立风险检查逐候选精确值（避免剪枝界限冒充评分）、中断隐藏排序/累计预算、按元信息选点及捕获历史镜像计数，以及独立复核拒绝漏走法/伪终局值。既有14项引擎快速测试也已通过；真实40状态/376表诊断和602条终局AND/OR证明已独立复核，见[结果](../docs/experiments/fixed-depth-decisions/results.md)，不加入默认测试。
 

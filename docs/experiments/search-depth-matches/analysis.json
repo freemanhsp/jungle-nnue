@@ -1,0 +1,248 @@
+{
+  "schema": "jungle-depth-match-analysis-v1",
+  "record_date": "2026-12-01",
+  "result_sha256": "01fd5bc4d5e5cb70c578645c6377b0ae7e8562c88b0d9f0e3f1b72d51ec08769",
+  "inference_by_label_and_tier": [
+    {
+      "evaluator": "f1-h64-soft",
+      "tier": "shallow",
+      "turns": 778,
+      "depth_counts": {
+        "1": 76,
+        "2": 682,
+        "3": 20
+      },
+      "nodes": 147853,
+      "seconds": 11.699521653383272,
+      "median_seconds": 0.015275895508239046,
+      "max_seconds": 0.024540542013710365,
+      "max_nodes": 192
+    },
+    {
+      "evaluator": "f1-h64-soft",
+      "tier": "deep",
+      "turns": 1420,
+      "depth_counts": {
+        "4": 1410,
+        "3": 5,
+        "1": 5
+      },
+      "nodes": 7255519,
+      "seconds": 570.4659840383683,
+      "median_seconds": 0.28915839549154043,
+      "max_seconds": 4.239840082998853,
+      "max_nodes": 48177
+    },
+    {
+      "evaluator": "handcrafted",
+      "tier": "shallow",
+      "turns": 1132,
+      "depth_counts": {
+        "2": 1106,
+        "3": 15,
+        "1": 11
+      },
+      "nodes": 214979,
+      "seconds": 3.628106677584583,
+      "median_seconds": 0.003275583003414795,
+      "max_seconds": 0.009386416000779718,
+      "max_nodes": 192
+    },
+    {
+      "evaluator": "handcrafted",
+      "tier": "deep",
+      "turns": 1074,
+      "depth_counts": {
+        "4": 1048,
+        "3": 13,
+        "1": 13
+      },
+      "nodes": 2398648,
+      "seconds": 43.79725514375605,
+      "median_seconds": 0.03358816698892042,
+      "max_seconds": 0.20808279199991375,
+      "max_nodes": 10787
+    }
+  ],
+  "paired_results": [
+    {
+      "opening_index": 0,
+      "f1_side": "white",
+      "conditions": {
+        "shallow-shallow": {
+          "result": "win",
+          "plies": 100
+        },
+        "deep-shallow": {
+          "result": "loss",
+          "plies": 87
+        },
+        "shallow-deep": {
+          "result": "loss",
+          "plies": 37
+        },
+        "deep-deep": {
+          "result": "draw",
+          "plies": 400
+        }
+      }
+    },
+    {
+      "opening_index": 0,
+      "f1_side": "black",
+      "conditions": {
+        "shallow-shallow": {
+          "result": "loss",
+          "plies": 72
+        },
+        "deep-shallow": {
+          "result": "win",
+          "plies": 35
+        },
+        "shallow-deep": {
+          "result": "loss",
+          "plies": 68
+        },
+        "deep-deep": {
+          "result": "loss",
+          "plies": 366
+        }
+      }
+    },
+    {
+      "opening_index": 1,
+      "f1_side": "white",
+      "conditions": {
+        "shallow-shallow": {
+          "result": "loss",
+          "plies": 83
+        },
+        "deep-shallow": {
+          "result": "draw",
+          "plies": 331
+        },
+        "shallow-deep": {
+          "result": "loss",
+          "plies": 57
+        },
+        "deep-deep": {
+          "result": "loss",
+          "plies": 275
+        }
+      }
+    },
+    {
+      "opening_index": 1,
+      "f1_side": "black",
+      "conditions": {
+        "shallow-shallow": {
+          "result": "loss",
+          "plies": 30
+        },
+        "deep-shallow": {
+          "result": "draw",
+          "plies": 396
+        },
+        "shallow-deep": {
+          "result": "loss",
+          "plies": 34
+        },
+        "deep-deep": {
+          "result": "loss",
+          "plies": 40
+        }
+      }
+    },
+    {
+      "opening_index": 2,
+      "f1_side": "white",
+      "conditions": {
+        "shallow-shallow": {
+          "result": "loss",
+          "plies": 33
+        },
+        "deep-shallow": {
+          "result": "win",
+          "plies": 110
+        },
+        "shallow-deep": {
+          "result": "loss",
+          "plies": 23
+        },
+        "deep-deep": {
+          "result": "loss",
+          "plies": 29
+        }
+      }
+    },
+    {
+      "opening_index": 2,
+      "f1_side": "black",
+      "conditions": {
+        "shallow-shallow": {
+          "result": "loss",
+          "plies": 244
+        },
+        "deep-shallow": {
+          "result": "win",
+          "plies": 73
+        },
+        "shallow-deep": {
+          "result": "loss",
+          "plies": 16
+        },
+        "deep-deep": {
+          "result": "win",
+          "plies": 221
+        }
+      }
+    },
+    {
+      "opening_index": 3,
+      "f1_side": "white",
+      "conditions": {
+        "shallow-shallow": {
+          "result": "draw",
+          "plies": 295
+        },
+        "deep-shallow": {
+          "result": "draw",
+          "plies": 273
+        },
+        "shallow-deep": {
+          "result": "draw",
+          "plies": 388
+        },
+        "deep-deep": {
+          "result": "loss",
+          "plies": 87
+        }
+      }
+    },
+    {
+      "opening_index": 3,
+      "f1_side": "black",
+      "conditions": {
+        "shallow-shallow": {
+          "result": "loss",
+          "plies": 36
+        },
+        "deep-shallow": {
+          "result": "win",
+          "plies": 63
+        },
+        "shallow-deep": {
+          "result": "loss",
+          "plies": 46
+        },
+        "deep-deep": {
+          "result": "loss",
+          "plies": 56
+        }
+      }
+    }
+  ],
+  "cost_plus_run_plus_verification_bytes": 5321393,
+  "all_local_data_runs_bytes": 10508643349,
+  "new_training": false
+}

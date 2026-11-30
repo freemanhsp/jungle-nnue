@@ -1,6 +1,6 @@
 # 共同搜索与冻结评价接口
 
-规范日期：2026-12-01。依据 [0015](../decisions/0015-rules-search-baseline.md)。
+规范日期：2026-12-01。更新日期：2026-12-01。依据 [0015](../decisions/0015-rules-search-baseline.md)。
 
 ## 评分与搜索
 
@@ -19,3 +19,9 @@
 导出用6个事前案例与64个新生成完整状态对照原Torch前向，容差1e-5，保存/重载要求逐项一致。材料不读取原D/E。实际结果与导出清单放实验报告；大JSON权重仍在artifacts，换机器复制或从同一checkpoint重新导出。
 
 命令入口为 scripts/search_position.py：默认标准开局、固定手工评价；可传完整局面JSON、便携模型、深度、节点及秒数。平台只需标准库Python，导出阶段另需PyTorch；其他平台实机速度尚未测。
+
+## 完整深度比赛门禁
+
+0017的depth_match独立包装现有search，不改变上述生产搜索的中断返回语义。比赛深档要求completed_depth=4才能落子；仅在1至3层stop_reason=proven_win且分数符合10000−距离的已证实根胜时允许提前结束。除此之外的中断结果保存为rejected_search，不进入Game.moves，结束本批。浅档仍使用最多3层/192节点，但比赛也拒绝第一层未完成的兜底。
+
+新jungle-depth-game-v1在完整Game日志外记录condition/swap、双方评价器与tier、每步实际limits/Position哈希/SearchResult、complete/stop_reason/rejected_search。复用0015日志不改字节，由实验结果清单绑定其路径和SHA256。节点与时间保护覆盖累计比赛；诊断和复核有各自预算，见[0017计划](../experiments/search-depth-matches/plan.md)。

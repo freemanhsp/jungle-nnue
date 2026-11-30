@@ -1,0 +1,3259 @@
+{
+  "schema": "jungle-search-depth-match-result-v1",
+  "created_utc": "2026-11-30T17:57:35.727206+00:00",
+  "git_head": "171345e1db65f0a4a03a395abc3895666481fbc1",
+  "protocol_path": "configs/experiments/search-depth-matches-v1.json",
+  "protocol_sha256": "a3c6c5ce7441148a00a69675392a4a43346387bc48d98bb2922bdc60c07ecf4d",
+  "protocol": {
+    "schema": "jungle-search-depth-match-protocol-v1",
+    "inputs": {
+      "source_result": {
+        "path": "artifacts/runs/rules-search-baseline/v1/result.json",
+        "sha256": "8883ad0e15d7edf594a9de7752d8dfb3d3aab9e0eba4702212d3f21e13ddb9d7"
+      },
+      "decision_result": {
+        "path": "docs/experiments/fixed-depth-decisions/results.json",
+        "sha256": "e6a648c2481824c3f9554c7ff8319b39da4b31a8bef825e23e1b76b73aa89d92"
+      },
+      "openings": {
+        "path": "artifacts/runs/rules-search-baseline/v1/openings.json",
+        "sha256": "805259da5a5c119b9f830814d5136f378ebccfcee5f0a53ae63d035ec624c5bc"
+      },
+      "exports": {
+        "path": "artifacts/runs/rules-search-baseline/exports-v1/manifest.json",
+        "sha256": "798621d59dd82012f59ee83691d898fa76b85feb40fc8b1f54f905f1b9307226"
+      },
+      "cost": {
+        "path": "artifacts/runs/search-depth-matches/cost-v1.json",
+        "sha256": "5e03c406cd483067240f9962372d04a86ff0fd6f204708bc3a8250418221c3fe"
+      }
+    },
+    "conditions": [
+      "shallow-shallow",
+      "deep-shallow",
+      "shallow-deep",
+      "deep-deep"
+    ],
+    "reused_games": [
+      {
+        "id": "pair1-opening0-swap0",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening0-swap0.json",
+        "sha256": "4de90a41c473c888c400798ad22581b8f703355c7739862f4c0a0008c0c9edc5"
+      },
+      {
+        "id": "pair1-opening0-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening0-swap1.json",
+        "sha256": "d81d5c8ca4968ed75cb66a28618dfe967e88365d6ea08e991c3180107e359435"
+      },
+      {
+        "id": "pair1-opening1-swap0",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap0.json",
+        "sha256": "d50d459f614b27feaaaf57d499477a715fed9d1fac9977160f057e846ab666d0"
+      },
+      {
+        "id": "pair1-opening1-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap1.json",
+        "sha256": "2d865b8022afea0d749e9e649b326e27812f6059a19bdf0671ca3f458d6c7b80"
+      },
+      {
+        "id": "pair1-opening2-swap0",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap0.json",
+        "sha256": "9561a5ef573e7d65046b2a9f570e137432d6aa03ac1533196af5a1398aa77e28"
+      },
+      {
+        "id": "pair1-opening2-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap1.json",
+        "sha256": "0e13cda1c5c08e93c9e1aa1c832944d41e5d14e51c026b1e536e4dd3ca911c2c"
+      },
+      {
+        "id": "pair1-opening3-swap0",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening3-swap0.json",
+        "sha256": "9698fb03db2331891b4a682835aedfcdb9330ec6ffdc375ed4e288d9a858a379"
+      },
+      {
+        "id": "pair1-opening3-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening3-swap1.json",
+        "sha256": "b7a47155839c2c4e8bd72db610ea1afa5baf3c7fa29ac3d88a32c5e9df32afad"
+      }
+    ],
+    "settings": {
+      "shallow": {
+        "max_depth": 3,
+        "max_nodes": 192
+      },
+      "deep": {
+        "max_depth": 4,
+        "max_nodes": 250000,
+        "time_limit": 60
+      }
+    },
+    "max_total_nodes": 40000000,
+    "runtime_limit_seconds": 1800,
+    "verification_limit_seconds": 600,
+    "max_artifact_bytes": 100000000,
+    "threat_selection": "first_last_soft_enemy_manhattan_le2",
+    "diagnostic": {
+      "depth": 4,
+      "max_cases": 64,
+      "max_nodes_per_table": 250000,
+      "max_total_nodes": 4000000,
+      "runtime_limit_seconds": 180
+    },
+    "output": "artifacts/runs/search-depth-matches/v1"
+  },
+  "code_sha256": {
+    "src/jungle_nnue/engine/__init__.py": "8f8a63ff4a6854fa5330587653d545c3e4b0885b31f899aaaa6c27964429df52",
+    "src/jungle_nnue/engine/context.py": "284374bad1671a9f7ec01411c4313ebe61a8eed2cc71e152e2df73ddfa92835d",
+    "src/jungle_nnue/engine/decision_diagnostic.py": "2c169ccad30f16e917704cac32482ee73b2ef7dfd865dde5dc10c0dd48448e7f",
+    "src/jungle_nnue/engine/decision_verification.py": "edac3a253359ecec9b8ecce0d95f60b68965b72a2f25507919af586ec7ccba22",
+    "src/jungle_nnue/engine/depth_match.py": "4fe94957b99b65609bc8454e4ea6b0934d2d1c6409da2fc147e024221a5425fa",
+    "src/jungle_nnue/engine/depth_match_verification.py": "5fef7bcdf20e5b0816038b9e1569af3c2d134ea4330f60168cd437a55d8aa638",
+    "src/jungle_nnue/engine/diagnostic.py": "b6187d8770923a35cb8097cd6c1034e4a9cb4638f90838f6811a001103b4e399",
+    "src/jungle_nnue/engine/evaluation.py": "987cdf5e2ee6222f86c4e0a9fb66909266a21b5557bce4922feaa7b17c487644",
+    "src/jungle_nnue/engine/export.py": "66db3b66f3231712592b12f104504531183f2bf51fce6af5b536a8d9287405f6",
+    "src/jungle_nnue/engine/game.py": "b4e34d075167578213f9947e50e7ee73de5bb6f4a17454143f1e011acdb4e29f",
+    "src/jungle_nnue/engine/reference_check.py": "ad58b7f6c3389a577171895bc67ab7efdb22901491576dc7c9a8290589f42d00",
+    "src/jungle_nnue/engine/rules.py": "b179ee76f99bd20749524ec0c9b9381ebdc22391505c7d2060804ded26ac27f3",
+    "src/jungle_nnue/engine/search.py": "6253f5c55a403a03333a2d365eef0af39dae7160aba17dcd845184ae8b08ec7b",
+    "src/jungle_nnue/engine/verification.py": "f4e57f0f89f5834ac54542c73838b6acbe2c4999fde2642e655f393071c7f602",
+    "scripts/run_depth_matches.py": "1ffa946f2766108887f64d8a5c76480bf611d342d3498bd4f6a3a53bde5c636a",
+    "scripts/verify_depth_matches.py": "bca840dec84eb4eeae87b5b34c5c7d49422c087b0c699b93a8d61598b720ebd8"
+  },
+  "python": "3.12.10",
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "games": [
+    {
+      "id": "shallow-shallow-opening0-swap0",
+      "record_id": "pair1-opening0-swap0",
+      "condition": "shallow-shallow",
+      "swap": 0,
+      "opening_index": 0,
+      "reused": true,
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening0-swap0.json",
+      "sha256": "4de90a41c473c888c400798ad22581b8f703355c7739862f4c0a0008c0c9edc5",
+      "black": "handcrafted",
+      "white": "f1-h64-soft",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "plies_played": 100,
+      "nodes": 18959,
+      "seconds": 0.9571877102134749,
+      "rejected_nodes": 0,
+      "board_side_repeats": 0,
+      "completed_depth_counts": {
+        "2": 90,
+        "1": 9,
+        "3": 1
+      }
+    },
+    {
+      "id": "shallow-shallow-opening0-swap1",
+      "record_id": "pair1-opening0-swap1",
+      "condition": "shallow-shallow",
+      "swap": 1,
+      "opening_index": 0,
+      "reused": true,
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening0-swap1.json",
+      "sha256": "d81d5c8ca4968ed75cb66a28618dfe967e88365d6ea08e991c3180107e359435",
+      "black": "f1-h64-soft",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "plies_played": 72,
+      "nodes": 13580,
+      "seconds": 0.706604798004264,
+      "rejected_nodes": 0,
+      "board_side_repeats": 0,
+      "completed_depth_counts": {
+        "2": 66,
+        "1": 5,
+        "3": 1
+      }
+    },
+    {
+      "id": "shallow-shallow-opening1-swap0",
+      "record_id": "pair1-opening1-swap0",
+      "condition": "shallow-shallow",
+      "swap": 0,
+      "opening_index": 1,
+      "reused": true,
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap0.json",
+      "sha256": "d50d459f614b27feaaaf57d499477a715fed9d1fac9977160f057e846ab666d0",
+      "black": "handcrafted",
+      "white": "f1-h64-soft",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "plies_played": 83,
+      "nodes": 15454,
+      "seconds": 0.6812232460069936,
+      "rejected_nodes": 0,
+      "board_side_repeats": 0,
+      "completed_depth_counts": {
+        "2": 73,
+        "1": 3,
+        "3": 7
+      }
+    },
+    {
+      "id": "shallow-shallow-opening1-swap1",
+      "record_id": "pair1-opening1-swap1",
+      "condition": "shallow-shallow",
+      "swap": 1,
+      "opening_index": 1,
+      "reused": true,
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap1.json",
+      "sha256": "2d865b8022afea0d749e9e649b326e27812f6059a19bdf0671ca3f458d6c7b80",
+      "black": "f1-h64-soft",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "plies_played": 30,
+      "nodes": 5501,
+      "seconds": 0.2856110809079837,
+      "rejected_nodes": 0,
+      "board_side_repeats": 0,
+      "completed_depth_counts": {
+        "2": 24,
+        "1": 5,
+        "3": 1
+      }
+    },
+    {
+      "id": "shallow-shallow-opening2-swap0",
+      "record_id": "pair1-opening2-swap0",
+      "condition": "shallow-shallow",
+      "swap": 0,
+      "opening_index": 2,
+      "reused": true,
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap0.json",
+      "sha256": "9561a5ef573e7d65046b2a9f570e137432d6aa03ac1533196af5a1398aa77e28",
+      "black": "handcrafted",
+      "white": "f1-h64-soft",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "plies_played": 33,
+      "nodes": 6124,
+      "seconds": 0.3099791618587915,
+      "rejected_nodes": 0,
+      "board_side_repeats": 0,
+      "completed_depth_counts": {
+        "2": 26,
+        "1": 6,
+        "3": 1
+      }
+    },
+    {
+      "id": "shallow-shallow-opening2-swap1",
+      "record_id": "pair1-opening2-swap1",
+      "condition": "shallow-shallow",
+      "swap": 1,
+      "opening_index": 2,
+      "reused": true,
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap1.json",
+      "sha256": "0e13cda1c5c08e93c9e1aa1c832944d41e5d14e51c026b1e536e4dd3ca911c2c",
+      "black": "f1-h64-soft",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "plies_played": 244,
+      "nodes": 46571,
+      "seconds": 2.21056649426464,
+      "rejected_nodes": 0,
+      "board_side_repeats": 147,
+      "completed_depth_counts": {
+        "2": 235,
+        "1": 8,
+        "3": 1
+      }
+    },
+    {
+      "id": "shallow-shallow-opening3-swap0",
+      "record_id": "pair1-opening3-swap0",
+      "condition": "shallow-shallow",
+      "swap": 0,
+      "opening_index": 3,
+      "reused": true,
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening3-swap0.json",
+      "sha256": "9698fb03db2331891b4a682835aedfcdb9330ec6ffdc375ed4e288d9a858a379",
+      "black": "handcrafted",
+      "white": "f1-h64-soft",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "plies_played": 295,
+      "nodes": 56368,
+      "seconds": 2.4232083779061213,
+      "rejected_nodes": 0,
+      "board_side_repeats": 175,
+      "completed_depth_counts": {
+        "2": 280,
+        "1": 13,
+        "3": 2
+      }
+    },
+    {
+      "id": "shallow-shallow-opening3-swap1",
+      "record_id": "pair1-opening3-swap1",
+      "condition": "shallow-shallow",
+      "swap": 1,
+      "opening_index": 3,
+      "reused": true,
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening3-swap1.json",
+      "sha256": "b7a47155839c2c4e8bd72db610ea1afa5baf3c7fa29ac3d88a32c5e9df32afad",
+      "black": "f1-h64-soft",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "plies_played": 36,
+      "nodes": 6653,
+      "seconds": 0.33712212395039387,
+      "rejected_nodes": 0,
+      "board_side_repeats": 0,
+      "completed_depth_counts": {
+        "2": 29,
+        "1": 6,
+        "3": 1
+      }
+    },
+    {
+      "id": "deep-shallow-opening0-swap0",
+      "record_id": "deep-shallow-opening0-swap0",
+      "condition": "deep-shallow",
+      "swap": 0,
+      "opening_index": 0,
+      "reused": false,
+      "path": "artifacts/runs/search-depth-matches/v1/deep-shallow-opening0-swap0.json",
+      "sha256": "98257b3443e13faca964291bf6f8cf004ff0e79c2b0dca5cfa8fff1b403dffb4",
+      "black": "handcrafted",
+      "white": "f1-h64-soft",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "plies_played": 87,
+      "nodes": 285256,
+      "seconds": 22.071265329199377,
+      "rejected_nodes": 0,
+      "board_side_repeats": 0,
+      "completed_depth_counts": {
+        "2": 43,
+        "4": 43,
+        "1": 1
+      }
+    },
+    {
+      "id": "deep-shallow-opening0-swap1",
+      "record_id": "deep-shallow-opening0-swap1",
+      "condition": "deep-shallow",
+      "swap": 1,
+      "opening_index": 0,
+      "reused": false,
+      "path": "artifacts/runs/search-depth-matches/v1/deep-shallow-opening0-swap1.json",
+      "sha256": "c74fec72ea179c3ffdfeb4aeb0c52283a6840d5d8611b48b4670a89adcdf663f",
+      "black": "f1-h64-soft",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "plies_played": 35,
+      "nodes": 166862,
+      "seconds": 13.518083459988702,
+      "rejected_nodes": 0,
+      "board_side_repeats": 0,
+      "completed_depth_counts": {
+        "4": 16,
+        "2": 16,
+        "3": 2,
+        "1": 1
+      }
+    },
+    {
+      "id": "deep-shallow-opening1-swap0",
+      "record_id": "deep-shallow-opening1-swap0",
+      "condition": "deep-shallow",
+      "swap": 0,
+      "opening_index": 1,
+      "reused": false,
+      "path": "artifacts/runs/search-depth-matches/v1/deep-shallow-opening1-swap0.json",
+      "sha256": "0fbf088153445f36b52484b0fa5d8e7194c3c2122bcb7d12dc802961686468b1",
+      "black": "handcrafted",
+      "white": "f1-h64-soft",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "plies_played": 331,
+      "nodes": 578538,
+      "seconds": 41.2288421340636,
+      "rejected_nodes": 0,
+      "board_side_repeats": 231,
+      "completed_depth_counts": {
+        "2": 164,
+        "4": 165,
+        "3": 2
+      }
+    },
+    {
+      "id": "deep-shallow-opening1-swap1",
+      "record_id": "deep-shallow-opening1-swap1",
+      "condition": "deep-shallow",
+      "swap": 1,
+      "opening_index": 1,
+      "reused": false,
+      "path": "artifacts/runs/search-depth-matches/v1/deep-shallow-opening1-swap1.json",
+      "sha256": "563559ab7ba835118a276f28725ad330ea6b6d69a478192bc18428c2391bd60b",
+      "black": "f1-h64-soft",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "plies_played": 396,
+      "nodes": 1649072,
+      "seconds": 128.80757404127507,
+      "rejected_nodes": 0,
+      "board_side_repeats": 259,
+      "completed_depth_counts": {
+        "4": 198,
+        "2": 197,
+        "3": 1
+      }
+    },
+    {
+      "id": "deep-shallow-opening2-swap0",
+      "record_id": "deep-shallow-opening2-swap0",
+      "condition": "deep-shallow",
+      "swap": 0,
+      "opening_index": 2,
+      "reused": false,
+      "path": "artifacts/runs/search-depth-matches/v1/deep-shallow-opening2-swap0.json",
+      "sha256": "b76e39f6b057d5e893766135f4c71d19e069fefba926f69e84e55b03fccf96dd",
+      "black": "handcrafted",
+      "white": "f1-h64-soft",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "plies_played": 110,
+      "nodes": 353410,
+      "seconds": 28.413905957859242,
+      "rejected_nodes": 0,
+      "board_side_repeats": 0,
+      "completed_depth_counts": {
+        "2": 54,
+        "4": 53,
+        "3": 2,
+        "1": 1
+      }
+    },
+    {
+      "id": "deep-shallow-opening2-swap1",
+      "record_id": "deep-shallow-opening2-swap1",
+      "condition": "deep-shallow",
+      "swap": 1,
+      "opening_index": 2,
+      "reused": false,
+      "path": "artifacts/runs/search-depth-matches/v1/deep-shallow-opening2-swap1.json",
+      "sha256": "6628e11cf0925cf0f307979e2b8132124cc8ecb4d338d35d37b3e342556b648f",
+      "black": "f1-h64-soft",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "plies_played": 73,
+      "nodes": 243855,
+      "seconds": 19.347925584967015,
+      "rejected_nodes": 0,
+      "board_side_repeats": 0,
+      "completed_depth_counts": {
+        "4": 35,
+        "2": 31,
+        "3": 6,
+        "1": 1
+      }
+    },
+    {
+      "id": "deep-shallow-opening3-swap0",
+      "record_id": "deep-shallow-opening3-swap0",
+      "condition": "deep-shallow",
+      "swap": 0,
+      "opening_index": 3,
+      "reused": false,
+      "path": "artifacts/runs/search-depth-matches/v1/deep-shallow-opening3-swap0.json",
+      "sha256": "297af13aaec1651ab24fa37dc9eb650e15b762b82e6e92aac9dcde84985ac810",
+      "black": "handcrafted",
+      "white": "f1-h64-soft",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "plies_played": 273,
+      "nodes": 693834,
+      "seconds": 49.22680524588213,
+      "rejected_nodes": 0,
+      "board_side_repeats": 183,
+      "completed_depth_counts": {
+        "2": 133,
+        "4": 136,
+        "1": 3,
+        "3": 1
+      }
+    },
+    {
+      "id": "deep-shallow-opening3-swap1",
+      "record_id": "deep-shallow-opening3-swap1",
+      "condition": "deep-shallow",
+      "swap": 1,
+      "opening_index": 3,
+      "reused": false,
+      "path": "artifacts/runs/search-depth-matches/v1/deep-shallow-opening3-swap1.json",
+      "sha256": "b2f206a7bd3ebcb8ed1e04b06a120561178849e086ffc6c85a7ca001d2c54bb8",
+      "black": "f1-h64-soft",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "plies_played": 63,
+      "nodes": 231609,
+      "seconds": 18.914537671225844,
+      "rejected_nodes": 0,
+      "board_side_repeats": 0,
+      "completed_depth_counts": {
+        "4": 30,
+        "2": 30,
+        "3": 2,
+        "1": 1
+      }
+    },
+    {
+      "id": "shallow-deep-opening0-swap0",
+      "record_id": "shallow-deep-opening0-swap0",
+      "condition": "shallow-deep",
+      "swap": 0,
+      "opening_index": 0,
+      "reused": false,
+      "path": "artifacts/runs/search-depth-matches/v1/shallow-deep-opening0-swap0.json",
+      "sha256": "eccf610175a05800c29e2c7913ee29bc8ecbf997ef22c93676baea8d7657f085",
+      "black": "handcrafted",
+      "white": "f1-h64-soft",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "plies_played": 37,
+      "nodes": 50061,
+      "seconds": 1.2436931649863254,
+      "rejected_nodes": 0,
+      "board_side_repeats": 0,
+      "completed_depth_counts": {
+        "4": 17,
+        "1": 3,
+        "2": 15,
+        "3": 2
+      }
+    },
+    {
+      "id": "shallow-deep-opening0-swap1",
+      "record_id": "shallow-deep-opening0-swap1",
+      "condition": "shallow-deep",
+      "swap": 1,
+      "opening_index": 0,
+      "reused": false,
+      "path": "artifacts/runs/search-depth-matches/v1/shallow-deep-opening0-swap1.json",
+      "sha256": "bfe4f74fc094dfcee58b748bb038c6c4d806f4063a38cff7b83ea99b6e66f25d",
+      "black": "f1-h64-soft",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "plies_played": 68,
+      "nodes": 93762,
+      "seconds": 2.3921108749345876,
+      "rejected_nodes": 0,
+      "board_side_repeats": 0,
+      "completed_depth_counts": {
+        "2": 29,
+        "4": 32,
+        "1": 5,
+        "3": 2
+      }
+    },
+    {
+      "id": "shallow-deep-opening1-swap0",
+      "record_id": "shallow-deep-opening1-swap0",
+      "condition": "shallow-deep",
+      "swap": 0,
+      "opening_index": 1,
+      "reused": false,
+      "path": "artifacts/runs/search-depth-matches/v1/shallow-deep-opening1-swap0.json",
+      "sha256": "bb610303081d52c0eefa1b2983ce4baec627d23797fa600bb2c063fad7efa40f",
+      "black": "handcrafted",
+      "white": "f1-h64-soft",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "plies_played": 57,
+      "nodes": 119564,
+      "seconds": 2.733443289907882,
+      "rejected_nodes": 0,
+      "board_side_repeats": 0,
+      "completed_depth_counts": {
+        "4": 27,
+        "2": 27,
+        "3": 2,
+        "1": 1
+      }
+    },
+    {
+      "id": "shallow-deep-opening1-swap1",
+      "record_id": "shallow-deep-opening1-swap1",
+      "condition": "shallow-deep",
+      "swap": 1,
+      "opening_index": 1,
+      "reused": false,
+      "path": "artifacts/runs/search-depth-matches/v1/shallow-deep-opening1-swap1.json",
+      "sha256": "865b98bfebca06d377a9c75d878c4f92cfd1a7e2f8996d52a8bcca93acaa65a9",
+      "black": "f1-h64-soft",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "plies_played": 34,
+      "nodes": 44323,
+      "seconds": 1.1119194589555264,
+      "rejected_nodes": 0,
+      "board_side_repeats": 0,
+      "completed_depth_counts": {
+        "2": 10,
+        "4": 15,
+        "1": 7,
+        "3": 2
+      }
+    },
+    {
+      "id": "shallow-deep-opening2-swap0",
+      "record_id": "shallow-deep-opening2-swap0",
+      "condition": "shallow-deep",
+      "swap": 0,
+      "opening_index": 2,
+      "reused": false,
+      "path": "artifacts/runs/search-depth-matches/v1/shallow-deep-opening2-swap0.json",
+      "sha256": "41f82e31cafbc8247b83f220ff3fbff6464e59ae992095601df4c7765146040f",
+      "black": "handcrafted",
+      "white": "f1-h64-soft",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "plies_played": 23,
+      "nodes": 35577,
+      "seconds": 0.8521393329137936,
+      "rejected_nodes": 0,
+      "board_side_repeats": 0,
+      "completed_depth_counts": {
+        "4": 10,
+        "2": 7,
+        "1": 4,
+        "3": 2
+      }
+    },
+    {
+      "id": "shallow-deep-opening2-swap1",
+      "record_id": "shallow-deep-opening2-swap1",
+      "condition": "shallow-deep",
+      "swap": 1,
+      "opening_index": 2,
+      "reused": false,
+      "path": "artifacts/runs/search-depth-matches/v1/shallow-deep-opening2-swap1.json",
+      "sha256": "c08eb6380032e90f65059672798bc9ae405476c0251764bcda991f369b06801a",
+      "black": "f1-h64-soft",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "plies_played": 16,
+      "nodes": 16603,
+      "seconds": 0.45509858304285444,
+      "rejected_nodes": 0,
+      "board_side_repeats": 0,
+      "completed_depth_counts": {
+        "2": 5,
+        "4": 6,
+        "1": 3,
+        "3": 2
+      }
+    },
+    {
+      "id": "shallow-deep-opening3-swap0",
+      "record_id": "shallow-deep-opening3-swap0",
+      "condition": "shallow-deep",
+      "swap": 0,
+      "opening_index": 3,
+      "reused": false,
+      "path": "artifacts/runs/search-depth-matches/v1/shallow-deep-opening3-swap0.json",
+      "sha256": "01583caadea30ce16f8e679fdf2cb7b8d9c65d08850130097eda3c31a1cc8945",
+      "black": "handcrafted",
+      "white": "f1-h64-soft",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "plies_played": 388,
+      "nodes": 509645,
+      "seconds": 11.349978332960745,
+      "rejected_nodes": 0,
+      "board_side_repeats": 292,
+      "completed_depth_counts": {
+        "4": 194,
+        "2": 193,
+        "3": 1
+      }
+    },
+    {
+      "id": "shallow-deep-opening3-swap1",
+      "record_id": "shallow-deep-opening3-swap1",
+      "condition": "shallow-deep",
+      "swap": 1,
+      "opening_index": 3,
+      "reused": false,
+      "path": "artifacts/runs/search-depth-matches/v1/shallow-deep-opening3-swap1.json",
+      "sha256": "37c4ee0da8f12ea3f9a2c2c6c27ad03ea6c61cb055f57d67824d908cd4c387dc",
+      "black": "f1-h64-soft",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "plies_played": 46,
+      "nodes": 67014,
+      "seconds": 1.588651455094805,
+      "rejected_nodes": 0,
+      "board_side_repeats": 0,
+      "completed_depth_counts": {
+        "2": 11,
+        "4": 21,
+        "1": 12,
+        "3": 2
+      }
+    },
+    {
+      "id": "deep-deep-opening0-swap0",
+      "record_id": "deep-deep-opening0-swap0",
+      "condition": "deep-deep",
+      "swap": 0,
+      "opening_index": 0,
+      "reused": false,
+      "path": "artifacts/runs/search-depth-matches/v1/deep-deep-opening0-swap0.json",
+      "sha256": "e8535502aa8aeafc1faaa2f77c2c8851c32bb465a075e0408908227fd45e1de3",
+      "black": "handcrafted",
+      "white": "f1-h64-soft",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "plies_played": 400,
+      "nodes": 1098647,
+      "seconds": 55.22950471114018,
+      "rejected_nodes": 0,
+      "board_side_repeats": 265,
+      "completed_depth_counts": {
+        "4": 400
+      }
+    },
+    {
+      "id": "deep-deep-opening0-swap1",
+      "record_id": "deep-deep-opening0-swap1",
+      "condition": "deep-deep",
+      "swap": 1,
+      "opening_index": 0,
+      "reused": false,
+      "path": "artifacts/runs/search-depth-matches/v1/deep-deep-opening0-swap1.json",
+      "sha256": "6608ba784f3d3e501f6107994be9a7f1c9915e5f3e92d67e856a6552fbefffc7",
+      "black": "f1-h64-soft",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "plies_played": 366,
+      "nodes": 1520015,
+      "seconds": 96.52602500090143,
+      "rejected_nodes": 0,
+      "board_side_repeats": 200,
+      "completed_depth_counts": {
+        "4": 364,
+        "3": 1,
+        "1": 1
+      }
+    },
+    {
+      "id": "deep-deep-opening1-swap0",
+      "record_id": "deep-deep-opening1-swap0",
+      "condition": "deep-deep",
+      "swap": 0,
+      "opening_index": 1,
+      "reused": false,
+      "path": "artifacts/runs/search-depth-matches/v1/deep-deep-opening1-swap0.json",
+      "sha256": "b13f4b1c99fc4261bce35c5cd0030dbc1df9b78ef5823d952173404b55c438fb",
+      "black": "handcrafted",
+      "white": "f1-h64-soft",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "plies_played": 275,
+      "nodes": 526634,
+      "seconds": 26.16042458693846,
+      "rejected_nodes": 0,
+      "board_side_repeats": 123,
+      "completed_depth_counts": {
+        "4": 273,
+        "3": 1,
+        "1": 1
+      }
+    },
+    {
+      "id": "deep-deep-opening1-swap1",
+      "record_id": "deep-deep-opening1-swap1",
+      "condition": "deep-deep",
+      "swap": 1,
+      "opening_index": 1,
+      "reused": false,
+      "path": "artifacts/runs/search-depth-matches/v1/deep-deep-opening1-swap1.json",
+      "sha256": "da1d5f9587ffcc255bc228e125f79bce0272cd5337831df21cbf2477ace65600",
+      "black": "f1-h64-soft",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "plies_played": 40,
+      "nodes": 236633,
+      "seconds": 17.22357800192549,
+      "rejected_nodes": 0,
+      "board_side_repeats": 0,
+      "completed_depth_counts": {
+        "4": 38,
+        "3": 1,
+        "1": 1
+      }
+    },
+    {
+      "id": "deep-deep-opening2-swap0",
+      "record_id": "deep-deep-opening2-swap0",
+      "condition": "deep-deep",
+      "swap": 0,
+      "opening_index": 2,
+      "reused": false,
+      "path": "artifacts/runs/search-depth-matches/v1/deep-deep-opening2-swap0.json",
+      "sha256": "e1ad1888cc88300a84aa83e71b5e61fa565a1aee9361552319d077c911256dc3",
+      "black": "handcrafted",
+      "white": "f1-h64-soft",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "plies_played": 29,
+      "nodes": 174781,
+      "seconds": 11.826087334979093,
+      "rejected_nodes": 0,
+      "board_side_repeats": 0,
+      "completed_depth_counts": {
+        "4": 27,
+        "3": 1,
+        "1": 1
+      }
+    },
+    {
+      "id": "deep-deep-opening2-swap1",
+      "record_id": "deep-deep-opening2-swap1",
+      "condition": "deep-deep",
+      "swap": 1,
+      "opening_index": 2,
+      "reused": false,
+      "path": "artifacts/runs/search-depth-matches/v1/deep-deep-opening2-swap1.json",
+      "sha256": "ee69748042eadccd959318c4d35a3a20692e3b4d92829d2617c470937792bc3f",
+      "black": "f1-h64-soft",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "plies_played": 221,
+      "nodes": 568119,
+      "seconds": 34.51554749987554,
+      "rejected_nodes": 0,
+      "board_side_repeats": 126,
+      "completed_depth_counts": {
+        "4": 219,
+        "3": 1,
+        "1": 1
+      }
+    },
+    {
+      "id": "deep-deep-opening3-swap0",
+      "record_id": "deep-deep-opening3-swap0",
+      "condition": "deep-deep",
+      "swap": 0,
+      "opening_index": 3,
+      "reused": false,
+      "path": "artifacts/runs/search-depth-matches/v1/deep-deep-opening3-swap0.json",
+      "sha256": "7bbb8f3ba24b9097d0e0b1c3b918485135aefcac08d67943f9ca31cd8098105e",
+      "black": "handcrafted",
+      "white": "f1-h64-soft",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "plies_played": 87,
+      "nodes": 325302,
+      "seconds": 18.846505171066383,
+      "rejected_nodes": 0,
+      "board_side_repeats": 0,
+      "completed_depth_counts": {
+        "4": 85,
+        "3": 1,
+        "1": 1
+      }
+    },
+    {
+      "id": "deep-deep-opening3-swap1",
+      "record_id": "deep-deep-opening3-swap1",
+      "condition": "deep-deep",
+      "swap": 1,
+      "opening_index": 3,
+      "reused": false,
+      "path": "artifacts/runs/search-depth-matches/v1/deep-deep-opening3-swap1.json",
+      "sha256": "0444d0a8f7164df03994db779c43dddfe0cd38b26b83c3b53fc01f3f05cc45e7",
+      "black": "f1-h64-soft",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "plies_played": 56,
+      "nodes": 258673,
+      "seconds": 18.095718295895495,
+      "rejected_nodes": 0,
+      "board_side_repeats": 0,
+      "completed_depth_counts": {
+        "4": 54,
+        "3": 1,
+        "1": 1
+      }
+    }
+  ],
+  "expected_games": 32,
+  "complete": true,
+  "abort_reason": null,
+  "new_games": 24,
+  "reused_games": 8,
+  "new_nodes": 9847789,
+  "match_seconds": 624.9011315419921,
+  "summary": {
+    "conditions": {
+      "shallow-shallow": {
+        "recorded": 8,
+        "complete": 8,
+        "wins": 1,
+        "draws": 1,
+        "losses": 6,
+        "score": 1.5,
+        "score_fraction": 0.1875,
+        "plies": 893,
+        "nodes": 169210,
+        "seconds": 7.911502993112663,
+        "board_side_repeats": 322,
+        "terminal_reasons": {
+          "den": 7,
+          "no_capture": 1
+        }
+      },
+      "deep-shallow": {
+        "recorded": 8,
+        "complete": 8,
+        "wins": 4,
+        "draws": 3,
+        "losses": 1,
+        "score": 5.5,
+        "score_fraction": 0.6875,
+        "plies": 1368,
+        "nodes": 4202436,
+        "seconds": 321.528939424461,
+        "board_side_repeats": 673,
+        "terminal_reasons": {
+          "den": 5,
+          "no_capture": 2,
+          "max_plies": 1
+        }
+      },
+      "shallow-deep": {
+        "recorded": 8,
+        "complete": 8,
+        "wins": 0,
+        "draws": 1,
+        "losses": 7,
+        "score": 0.5,
+        "score_fraction": 0.0625,
+        "plies": 669,
+        "nodes": 936549,
+        "seconds": 21.72703449279652,
+        "board_side_repeats": 292,
+        "terminal_reasons": {
+          "den": 7,
+          "max_plies": 1
+        }
+      },
+      "deep-deep": {
+        "recorded": 8,
+        "complete": 8,
+        "wins": 1,
+        "draws": 1,
+        "losses": 6,
+        "score": 1.5,
+        "score_fraction": 0.1875,
+        "plies": 1474,
+        "nodes": 4708804,
+        "seconds": 278.42339060272207,
+        "board_side_repeats": 714,
+        "terminal_reasons": {
+          "max_plies": 1,
+          "den": 7
+        }
+      }
+    },
+    "paired_changes": {
+      "deepen_f1_hand_shallow": {
+        "rows": [
+          {
+            "opening": 0,
+            "swap": 0,
+            "before": 1.0,
+            "after": 0.0,
+            "difference": -1.0
+          },
+          {
+            "opening": 0,
+            "swap": 1,
+            "before": 0.0,
+            "after": 1.0,
+            "difference": 1.0
+          },
+          {
+            "opening": 1,
+            "swap": 0,
+            "before": 0.0,
+            "after": 0.5,
+            "difference": 0.5
+          },
+          {
+            "opening": 1,
+            "swap": 1,
+            "before": 0.0,
+            "after": 0.5,
+            "difference": 0.5
+          },
+          {
+            "opening": 2,
+            "swap": 0,
+            "before": 0.0,
+            "after": 1.0,
+            "difference": 1.0
+          },
+          {
+            "opening": 2,
+            "swap": 1,
+            "before": 0.0,
+            "after": 1.0,
+            "difference": 1.0
+          },
+          {
+            "opening": 3,
+            "swap": 0,
+            "before": 0.5,
+            "after": 0.5,
+            "difference": 0.0
+          },
+          {
+            "opening": 3,
+            "swap": 1,
+            "before": 0.0,
+            "after": 1.0,
+            "difference": 1.0
+          }
+        ],
+        "complete_pairs": 8,
+        "total_score_change": 4.0,
+        "mean_score_change": 0.5
+      },
+      "deepen_f1_hand_deep": {
+        "rows": [
+          {
+            "opening": 0,
+            "swap": 0,
+            "before": 0.0,
+            "after": 0.5,
+            "difference": 0.5
+          },
+          {
+            "opening": 0,
+            "swap": 1,
+            "before": 0.0,
+            "after": 0.0,
+            "difference": 0.0
+          },
+          {
+            "opening": 1,
+            "swap": 0,
+            "before": 0.0,
+            "after": 0.0,
+            "difference": 0.0
+          },
+          {
+            "opening": 1,
+            "swap": 1,
+            "before": 0.0,
+            "after": 0.0,
+            "difference": 0.0
+          },
+          {
+            "opening": 2,
+            "swap": 0,
+            "before": 0.0,
+            "after": 0.0,
+            "difference": 0.0
+          },
+          {
+            "opening": 2,
+            "swap": 1,
+            "before": 0.0,
+            "after": 1.0,
+            "difference": 1.0
+          },
+          {
+            "opening": 3,
+            "swap": 0,
+            "before": 0.5,
+            "after": 0.0,
+            "difference": -0.5
+          },
+          {
+            "opening": 3,
+            "swap": 1,
+            "before": 0.0,
+            "after": 0.0,
+            "difference": 0.0
+          }
+        ],
+        "complete_pairs": 8,
+        "total_score_change": 1.0,
+        "mean_score_change": 0.125
+      },
+      "deepen_hand_f1_shallow": {
+        "rows": [
+          {
+            "opening": 0,
+            "swap": 0,
+            "before": 1.0,
+            "after": 0.0,
+            "difference": -1.0
+          },
+          {
+            "opening": 0,
+            "swap": 1,
+            "before": 0.0,
+            "after": 0.0,
+            "difference": 0.0
+          },
+          {
+            "opening": 1,
+            "swap": 0,
+            "before": 0.0,
+            "after": 0.0,
+            "difference": 0.0
+          },
+          {
+            "opening": 1,
+            "swap": 1,
+            "before": 0.0,
+            "after": 0.0,
+            "difference": 0.0
+          },
+          {
+            "opening": 2,
+            "swap": 0,
+            "before": 0.0,
+            "after": 0.0,
+            "difference": 0.0
+          },
+          {
+            "opening": 2,
+            "swap": 1,
+            "before": 0.0,
+            "after": 0.0,
+            "difference": 0.0
+          },
+          {
+            "opening": 3,
+            "swap": 0,
+            "before": 0.5,
+            "after": 0.5,
+            "difference": 0.0
+          },
+          {
+            "opening": 3,
+            "swap": 1,
+            "before": 0.0,
+            "after": 0.0,
+            "difference": 0.0
+          }
+        ],
+        "complete_pairs": 8,
+        "total_score_change": -1.0,
+        "mean_score_change": -0.125
+      },
+      "deepen_hand_f1_deep": {
+        "rows": [
+          {
+            "opening": 0,
+            "swap": 0,
+            "before": 0.0,
+            "after": 0.5,
+            "difference": 0.5
+          },
+          {
+            "opening": 0,
+            "swap": 1,
+            "before": 1.0,
+            "after": 0.0,
+            "difference": -1.0
+          },
+          {
+            "opening": 1,
+            "swap": 0,
+            "before": 0.5,
+            "after": 0.0,
+            "difference": -0.5
+          },
+          {
+            "opening": 1,
+            "swap": 1,
+            "before": 0.5,
+            "after": 0.0,
+            "difference": -0.5
+          },
+          {
+            "opening": 2,
+            "swap": 0,
+            "before": 1.0,
+            "after": 0.0,
+            "difference": -1.0
+          },
+          {
+            "opening": 2,
+            "swap": 1,
+            "before": 1.0,
+            "after": 1.0,
+            "difference": 0.0
+          },
+          {
+            "opening": 3,
+            "swap": 0,
+            "before": 0.5,
+            "after": 0.0,
+            "difference": -0.5
+          },
+          {
+            "opening": 3,
+            "swap": 1,
+            "before": 1.0,
+            "after": 0.0,
+            "difference": -1.0
+          }
+        ],
+        "complete_pairs": 8,
+        "total_score_change": -4.0,
+        "mean_score_change": -0.5
+      }
+    }
+  },
+  "diagnostic": {
+    "complete": true,
+    "nodes": 243832,
+    "seconds": 4.5476204580045305,
+    "summary": {
+      "selected_cases": 57,
+      "checked_cases": 57,
+      "rows": [
+        {
+          "case": "shallow-shallow-opening0-swap0-turn67",
+          "condition": "shallow-shallow",
+          "chosen": [
+            13,
+            6
+          ],
+          "chosen_value": 0.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              8
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              7,
+              14
+            ],
+            [
+              13,
+              6
+            ],
+            [
+              13,
+              12
+            ],
+            [
+              13,
+              20
+            ],
+            [
+              15,
+              8
+            ],
+            [
+              15,
+              14
+            ],
+            [
+              15,
+              16
+            ],
+            [
+              19,
+              12
+            ],
+            [
+              19,
+              18
+            ],
+            [
+              19,
+              20
+            ],
+            [
+              30,
+              23
+            ],
+            [
+              30,
+              29
+            ],
+            [
+              30,
+              37
+            ]
+          ]
+        },
+        {
+          "case": "shallow-shallow-opening0-swap0-turn99",
+          "condition": "shallow-shallow",
+          "chosen": [
+            60,
+            59
+          ],
+          "chosen_value": 9999.0,
+          "best_value": 9999.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              60,
+              59
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              7,
+              14
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              8,
+              15
+            ],
+            [
+              13,
+              6
+            ],
+            [
+              13,
+              12
+            ],
+            [
+              13,
+              20
+            ],
+            [
+              19,
+              12
+            ],
+            [
+              19,
+              18
+            ],
+            [
+              19,
+              20
+            ],
+            [
+              29,
+              22
+            ],
+            [
+              29,
+              28
+            ],
+            [
+              29,
+              30
+            ],
+            [
+              29,
+              36
+            ]
+          ]
+        },
+        {
+          "case": "shallow-shallow-opening0-swap1-turn68",
+          "condition": "shallow-shallow",
+          "chosen": [
+            53,
+            46
+          ],
+          "chosen_value": -9996.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": true,
+          "bounded_avoiding_moves": [
+            [
+              40,
+              33
+            ],
+            [
+              40,
+              39
+            ],
+            [
+              40,
+              41
+            ],
+            [
+              43,
+              42
+            ],
+            [
+              43,
+              44
+            ],
+            [
+              43,
+              50
+            ],
+            [
+              47,
+              46
+            ],
+            [
+              47,
+              48
+            ],
+            [
+              49,
+              42
+            ],
+            [
+              49,
+              50
+            ],
+            [
+              52,
+              51
+            ],
+            [
+              54,
+              55
+            ],
+            [
+              54,
+              61
+            ],
+            [
+              56,
+              57
+            ]
+          ]
+        },
+        {
+          "case": "shallow-shallow-opening0-swap1-turn70",
+          "condition": "shallow-shallow",
+          "chosen": [
+            40,
+            33
+          ],
+          "chosen_value": -9998.0,
+          "best_value": -9998.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": true,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": []
+        },
+        {
+          "case": "shallow-shallow-opening1-swap0-turn41",
+          "condition": "shallow-shallow",
+          "chosen": [
+            1,
+            0
+          ],
+          "chosen_value": -9996.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": true,
+          "bounded_avoiding_moves": [
+            [
+              8,
+              9
+            ],
+            [
+              16,
+              9
+            ],
+            [
+              18,
+              11
+            ]
+          ]
+        },
+        {
+          "case": "shallow-shallow-opening1-swap0-turn81",
+          "condition": "shallow-shallow",
+          "chosen": [
+            0,
+            1
+          ],
+          "chosen_value": -9998.0,
+          "best_value": -9998.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": true,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": []
+        },
+        {
+          "case": "shallow-shallow-opening1-swap1-turn24",
+          "condition": "shallow-shallow",
+          "chosen": [
+            50,
+            49
+          ],
+          "chosen_value": 0.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              43,
+              42
+            ],
+            [
+              43,
+              44
+            ],
+            [
+              47,
+              40
+            ],
+            [
+              47,
+              46
+            ],
+            [
+              47,
+              48
+            ],
+            [
+              50,
+              49
+            ],
+            [
+              50,
+              51
+            ],
+            [
+              50,
+              57
+            ],
+            [
+              54,
+              55
+            ],
+            [
+              54,
+              61
+            ],
+            [
+              56,
+              49
+            ],
+            [
+              56,
+              57
+            ]
+          ]
+        },
+        {
+          "case": "shallow-shallow-opening1-swap1-turn28",
+          "condition": "shallow-shallow",
+          "chosen": [
+            43,
+            42
+          ],
+          "chosen_value": -9998.0,
+          "best_value": -9998.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": true,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": []
+        },
+        {
+          "case": "shallow-shallow-opening2-swap0-turn15",
+          "condition": "shallow-shallow",
+          "chosen": [
+            1,
+            8
+          ],
+          "chosen_value": -9996.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": true,
+          "bounded_avoiding_moves": [
+            [
+              12,
+              11
+            ]
+          ]
+        },
+        {
+          "case": "shallow-shallow-opening2-swap0-turn31",
+          "condition": "shallow-shallow",
+          "chosen": [
+            4,
+            5
+          ],
+          "chosen_value": -9998.0,
+          "best_value": -9998.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": true,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": []
+        },
+        {
+          "case": "shallow-shallow-opening2-swap1-turn60",
+          "condition": "shallow-shallow",
+          "chosen": [
+            41,
+            48
+          ],
+          "chosen_value": 0.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              40,
+              33
+            ],
+            [
+              40,
+              39
+            ],
+            [
+              40,
+              47
+            ],
+            [
+              41,
+              34
+            ],
+            [
+              41,
+              48
+            ],
+            [
+              49,
+              42
+            ],
+            [
+              49,
+              50
+            ],
+            [
+              49,
+              56
+            ],
+            [
+              51,
+              44
+            ],
+            [
+              51,
+              50
+            ],
+            [
+              51,
+              52
+            ],
+            [
+              51,
+              58
+            ],
+            [
+              53,
+              46
+            ],
+            [
+              53,
+              52
+            ],
+            [
+              53,
+              54
+            ],
+            [
+              53,
+              60
+            ],
+            [
+              55,
+              48
+            ],
+            [
+              55,
+              54
+            ],
+            [
+              55,
+              62
+            ]
+          ]
+        },
+        {
+          "case": "shallow-shallow-opening2-swap1-turn242",
+          "condition": "shallow-shallow",
+          "chosen": [
+            45,
+            38
+          ],
+          "chosen_value": -9998.0,
+          "best_value": -9998.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": true,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": []
+        },
+        {
+          "case": "shallow-shallow-opening3-swap0-turn13",
+          "condition": "shallow-shallow",
+          "chosen": [
+            8,
+            7
+          ],
+          "chosen_value": 0.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              8,
+              7
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              12,
+              5
+            ],
+            [
+              12,
+              13
+            ],
+            [
+              12,
+              19
+            ],
+            [
+              14,
+              7
+            ],
+            [
+              14,
+              21
+            ],
+            [
+              15,
+              16
+            ],
+            [
+              20,
+              13
+            ],
+            [
+              20,
+              19
+            ],
+            [
+              27,
+              34
+            ]
+          ]
+        },
+        {
+          "case": "shallow-shallow-opening3-swap0-turn293",
+          "condition": "shallow-shallow",
+          "chosen": [
+            9,
+            2
+          ],
+          "chosen_value": 0.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              9,
+              2
+            ],
+            [
+              9,
+              8
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              9,
+              16
+            ],
+            [
+              21,
+              14
+            ],
+            [
+              21,
+              28
+            ],
+            [
+              22,
+              15
+            ],
+            [
+              22,
+              23
+            ],
+            [
+              22,
+              29
+            ]
+          ]
+        },
+        {
+          "case": "shallow-shallow-opening3-swap1-turn20",
+          "condition": "shallow-shallow",
+          "chosen": [
+            49,
+            42
+          ],
+          "chosen_value": 0.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              28,
+              21
+            ],
+            [
+              28,
+              35
+            ],
+            [
+              47,
+              40
+            ],
+            [
+              47,
+              46
+            ],
+            [
+              47,
+              54
+            ],
+            [
+              48,
+              41
+            ],
+            [
+              48,
+              55
+            ],
+            [
+              49,
+              42
+            ],
+            [
+              49,
+              50
+            ],
+            [
+              56,
+              57
+            ]
+          ]
+        },
+        {
+          "case": "shallow-shallow-opening3-swap1-turn34",
+          "condition": "shallow-shallow",
+          "chosen": [
+            28,
+            21
+          ],
+          "chosen_value": -9998.0,
+          "best_value": -9998.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": true,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": []
+        },
+        {
+          "case": "deep-shallow-opening0-swap0-turn63",
+          "condition": "deep-shallow",
+          "chosen": [
+            11,
+            4
+          ],
+          "chosen_value": -9996.0,
+          "best_value": -9996.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": true,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": []
+        },
+        {
+          "case": "deep-shallow-opening0-swap0-turn85",
+          "condition": "deep-shallow",
+          "chosen": [
+            30,
+            23
+          ],
+          "chosen_value": -9998.0,
+          "best_value": -9998.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": true,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": []
+        },
+        {
+          "case": "deep-shallow-opening1-swap0-turn83",
+          "condition": "deep-shallow",
+          "chosen": [
+            16,
+            9
+          ],
+          "chosen_value": 0.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              16,
+              9
+            ]
+          ]
+        },
+        {
+          "case": "deep-shallow-opening1-swap0-turn329",
+          "condition": "deep-shallow",
+          "chosen": [
+            11,
+            4
+          ],
+          "chosen_value": 0.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              11,
+              4
+            ],
+            [
+              11,
+              12
+            ],
+            [
+              11,
+              18
+            ],
+            [
+              29,
+              22
+            ],
+            [
+              29,
+              28
+            ],
+            [
+              29,
+              30
+            ],
+            [
+              29,
+              36
+            ],
+            [
+              43,
+              42
+            ],
+            [
+              43,
+              44
+            ],
+            [
+              43,
+              50
+            ]
+          ]
+        },
+        {
+          "case": "deep-shallow-opening1-swap1-turn22",
+          "condition": "deep-shallow",
+          "chosen": [
+            33,
+            26
+          ],
+          "chosen_value": 0.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              33,
+              26
+            ],
+            [
+              33,
+              32
+            ],
+            [
+              33,
+              34
+            ],
+            [
+              33,
+              40
+            ],
+            [
+              43,
+              42
+            ],
+            [
+              43,
+              44
+            ],
+            [
+              43,
+              50
+            ],
+            [
+              49,
+              42
+            ],
+            [
+              49,
+              50
+            ],
+            [
+              49,
+              56
+            ],
+            [
+              54,
+              47
+            ],
+            [
+              54,
+              53
+            ],
+            [
+              54,
+              55
+            ],
+            [
+              57,
+              50
+            ],
+            [
+              57,
+              56
+            ],
+            [
+              57,
+              58
+            ],
+            [
+              61,
+              60
+            ],
+            [
+              61,
+              62
+            ]
+          ]
+        },
+        {
+          "case": "deep-shallow-opening1-swap1-turn394",
+          "condition": "deep-shallow",
+          "chosen": [
+            43,
+            42
+          ],
+          "chosen_value": 0.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              43,
+              42
+            ],
+            [
+              43,
+              44
+            ],
+            [
+              43,
+              50
+            ],
+            [
+              49,
+              42
+            ],
+            [
+              49,
+              50
+            ],
+            [
+              49,
+              56
+            ],
+            [
+              52,
+              45
+            ],
+            [
+              52,
+              51
+            ],
+            [
+              53,
+              46
+            ],
+            [
+              53,
+              54
+            ],
+            [
+              53,
+              60
+            ]
+          ]
+        },
+        {
+          "case": "deep-shallow-opening2-swap0-turn39",
+          "condition": "deep-shallow",
+          "chosen": [
+            16,
+            9
+          ],
+          "chosen_value": 0.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              10,
+              9
+            ],
+            [
+              16,
+              9
+            ]
+          ]
+        },
+        {
+          "case": "deep-shallow-opening2-swap0-turn109",
+          "condition": "deep-shallow",
+          "chosen": [
+            60,
+            59
+          ],
+          "chosen_value": 9999.0,
+          "best_value": 9999.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              60,
+              59
+            ],
+            [
+              11,
+              4
+            ],
+            [
+              11,
+              10
+            ],
+            [
+              11,
+              12
+            ],
+            [
+              11,
+              18
+            ],
+            [
+              16,
+              9
+            ],
+            [
+              16,
+              15
+            ],
+            [
+              16,
+              44
+            ],
+            [
+              17,
+              10
+            ],
+            [
+              17,
+              18
+            ],
+            [
+              17,
+              24
+            ]
+          ]
+        },
+        {
+          "case": "deep-shallow-opening3-swap0-turn21",
+          "condition": "deep-shallow",
+          "chosen": [
+            8,
+            9
+          ],
+          "chosen_value": 0.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              8,
+              9
+            ]
+          ]
+        },
+        {
+          "case": "deep-shallow-opening3-swap0-turn271",
+          "condition": "deep-shallow",
+          "chosen": [
+            0,
+            1
+          ],
+          "chosen_value": 0.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              8,
+              7
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              8,
+              15
+            ],
+            [
+              11,
+              4
+            ],
+            [
+              11,
+              12
+            ],
+            [
+              11,
+              18
+            ],
+            [
+              13,
+              6
+            ],
+            [
+              13,
+              12
+            ],
+            [
+              13,
+              20
+            ],
+            [
+              36,
+              29
+            ],
+            [
+              36,
+              35
+            ],
+            [
+              36,
+              37
+            ],
+            [
+              36,
+              43
+            ]
+          ]
+        },
+        {
+          "case": "deep-shallow-opening3-swap1-turn60",
+          "condition": "deep-shallow",
+          "chosen": [
+            17,
+            10
+          ],
+          "chosen_value": 9997.0,
+          "best_value": 9997.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              17,
+              10
+            ],
+            [
+              52,
+              53
+            ]
+          ]
+        },
+        {
+          "case": "deep-shallow-opening3-swap1-turn62",
+          "condition": "deep-shallow",
+          "chosen": [
+            10,
+            3
+          ],
+          "chosen_value": 9999.0,
+          "best_value": 9999.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              10,
+              3
+            ],
+            [
+              49,
+              42
+            ],
+            [
+              49,
+              50
+            ],
+            [
+              49,
+              56
+            ],
+            [
+              52,
+              45
+            ],
+            [
+              52,
+              51
+            ],
+            [
+              52,
+              53
+            ]
+          ]
+        },
+        {
+          "case": "shallow-deep-opening0-swap0-turn33",
+          "condition": "shallow-deep",
+          "chosen": [
+            0,
+            1
+          ],
+          "chosen_value": -9996.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": true,
+          "bounded_avoiding_moves": [
+            [
+              2,
+              9
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              12,
+              11
+            ]
+          ]
+        },
+        {
+          "case": "shallow-deep-opening0-swap0-turn35",
+          "condition": "shallow-deep",
+          "chosen": [
+            1,
+            0
+          ],
+          "chosen_value": -9998.0,
+          "best_value": -9998.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": true,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": []
+        },
+        {
+          "case": "shallow-deep-opening0-swap1-turn60",
+          "condition": "shallow-deep",
+          "chosen": [
+            33,
+            26
+          ],
+          "chosen_value": 0.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              33,
+              26
+            ],
+            [
+              33,
+              32
+            ],
+            [
+              33,
+              34
+            ],
+            [
+              33,
+              40
+            ],
+            [
+              43,
+              42
+            ],
+            [
+              44,
+              51
+            ],
+            [
+              49,
+              42
+            ],
+            [
+              50,
+              51
+            ],
+            [
+              50,
+              57
+            ],
+            [
+              54,
+              47
+            ],
+            [
+              54,
+              55
+            ],
+            [
+              54,
+              61
+            ],
+            [
+              56,
+              57
+            ]
+          ]
+        },
+        {
+          "case": "shallow-deep-opening0-swap1-turn66",
+          "condition": "shallow-deep",
+          "chosen": [
+            26,
+            19
+          ],
+          "chosen_value": -9998.0,
+          "best_value": -9998.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": true,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": []
+        },
+        {
+          "case": "shallow-deep-opening1-swap0-turn53",
+          "condition": "shallow-deep",
+          "chosen": [
+            16,
+            15
+          ],
+          "chosen_value": -9996.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": true,
+          "bounded_avoiding_moves": [
+            [
+              16,
+              9
+            ]
+          ]
+        },
+        {
+          "case": "shallow-deep-opening1-swap0-turn55",
+          "condition": "shallow-deep",
+          "chosen": [
+            4,
+            11
+          ],
+          "chosen_value": -9998.0,
+          "best_value": -9998.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": true,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": []
+        },
+        {
+          "case": "shallow-deep-opening1-swap1-turn28",
+          "condition": "shallow-deep",
+          "chosen": [
+            50,
+            51
+          ],
+          "chosen_value": 0.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              50,
+              51
+            ]
+          ]
+        },
+        {
+          "case": "shallow-deep-opening1-swap1-turn32",
+          "condition": "shallow-deep",
+          "chosen": [
+            47,
+            40
+          ],
+          "chosen_value": -9998.0,
+          "best_value": -9998.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": true,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": []
+        },
+        {
+          "case": "shallow-deep-opening2-swap0-turn19",
+          "condition": "shallow-deep",
+          "chosen": [
+            20,
+            19
+          ],
+          "chosen_value": -9996.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": true,
+          "bounded_avoiding_moves": [
+            [
+              8,
+              9
+            ],
+            [
+              12,
+              11
+            ]
+          ]
+        },
+        {
+          "case": "shallow-deep-opening2-swap0-turn21",
+          "condition": "shallow-deep",
+          "chosen": [
+            7,
+            0
+          ],
+          "chosen_value": -9998.0,
+          "best_value": -9998.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": true,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": []
+        },
+        {
+          "case": "shallow-deep-opening2-swap1-turn12",
+          "condition": "shallow-deep",
+          "chosen": [
+            40,
+            33
+          ],
+          "chosen_value": -9996.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": true,
+          "bounded_avoiding_moves": [
+            [
+              46,
+              53
+            ],
+            [
+              54,
+              53
+            ]
+          ]
+        },
+        {
+          "case": "shallow-deep-opening2-swap1-turn14",
+          "condition": "shallow-deep",
+          "chosen": [
+            33,
+            26
+          ],
+          "chosen_value": -9998.0,
+          "best_value": -9998.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": true,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": []
+        },
+        {
+          "case": "shallow-deep-opening3-swap0-turn385",
+          "condition": "shallow-deep",
+          "chosen": [
+            8,
+            1
+          ],
+          "chosen_value": -0.0,
+          "best_value": -0.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              8,
+              1
+            ],
+            [
+              5,
+              4
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              5,
+              12
+            ],
+            [
+              8,
+              7
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              8,
+              15
+            ],
+            [
+              16,
+              9
+            ],
+            [
+              16,
+              15
+            ],
+            [
+              16,
+              17
+            ],
+            [
+              18,
+              11
+            ],
+            [
+              18,
+              17
+            ],
+            [
+              19,
+              12
+            ],
+            [
+              19,
+              20
+            ],
+            [
+              42,
+              35
+            ],
+            [
+              42,
+              43
+            ],
+            [
+              42,
+              49
+            ]
+          ]
+        },
+        {
+          "case": "shallow-deep-opening3-swap1-turn28",
+          "condition": "shallow-deep",
+          "chosen": [
+            60,
+            53
+          ],
+          "chosen_value": 0.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              54,
+              53
+            ],
+            [
+              60,
+              53
+            ]
+          ]
+        },
+        {
+          "case": "shallow-deep-opening3-swap1-turn44",
+          "condition": "shallow-deep",
+          "chosen": [
+            43,
+            42
+          ],
+          "chosen_value": -9998.0,
+          "best_value": -9998.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": true,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": []
+        },
+        {
+          "case": "deep-deep-opening0-swap0-turn169",
+          "condition": "deep-deep",
+          "chosen": [
+            16,
+            9
+          ],
+          "chosen_value": 0.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              16,
+              9
+            ]
+          ]
+        },
+        {
+          "case": "deep-deep-opening0-swap0-turn393",
+          "condition": "deep-deep",
+          "chosen": [
+            11,
+            4
+          ],
+          "chosen_value": 0.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              11,
+              4
+            ],
+            [
+              46,
+              18
+            ],
+            [
+              46,
+              45
+            ],
+            [
+              46,
+              47
+            ],
+            [
+              46,
+              53
+            ],
+            [
+              49,
+              42
+            ],
+            [
+              49,
+              50
+            ],
+            [
+              49,
+              56
+            ]
+          ]
+        },
+        {
+          "case": "deep-deep-opening0-swap1-turn82",
+          "condition": "deep-deep",
+          "chosen": [
+            52,
+            53
+          ],
+          "chosen_value": 0.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              52,
+              53
+            ]
+          ]
+        },
+        {
+          "case": "deep-deep-opening0-swap1-turn364",
+          "condition": "deep-deep",
+          "chosen": [
+            14,
+            7
+          ],
+          "chosen_value": -9998.0,
+          "best_value": -9998.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": true,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": []
+        },
+        {
+          "case": "deep-deep-opening1-swap0-turn39",
+          "condition": "deep-deep",
+          "chosen": [
+            18,
+            11
+          ],
+          "chosen_value": 0.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              10,
+              9
+            ],
+            [
+              10,
+              11
+            ],
+            [
+              18,
+              11
+            ]
+          ]
+        },
+        {
+          "case": "deep-deep-opening1-swap0-turn273",
+          "condition": "deep-deep",
+          "chosen": [
+            4,
+            5
+          ],
+          "chosen_value": -9998.0,
+          "best_value": -9998.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": true,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": []
+        },
+        {
+          "case": "deep-deep-opening1-swap1-turn16",
+          "condition": "deep-deep",
+          "chosen": [
+            62,
+            55
+          ],
+          "chosen_value": 0.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              46,
+              53
+            ],
+            [
+              47,
+              40
+            ],
+            [
+              47,
+              48
+            ],
+            [
+              51,
+              52
+            ],
+            [
+              54,
+              53
+            ],
+            [
+              54,
+              55
+            ],
+            [
+              54,
+              61
+            ],
+            [
+              57,
+              50
+            ],
+            [
+              57,
+              56
+            ],
+            [
+              57,
+              58
+            ],
+            [
+              62,
+              55
+            ],
+            [
+              62,
+              61
+            ]
+          ]
+        },
+        {
+          "case": "deep-deep-opening1-swap1-turn38",
+          "condition": "deep-deep",
+          "chosen": [
+            44,
+            16
+          ],
+          "chosen_value": -9998.0,
+          "best_value": -9998.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": true,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": []
+        },
+        {
+          "case": "deep-deep-opening2-swap0-turn25",
+          "condition": "deep-deep",
+          "chosen": [
+            12,
+            5
+          ],
+          "chosen_value": -9996.0,
+          "best_value": -9996.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": true,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": []
+        },
+        {
+          "case": "deep-deep-opening2-swap0-turn27",
+          "condition": "deep-deep",
+          "chosen": [
+            5,
+            4
+          ],
+          "chosen_value": -9998.0,
+          "best_value": -9998.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": true,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": []
+        },
+        {
+          "case": "deep-deep-opening3-swap0-turn83",
+          "condition": "deep-deep",
+          "chosen": [
+            16,
+            9
+          ],
+          "chosen_value": -9996.0,
+          "best_value": -9996.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": true,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": []
+        },
+        {
+          "case": "deep-deep-opening3-swap0-turn85",
+          "condition": "deep-deep",
+          "chosen": [
+            9,
+            2
+          ],
+          "chosen_value": -9998.0,
+          "best_value": -9998.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": true,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": []
+        },
+        {
+          "case": "deep-deep-opening3-swap1-turn50",
+          "condition": "deep-deep",
+          "chosen": [
+            60,
+            53
+          ],
+          "chosen_value": 0.0,
+          "best_value": 0.0,
+          "chosen_forced_loss": false,
+          "already_forced_loss": false,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": [
+            [
+              60,
+              53
+            ]
+          ]
+        },
+        {
+          "case": "deep-deep-opening3-swap1-turn54",
+          "condition": "deep-deep",
+          "chosen": [
+            54,
+            47
+          ],
+          "chosen_value": -9998.0,
+          "best_value": -9998.0,
+          "chosen_forced_loss": true,
+          "already_forced_loss": true,
+          "avoidable_forced_loss": false,
+          "bounded_avoiding_moves": []
+        }
+      ],
+      "by_condition": {
+        "shallow-shallow": {
+          "selected": 16,
+          "checked": 16,
+          "avoidable_forced_losses": 3,
+          "already_forced_losses": 6
+        },
+        "deep-shallow": {
+          "selected": 12,
+          "checked": 12,
+          "avoidable_forced_losses": 0,
+          "already_forced_losses": 2
+        },
+        "shallow-deep": {
+          "selected": 15,
+          "checked": 15,
+          "avoidable_forced_losses": 4,
+          "already_forced_losses": 7
+        },
+        "deep-deep": {
+          "selected": 14,
+          "checked": 14,
+          "avoidable_forced_losses": 0,
+          "already_forced_losses": 8
+        }
+      }
+    }
+  },
+  "cases": {
+    "path": "artifacts/runs/search-depth-matches/v1/cases.json",
+    "sha256": "783858d5a0fb65ab47b3857a151ee0ad12a88f5c8a711d3bbb4ba53050d47f52"
+  },
+  "tables": {
+    "path": "artifacts/runs/search-depth-matches/v1/tables.json",
+    "sha256": "ce9b6bf267b131d7b9d70ab9eb4348c2f418e65aeee12503c085031713d0f56b"
+  },
+  "new_training": false,
+  "old_d_e_opened": false,
+  "scope": "deterministic related development openings, descriptive search-depth comparison",
+  "artifact_bytes": 5246209
+}

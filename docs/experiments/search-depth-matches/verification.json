@@ -1,0 +1,2259 @@
+{
+  "schema": "jungle-depth-match-independent-verification-v1",
+  "result_sha256": "01fd5bc4d5e5cb70c578645c6377b0ae7e8562c88b0d9f0e3f1b72d51ec08769",
+  "games_checked": 32,
+  "new_games": 24,
+  "reused_games": 8,
+  "complete": true,
+  "checks": {
+    "turns": 4404,
+    "pv_moves": 13613,
+    "terminal_proofs": 204,
+    "proof_states": 10726,
+    "threat_pv_moves": 2398,
+    "threat_oracle_candidates": 752,
+    "threat_proof_states": 145760
+  },
+  "max_score_error": 0.0,
+  "new_nodes": 9847789,
+  "summary": {
+    "conditions": {
+      "shallow-shallow": {
+        "recorded": 8,
+        "complete": 8,
+        "wins": 1,
+        "draws": 1,
+        "losses": 6,
+        "score": 1.5,
+        "score_fraction": 0.1875,
+        "plies": 893,
+        "nodes": 169210,
+        "seconds": 7.911502993112663,
+        "board_side_repeats": 322,
+        "terminal_reasons": {
+          "den": 7,
+          "no_capture": 1
+        }
+      },
+      "deep-shallow": {
+        "recorded": 8,
+        "complete": 8,
+        "wins": 4,
+        "draws": 3,
+        "losses": 1,
+        "score": 5.5,
+        "score_fraction": 0.6875,
+        "plies": 1368,
+        "nodes": 4202436,
+        "seconds": 321.528939424461,
+        "board_side_repeats": 673,
+        "terminal_reasons": {
+          "den": 5,
+          "no_capture": 2,
+          "max_plies": 1
+        }
+      },
+      "shallow-deep": {
+        "recorded": 8,
+        "complete": 8,
+        "wins": 0,
+        "draws": 1,
+        "losses": 7,
+        "score": 0.5,
+        "score_fraction": 0.0625,
+        "plies": 669,
+        "nodes": 936549,
+        "seconds": 21.72703449279652,
+        "board_side_repeats": 292,
+        "terminal_reasons": {
+          "den": 7,
+          "max_plies": 1
+        }
+      },
+      "deep-deep": {
+        "recorded": 8,
+        "complete": 8,
+        "wins": 1,
+        "draws": 1,
+        "losses": 6,
+        "score": 1.5,
+        "score_fraction": 0.1875,
+        "plies": 1474,
+        "nodes": 4708804,
+        "seconds": 278.42339060272207,
+        "board_side_repeats": 714,
+        "terminal_reasons": {
+          "max_plies": 1,
+          "den": 7
+        }
+      }
+    },
+    "paired_changes": {
+      "deepen_f1_hand_shallow": {
+        "rows": [
+          {
+            "opening": 0,
+            "swap": 0,
+            "before": 1.0,
+            "after": 0.0,
+            "difference": -1.0
+          },
+          {
+            "opening": 0,
+            "swap": 1,
+            "before": 0.0,
+            "after": 1.0,
+            "difference": 1.0
+          },
+          {
+            "opening": 1,
+            "swap": 0,
+            "before": 0.0,
+            "after": 0.5,
+            "difference": 0.5
+          },
+          {
+            "opening": 1,
+            "swap": 1,
+            "before": 0.0,
+            "after": 0.5,
+            "difference": 0.5
+          },
+          {
+            "opening": 2,
+            "swap": 0,
+            "before": 0.0,
+            "after": 1.0,
+            "difference": 1.0
+          },
+          {
+            "opening": 2,
+            "swap": 1,
+            "before": 0.0,
+            "after": 1.0,
+            "difference": 1.0
+          },
+          {
+            "opening": 3,
+            "swap": 0,
+            "before": 0.5,
+            "after": 0.5,
+            "difference": 0.0
+          },
+          {
+            "opening": 3,
+            "swap": 1,
+            "before": 0.0,
+            "after": 1.0,
+            "difference": 1.0
+          }
+        ],
+        "complete_pairs": 8,
+        "total_score_change": 4.0,
+        "mean_score_change": 0.5
+      },
+      "deepen_f1_hand_deep": {
+        "rows": [
+          {
+            "opening": 0,
+            "swap": 0,
+            "before": 0.0,
+            "after": 0.5,
+            "difference": 0.5
+          },
+          {
+            "opening": 0,
+            "swap": 1,
+            "before": 0.0,
+            "after": 0.0,
+            "difference": 0.0
+          },
+          {
+            "opening": 1,
+            "swap": 0,
+            "before": 0.0,
+            "after": 0.0,
+            "difference": 0.0
+          },
+          {
+            "opening": 1,
+            "swap": 1,
+            "before": 0.0,
+            "after": 0.0,
+            "difference": 0.0
+          },
+          {
+            "opening": 2,
+            "swap": 0,
+            "before": 0.0,
+            "after": 0.0,
+            "difference": 0.0
+          },
+          {
+            "opening": 2,
+            "swap": 1,
+            "before": 0.0,
+            "after": 1.0,
+            "difference": 1.0
+          },
+          {
+            "opening": 3,
+            "swap": 0,
+            "before": 0.5,
+            "after": 0.0,
+            "difference": -0.5
+          },
+          {
+            "opening": 3,
+            "swap": 1,
+            "before": 0.0,
+            "after": 0.0,
+            "difference": 0.0
+          }
+        ],
+        "complete_pairs": 8,
+        "total_score_change": 1.0,
+        "mean_score_change": 0.125
+      },
+      "deepen_hand_f1_shallow": {
+        "rows": [
+          {
+            "opening": 0,
+            "swap": 0,
+            "before": 1.0,
+            "after": 0.0,
+            "difference": -1.0
+          },
+          {
+            "opening": 0,
+            "swap": 1,
+            "before": 0.0,
+            "after": 0.0,
+            "difference": 0.0
+          },
+          {
+            "opening": 1,
+            "swap": 0,
+            "before": 0.0,
+            "after": 0.0,
+            "difference": 0.0
+          },
+          {
+            "opening": 1,
+            "swap": 1,
+            "before": 0.0,
+            "after": 0.0,
+            "difference": 0.0
+          },
+          {
+            "opening": 2,
+            "swap": 0,
+            "before": 0.0,
+            "after": 0.0,
+            "difference": 0.0
+          },
+          {
+            "opening": 2,
+            "swap": 1,
+            "before": 0.0,
+            "after": 0.0,
+            "difference": 0.0
+          },
+          {
+            "opening": 3,
+            "swap": 0,
+            "before": 0.5,
+            "after": 0.5,
+            "difference": 0.0
+          },
+          {
+            "opening": 3,
+            "swap": 1,
+            "before": 0.0,
+            "after": 0.0,
+            "difference": 0.0
+          }
+        ],
+        "complete_pairs": 8,
+        "total_score_change": -1.0,
+        "mean_score_change": -0.125
+      },
+      "deepen_hand_f1_deep": {
+        "rows": [
+          {
+            "opening": 0,
+            "swap": 0,
+            "before": 0.0,
+            "after": 0.5,
+            "difference": 0.5
+          },
+          {
+            "opening": 0,
+            "swap": 1,
+            "before": 1.0,
+            "after": 0.0,
+            "difference": -1.0
+          },
+          {
+            "opening": 1,
+            "swap": 0,
+            "before": 0.5,
+            "after": 0.0,
+            "difference": -0.5
+          },
+          {
+            "opening": 1,
+            "swap": 1,
+            "before": 0.5,
+            "after": 0.0,
+            "difference": -0.5
+          },
+          {
+            "opening": 2,
+            "swap": 0,
+            "before": 1.0,
+            "after": 0.0,
+            "difference": -1.0
+          },
+          {
+            "opening": 2,
+            "swap": 1,
+            "before": 1.0,
+            "after": 1.0,
+            "difference": 0.0
+          },
+          {
+            "opening": 3,
+            "swap": 0,
+            "before": 0.5,
+            "after": 0.0,
+            "difference": -0.5
+          },
+          {
+            "opening": 3,
+            "swap": 1,
+            "before": 1.0,
+            "after": 0.0,
+            "difference": -1.0
+          }
+        ],
+        "complete_pairs": 8,
+        "total_score_change": -4.0,
+        "mean_score_change": -0.5
+      }
+    }
+  },
+  "diagnostic_complete": true,
+  "diagnostic_summary": {
+    "selected_cases": 57,
+    "checked_cases": 57,
+    "rows": [
+      {
+        "case": "shallow-shallow-opening0-swap0-turn67",
+        "condition": "shallow-shallow",
+        "chosen": [
+          13,
+          6
+        ],
+        "chosen_value": 0.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            15,
+            8
+          ],
+          [
+            15,
+            14
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            19,
+            12
+          ],
+          [
+            19,
+            18
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            30,
+            23
+          ],
+          [
+            30,
+            29
+          ],
+          [
+            30,
+            37
+          ]
+        ]
+      },
+      {
+        "case": "shallow-shallow-opening0-swap0-turn99",
+        "condition": "shallow-shallow",
+        "chosen": [
+          60,
+          59
+        ],
+        "chosen_value": 9999.0,
+        "best_value": 9999.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            60,
+            59
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            8,
+            15
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            19,
+            12
+          ],
+          [
+            19,
+            18
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            29,
+            22
+          ],
+          [
+            29,
+            28
+          ],
+          [
+            29,
+            30
+          ],
+          [
+            29,
+            36
+          ]
+        ]
+      },
+      {
+        "case": "shallow-shallow-opening0-swap1-turn68",
+        "condition": "shallow-shallow",
+        "chosen": [
+          53,
+          46
+        ],
+        "chosen_value": -9996.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": true,
+        "bounded_avoiding_moves": [
+          [
+            40,
+            33
+          ],
+          [
+            40,
+            39
+          ],
+          [
+            40,
+            41
+          ],
+          [
+            43,
+            42
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            43,
+            50
+          ],
+          [
+            47,
+            46
+          ],
+          [
+            47,
+            48
+          ],
+          [
+            49,
+            42
+          ],
+          [
+            49,
+            50
+          ],
+          [
+            52,
+            51
+          ],
+          [
+            54,
+            55
+          ],
+          [
+            54,
+            61
+          ],
+          [
+            56,
+            57
+          ]
+        ]
+      },
+      {
+        "case": "shallow-shallow-opening0-swap1-turn70",
+        "condition": "shallow-shallow",
+        "chosen": [
+          40,
+          33
+        ],
+        "chosen_value": -9998.0,
+        "best_value": -9998.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": true,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": []
+      },
+      {
+        "case": "shallow-shallow-opening1-swap0-turn41",
+        "condition": "shallow-shallow",
+        "chosen": [
+          1,
+          0
+        ],
+        "chosen_value": -9996.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": true,
+        "bounded_avoiding_moves": [
+          [
+            8,
+            9
+          ],
+          [
+            16,
+            9
+          ],
+          [
+            18,
+            11
+          ]
+        ]
+      },
+      {
+        "case": "shallow-shallow-opening1-swap0-turn81",
+        "condition": "shallow-shallow",
+        "chosen": [
+          0,
+          1
+        ],
+        "chosen_value": -9998.0,
+        "best_value": -9998.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": true,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": []
+      },
+      {
+        "case": "shallow-shallow-opening1-swap1-turn24",
+        "condition": "shallow-shallow",
+        "chosen": [
+          50,
+          49
+        ],
+        "chosen_value": 0.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            43,
+            42
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            47,
+            40
+          ],
+          [
+            47,
+            46
+          ],
+          [
+            47,
+            48
+          ],
+          [
+            50,
+            49
+          ],
+          [
+            50,
+            51
+          ],
+          [
+            50,
+            57
+          ],
+          [
+            54,
+            55
+          ],
+          [
+            54,
+            61
+          ],
+          [
+            56,
+            49
+          ],
+          [
+            56,
+            57
+          ]
+        ]
+      },
+      {
+        "case": "shallow-shallow-opening1-swap1-turn28",
+        "condition": "shallow-shallow",
+        "chosen": [
+          43,
+          42
+        ],
+        "chosen_value": -9998.0,
+        "best_value": -9998.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": true,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": []
+      },
+      {
+        "case": "shallow-shallow-opening2-swap0-turn15",
+        "condition": "shallow-shallow",
+        "chosen": [
+          1,
+          8
+        ],
+        "chosen_value": -9996.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": true,
+        "bounded_avoiding_moves": [
+          [
+            12,
+            11
+          ]
+        ]
+      },
+      {
+        "case": "shallow-shallow-opening2-swap0-turn31",
+        "condition": "shallow-shallow",
+        "chosen": [
+          4,
+          5
+        ],
+        "chosen_value": -9998.0,
+        "best_value": -9998.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": true,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": []
+      },
+      {
+        "case": "shallow-shallow-opening2-swap1-turn60",
+        "condition": "shallow-shallow",
+        "chosen": [
+          41,
+          48
+        ],
+        "chosen_value": 0.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            40,
+            33
+          ],
+          [
+            40,
+            39
+          ],
+          [
+            40,
+            47
+          ],
+          [
+            41,
+            34
+          ],
+          [
+            41,
+            48
+          ],
+          [
+            49,
+            42
+          ],
+          [
+            49,
+            50
+          ],
+          [
+            49,
+            56
+          ],
+          [
+            51,
+            44
+          ],
+          [
+            51,
+            50
+          ],
+          [
+            51,
+            52
+          ],
+          [
+            51,
+            58
+          ],
+          [
+            53,
+            46
+          ],
+          [
+            53,
+            52
+          ],
+          [
+            53,
+            54
+          ],
+          [
+            53,
+            60
+          ],
+          [
+            55,
+            48
+          ],
+          [
+            55,
+            54
+          ],
+          [
+            55,
+            62
+          ]
+        ]
+      },
+      {
+        "case": "shallow-shallow-opening2-swap1-turn242",
+        "condition": "shallow-shallow",
+        "chosen": [
+          45,
+          38
+        ],
+        "chosen_value": -9998.0,
+        "best_value": -9998.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": true,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": []
+      },
+      {
+        "case": "shallow-shallow-opening3-swap0-turn13",
+        "condition": "shallow-shallow",
+        "chosen": [
+          8,
+          7
+        ],
+        "chosen_value": 0.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            12,
+            5
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            12,
+            19
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            14,
+            21
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            20,
+            13
+          ],
+          [
+            20,
+            19
+          ],
+          [
+            27,
+            34
+          ]
+        ]
+      },
+      {
+        "case": "shallow-shallow-opening3-swap0-turn293",
+        "condition": "shallow-shallow",
+        "chosen": [
+          9,
+          2
+        ],
+        "chosen_value": 0.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            9,
+            2
+          ],
+          [
+            9,
+            8
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            9,
+            16
+          ],
+          [
+            21,
+            14
+          ],
+          [
+            21,
+            28
+          ],
+          [
+            22,
+            15
+          ],
+          [
+            22,
+            23
+          ],
+          [
+            22,
+            29
+          ]
+        ]
+      },
+      {
+        "case": "shallow-shallow-opening3-swap1-turn20",
+        "condition": "shallow-shallow",
+        "chosen": [
+          49,
+          42
+        ],
+        "chosen_value": 0.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            28,
+            21
+          ],
+          [
+            28,
+            35
+          ],
+          [
+            47,
+            40
+          ],
+          [
+            47,
+            46
+          ],
+          [
+            47,
+            54
+          ],
+          [
+            48,
+            41
+          ],
+          [
+            48,
+            55
+          ],
+          [
+            49,
+            42
+          ],
+          [
+            49,
+            50
+          ],
+          [
+            56,
+            57
+          ]
+        ]
+      },
+      {
+        "case": "shallow-shallow-opening3-swap1-turn34",
+        "condition": "shallow-shallow",
+        "chosen": [
+          28,
+          21
+        ],
+        "chosen_value": -9998.0,
+        "best_value": -9998.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": true,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": []
+      },
+      {
+        "case": "deep-shallow-opening0-swap0-turn63",
+        "condition": "deep-shallow",
+        "chosen": [
+          11,
+          4
+        ],
+        "chosen_value": -9996.0,
+        "best_value": -9996.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": true,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": []
+      },
+      {
+        "case": "deep-shallow-opening0-swap0-turn85",
+        "condition": "deep-shallow",
+        "chosen": [
+          30,
+          23
+        ],
+        "chosen_value": -9998.0,
+        "best_value": -9998.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": true,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": []
+      },
+      {
+        "case": "deep-shallow-opening1-swap0-turn83",
+        "condition": "deep-shallow",
+        "chosen": [
+          16,
+          9
+        ],
+        "chosen_value": 0.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            16,
+            9
+          ]
+        ]
+      },
+      {
+        "case": "deep-shallow-opening1-swap0-turn329",
+        "condition": "deep-shallow",
+        "chosen": [
+          11,
+          4
+        ],
+        "chosen_value": 0.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            11,
+            18
+          ],
+          [
+            29,
+            22
+          ],
+          [
+            29,
+            28
+          ],
+          [
+            29,
+            30
+          ],
+          [
+            29,
+            36
+          ],
+          [
+            43,
+            42
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            43,
+            50
+          ]
+        ]
+      },
+      {
+        "case": "deep-shallow-opening1-swap1-turn22",
+        "condition": "deep-shallow",
+        "chosen": [
+          33,
+          26
+        ],
+        "chosen_value": 0.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            33,
+            26
+          ],
+          [
+            33,
+            32
+          ],
+          [
+            33,
+            34
+          ],
+          [
+            33,
+            40
+          ],
+          [
+            43,
+            42
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            43,
+            50
+          ],
+          [
+            49,
+            42
+          ],
+          [
+            49,
+            50
+          ],
+          [
+            49,
+            56
+          ],
+          [
+            54,
+            47
+          ],
+          [
+            54,
+            53
+          ],
+          [
+            54,
+            55
+          ],
+          [
+            57,
+            50
+          ],
+          [
+            57,
+            56
+          ],
+          [
+            57,
+            58
+          ],
+          [
+            61,
+            60
+          ],
+          [
+            61,
+            62
+          ]
+        ]
+      },
+      {
+        "case": "deep-shallow-opening1-swap1-turn394",
+        "condition": "deep-shallow",
+        "chosen": [
+          43,
+          42
+        ],
+        "chosen_value": 0.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            43,
+            42
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            43,
+            50
+          ],
+          [
+            49,
+            42
+          ],
+          [
+            49,
+            50
+          ],
+          [
+            49,
+            56
+          ],
+          [
+            52,
+            45
+          ],
+          [
+            52,
+            51
+          ],
+          [
+            53,
+            46
+          ],
+          [
+            53,
+            54
+          ],
+          [
+            53,
+            60
+          ]
+        ]
+      },
+      {
+        "case": "deep-shallow-opening2-swap0-turn39",
+        "condition": "deep-shallow",
+        "chosen": [
+          16,
+          9
+        ],
+        "chosen_value": 0.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            10,
+            9
+          ],
+          [
+            16,
+            9
+          ]
+        ]
+      },
+      {
+        "case": "deep-shallow-opening2-swap0-turn109",
+        "condition": "deep-shallow",
+        "chosen": [
+          60,
+          59
+        ],
+        "chosen_value": 9999.0,
+        "best_value": 9999.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            60,
+            59
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            11,
+            18
+          ],
+          [
+            16,
+            9
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            16,
+            44
+          ],
+          [
+            17,
+            10
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            17,
+            24
+          ]
+        ]
+      },
+      {
+        "case": "deep-shallow-opening3-swap0-turn21",
+        "condition": "deep-shallow",
+        "chosen": [
+          8,
+          9
+        ],
+        "chosen_value": 0.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            8,
+            9
+          ]
+        ]
+      },
+      {
+        "case": "deep-shallow-opening3-swap0-turn271",
+        "condition": "deep-shallow",
+        "chosen": [
+          0,
+          1
+        ],
+        "chosen_value": 0.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            8,
+            15
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            11,
+            18
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            36,
+            29
+          ],
+          [
+            36,
+            35
+          ],
+          [
+            36,
+            37
+          ],
+          [
+            36,
+            43
+          ]
+        ]
+      },
+      {
+        "case": "deep-shallow-opening3-swap1-turn60",
+        "condition": "deep-shallow",
+        "chosen": [
+          17,
+          10
+        ],
+        "chosen_value": 9997.0,
+        "best_value": 9997.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            17,
+            10
+          ],
+          [
+            52,
+            53
+          ]
+        ]
+      },
+      {
+        "case": "deep-shallow-opening3-swap1-turn62",
+        "condition": "deep-shallow",
+        "chosen": [
+          10,
+          3
+        ],
+        "chosen_value": 9999.0,
+        "best_value": 9999.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            10,
+            3
+          ],
+          [
+            49,
+            42
+          ],
+          [
+            49,
+            50
+          ],
+          [
+            49,
+            56
+          ],
+          [
+            52,
+            45
+          ],
+          [
+            52,
+            51
+          ],
+          [
+            52,
+            53
+          ]
+        ]
+      },
+      {
+        "case": "shallow-deep-opening0-swap0-turn33",
+        "condition": "shallow-deep",
+        "chosen": [
+          0,
+          1
+        ],
+        "chosen_value": -9996.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": true,
+        "bounded_avoiding_moves": [
+          [
+            2,
+            9
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            12,
+            11
+          ]
+        ]
+      },
+      {
+        "case": "shallow-deep-opening0-swap0-turn35",
+        "condition": "shallow-deep",
+        "chosen": [
+          1,
+          0
+        ],
+        "chosen_value": -9998.0,
+        "best_value": -9998.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": true,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": []
+      },
+      {
+        "case": "shallow-deep-opening0-swap1-turn60",
+        "condition": "shallow-deep",
+        "chosen": [
+          33,
+          26
+        ],
+        "chosen_value": 0.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            33,
+            26
+          ],
+          [
+            33,
+            32
+          ],
+          [
+            33,
+            34
+          ],
+          [
+            33,
+            40
+          ],
+          [
+            43,
+            42
+          ],
+          [
+            44,
+            51
+          ],
+          [
+            49,
+            42
+          ],
+          [
+            50,
+            51
+          ],
+          [
+            50,
+            57
+          ],
+          [
+            54,
+            47
+          ],
+          [
+            54,
+            55
+          ],
+          [
+            54,
+            61
+          ],
+          [
+            56,
+            57
+          ]
+        ]
+      },
+      {
+        "case": "shallow-deep-opening0-swap1-turn66",
+        "condition": "shallow-deep",
+        "chosen": [
+          26,
+          19
+        ],
+        "chosen_value": -9998.0,
+        "best_value": -9998.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": true,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": []
+      },
+      {
+        "case": "shallow-deep-opening1-swap0-turn53",
+        "condition": "shallow-deep",
+        "chosen": [
+          16,
+          15
+        ],
+        "chosen_value": -9996.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": true,
+        "bounded_avoiding_moves": [
+          [
+            16,
+            9
+          ]
+        ]
+      },
+      {
+        "case": "shallow-deep-opening1-swap0-turn55",
+        "condition": "shallow-deep",
+        "chosen": [
+          4,
+          11
+        ],
+        "chosen_value": -9998.0,
+        "best_value": -9998.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": true,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": []
+      },
+      {
+        "case": "shallow-deep-opening1-swap1-turn28",
+        "condition": "shallow-deep",
+        "chosen": [
+          50,
+          51
+        ],
+        "chosen_value": 0.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            50,
+            51
+          ]
+        ]
+      },
+      {
+        "case": "shallow-deep-opening1-swap1-turn32",
+        "condition": "shallow-deep",
+        "chosen": [
+          47,
+          40
+        ],
+        "chosen_value": -9998.0,
+        "best_value": -9998.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": true,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": []
+      },
+      {
+        "case": "shallow-deep-opening2-swap0-turn19",
+        "condition": "shallow-deep",
+        "chosen": [
+          20,
+          19
+        ],
+        "chosen_value": -9996.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": true,
+        "bounded_avoiding_moves": [
+          [
+            8,
+            9
+          ],
+          [
+            12,
+            11
+          ]
+        ]
+      },
+      {
+        "case": "shallow-deep-opening2-swap0-turn21",
+        "condition": "shallow-deep",
+        "chosen": [
+          7,
+          0
+        ],
+        "chosen_value": -9998.0,
+        "best_value": -9998.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": true,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": []
+      },
+      {
+        "case": "shallow-deep-opening2-swap1-turn12",
+        "condition": "shallow-deep",
+        "chosen": [
+          40,
+          33
+        ],
+        "chosen_value": -9996.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": true,
+        "bounded_avoiding_moves": [
+          [
+            46,
+            53
+          ],
+          [
+            54,
+            53
+          ]
+        ]
+      },
+      {
+        "case": "shallow-deep-opening2-swap1-turn14",
+        "condition": "shallow-deep",
+        "chosen": [
+          33,
+          26
+        ],
+        "chosen_value": -9998.0,
+        "best_value": -9998.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": true,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": []
+      },
+      {
+        "case": "shallow-deep-opening3-swap0-turn385",
+        "condition": "shallow-deep",
+        "chosen": [
+          8,
+          1
+        ],
+        "chosen_value": -0.0,
+        "best_value": -0.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            8,
+            1
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            8,
+            15
+          ],
+          [
+            16,
+            9
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            18,
+            11
+          ],
+          [
+            18,
+            17
+          ],
+          [
+            19,
+            12
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            42,
+            35
+          ],
+          [
+            42,
+            43
+          ],
+          [
+            42,
+            49
+          ]
+        ]
+      },
+      {
+        "case": "shallow-deep-opening3-swap1-turn28",
+        "condition": "shallow-deep",
+        "chosen": [
+          60,
+          53
+        ],
+        "chosen_value": 0.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            54,
+            53
+          ],
+          [
+            60,
+            53
+          ]
+        ]
+      },
+      {
+        "case": "shallow-deep-opening3-swap1-turn44",
+        "condition": "shallow-deep",
+        "chosen": [
+          43,
+          42
+        ],
+        "chosen_value": -9998.0,
+        "best_value": -9998.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": true,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": []
+      },
+      {
+        "case": "deep-deep-opening0-swap0-turn169",
+        "condition": "deep-deep",
+        "chosen": [
+          16,
+          9
+        ],
+        "chosen_value": 0.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            16,
+            9
+          ]
+        ]
+      },
+      {
+        "case": "deep-deep-opening0-swap0-turn393",
+        "condition": "deep-deep",
+        "chosen": [
+          11,
+          4
+        ],
+        "chosen_value": 0.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            11,
+            4
+          ],
+          [
+            46,
+            18
+          ],
+          [
+            46,
+            45
+          ],
+          [
+            46,
+            47
+          ],
+          [
+            46,
+            53
+          ],
+          [
+            49,
+            42
+          ],
+          [
+            49,
+            50
+          ],
+          [
+            49,
+            56
+          ]
+        ]
+      },
+      {
+        "case": "deep-deep-opening0-swap1-turn82",
+        "condition": "deep-deep",
+        "chosen": [
+          52,
+          53
+        ],
+        "chosen_value": 0.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            52,
+            53
+          ]
+        ]
+      },
+      {
+        "case": "deep-deep-opening0-swap1-turn364",
+        "condition": "deep-deep",
+        "chosen": [
+          14,
+          7
+        ],
+        "chosen_value": -9998.0,
+        "best_value": -9998.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": true,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": []
+      },
+      {
+        "case": "deep-deep-opening1-swap0-turn39",
+        "condition": "deep-deep",
+        "chosen": [
+          18,
+          11
+        ],
+        "chosen_value": 0.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            10,
+            9
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            18,
+            11
+          ]
+        ]
+      },
+      {
+        "case": "deep-deep-opening1-swap0-turn273",
+        "condition": "deep-deep",
+        "chosen": [
+          4,
+          5
+        ],
+        "chosen_value": -9998.0,
+        "best_value": -9998.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": true,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": []
+      },
+      {
+        "case": "deep-deep-opening1-swap1-turn16",
+        "condition": "deep-deep",
+        "chosen": [
+          62,
+          55
+        ],
+        "chosen_value": 0.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            46,
+            53
+          ],
+          [
+            47,
+            40
+          ],
+          [
+            47,
+            48
+          ],
+          [
+            51,
+            52
+          ],
+          [
+            54,
+            53
+          ],
+          [
+            54,
+            55
+          ],
+          [
+            54,
+            61
+          ],
+          [
+            57,
+            50
+          ],
+          [
+            57,
+            56
+          ],
+          [
+            57,
+            58
+          ],
+          [
+            62,
+            55
+          ],
+          [
+            62,
+            61
+          ]
+        ]
+      },
+      {
+        "case": "deep-deep-opening1-swap1-turn38",
+        "condition": "deep-deep",
+        "chosen": [
+          44,
+          16
+        ],
+        "chosen_value": -9998.0,
+        "best_value": -9998.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": true,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": []
+      },
+      {
+        "case": "deep-deep-opening2-swap0-turn25",
+        "condition": "deep-deep",
+        "chosen": [
+          12,
+          5
+        ],
+        "chosen_value": -9996.0,
+        "best_value": -9996.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": true,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": []
+      },
+      {
+        "case": "deep-deep-opening2-swap0-turn27",
+        "condition": "deep-deep",
+        "chosen": [
+          5,
+          4
+        ],
+        "chosen_value": -9998.0,
+        "best_value": -9998.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": true,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": []
+      },
+      {
+        "case": "deep-deep-opening3-swap0-turn83",
+        "condition": "deep-deep",
+        "chosen": [
+          16,
+          9
+        ],
+        "chosen_value": -9996.0,
+        "best_value": -9996.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": true,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": []
+      },
+      {
+        "case": "deep-deep-opening3-swap0-turn85",
+        "condition": "deep-deep",
+        "chosen": [
+          9,
+          2
+        ],
+        "chosen_value": -9998.0,
+        "best_value": -9998.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": true,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": []
+      },
+      {
+        "case": "deep-deep-opening3-swap1-turn50",
+        "condition": "deep-deep",
+        "chosen": [
+          60,
+          53
+        ],
+        "chosen_value": 0.0,
+        "best_value": 0.0,
+        "chosen_forced_loss": false,
+        "already_forced_loss": false,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": [
+          [
+            60,
+            53
+          ]
+        ]
+      },
+      {
+        "case": "deep-deep-opening3-swap1-turn54",
+        "condition": "deep-deep",
+        "chosen": [
+          54,
+          47
+        ],
+        "chosen_value": -9998.0,
+        "best_value": -9998.0,
+        "chosen_forced_loss": true,
+        "already_forced_loss": true,
+        "avoidable_forced_loss": false,
+        "bounded_avoiding_moves": []
+      }
+    ],
+    "by_condition": {
+      "shallow-shallow": {
+        "selected": 16,
+        "checked": 16,
+        "avoidable_forced_losses": 3,
+        "already_forced_losses": 6
+      },
+      "deep-shallow": {
+        "selected": 12,
+        "checked": 12,
+        "avoidable_forced_losses": 0,
+        "already_forced_losses": 2
+      },
+      "shallow-deep": {
+        "selected": 15,
+        "checked": 15,
+        "avoidable_forced_losses": 4,
+        "already_forced_losses": 7
+      },
+      "deep-deep": {
+        "selected": 14,
+        "checked": 14,
+        "avoidable_forced_losses": 0,
+        "already_forced_losses": 8
+      }
+    }
+  },
+  "seconds": 25.58536370799993,
+  "new_training": false,
+  "old_d_e_opened": false,
+  "scope": "independent all-target replay/PV/AND-OR proofs/condition and summary audit; not exhaustive all-game minimax"
+}
