@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-30",
+  "passed": true,
+  "CNN_replays": [
+    {
+      "trial": "cnn-h64-hard-seed1729",
+      "same_selected_step": true,
+      "selected_parameter_max_difference": 0.0,
+      "curve_probability_max_float32_float64_difference": 4.2765807727551675e-05,
+      "selected_independent_error": 4.996003610813204e-16
+    },
+    {
+      "trial": "cnn-h64-hard-seed1730",
+      "same_selected_step": true,
+      "selected_parameter_max_difference": 0.0,
+      "curve_probability_max_float32_float64_difference": 2.3738924963323527e-05,
+      "selected_independent_error": 3.3306690738754696e-16
+    },
+    {
+      "trial": "cnn-h64-hard-seed1731",
+      "same_selected_step": true,
+      "selected_parameter_max_difference": 0.0,
+      "curve_probability_max_float32_float64_difference": 2.7470918852356974e-05,
+      "selected_independent_error": 5.551115123125783e-16
+    },
+    {
+      "trial": "cnn-h64-soft-seed1729",
+      "same_selected_step": true,
+      "selected_parameter_max_difference": 0.0,
+      "curve_probability_max_float32_float64_difference": 1.6452542428102568e-05,
+      "selected_independent_error": 5.551115123125783e-16
+    },
+    {
+      "trial": "cnn-h64-soft-seed1730",
+      "same_selected_step": true,
+      "selected_parameter_max_difference": 0.0,
+      "curve_probability_max_float32_float64_difference": 1.463476744933967e-05,
+      "selected_independent_error": 5.551115123125783e-16
+    },
+    {
+      "trial": "cnn-h64-soft-seed1731",
+      "same_selected_step": true,
+      "selected_parameter_max_difference": 0.0,
+      "curve_probability_max_float32_float64_difference": 1.0606229891962915e-05,
+      "selected_independent_error": 1.1102230246251565e-15
+    }
+  ],
+  "E_opened": false,
+  "interpretation": "all six saved selected float32 states and selected steps identical; only evaluation arithmetic differs; not a new architecture or optimization search"
+}

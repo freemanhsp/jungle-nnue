@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "training_result_sha256": "a1bd820b7aa5626db0371b0a442088c3b69dd74cde2ef9efb999ce45f42207a2",
+  "verified_trials": 30,
+  "saved_curve_prediction_rows": 2457840,
+  "selected_prediction_rows": 1078260,
+  "max_metric_error": 5.9396931817445875e-15,
+  "model_inference": false,
+  "training": false,
+  "e_opened": false,
+  "verifier_sha256": "7b0e1ae2c7bc338ed4c44989ccfa4e65c0a4fb319305ef3c840a019083dcebd2"
+}
