@@ -1,0 +1,36 @@
+{
+  "schema": "jungle-teacher-interface-protocol-v1",
+  "source": {
+    "path": "reference-sources/katago-animalchess",
+    "revision": "f7743af9e29bdc27c1dcef17e42086edf07cb076",
+    "provenance_sha256": "99944b8e1a421c6647e8f51cacb86a814d2daf7d44dfd34cbd8c8dd45d2d2a20"
+  },
+  "model": {
+    "archive": "../references/jungle-chess-recovered-resources/engines/Dandelion-3.1.zip",
+    "archive_sha256": "cd23beef6992519bcf2252a86a9db9277bf46e0a2d0aa0a45207f9c5c67388e7",
+    "member": "3.1/resource/engine/b10c384nbt.bin.gz",
+    "name": "animalchessV3-b10c384n_sgd-s233204736-d263512651",
+    "version": 201
+  },
+  "inputs": {
+    "cases": {
+      "path": "docs/experiments/teacher-interface/cases.json",
+      "sha256": "234dcbb08d38842c37de0caa9b7b4713c7aedec67ff4f8ea973a47788e5ef6ab"
+    },
+    "threat_source": {
+      "path": "artifacts/runs/search-depth-matches/v1/cases.json",
+      "sha256": "783858d5a0fb65ab47b3857a151ee0ad12a88f5c8a711d3bbb4ba53050d47f52"
+    },
+    "previous_result": {
+      "path": "docs/experiments/search-depth-matches/results.json",
+      "sha256": "01fd5bc4d5e5cb70c578645c6377b0ae7e8562c88b0d9f0e3f1b72d51ec08769"
+    }
+  },
+  "limits": {
+    "build_seconds": 600,
+    "inspect_seconds": 30,
+    "gpu_seconds": 180,
+    "artifact_bytes": 300000000
+  },
+  "output": "artifacts/runs/teacher-interface/v1"
+}
