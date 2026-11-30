@@ -2,6 +2,8 @@
 
 更新日期：2026-11-30。
 
+[双目标观察与独立 E 准备](paired-supervision.md) 规定搜索／终局标签并存、hint 排除、来源信息核验与历史关联图隔离；实际门槛结果将在准备后记录。
+
 本轮 [路线收束协议](../experiments/feature-convergence/plan.md) 将存在性模型展开为既有F1浮点JSON进行标准库确认，保持原F1格式。[首次C结果](../experiments/feature-convergence/results.md) 与保存预测复核已完成，存在性可靠优势未确认；C现为已观察材料。
 
 [棋种共享与位置修正](piece-sharing.md) 固定存在性、去上下文、同初值F1和共享位置修正的语义及研究断点；可折叠为F1，不扩展生产导出/搜索。

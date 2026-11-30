@@ -37,12 +37,19 @@ def sample_archive(archive: Path, config: dict, verification: dict, output: Path
             match = re.fullmatch(r"b10c384n_sgd-s([0-9]+)-d[0-9]+", parts[0])
             if match and int(match[1]) in available:
                 available[int(match[1])].append(member)
+        excluded = config.get("excluded_archive_members", [])
+        if not isinstance(excluded, list) or len(excluded) != len(set(excluded)):
+            raise ValueError("invalid excluded member inventory")
         selected = []
         for step in steps:
-            members = sorted(available[step], key=lambda item: item.filename)
+            members = sorted((m for m in available[step] if m.filename not in excluded),
+                             key=lambda item: item.filename)
             if len(members) < count:
                 raise ValueError(f"period {step} has fewer than {count} NPZ members")
             selected.extend((step, member) for member in members[:count])
+        if ("selected_archive_members" in config
+                and [m.filename for _, m in selected] != config["selected_archive_members"]):
+            raise ValueError("selection differs from frozen explicit member list")
         names = [PurePosixPath(member.filename).name for _, member in selected]
         if len(names) != len(set(names)) or any(name in (".", "..") for name in names):
             raise ValueError("selected member filenames are not distinct")
@@ -73,7 +80,7 @@ def sample_archive(archive: Path, config: dict, verification: dict, output: Path
                       "archive_bytes": archive.stat().st_size,
                       "prior_archive_sha256": config["archive_sha256_from_prior_verification"],
                       "whole_archive_sha256_recomputed": False,
-                      "selection": "specified periods, lexicographic first NPZ members; no target inspection",
+                      "selection": "specified periods, lexicographic first unused NPZ members; no target inspection",
                       "config": config, "members": records,
                       "sample_bytes": sum(record["bytes"] for record in records)}
             (staging / "manifest.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

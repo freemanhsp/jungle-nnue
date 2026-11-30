@@ -53,6 +53,17 @@ class SamplingTests(unittest.TestCase):
                 sample_archive(self.archive, config, self.verification, output)
             self.assertFalse(output.exists())
 
+    def test_excludes_previous_members_and_enforces_explicit_selection(self):
+        names = ['b10c384n_sgd-s10-d1/tdata/z.npz', 'b10c384n_sgd-s20-d1/tdata/b.npz']
+        config = dict(self.config, excluded_archive_members=['b10c384n_sgd-s10-d1/tdata/a.npz'],
+                      selected_archive_members=names)
+        result = sample_archive(self.archive, config, self.verification, self.root / 'new')
+        self.assertEqual([m['archive_member'] for m in result['members']], names)
+        with self.assertRaisesRegex(ValueError, 'frozen explicit'):
+            sample_archive(self.archive, dict(config, selected_archive_members=names[::-1]),
+                           self.verification, self.root / 'bad')
+        self.assertFalse((self.root / 'bad').exists())
+
 
 if __name__ == "__main__":
     unittest.main()
