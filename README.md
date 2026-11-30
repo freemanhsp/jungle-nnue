@@ -10,6 +10,7 @@
 
 ## 从这里开始
 
+- [完整深度走法诊断：失败棋谱、镜像与非吃子决策](docs/experiments/fixed-depth-decisions/plan.md)
 - [完整规则与共同搜索：施工及诊断计划](docs/experiments/rules-search-baseline/plan.md)
 - [已执行的方案：监督×特征、固定CNN与独立确认](docs/experiments/supervision-feature-study/plan.md)
 - [探索清单：做过什么、还缺什么、下一步哪些值得试](docs/experiments/2026-11-30-exploration-map.md)

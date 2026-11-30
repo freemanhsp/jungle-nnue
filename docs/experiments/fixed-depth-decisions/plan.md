@@ -32,3 +32,5 @@
 分母按原状态/原对局报告，不把镜像和同盘多状态当独立样本，不报 Elo 或统计显著棋力收益。没有发现四层内错误不能推出所有走法正确；不同评价器的分数只比较各自排序，不跨尺度比较绝对大小。
 
 大表、完整历史和运行日志放 artifacts/runs/fixed-depth-decisions/v1；Git 保存协议、轻量来源清单、汇总结果、可解释案例与中文分析。无论结果方向如何收束本批，不追加训练网格。
+
+施工记录（2026-12-01）：轻量 [来源清单](sources.json) 已按预定规则生成，实际为18个失利状态及镜像、4个人工状态，共40个状态。新实现为 src/jungle_nnue/engine/decision_diagnostic.py、decision_verification.py，CLI为 scripts/run_decision_diagnostic.py、verify_decision_diagnostic.py。4项新增风险测试及14项既有引擎回归通过；完整诊断尚未运行。

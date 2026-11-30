@@ -1,0 +1,802 @@
+{
+  "schema": "jungle-decision-source-inventory-v1",
+  "date": "2026-12-01",
+  "source_result": {
+    "path": "artifacts/runs/rules-search-baseline/v1/result.json",
+    "sha256": "8883ad0e15d7edf594a9de7752d8dfb3d3aab9e0eba4702212d3f21e13ddb9d7"
+  },
+  "cases": [
+    {
+      "id": "pair1-opening0-swap1-turn8",
+      "kind": "loss",
+      "mirrored": false,
+      "position_sha256": "2ea5731a8f503f11d1545d4ec4e4c64d63f7e84ba592f064468a80d0085620a4",
+      "history_sha256": "40beafa42b01109d59cbd1bf51a8fe618a8fe3a205143179b57c79341200a452",
+      "ply": 8,
+      "no_capture": 8,
+      "source": {
+        "id": "pair1-opening0-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening0-swap1.json",
+        "sha256": "d81d5c8ca4968ed75cb66a28618dfe967e88365d6ea08e991c3180107e359435",
+        "turn_index": 8,
+        "state_index": 8,
+        "reasons": [
+          "early"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening0-swap1-turn8-mirror",
+      "kind": "loss",
+      "mirrored": true,
+      "position_sha256": "aa9a0493eefd408d82c214e616df23c4839343d62a8e964b2feaf0bda6e7b754",
+      "history_sha256": "0f3be45af81679e51989f79e4c26e5fa466d71ce53174530719eb8dc9e890511",
+      "ply": 8,
+      "no_capture": 8,
+      "source": {
+        "id": "pair1-opening0-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening0-swap1.json",
+        "sha256": "d81d5c8ca4968ed75cb66a28618dfe967e88365d6ea08e991c3180107e359435",
+        "turn_index": 8,
+        "state_index": 8,
+        "reasons": [
+          "early"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening0-swap1-turn36",
+      "kind": "loss",
+      "mirrored": false,
+      "position_sha256": "23ca16656dae6523aed0f027f7cdc7c4eacdb34eb723673e545e880317671cda",
+      "history_sha256": "5c18c34a12185e308fd0c568d37397d1bedadfd1252e2981ae9d0e2f2b320373",
+      "ply": 36,
+      "no_capture": 36,
+      "source": {
+        "id": "pair1-opening0-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening0-swap1.json",
+        "sha256": "d81d5c8ca4968ed75cb66a28618dfe967e88365d6ea08e991c3180107e359435",
+        "turn_index": 36,
+        "state_index": 36,
+        "reasons": [
+          "middle"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening0-swap1-turn36-mirror",
+      "kind": "loss",
+      "mirrored": true,
+      "position_sha256": "81a2f940e59d3222260de5a2c5e2b6fba28966fabf556f76bd5f13fb7a6499e0",
+      "history_sha256": "bb69a8c1544fce6c08a912531a8a35ba9811c32b6c2be0b5fde4786781786200",
+      "ply": 36,
+      "no_capture": 36,
+      "source": {
+        "id": "pair1-opening0-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening0-swap1.json",
+        "sha256": "d81d5c8ca4968ed75cb66a28618dfe967e88365d6ea08e991c3180107e359435",
+        "turn_index": 36,
+        "state_index": 36,
+        "reasons": [
+          "middle"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening0-swap1-turn66",
+      "kind": "loss",
+      "mirrored": false,
+      "position_sha256": "c5b84d53d5cd76f57e859be2d63aa4244f28bd774055501bb27ef042dc8bcef3",
+      "history_sha256": "47bb17dd4a475e608626b0383ba77e409e6206efb079f131f2d13612e4581c7e",
+      "ply": 66,
+      "no_capture": 66,
+      "source": {
+        "id": "pair1-opening0-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening0-swap1.json",
+        "sha256": "d81d5c8ca4968ed75cb66a28618dfe967e88365d6ea08e991c3180107e359435",
+        "turn_index": 66,
+        "state_index": 66,
+        "reasons": [
+          "late"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening0-swap1-turn66-mirror",
+      "kind": "loss",
+      "mirrored": true,
+      "position_sha256": "ec7318dd8c1acc9266256b8183d4e604279a2a565dfc63aec069ad3841441907",
+      "history_sha256": "100a046d10d51206fef37446f2216a5d5df46dc5451d263336fdb96a6068c10b",
+      "ply": 66,
+      "no_capture": 66,
+      "source": {
+        "id": "pair1-opening0-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening0-swap1.json",
+        "sha256": "d81d5c8ca4968ed75cb66a28618dfe967e88365d6ea08e991c3180107e359435",
+        "turn_index": 66,
+        "state_index": 66,
+        "reasons": [
+          "late"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening1-swap0-turn3",
+      "kind": "loss",
+      "mirrored": false,
+      "position_sha256": "7e847afca0068a12da96395cfe81d3c0f9c898e84f1719bccc6f71e0a1e844ae",
+      "history_sha256": "42236e99a545a93e3eba89058e22c0a92dcae12b176182ce62f24b9da47ffecd",
+      "ply": 7,
+      "no_capture": 7,
+      "source": {
+        "id": "pair1-opening1-swap0",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap0.json",
+        "sha256": "d50d459f614b27feaaaf57d499477a715fed9d1fac9977160f057e846ab666d0",
+        "turn_index": 3,
+        "state_index": 7,
+        "reasons": [
+          "early"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening1-swap0-turn3-mirror",
+      "kind": "loss",
+      "mirrored": true,
+      "position_sha256": "f23d52abc76852d53db6c287fa6e43876421fc5bfc12be57388a326f1e1a0dd6",
+      "history_sha256": "54663782daaef6f89a3911493b1eaa1047f30ad448e2ec9ff29f25a4e819a46c",
+      "ply": 7,
+      "no_capture": 7,
+      "source": {
+        "id": "pair1-opening1-swap0",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap0.json",
+        "sha256": "d50d459f614b27feaaaf57d499477a715fed9d1fac9977160f057e846ab666d0",
+        "turn_index": 3,
+        "state_index": 7,
+        "reasons": [
+          "early"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening1-swap0-turn41",
+      "kind": "loss",
+      "mirrored": false,
+      "position_sha256": "f5682ddd2725fbffc76cffb9fe006f3f4473036ed8a6ecc5aaaec37097edfea0",
+      "history_sha256": "4cb61d4464b1aa8e098d95417b016fc99a9c4c441d54a128fddcfea58db0f5ac",
+      "ply": 45,
+      "no_capture": 6,
+      "source": {
+        "id": "pair1-opening1-swap0",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap0.json",
+        "sha256": "d50d459f614b27feaaaf57d499477a715fed9d1fac9977160f057e846ab666d0",
+        "turn_index": 41,
+        "state_index": 45,
+        "reasons": [
+          "middle"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening1-swap0-turn41-mirror",
+      "kind": "loss",
+      "mirrored": true,
+      "position_sha256": "7da64ffea92ea18e7397c73eed2ab5f6263e580a8c4d0851451e2bf87ca53aa6",
+      "history_sha256": "ed002127f7d72b53b607a5353598dd56eafda443fda8f577c89097a9ea117eef",
+      "ply": 45,
+      "no_capture": 6,
+      "source": {
+        "id": "pair1-opening1-swap0",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap0.json",
+        "sha256": "d50d459f614b27feaaaf57d499477a715fed9d1fac9977160f057e846ab666d0",
+        "turn_index": 41,
+        "state_index": 45,
+        "reasons": [
+          "middle"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening1-swap0-turn77",
+      "kind": "loss",
+      "mirrored": false,
+      "position_sha256": "b930e43bfc8386a669324ab00a07c11ac1cc55bc2c8ccd9ba69867660bbf837c",
+      "history_sha256": "123496e54d4fbc9c2c31737963f3e46976c44c825515a10974a7d1d0d22b3e8e",
+      "ply": 81,
+      "no_capture": 14,
+      "source": {
+        "id": "pair1-opening1-swap0",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap0.json",
+        "sha256": "d50d459f614b27feaaaf57d499477a715fed9d1fac9977160f057e846ab666d0",
+        "turn_index": 77,
+        "state_index": 81,
+        "reasons": [
+          "late"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening1-swap0-turn77-mirror",
+      "kind": "loss",
+      "mirrored": true,
+      "position_sha256": "2f3230a3f2562fafceb656f8876d315a074b288930a8420d83c3978b674a47b9",
+      "history_sha256": "7aa390050f9e50407d6e81613bb7e7d2bde91275ad089daa592c14e7c39f193d",
+      "ply": 81,
+      "no_capture": 14,
+      "source": {
+        "id": "pair1-opening1-swap0",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap0.json",
+        "sha256": "d50d459f614b27feaaaf57d499477a715fed9d1fac9977160f057e846ab666d0",
+        "turn_index": 77,
+        "state_index": 81,
+        "reasons": [
+          "late"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening1-swap1-turn2",
+      "kind": "loss",
+      "mirrored": false,
+      "position_sha256": "b0422b1f9139d26ec3d587e1c999b005c0a56663651c8a5a40749d9a8d73a570",
+      "history_sha256": "8af80c59d3fc094422c529df3b1f74636ca37bcb75b014e2a68df8a6c54187b2",
+      "ply": 6,
+      "no_capture": 6,
+      "source": {
+        "id": "pair1-opening1-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap1.json",
+        "sha256": "2d865b8022afea0d749e9e649b326e27812f6059a19bdf0671ca3f458d6c7b80",
+        "turn_index": 2,
+        "state_index": 6,
+        "reasons": [
+          "early"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening1-swap1-turn2-mirror",
+      "kind": "loss",
+      "mirrored": true,
+      "position_sha256": "13ef9dd620cb7f215ebad6c06f8bd296282306dc2b9051b9e527381af2c34440",
+      "history_sha256": "521c9afc60bbd595cb4f3df83b51badf9e7de5b73ac77fd6048dca0899b20f4b",
+      "ply": 6,
+      "no_capture": 6,
+      "source": {
+        "id": "pair1-opening1-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap1.json",
+        "sha256": "2d865b8022afea0d749e9e649b326e27812f6059a19bdf0671ca3f458d6c7b80",
+        "turn_index": 2,
+        "state_index": 6,
+        "reasons": [
+          "early"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening1-swap1-turn14",
+      "kind": "loss",
+      "mirrored": false,
+      "position_sha256": "1f7516d79a34906913413281e5a636badbc806ee2deb113513bbb06257026931",
+      "history_sha256": "04f4aebf9beed0ef612e60bf3a256c35a1731f2ec6fdd20ff0c7aa93427ad6ca",
+      "ply": 18,
+      "no_capture": 18,
+      "source": {
+        "id": "pair1-opening1-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap1.json",
+        "sha256": "2d865b8022afea0d749e9e649b326e27812f6059a19bdf0671ca3f458d6c7b80",
+        "turn_index": 14,
+        "state_index": 18,
+        "reasons": [
+          "middle"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening1-swap1-turn14-mirror",
+      "kind": "loss",
+      "mirrored": true,
+      "position_sha256": "061654454afa0104e3100462cea012a0335be048324e308edccbc41d0b9ea9a7",
+      "history_sha256": "c1a2543a4eb898d1510cf06d93b92a2e3027fe39d8d0ccf4294294245ff60ba0",
+      "ply": 18,
+      "no_capture": 18,
+      "source": {
+        "id": "pair1-opening1-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap1.json",
+        "sha256": "2d865b8022afea0d749e9e649b326e27812f6059a19bdf0671ca3f458d6c7b80",
+        "turn_index": 14,
+        "state_index": 18,
+        "reasons": [
+          "middle"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening1-swap1-turn24",
+      "kind": "loss",
+      "mirrored": false,
+      "position_sha256": "9c55593732bf843038cf251c394f20b46ddc9cccfbc4743029c99850b61ec5c5",
+      "history_sha256": "832fb11a2a8d15d664fac1a5088424b3c57f98d890fb8bb99d8f4eff583186bd",
+      "ply": 28,
+      "no_capture": 0,
+      "source": {
+        "id": "pair1-opening1-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap1.json",
+        "sha256": "2d865b8022afea0d749e9e649b326e27812f6059a19bdf0671ca3f458d6c7b80",
+        "turn_index": 24,
+        "state_index": 28,
+        "reasons": [
+          "late"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening1-swap1-turn24-mirror",
+      "kind": "loss",
+      "mirrored": true,
+      "position_sha256": "e65b077e0d97a8ae6a2e464da211489a0a0e1e10044ef8b5687908a46b8449a0",
+      "history_sha256": "335e3898c7dadb0c3462f7481318396c43cdd6f08330fd15dd7670b681dd85c1",
+      "ply": 28,
+      "no_capture": 0,
+      "source": {
+        "id": "pair1-opening1-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap1.json",
+        "sha256": "2d865b8022afea0d749e9e649b326e27812f6059a19bdf0671ca3f458d6c7b80",
+        "turn_index": 24,
+        "state_index": 28,
+        "reasons": [
+          "late"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening2-swap0-turn9",
+      "kind": "loss",
+      "mirrored": false,
+      "position_sha256": "b585739382a37baa5452095545d099c9bf79186d50d23c970214ac9d6176260b",
+      "history_sha256": "36b7f0ce3dd5787a0d0f6309077dc355a5e50d83c8170f802716ff279fadddae",
+      "ply": 17,
+      "no_capture": 4,
+      "source": {
+        "id": "pair1-opening2-swap0",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap0.json",
+        "sha256": "9561a5ef573e7d65046b2a9f570e137432d6aa03ac1533196af5a1398aa77e28",
+        "turn_index": 9,
+        "state_index": 17,
+        "reasons": [
+          "early"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening2-swap0-turn9-mirror",
+      "kind": "loss",
+      "mirrored": true,
+      "position_sha256": "a711d6d2051282a97cf3a17028f862a666d4d8780b6a2cc2cfd2080fff98b8b1",
+      "history_sha256": "206d57c21b917b9612e86e481009c2dbc8b141cb22c2c9fc32ffb9adcd2d4a62",
+      "ply": 17,
+      "no_capture": 4,
+      "source": {
+        "id": "pair1-opening2-swap0",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap0.json",
+        "sha256": "9561a5ef573e7d65046b2a9f570e137432d6aa03ac1533196af5a1398aa77e28",
+        "turn_index": 9,
+        "state_index": 17,
+        "reasons": [
+          "early"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening2-swap0-turn15",
+      "kind": "loss",
+      "mirrored": false,
+      "position_sha256": "486957bb4b323db81942edd0756551cf6d211295775d1b37280befb8bfa46121",
+      "history_sha256": "fbd879c00124e12ba9b2038ff445838314e54d0ad0f11ac7a47216473b8e7d02",
+      "ply": 23,
+      "no_capture": 10,
+      "source": {
+        "id": "pair1-opening2-swap0",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap0.json",
+        "sha256": "9561a5ef573e7d65046b2a9f570e137432d6aa03ac1533196af5a1398aa77e28",
+        "turn_index": 15,
+        "state_index": 23,
+        "reasons": [
+          "middle"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening2-swap0-turn15-mirror",
+      "kind": "loss",
+      "mirrored": true,
+      "position_sha256": "5e9b5581a6113cc7ddf76ec34dda99035e88f7b6e76f6d2e3c748964e50ab81b",
+      "history_sha256": "e7ecd5b95b107b5464173a89acd65cd9246006aec33732de2fa4e001065d42e7",
+      "ply": 23,
+      "no_capture": 10,
+      "source": {
+        "id": "pair1-opening2-swap0",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap0.json",
+        "sha256": "9561a5ef573e7d65046b2a9f570e137432d6aa03ac1533196af5a1398aa77e28",
+        "turn_index": 15,
+        "state_index": 23,
+        "reasons": [
+          "middle"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening2-swap0-turn27",
+      "kind": "loss",
+      "mirrored": false,
+      "position_sha256": "dd8cf786e7ef3191f0688146a3159203ac73ac625b7e67ba3a5b2e767d5fd5ad",
+      "history_sha256": "468fda36b6462e44a6d87268eb8c20de0c7528575bd9d8b3f5a1b8b76a50444f",
+      "ply": 35,
+      "no_capture": 22,
+      "source": {
+        "id": "pair1-opening2-swap0",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap0.json",
+        "sha256": "9561a5ef573e7d65046b2a9f570e137432d6aa03ac1533196af5a1398aa77e28",
+        "turn_index": 27,
+        "state_index": 35,
+        "reasons": [
+          "late"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening2-swap0-turn27-mirror",
+      "kind": "loss",
+      "mirrored": true,
+      "position_sha256": "03f968f3e671317e5c306d81a470a5e6b33953e70102f5a0e8f44bef2d2ec500",
+      "history_sha256": "d75383ff055ab34d8b39fe2d87b67b2604af33c062fa45200bd68bd4c60a0bf9",
+      "ply": 35,
+      "no_capture": 22,
+      "source": {
+        "id": "pair1-opening2-swap0",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap0.json",
+        "sha256": "9561a5ef573e7d65046b2a9f570e137432d6aa03ac1533196af5a1398aa77e28",
+        "turn_index": 27,
+        "state_index": 35,
+        "reasons": [
+          "late"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening2-swap1-turn6",
+      "kind": "loss",
+      "mirrored": false,
+      "position_sha256": "bd988366e914c764a862c7d4550b149eeaee1ee2cf26c67a5ace1b1e52cfe10c",
+      "history_sha256": "06d20592a1117c4a9a924a2a03356c81be18db25e681be814259cc96bab20f54",
+      "ply": 14,
+      "no_capture": 14,
+      "source": {
+        "id": "pair1-opening2-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap1.json",
+        "sha256": "0e13cda1c5c08e93c9e1aa1c832944d41e5d14e51c026b1e536e4dd3ca911c2c",
+        "turn_index": 6,
+        "state_index": 14,
+        "reasons": [
+          "early"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening2-swap1-turn6-mirror",
+      "kind": "loss",
+      "mirrored": true,
+      "position_sha256": "64064a66646e82d66c87f90c60c00ef525396ca8674b684d4d7fab8930df539b",
+      "history_sha256": "0e892aed28a3da67204905ae00dda635e4a29b9f34a2a28f170875d39fca34ff",
+      "ply": 14,
+      "no_capture": 14,
+      "source": {
+        "id": "pair1-opening2-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap1.json",
+        "sha256": "0e13cda1c5c08e93c9e1aa1c832944d41e5d14e51c026b1e536e4dd3ca911c2c",
+        "turn_index": 6,
+        "state_index": 14,
+        "reasons": [
+          "early"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening2-swap1-turn122",
+      "kind": "loss",
+      "mirrored": false,
+      "position_sha256": "406976598fb8d30d731a90e425fcfad14f86f6707a9141a17d163c2acb5b3df0",
+      "history_sha256": "f3b1bd2657c552c760b532ef4895056b744d2edb9503bb421d34e241f2ba22e4",
+      "ply": 130,
+      "no_capture": 52,
+      "source": {
+        "id": "pair1-opening2-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap1.json",
+        "sha256": "0e13cda1c5c08e93c9e1aa1c832944d41e5d14e51c026b1e536e4dd3ca911c2c",
+        "turn_index": 122,
+        "state_index": 130,
+        "reasons": [
+          "middle"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening2-swap1-turn122-mirror",
+      "kind": "loss",
+      "mirrored": true,
+      "position_sha256": "d89ca9c7db64a5584284042f0ad9a7a3f4e18b256330d0ba1a60c73722233693",
+      "history_sha256": "c3fcb18e7ee5a1629cdb6f633a3316d9875bba6e403fb504d30ff6e99aeec0f1",
+      "ply": 130,
+      "no_capture": 52,
+      "source": {
+        "id": "pair1-opening2-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap1.json",
+        "sha256": "0e13cda1c5c08e93c9e1aa1c832944d41e5d14e51c026b1e536e4dd3ca911c2c",
+        "turn_index": 122,
+        "state_index": 130,
+        "reasons": [
+          "middle"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening2-swap1-turn238",
+      "kind": "loss",
+      "mirrored": false,
+      "position_sha256": "2dd45f6c00882fd67fc633f2c48621b11f7d2863b75b27dce3a0e44be111ed40",
+      "history_sha256": "988ec46edcded849f5b2441f3b307793d94e2542505994a317d8085f417fb460",
+      "ply": 246,
+      "no_capture": 168,
+      "source": {
+        "id": "pair1-opening2-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap1.json",
+        "sha256": "0e13cda1c5c08e93c9e1aa1c832944d41e5d14e51c026b1e536e4dd3ca911c2c",
+        "turn_index": 238,
+        "state_index": 246,
+        "reasons": [
+          "late"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening2-swap1-turn238-mirror",
+      "kind": "loss",
+      "mirrored": true,
+      "position_sha256": "02ffdcea8ea533bce1c2b879ce7ed78fe55f2a964a93eba03879ff56b70cc3d5",
+      "history_sha256": "420298e45a0c5075c50a9a17f3d37af282a430ea2da059a79fe44ed17ef1870a",
+      "ply": 246,
+      "no_capture": 168,
+      "source": {
+        "id": "pair1-opening2-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap1.json",
+        "sha256": "0e13cda1c5c08e93c9e1aa1c832944d41e5d14e51c026b1e536e4dd3ca911c2c",
+        "turn_index": 238,
+        "state_index": 246,
+        "reasons": [
+          "late"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening3-swap1-turn2",
+      "kind": "loss",
+      "mirrored": false,
+      "position_sha256": "7aedff6e7a59ca03c635563b80be5c01caa9c934e3d6f2a149f5d00c07d9f25b",
+      "history_sha256": "5e0e103c23f2095ff1923662c1442a344ac6e66c75a1ff19e6369871ed27cb04",
+      "ply": 14,
+      "no_capture": 14,
+      "source": {
+        "id": "pair1-opening3-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening3-swap1.json",
+        "sha256": "b7a47155839c2c4e8bd72db610ea1afa5baf3c7fa29ac3d88a32c5e9df32afad",
+        "turn_index": 2,
+        "state_index": 14,
+        "reasons": [
+          "early"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening3-swap1-turn2-mirror",
+      "kind": "loss",
+      "mirrored": true,
+      "position_sha256": "3680ac95f2e9dd47a0ccc9ed6b930f4f85f3b728c69ccbd95d2d9b7b6e287e9c",
+      "history_sha256": "2b0891bb83685e05ec2209b794342a815e41f4d849375d3f9921195585f90d29",
+      "ply": 14,
+      "no_capture": 14,
+      "source": {
+        "id": "pair1-opening3-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening3-swap1.json",
+        "sha256": "b7a47155839c2c4e8bd72db610ea1afa5baf3c7fa29ac3d88a32c5e9df32afad",
+        "turn_index": 2,
+        "state_index": 14,
+        "reasons": [
+          "early"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening3-swap1-turn18",
+      "kind": "loss",
+      "mirrored": false,
+      "position_sha256": "f6d87a9390e13cdad8736185519082e36658e74d2298a7dd51e306c4284185fe",
+      "history_sha256": "c03112fd71a78abf1d9cfc9ac6aeadafb1672d094b784c8b3baeca1fd3689a97",
+      "ply": 30,
+      "no_capture": 6,
+      "source": {
+        "id": "pair1-opening3-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening3-swap1.json",
+        "sha256": "b7a47155839c2c4e8bd72db610ea1afa5baf3c7fa29ac3d88a32c5e9df32afad",
+        "turn_index": 18,
+        "state_index": 30,
+        "reasons": [
+          "middle"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening3-swap1-turn18-mirror",
+      "kind": "loss",
+      "mirrored": true,
+      "position_sha256": "632194326d0910870f030f85f466ace6e6c239321367b7538034c5ee1f2cd808",
+      "history_sha256": "d6c95f00aba8d13d73ddedde99080771d094fea82ffa0f6027945578209c7d38",
+      "ply": 30,
+      "no_capture": 6,
+      "source": {
+        "id": "pair1-opening3-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening3-swap1.json",
+        "sha256": "b7a47155839c2c4e8bd72db610ea1afa5baf3c7fa29ac3d88a32c5e9df32afad",
+        "turn_index": 18,
+        "state_index": 30,
+        "reasons": [
+          "middle"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening3-swap1-turn30",
+      "kind": "loss",
+      "mirrored": false,
+      "position_sha256": "6883b013de53dd525673328dd5530e18c7a9c470734007abfd258aa316e0c007",
+      "history_sha256": "bf3a55d046632f23eb5061710e2dfc90a39ff1b7fbb21672edc3026c1f6af9e2",
+      "ply": 42,
+      "no_capture": 10,
+      "source": {
+        "id": "pair1-opening3-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening3-swap1.json",
+        "sha256": "b7a47155839c2c4e8bd72db610ea1afa5baf3c7fa29ac3d88a32c5e9df32afad",
+        "turn_index": 30,
+        "state_index": 42,
+        "reasons": [
+          "late"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "pair1-opening3-swap1-turn30-mirror",
+      "kind": "loss",
+      "mirrored": true,
+      "position_sha256": "2867e146ca6acef2a7c0db24b2fa4c7fe3eec4bfbcaca6352be8e0f4ead1d815",
+      "history_sha256": "282a403b6dd849eb06d706c700265349a787ee36743708673e12f6de4c641adf",
+      "ply": 42,
+      "no_capture": 10,
+      "source": {
+        "id": "pair1-opening3-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening3-swap1.json",
+        "sha256": "b7a47155839c2c4e8bd72db610ea1afa5baf3c7fa29ac3d88a32c5e9df32afad",
+        "turn_index": 30,
+        "state_index": 42,
+        "reasons": [
+          "late"
+        ]
+      },
+      "expected_moves": null
+    },
+    {
+      "id": "noncapture-den-progress",
+      "kind": "fixture",
+      "mirrored": false,
+      "position_sha256": "7e8cb4c2b8774ca9af7e18756c93199f8828ea79065fbf3b58fde9b3bb724964",
+      "history_sha256": "a6968421023c8b80a7f7c8b80ebe5a6ae93759c438ebc146741a4324cc61c8b4",
+      "ply": 0,
+      "no_capture": 0,
+      "source": null,
+      "expected_moves": [
+        [
+          17,
+          10
+        ]
+      ]
+    },
+    {
+      "id": "noncapture-den-progress-mirror",
+      "kind": "fixture",
+      "mirrored": true,
+      "position_sha256": "156adac2a2b23fd344c89e4f0cb421f849abed22aeb067968b881cbe63420746",
+      "history_sha256": "6dc5243b76446f27528754153ec8b8707852e0e949e1c040a3f30547638314a9",
+      "ply": 0,
+      "no_capture": 0,
+      "source": null,
+      "expected_moves": [
+        [
+          17,
+          10
+        ]
+      ]
+    },
+    {
+      "id": "noncapture-two-route-defense",
+      "kind": "fixture",
+      "mirrored": false,
+      "position_sha256": "5726e898f6b83e2cf91b20661ab0bbfb7821a53134caa12aec2dcc15b79cccb5",
+      "history_sha256": "07b0290703985cd8a7714a5f0de1cd898d8a1c7c5fa06ad6b8cd38f8dc8cae9d",
+      "ply": 0,
+      "no_capture": 0,
+      "source": null,
+      "expected_moves": [
+        [
+          45,
+          52
+        ],
+        [
+          61,
+          60
+        ]
+      ]
+    },
+    {
+      "id": "noncapture-two-route-defense-mirror",
+      "kind": "fixture",
+      "mirrored": true,
+      "position_sha256": "abaa47d51e931a3bb36e1957cc15988767ccaec6666113ad7ebd3cd561051cfb",
+      "history_sha256": "c44c228abbf986942dd7b1c20b120c1a66c73609ba9328f7fff35e28c13f6d0f",
+      "ply": 0,
+      "no_capture": 0,
+      "source": null,
+      "expected_moves": [
+        [
+          45,
+          52
+        ],
+        [
+          57,
+          58
+        ]
+      ]
+    }
+  ]
+}
