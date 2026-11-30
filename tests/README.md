@@ -2,6 +2,8 @@
 
 更新日期：2026-12-01。
 
+冻结CNN接入：`.venv/bin/python -B -m unittest discover -s tests -p test_cnn_engine.py -v`。两项风险覆盖白方22平面坐标/WLD尺度及共同深度中断不落子；原14项引擎回归通过。75状态前向、六状态成本与真实配对比赛单独执行，见[方案](../docs/experiments/cnn-common-search/plan.md)。
+
 外部教师适配：`PYTHONPATH=src python3 -B -S -m unittest discover -s tests -p test_teacher_interface.py -v`。三项风险覆盖完整状态/历史输入、原生响应中丢失计数/两阶段/白方棋子平面，以及半步PV非法/终局后继续；不构建或运行GPU。真实原生接口和小批模型成本单独执行，见[方案](../docs/experiments/teacher-interface/plan.md)。
 
 浅/深交叉对局：PYTHONPATH=src python3 -B -S -m unittest discover -s tests -p test_depth_matches.py -v。4项新风险检查深档中断不落子/保留证据、三层已证明胜例外、颜色/档位及配对得分、独立PV/深度审计拒绝伪证据；14项既有引擎快速回归通过。真实24盘新增/8盘复用及57状态证明已独立复核，见[结果](../docs/experiments/search-depth-matches/results.md)；不加入默认测试。
