@@ -1,0 +1,13 @@
+{
+  "schema": "jungle-cnn-common-verification-v1",
+  "result_sha256": "529cb25873777ff204ea64f25b43833c66435db664c0ead6578e1a60afa2d530",
+  "games_checked": 0,
+  "search_turns_checked": 36,
+  "pv_moves_checked": 108,
+  "terminal_claims_proved": 0,
+  "terminal_proof_states": 0,
+  "max_score_error": 0.0,
+  "new_training": false,
+  "old_D_E_opened": false,
+  "scope": "independent all-target rules/replay/paired openings, all selected PV leaves and terminal AND/OR claims"
+}

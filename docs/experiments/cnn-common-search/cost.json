@@ -1,0 +1,68 @@
+{
+  "schema": "jungle-cnn-search-probe-v1",
+  "git_head": "9a95054ae3860d9d39e452567d328a7d0269fd79",
+  "protocol_sha256": "683a52fcec7363635edbb90c098575ea3a8f0ff08ef9e13bcd31b63b3a780d25",
+  "environment": {
+    "python": "3.12.10",
+    "torch": "2.15.0",
+    "numpy": "2.5.5",
+    "platform": "macOS-26.7.3-arm64-arm-64bit",
+    "torch_threads": 1
+  },
+  "forward_checks": 75,
+  "forward_max_error": 4.440892098500626e-16,
+  "forward_sha256": "99a4b007d04a6ceabbc0971e501a7f21c629617582b8362b6113232fbba60d47",
+  "timings": {
+    "cnn-h64-soft": {
+      "seconds_per_call": [
+        6.593499992353221e-05,
+        6.519943980189661e-05,
+        6.851277352931598e-05
+      ],
+      "median": 6.593499992353221e-05
+    },
+    "f1-h64-soft": {
+      "seconds_per_call": [
+        7.256777336200078e-05,
+        8.286166703328491e-05,
+        7.996054637866715e-05
+      ],
+      "median": 7.996054637866715e-05
+    },
+    "handcrafted": {
+      "seconds_per_call": [
+        3.0311200922975937e-06,
+        2.858333367233475e-06,
+        2.81388017659386e-06
+      ],
+      "median": 2.858333367233475e-06
+    }
+  },
+  "openings_sha256": "35a23ae8e82b6ee6ef50420a5dac5d006168b42610de00415fcc18dcaf1ca2ef",
+  "cost_seconds": 7.037165957997786,
+  "estimates": {
+    "2": {
+      "complete": true,
+      "median_seconds": {
+        "cnn-h64-soft": 0.007626166494446807,
+        "f1-h64-soft": 0.010490978995221667,
+        "handcrafted": 0.0015166465018410236
+      },
+      "forecast_12_games_seconds": 39.267583983018994
+    },
+    "4": {
+      "complete": true,
+      "median_seconds": {
+        "cnn-h64-soft": 0.3772987495030975,
+        "f1-h64-soft": 0.524178812498576,
+        "handcrafted": 0.03539472851844039
+      },
+      "forecast_12_games_seconds": 1873.7445810402278
+    }
+  },
+  "chosen_common_depth": 2,
+  "new_training": false,
+  "old_D_E_opened": false,
+  "result_sha256": "529cb25873777ff204ea64f25b43833c66435db664c0ead6578e1a60afa2d530",
+  "record_date": "2026-12-01"
+}

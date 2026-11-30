@@ -16,3 +16,12 @@
 ```
 
 探测完成并冻结正式配置后才执行matches。新增测试只覆盖新的白方输入映射/WLD尺度与共同深度中断不落子；原14项引擎快速回归已通过。真实前向、成本和对局不纳入默认单元测试。
+
+成本结果：75状态最大前向差4.44e-16；CNN/F1/手工单次中位65.93/79.96/2.86微秒（Python编码和各自CPU推理均计入）。36次搜索全部完成，耗时7.04秒；12局完整四层保守预测1873.74秒，大于事前1800秒上限，因此按规则固定完整两层（预测39.27秒）。[成本证据](cost.json)与[复核](cost-verification.json)保存实际数字，不能据单次Python计时写成NNUE原生增量性能结论。
+
+正式[比赛配置](../../../configs/experiments/cnn-common-matches-v1.json)绑定原成本、两个新开局和冻结权重，12局均为完整两层，不与0017的完整四层结果直接合并。
+
+```sh
+.venv/bin/python -B scripts/run_cnn_matches.py matches --protocol configs/experiments/cnn-common-matches-v1.json
+.venv/bin/python -B scripts/verify_cnn_matches.py artifacts/runs/cnn-common-search/v1/matches --output artifacts/runs/cnn-common-search/v1/matches/verification.json
+```

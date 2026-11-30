@@ -1,0 +1,85 @@
+{
+  "schema": "jungle-cnn-common-search-protocol-v1",
+  "cnn": {
+    "condition": "cnn-h64-soft",
+    "seed": 1729,
+    "spec": {
+      "input": "cnn",
+      "hidden": 64,
+      "schema": "jungle-cnn22-c16-c16-h64-v1"
+    },
+    "selected_step": 1024,
+    "checkpoint": "artifacts/runs/paired-supervision/v2/cnn-h64-soft-seed1729/selected.pt",
+    "sha256": "68fb3aede2d1ab514e68da46a98352584a3032f760bdf41bcfd64fefa0074ecd",
+    "bytes": 294555,
+    "trial_result_sha256": "26be04a27126e12623a4e35775520e5fad9b2654383a0d8ec11a7d0ae8f78810"
+  },
+  "inputs": {
+    "freeze": {
+      "path": "docs/experiments/supervision-feature-study/frozen-models.json",
+      "sha256": "d79f3af81ff2b0d8f92f01c54b3fc24fdd62305258b646f4573b9a0c87555a46"
+    },
+    "exports": {
+      "path": "docs/experiments/rules-search-baseline/exports.json",
+      "sha256": "798621d59dd82012f59ee83691d898fa76b85feb40fc8b1f54f905f1b9307226"
+    },
+    "prior_result": {
+      "path": "docs/experiments/search-depth-matches/results.json",
+      "sha256": "01fd5bc4d5e5cb70c578645c6377b0ae7e8562c88b0d9f0e3f1b72d51ec08769"
+    },
+    "teacher_cases": {
+      "path": "docs/experiments/teacher-interface/cases.json",
+      "sha256": "234dcbb08d38842c37de0caa9b7b4713c7aedec67ff4f8ea973a47788e5ef6ab"
+    },
+    "cost": {
+      "path": "artifacts/runs/cnn-common-search/v1/probe/result.json",
+      "sha256": "529cb25873777ff204ea64f25b43833c66435db664c0ead6578e1a60afa2d530"
+    },
+    "cost_verification": {
+      "path": "artifacts/runs/cnn-common-search/v1/probe/verification.json",
+      "sha256": "9dd5f8fff81520e945127cf67e899c9f70fddf72c12a512320b116f3a9026db4"
+    },
+    "openings": {
+      "path": "artifacts/runs/cnn-common-search/v1/probe/openings.json",
+      "sha256": "35a23ae8e82b6ee6ef50420a5dac5d006168b42610de00415fcc18dcaf1ca2ef"
+    }
+  },
+  "rules": {
+    "schema": "jungle-scoring0-draw-none-v1",
+    "max_plies": 400,
+    "max_no_capture": 200
+  },
+  "opening_seed": 20261201,
+  "opening_lengths": [
+    8,
+    12
+  ],
+  "forward_seed": 3141592,
+  "probe_seconds": 180,
+  "verification_seconds": 300,
+  "match_seconds": 1800,
+  "match_nodes": 20000000,
+  "artifact_bytes": 50000000,
+  "forecast_safety_factor": 1.25,
+  "pairs": [
+    [
+      "cnn-h64-soft",
+      "handcrafted"
+    ],
+    [
+      "cnn-h64-soft",
+      "f1-h64-soft"
+    ],
+    [
+      "f1-h64-soft",
+      "handcrafted"
+    ]
+  ],
+  "output": "artifacts/runs/cnn-common-search/v1",
+  "search": {
+    "max_depth": 2,
+    "max_nodes": 250000,
+    "time_limit": 30
+  },
+  "match_output": "artifacts/runs/cnn-common-search/v1/matches"
+}
