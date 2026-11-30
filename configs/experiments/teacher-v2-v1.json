@@ -1,0 +1,36 @@
+{
+  "schema": "jungle-teacher-v2-protocol-v1",
+  "source": {
+    "path": "reference-sources/katago-animalchess",
+    "revision": "f7743af9e29bdc27c1dcef17e42086edf07cb076",
+    "provenance_sha256": "99944b8e1a421c6647e8f51cacb86a814d2daf7d44dfd34cbd8c8dd45d2d2a20"
+  },
+  "assets": {
+    "path": "artifacts/runs/teacher-interface/v1/assets.json",
+    "sha256": "42d99e6c61802c8eca679b73603d4d8680c81e68a0227775ef82d93967d43ec9"
+  },
+  "inputs": {
+    "cases": {
+      "path": "docs/experiments/teacher-interface/cases.json",
+      "sha256": "234dcbb08d38842c37de0caa9b7b4713c7aedec67ff4f8ea973a47788e5ef6ab"
+    },
+    "package": {
+      "path": "artifacts/runs/standard-teacher/v1/package.json",
+      "sha256": "6b9a5383183354877c54270d88f66c73072291a54949fe7eaf15c65946f4134c"
+    }
+  },
+  "output": "artifacts/runs/teacher-v2/v1",
+  "build_seconds": 600,
+  "pilot_seconds": 180,
+  "pilot_ids": [
+    "path0-random-ply16",
+    "path0-random-ply64",
+    "path0-random-ply16-alt0",
+    "path3-hand-epsilon-ply64"
+  ],
+  "gpu_case_ids": [
+    "deep-deep-opening0-swap1-turn82",
+    "near-no-capture-limit",
+    "draw-count-limit"
+  ]
+}

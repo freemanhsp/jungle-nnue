@@ -2,6 +2,10 @@
 
 更新日期：2026-12-01。
 
+训练前教师v2：
+
+PYTHONPATH=src python3 -B -S -m unittest discover -s tests -p 'test_teacher*.py' -v。新增两项风险检查根评分不冒充完整走法、负索引拒绝，以及认输绑定落点阶段的已选棋子；不启动训练或GPU。真实14状态检查和根/推荐成本试跑见[0021](../docs/decisions/0021-training-readiness.md)。
+
 标准分支教师小包：`PYTHONPATH=src python3 -B -S -m unittest discover -s tests -p test_standard_teacher.py -v`。三个用例覆盖共享根/计数去重、WLD视角/精确终局、进程失败保留前缀并续尾/初始化失败。实际生成/教师成本与保存输出独立复核单独执行，见[方案](../docs/experiments/standard-teacher/plan.md)。
 
 成本子包另有test_standard_teacher_subset.py一项元信息选择风险：保留所有锚点，只保留事前指定进度的备选，不按标签过滤。入口同上，pattern改为该文件名。
