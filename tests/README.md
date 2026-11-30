@@ -2,6 +2,8 @@
 
 更新日期：2026-12-01。
 
+新训练预检：虚拟环境运行test_standard_training_preflight.py，四项风险覆盖同宽度同初始函数、软CE与KL区别、子局面效用换方/预测并列，以及存在性展开和非零共享关系导出到独立CPU。只构造夹具和前向，不执行backward/Adam更新。真实输入预检使用check_standard_training_inputs.py；新训练入口本轮保持未执行。
+
 追加准备复核：test_standard_readiness_verification.py检查合法棋谱仍必须匹配声明种子/双方策略；scripts/verify_standard_readiness.py另核实真实完整走法集合、元信息选定的搜索最优值、模型资产和资源预算，不调用教师或训练。
 
 新软目标加载：test_standard_training_inputs.py检查软目标、终局不进优化/质量重算和确认集合拒绝；不导入优化器。真实四个候选的输入/独立初始前向与标签元信息隔离使用scripts/check_standard_training_inputs.py，无backward或训练步。
