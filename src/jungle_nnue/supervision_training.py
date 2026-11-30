@@ -114,10 +114,21 @@ def fit(model,data,groups,settings,seed,observe):
 
 def train_trial(rows,spec,seed,settings,folder,run_provenance,*,
                 model_factory=StudyNetwork,numpy_forward=numpy_probabilities,
-                checkpoint_schema='jungle-supervision-study-checkpoint-v1'):
+                checkpoint_schema='jungle-supervision-study-checkpoint-v1',
+                tensor_builder=tensors,optimization_target='hard'):
     folder.mkdir(parents=True)
     tick=time.perf_counter()
-    data={s:tensors(r,spec['schema']) for s,r in rows.items()}
+    data={s:tensor_builder(r,spec['schema']) for s,r in rows.items()}
+    if optimization_target not in ('hard', 'soft'):
+        raise ValueError('unsupported optimization target')
+    fitting=data['train']
+    if optimization_target == 'soft':
+        soft=torch.tensor([r['search_wld'] for r in rows['train']],dtype=torch.float32)
+        if (soft.shape != fitting[1].shape or not torch.isfinite(soft).all()
+                or (soft < 0).any() or (soft > 1).any()
+                or not torch.allclose(soft.sum(1),torch.ones(len(soft)),atol=1e-6,rtol=0)):
+            raise ValueError('invalid soft optimization targets')
+        fitting=(fitting[0],soft,fitting[2])
     groups={s:[r['group_id'] for r in rlist] for s,rlist in rows.items()}
     torch.manual_seed(seed)
     model=model_factory(spec)
@@ -137,7 +148,7 @@ def train_trial(rows,spec,seed,settings,folder,run_provenance,*,
             if best is None or value<best['score']:
                 best={'score':value,'step':step,'state':copy.deepcopy(model.state_dict())}
             history.append(entry)
-        order_hash=fit(model,data['train'],groups['train'],settings,seed,observe)
+        order_hash=fit(model,fitting,groups['train'],settings,seed,observe)
     model.load_state_dict(best['state'])
     checkpoint={'schema':checkpoint_schema,'spec':spec,'state':best['state'],
                 'selected_step':best['step'],'provenance':run_provenance}
@@ -166,6 +177,7 @@ def train_trial(rows,spec,seed,settings,folder,run_provenance,*,
             'initial_state_sha256':initial,'minibatch_order_sha256':order_hash,
             'restored_max_probability_error':restore_error,'numpy_max_probability_error':max_numpy_error,
             'elapsed_seconds':time.perf_counter()-tick,
+            'optimization_target':optimization_target,
             'artifacts':{p.name:{'bytes':p.stat().st_size,'sha256':sha256_file(p)} for p in folder.iterdir()}}
     write_json(folder/'result.json',result)
     return result

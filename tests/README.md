@@ -2,6 +2,8 @@
 
 更新日期：2026-11-30。
 
+双目标准备与训练：test_paired_supervision.py 的三项风险覆盖候选筛选等价、hint／空间平面及新桥接隔离；test_dataset_sampling.py 补首次未用成员与冻结名单。test_paired_training.py 的三项风险覆盖 CNN 坐标／边界手算与独立前向、软优化仍按硬结果选点／相同初值批次，以及分量等权教师指标。真实 30 条件训练和保存概率复核另行执行，不加入默认测试。
+
 来源参照的三项风险检查覆盖分量权重/种子误差聚合、源行身份和稀疏读取、无 C 的小完整采集及独立评分/篡改拒绝。测试文件为 test_source_values.py，虚拟环境 unittest discover 命令与真实 91 分片诊断见 [协议](../docs/experiments/source-values/plan.md)。
 
 路线收束：虚拟环境Python运行 `-B -m unittest discover -s tests -p 'test_convergence.py' -v`，两项风险覆盖存在性±上下文的F1展开导出/手算概率，以及无C文件的冻结核验、篡改拒绝、分量等权评价与首次结果保护。真实预算检查及C评价单独执行，见 [协议](../docs/experiments/feature-convergence/plan.md)。
