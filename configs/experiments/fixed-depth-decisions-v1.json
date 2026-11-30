@@ -1,0 +1,248 @@
+{
+  "schema": "jungle-fixed-depth-decision-protocol-v1",
+  "source_result": {
+    "path": "artifacts/runs/rules-search-baseline/v1/result.json",
+    "sha256": "8883ad0e15d7edf594a9de7752d8dfb3d3aab9e0eba4702212d3f21e13ddb9d7"
+  },
+  "source_games": [
+    {
+      "id": "pair1-opening0-swap1",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening0-swap1.json",
+      "sha256": "d81d5c8ca4968ed75cb66a28618dfe967e88365d6ea08e991c3180107e359435"
+    },
+    {
+      "id": "pair1-opening1-swap0",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap0.json",
+      "sha256": "d50d459f614b27feaaaf57d499477a715fed9d1fac9977160f057e846ab666d0"
+    },
+    {
+      "id": "pair1-opening1-swap1",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap1.json",
+      "sha256": "2d865b8022afea0d749e9e649b326e27812f6059a19bdf0671ca3f458d6c7b80"
+    },
+    {
+      "id": "pair1-opening2-swap0",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap0.json",
+      "sha256": "9561a5ef573e7d65046b2a9f570e137432d6aa03ac1533196af5a1398aa77e28"
+    },
+    {
+      "id": "pair1-opening2-swap1",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap1.json",
+      "sha256": "0e13cda1c5c08e93c9e1aa1c832944d41e5d14e51c026b1e536e4dd3ca911c2c"
+    },
+    {
+      "id": "pair1-opening3-swap1",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening3-swap1.json",
+      "sha256": "b7a47155839c2c4e8bd72db610ea1afa5baf3c7fa29ac3d88a32c5e9df32afad"
+    }
+  ],
+  "exports": {
+    "path": "artifacts/runs/rules-search-baseline/exports-v1/manifest.json",
+    "sha256": "798621d59dd82012f59ee83691d898fa76b85feb40fc8b1f54f905f1b9307226"
+  },
+  "selection": [
+    "first_depth_one_or_first",
+    "closest_to_turn_midpoint",
+    "last_with_six_plies_remaining"
+  ],
+  "mirror": "horizontal",
+  "evaluators": [
+    "handcrafted",
+    "f1-h64-soft"
+  ],
+  "depths": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "terminal_reference_depth": 4,
+  "fixture_evaluator": "presence-h64-soft",
+  "fixtures": [
+    {
+      "id": "noncapture-den-progress",
+      "position": {
+        "schema": "jungle-position-v1",
+        "board": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -8
+        ],
+        "side": 1,
+        "ply": 0,
+        "no_capture": 0,
+        "rules": {
+          "schema": "jungle-scoring0-draw-none-v1",
+          "max_plies": 400,
+          "max_no_capture": 200
+        }
+      },
+      "required_depth": 3,
+      "expected_moves": [
+        [
+          17,
+          10
+        ]
+      ],
+      "expected_result": "win"
+    },
+    {
+      "id": "noncapture-two-route-defense",
+      "position": {
+        "schema": "jungle-position-v1",
+        "board": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0
+        ],
+        "side": 1,
+        "ply": 0,
+        "no_capture": 0,
+        "rules": {
+          "schema": "jungle-scoring0-draw-none-v1",
+          "max_plies": 400,
+          "max_no_capture": 200
+        }
+      },
+      "required_depth": 4,
+      "expected_moves": [
+        [
+          45,
+          52
+        ],
+        [
+          61,
+          60
+        ]
+      ],
+      "expected_result": "avoid_four_ply_loss"
+    }
+  ],
+  "max_cases": 40,
+  "max_nodes_per_table": 250000,
+  "max_total_nodes": 10000000,
+  "runtime_limit_seconds": 1200,
+  "verification_limit_seconds": 600,
+  "max_artifact_bytes": 30000000,
+  "output": "artifacts/runs/fixed-depth-decisions/v1"
+}
