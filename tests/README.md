@@ -2,6 +2,8 @@
 
 更新日期：2026-12-01。
 
+追加准备复核：test_standard_readiness_verification.py检查合法棋谱仍必须匹配声明种子/双方策略；scripts/verify_standard_readiness.py另核实真实完整走法集合、元信息选定的搜索最优值、模型资产和资源预算，不调用教师或训练。
+
 新软目标加载：test_standard_training_inputs.py检查软目标、终局不进优化/质量重算和确认集合拒绝；不导入优化器。真实四个候选的输入/独立初始前向与标签元信息隔离使用scripts/check_standard_training_inputs.py，无backward或训练步。
 
 新标准包：PYTHONPATH=src python3 -B -S -m unittest discover -s tests -p 'test_standard_dataset.py' -v。两项新风险检查公开前缀后的跨角色关联必须隔离整局、历史命中隔离，以及锚点不读标签/不进入前缀。真实24盘、教师transport、分组/标签/特征前向检查单独运行，见[施工](../docs/experiments/training-readiness/plan.md)。

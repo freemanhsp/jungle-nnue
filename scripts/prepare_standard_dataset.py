@@ -9,7 +9,8 @@ from jungle_nnue.data.standard_dataset_audit import audit, stability
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
     parser.add_argument('mode',choices=('generate','labels','prepare','stability','audit'))
-    parser.add_argument('--protocol',type=Path,default=Path('configs/experiments/standard-dataset-v1.json'))
+    parser.add_argument('--protocol',type=Path)
     args=parser.parse_args(); root=Path(__file__).resolve().parents[1]
-    result={'generate':generate,'labels':run_labels,'prepare':prepare,'stability':stability,'audit':audit}[args.mode](root,args.protocol)
+    protocol=args.protocol or Path('configs/experiments/standard-dataset-v1.json' if args.mode=='generate' else 'configs/experiments/standard-dataset-labels-v2.json')
+    result={'generate':generate,'labels':run_labels,'prepare':prepare,'stability':stability,'audit':audit}[args.mode](root,protocol)
     print(result,flush=True)
