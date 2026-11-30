@@ -6,6 +6,7 @@
 
 ## 从这里开始
 
+- [下一轮执行方案：监督×特征、固定CNN与独立确认](docs/experiments/supervision-feature-study/plan.md)
 - [探索清单：做过什么、还缺什么、下一步哪些值得试](docs/experiments/2026-11-30-exploration-map.md)
 - [来源网络、搜索与F1的同局面误差：结果与下一步](docs/experiments/source-values/results.md)
 - [完整实验复盘：每一步的目的、发现与论文边界](docs/experiments/2026-11-30-experiment-retrospective.md)
