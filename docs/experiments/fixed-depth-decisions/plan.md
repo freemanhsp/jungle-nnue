@@ -1,6 +1,6 @@
 # 完整深度走法诊断：事前施工与解释边界
 
-协议日期：2026-12-01。状态：事前冻结，尚未运行。依据 [0016](../../decisions/0016-fixed-depth-decision-diagnostic.md)。机器协议为 [fixed-depth-decisions-v1.json](../../../configs/experiments/fixed-depth-decisions-v1.json)。
+协议日期：2026-12-01。更新日期：2026-12-01。状态：已执行并收束，[结果](results.md)保存实际计算与解释；以下事前范围保持原样。依据 [0016](../../decisions/0016-fixed-depth-decision-diagnostic.md)。机器协议为 [fixed-depth-decisions-v1.json](../../../configs/experiments/fixed-depth-decisions-v1.json)。
 
 ## 要回答什么
 
@@ -33,4 +33,6 @@
 
 大表、完整历史和运行日志放 artifacts/runs/fixed-depth-decisions/v1；Git 保存协议、轻量来源清单、汇总结果、可解释案例与中文分析。无论结果方向如何收束本批，不追加训练网格。
 
-施工记录（2026-12-01）：轻量 [来源清单](sources.json) 已按预定规则生成，实际为18个失利状态及镜像、4个人工状态，共40个状态。新实现为 src/jungle_nnue/engine/decision_diagnostic.py、decision_verification.py，CLI为 scripts/run_decision_diagnostic.py、verify_decision_diagnostic.py。4项新增风险测试及14项既有引擎回归通过；完整诊断尚未运行。
+施工记录（2026-12-01）：轻量 [来源清单](sources.json) 已按预定规则生成，实际为18个失利状态及镜像、4个人工状态，共40个状态。新实现为 src/jungle_nnue/engine/decision_diagnostic.py、decision_verification.py，CLI为 scripts/run_decision_diagnostic.py、verify_decision_diagnostic.py。4项新增风险测试及14项既有引擎回归通过；本段记录提交工具时的准备状态。
+
+执行记录（2026-12-01）：20031ba干净提交上完成376/376表、1364533节点，计算76.58秒；独立复核28.52秒，新增完整产物约1.17MB。原协议未改变，无训练、比赛或D/E读取。三处可避免四层强制失利与镜像不一致分别记录，本批结束，不追加模型选择。

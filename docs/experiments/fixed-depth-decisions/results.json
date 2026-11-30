@@ -1,0 +1,3093 @@
+{
+  "schema": "jungle-fixed-depth-decision-result-v1",
+  "created_utc": "2026-11-30T17:15:59.833456+00:00",
+  "git_head": "20031ba61fd0c96c445421ddb979cdf68f66c5e7",
+  "git_dirty": false,
+  "protocol_path": "configs/experiments/fixed-depth-decisions-v1.json",
+  "protocol_sha256": "2db388d69c0e959fc027a5a00d2140ac9210cfa4670d34dbc09bdc316959f95a",
+  "protocol": {
+    "schema": "jungle-fixed-depth-decision-protocol-v1",
+    "source_result": {
+      "path": "artifacts/runs/rules-search-baseline/v1/result.json",
+      "sha256": "8883ad0e15d7edf594a9de7752d8dfb3d3aab9e0eba4702212d3f21e13ddb9d7"
+    },
+    "source_games": [
+      {
+        "id": "pair1-opening0-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening0-swap1.json",
+        "sha256": "d81d5c8ca4968ed75cb66a28618dfe967e88365d6ea08e991c3180107e359435"
+      },
+      {
+        "id": "pair1-opening1-swap0",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap0.json",
+        "sha256": "d50d459f614b27feaaaf57d499477a715fed9d1fac9977160f057e846ab666d0"
+      },
+      {
+        "id": "pair1-opening1-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap1.json",
+        "sha256": "2d865b8022afea0d749e9e649b326e27812f6059a19bdf0671ca3f458d6c7b80"
+      },
+      {
+        "id": "pair1-opening2-swap0",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap0.json",
+        "sha256": "9561a5ef573e7d65046b2a9f570e137432d6aa03ac1533196af5a1398aa77e28"
+      },
+      {
+        "id": "pair1-opening2-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap1.json",
+        "sha256": "0e13cda1c5c08e93c9e1aa1c832944d41e5d14e51c026b1e536e4dd3ca911c2c"
+      },
+      {
+        "id": "pair1-opening3-swap1",
+        "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening3-swap1.json",
+        "sha256": "b7a47155839c2c4e8bd72db610ea1afa5baf3c7fa29ac3d88a32c5e9df32afad"
+      }
+    ],
+    "exports": {
+      "path": "artifacts/runs/rules-search-baseline/exports-v1/manifest.json",
+      "sha256": "798621d59dd82012f59ee83691d898fa76b85feb40fc8b1f54f905f1b9307226"
+    },
+    "selection": [
+      "first_depth_one_or_first",
+      "closest_to_turn_midpoint",
+      "last_with_six_plies_remaining"
+    ],
+    "mirror": "horizontal",
+    "evaluators": [
+      "handcrafted",
+      "f1-h64-soft"
+    ],
+    "depths": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "terminal_reference_depth": 4,
+    "fixture_evaluator": "presence-h64-soft",
+    "fixtures": [
+      {
+        "id": "noncapture-den-progress",
+        "position": {
+          "schema": "jungle-position-v1",
+          "board": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -8
+          ],
+          "side": 1,
+          "ply": 0,
+          "no_capture": 0,
+          "rules": {
+            "schema": "jungle-scoring0-draw-none-v1",
+            "max_plies": 400,
+            "max_no_capture": 200
+          }
+        },
+        "required_depth": 3,
+        "expected_moves": [
+          [
+            17,
+            10
+          ]
+        ],
+        "expected_result": "win"
+      },
+      {
+        "id": "noncapture-two-route-defense",
+        "position": {
+          "schema": "jungle-position-v1",
+          "board": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            0
+          ],
+          "side": 1,
+          "ply": 0,
+          "no_capture": 0,
+          "rules": {
+            "schema": "jungle-scoring0-draw-none-v1",
+            "max_plies": 400,
+            "max_no_capture": 200
+          }
+        },
+        "required_depth": 4,
+        "expected_moves": [
+          [
+            45,
+            52
+          ],
+          [
+            61,
+            60
+          ]
+        ],
+        "expected_result": "avoid_four_ply_loss"
+      }
+    ],
+    "max_cases": 40,
+    "max_nodes_per_table": 250000,
+    "max_total_nodes": 10000000,
+    "runtime_limit_seconds": 1200,
+    "verification_limit_seconds": 600,
+    "max_artifact_bytes": 30000000,
+    "output": "artifacts/runs/fixed-depth-decisions/v1"
+  },
+  "code_sha256": {
+    "src/jungle_nnue/engine/__init__.py": "8f8a63ff4a6854fa5330587653d545c3e4b0885b31f899aaaa6c27964429df52",
+    "src/jungle_nnue/engine/context.py": "284374bad1671a9f7ec01411c4313ebe61a8eed2cc71e152e2df73ddfa92835d",
+    "src/jungle_nnue/engine/decision_diagnostic.py": "2c169ccad30f16e917704cac32482ee73b2ef7dfd865dde5dc10c0dd48448e7f",
+    "src/jungle_nnue/engine/decision_verification.py": "edac3a253359ecec9b8ecce0d95f60b68965b72a2f25507919af586ec7ccba22",
+    "src/jungle_nnue/engine/diagnostic.py": "b6187d8770923a35cb8097cd6c1034e4a9cb4638f90838f6811a001103b4e399",
+    "src/jungle_nnue/engine/evaluation.py": "987cdf5e2ee6222f86c4e0a9fb66909266a21b5557bce4922feaa7b17c487644",
+    "src/jungle_nnue/engine/export.py": "66db3b66f3231712592b12f104504531183f2bf51fce6af5b536a8d9287405f6",
+    "src/jungle_nnue/engine/game.py": "b4e34d075167578213f9947e50e7ee73de5bb6f4a17454143f1e011acdb4e29f",
+    "src/jungle_nnue/engine/reference_check.py": "ad58b7f6c3389a577171895bc67ab7efdb22901491576dc7c9a8290589f42d00",
+    "src/jungle_nnue/engine/rules.py": "b179ee76f99bd20749524ec0c9b9381ebdc22391505c7d2060804ded26ac27f3",
+    "src/jungle_nnue/engine/search.py": "6253f5c55a403a03333a2d365eef0af39dae7160aba17dcd845184ae8b08ec7b",
+    "src/jungle_nnue/engine/verification.py": "f4e57f0f89f5834ac54542c73838b6acbe2c4999fde2642e655f393071c7f602",
+    "src/jungle_nnue/captures.py": "04b9effaa37cabd04f7405c12352a3c69a3dc1d5205ff0faa94fd4bb6f29c2c4",
+    "src/jungle_nnue/features.py": "275e2e97a961d0ec1183c4af641ef06850a2970ddec4e33ee2a1874fba5cf633",
+    "src/jungle_nnue/inference.py": "85519c6c8e205601640dad5e07cf6865a52a3affd046c5971632e925adedf04f",
+    "scripts/run_decision_diagnostic.py": "e3c7e8b9b8581a5e6b9af67fd9729f2fa3ee005e3015a98eb77b4e4daa9dce62",
+    "scripts/verify_decision_diagnostic.py": "a7e101045e3002b1ed1e84f02257f7cff843a42719cbe775981f088abcaedce3"
+  },
+  "cases_path": "artifacts/runs/fixed-depth-decisions/v1/cases.json",
+  "cases_sha256": "7756a4adce64fa20ee29ccf20228f13da138013515b5bab70c4083383ad99cc4",
+  "tables_path": "artifacts/runs/fixed-depth-decisions/v1/tables.jsonl",
+  "tables_sha256": "baf12946e531afa9a1dea07fd8dfcdbfae4db34da2c9aeb06184a24cd90b4f96",
+  "cases": 40,
+  "expected_tables": 376,
+  "tables": 376,
+  "complete_tables": 376,
+  "complete": true,
+  "nodes": 1364533,
+  "seconds": 76.57537316699745,
+  "python": "3.12.10",
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "summary": {
+    "counts": {
+      "original_states": 18,
+      "original_games": 6,
+      "saved_depth_counts": {
+        "1": 7,
+        "2": 10,
+        "3": 1
+      },
+      "same_depth_reproduced": 18,
+      "max_saved_score_error": 0.0,
+      "depth_one_changed_when_two_completed": 7,
+      "avoidable_four_ply_losses": 3,
+      "already_four_ply_forced_losses": 3,
+      "saved_move_not_best_at_depth2": 8,
+      "saved_move_not_best_at_depth3": 14,
+      "saved_move_not_best_at_depth4": 14
+    },
+    "same_depth_disagreement": {
+      "depth1_compared": 18,
+      "depth1_disjoint": 7,
+      "depth2_compared": 18,
+      "depth2_disjoint": 10,
+      "depth3_compared": 18,
+      "depth3_disjoint": 6,
+      "depth4_compared": 18,
+      "depth4_disjoint": 4
+    },
+    "mirror_checks": {
+      "handcrafted/depth1": {
+        "pairs": 20,
+        "disjoint_best_sets": 0,
+        "max_score_difference": 0.0
+      },
+      "handcrafted/depth2": {
+        "pairs": 20,
+        "disjoint_best_sets": 0,
+        "max_score_difference": 0.0
+      },
+      "handcrafted/depth3": {
+        "pairs": 20,
+        "disjoint_best_sets": 0,
+        "max_score_difference": 0.0
+      },
+      "handcrafted/depth4": {
+        "pairs": 20,
+        "disjoint_best_sets": 0,
+        "max_score_difference": 0.0
+      },
+      "f1-h64-soft/depth1": {
+        "pairs": 20,
+        "disjoint_best_sets": 17,
+        "max_score_difference": 0.8724168647468736
+      },
+      "f1-h64-soft/depth2": {
+        "pairs": 20,
+        "disjoint_best_sets": 19,
+        "max_score_difference": 1.217747051015666
+      },
+      "f1-h64-soft/depth3": {
+        "pairs": 20,
+        "disjoint_best_sets": 15,
+        "max_score_difference": 0.7531479037636559
+      },
+      "f1-h64-soft/depth4": {
+        "pairs": 20,
+        "disjoint_best_sets": 11,
+        "max_score_difference": 0.8014184467215844
+      },
+      "terminal-only/depth4": {
+        "pairs": 20,
+        "disjoint_best_sets": 0,
+        "max_score_difference": 0.0
+      },
+      "presence-h64-soft/depth1": {
+        "pairs": 2,
+        "disjoint_best_sets": 0,
+        "max_score_difference": 0.0
+      },
+      "presence-h64-soft/depth2": {
+        "pairs": 2,
+        "disjoint_best_sets": 0,
+        "max_score_difference": 0.0
+      },
+      "presence-h64-soft/depth3": {
+        "pairs": 2,
+        "disjoint_best_sets": 0,
+        "max_score_difference": 0.0
+      },
+      "presence-h64-soft/depth4": {
+        "pairs": 2,
+        "disjoint_best_sets": 0,
+        "max_score_difference": 0.0
+      }
+    },
+    "original_states": [
+      {
+        "case": "pair1-opening0-swap1-turn8",
+        "source": {
+          "id": "pair1-opening0-swap1",
+          "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening0-swap1.json",
+          "sha256": "d81d5c8ca4968ed75cb66a28618dfe967e88365d6ea08e991c3180107e359435",
+          "turn_index": 8,
+          "state_index": 8,
+          "reasons": [
+            "early"
+          ]
+        },
+        "ply": 8,
+        "original_move": [
+          51,
+          50
+        ],
+        "original_completed_depth": 1,
+        "original_score_error": 0.0,
+        "same_depth_move_is_best": true,
+        "soft_rankings": {
+          "1": {
+            "chosen": [
+              51,
+              50
+            ],
+            "saved_move_is_best": true,
+            "saved_move_value": 0.12097018275038075,
+            "best_value": 0.12097018275038075
+          },
+          "2": {
+            "chosen": [
+              48,
+              47
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": 0.05735667252318724,
+            "best_value": 0.0801509878752281
+          },
+          "3": {
+            "chosen": [
+              46,
+              47
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": 0.022754744700311788,
+            "best_value": 0.047389305144777585
+          },
+          "4": {
+            "chosen": [
+              48,
+              47
+            ],
+            "saved_move_is_best": true,
+            "saved_move_value": 0.061583209450485836,
+            "best_value": 0.061583209450485836
+          }
+        },
+        "saved_move_four_ply_result": "unresolved_or_draw",
+        "all_moves_four_ply_loss": false,
+        "avoidable_four_ply_loss": false,
+        "four_ply_reference_best_moves": [
+          [
+            43,
+            42
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            43,
+            50
+          ],
+          [
+            46,
+            45
+          ],
+          [
+            46,
+            47
+          ],
+          [
+            46,
+            53
+          ],
+          [
+            48,
+            41
+          ],
+          [
+            48,
+            47
+          ],
+          [
+            48,
+            55
+          ],
+          [
+            49,
+            42
+          ],
+          [
+            49,
+            50
+          ],
+          [
+            51,
+            44
+          ],
+          [
+            51,
+            50
+          ],
+          [
+            51,
+            52
+          ],
+          [
+            51,
+            58
+          ],
+          [
+            54,
+            47
+          ],
+          [
+            54,
+            53
+          ],
+          [
+            54,
+            55
+          ],
+          [
+            56,
+            57
+          ],
+          [
+            61,
+            60
+          ],
+          [
+            61,
+            62
+          ]
+        ]
+      },
+      {
+        "case": "pair1-opening0-swap1-turn36",
+        "source": {
+          "id": "pair1-opening0-swap1",
+          "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening0-swap1.json",
+          "sha256": "d81d5c8ca4968ed75cb66a28618dfe967e88365d6ea08e991c3180107e359435",
+          "turn_index": 36,
+          "state_index": 36,
+          "reasons": [
+            "middle"
+          ]
+        },
+        "ply": 36,
+        "original_move": [
+          54,
+          47
+        ],
+        "original_completed_depth": 2,
+        "original_score_error": 0.0,
+        "same_depth_move_is_best": true,
+        "soft_rankings": {
+          "1": {
+            "chosen": [
+              40,
+              33
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.1559668534748025,
+            "best_value": -0.00010821052870577108
+          },
+          "2": {
+            "chosen": [
+              54,
+              47
+            ],
+            "saved_move_is_best": true,
+            "saved_move_value": 0.11130987122847749,
+            "best_value": 0.11130987122847749
+          },
+          "3": {
+            "chosen": [
+              40,
+              33
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.056666060462050485,
+            "best_value": 0.014872099257377827
+          },
+          "4": {
+            "chosen": [
+              51,
+              52
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": 0.06216247814190256,
+            "best_value": 0.06838868586794604
+          }
+        },
+        "saved_move_four_ply_result": "unresolved_or_draw",
+        "all_moves_four_ply_loss": false,
+        "avoidable_four_ply_loss": false,
+        "four_ply_reference_best_moves": [
+          [
+            40,
+            33
+          ],
+          [
+            40,
+            39
+          ],
+          [
+            40,
+            41
+          ],
+          [
+            40,
+            47
+          ],
+          [
+            43,
+            42
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            49,
+            42
+          ],
+          [
+            50,
+            57
+          ],
+          [
+            51,
+            44
+          ],
+          [
+            51,
+            52
+          ],
+          [
+            51,
+            58
+          ],
+          [
+            54,
+            47
+          ],
+          [
+            54,
+            53
+          ],
+          [
+            54,
+            61
+          ],
+          [
+            55,
+            48
+          ],
+          [
+            55,
+            62
+          ],
+          [
+            56,
+            57
+          ]
+        ]
+      },
+      {
+        "case": "pair1-opening0-swap1-turn66",
+        "source": {
+          "id": "pair1-opening0-swap1",
+          "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening0-swap1.json",
+          "sha256": "d81d5c8ca4968ed75cb66a28618dfe967e88365d6ea08e991c3180107e359435",
+          "turn_index": 66,
+          "state_index": 66,
+          "reasons": [
+            "late"
+          ]
+        },
+        "ply": 66,
+        "original_move": [
+          46,
+          47
+        ],
+        "original_completed_depth": 2,
+        "original_score_error": 0.0,
+        "same_depth_move_is_best": true,
+        "soft_rankings": {
+          "1": {
+            "chosen": [
+              40,
+              47
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": 0.46646142869668616,
+            "best_value": 0.6871105843645889
+          },
+          "2": {
+            "chosen": [
+              46,
+              47
+            ],
+            "saved_move_is_best": true,
+            "saved_move_value": 0.8262630715247893,
+            "best_value": 0.8262630715247893
+          },
+          "3": {
+            "chosen": [
+              52,
+              45
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": 0.17800082971244913,
+            "best_value": 0.6253726487749408
+          },
+          "4": {
+            "chosen": [
+              53,
+              60
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": 0.6815474361196076,
+            "best_value": 0.7145774448775976
+          }
+        },
+        "saved_move_four_ply_result": "unresolved_or_draw",
+        "all_moves_four_ply_loss": false,
+        "avoidable_four_ply_loss": false,
+        "four_ply_reference_best_moves": [
+          [
+            40,
+            33
+          ],
+          [
+            40,
+            39
+          ],
+          [
+            40,
+            41
+          ],
+          [
+            40,
+            47
+          ],
+          [
+            43,
+            42
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            43,
+            50
+          ],
+          [
+            46,
+            45
+          ],
+          [
+            46,
+            47
+          ],
+          [
+            49,
+            42
+          ],
+          [
+            49,
+            50
+          ],
+          [
+            52,
+            45
+          ],
+          [
+            52,
+            51
+          ],
+          [
+            53,
+            60
+          ],
+          [
+            54,
+            47
+          ],
+          [
+            54,
+            55
+          ],
+          [
+            54,
+            61
+          ],
+          [
+            56,
+            57
+          ]
+        ]
+      },
+      {
+        "case": "pair1-opening1-swap0-turn3",
+        "source": {
+          "id": "pair1-opening1-swap0",
+          "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap0.json",
+          "sha256": "d50d459f614b27feaaaf57d499477a715fed9d1fac9977160f057e846ab666d0",
+          "turn_index": 3,
+          "state_index": 7,
+          "reasons": [
+            "early"
+          ]
+        },
+        "ply": 7,
+        "original_move": [
+          19,
+          20
+        ],
+        "original_completed_depth": 1,
+        "original_score_error": 0.0,
+        "same_depth_move_is_best": true,
+        "soft_rankings": {
+          "1": {
+            "chosen": [
+              19,
+              20
+            ],
+            "saved_move_is_best": true,
+            "saved_move_value": 0.5300353595728681,
+            "best_value": 0.5300353595728681
+          },
+          "2": {
+            "chosen": [
+              17,
+              18
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": 0.12003496308590658,
+            "best_value": 0.5464132282130795
+          },
+          "3": {
+            "chosen": [
+              19,
+              20
+            ],
+            "saved_move_is_best": true,
+            "saved_move_value": 0.4017022649034525,
+            "best_value": 0.4017022649034525
+          },
+          "4": {
+            "chosen": [
+              14,
+              21
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": 0.19549509560619932,
+            "best_value": 0.4814794395483461
+          }
+        },
+        "saved_move_four_ply_result": "unresolved_or_draw",
+        "all_moves_four_ply_loss": false,
+        "avoidable_four_ply_loss": false,
+        "four_ply_reference_best_moves": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            6,
+            13
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            8,
+            15
+          ],
+          [
+            12,
+            5
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            14,
+            21
+          ],
+          [
+            17,
+            10
+          ],
+          [
+            17,
+            16
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            19,
+            18
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            27,
+            20
+          ],
+          [
+            27,
+            34
+          ]
+        ]
+      },
+      {
+        "case": "pair1-opening1-swap0-turn41",
+        "source": {
+          "id": "pair1-opening1-swap0",
+          "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap0.json",
+          "sha256": "d50d459f614b27feaaaf57d499477a715fed9d1fac9977160f057e846ab666d0",
+          "turn_index": 41,
+          "state_index": 45,
+          "reasons": [
+            "middle"
+          ]
+        },
+        "ply": 45,
+        "original_move": [
+          1,
+          0
+        ],
+        "original_completed_depth": 2,
+        "original_score_error": 0.0,
+        "same_depth_move_is_best": true,
+        "soft_rankings": {
+          "1": {
+            "chosen": [
+              8,
+              15
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": 0.18210476492450914,
+            "best_value": 0.2919105882832258
+          },
+          "2": {
+            "chosen": [
+              1,
+              0
+            ],
+            "saved_move_is_best": true,
+            "saved_move_value": 0.6478460401587208,
+            "best_value": 0.6478460401587208
+          },
+          "3": {
+            "chosen": [
+              8,
+              9
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.27575944886072734,
+            "best_value": 0.09235749732061077
+          },
+          "4": {
+            "chosen": [
+              8,
+              9
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -9996.0,
+            "best_value": 0.3852667055102864
+          }
+        },
+        "saved_move_four_ply_result": "loss",
+        "all_moves_four_ply_loss": false,
+        "avoidable_four_ply_loss": true,
+        "four_ply_reference_best_moves": [
+          [
+            8,
+            9
+          ],
+          [
+            16,
+            9
+          ],
+          [
+            18,
+            11
+          ]
+        ]
+      },
+      {
+        "case": "pair1-opening1-swap0-turn77",
+        "source": {
+          "id": "pair1-opening1-swap0",
+          "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap0.json",
+          "sha256": "d50d459f614b27feaaaf57d499477a715fed9d1fac9977160f057e846ab666d0",
+          "turn_index": 77,
+          "state_index": 81,
+          "reasons": [
+            "late"
+          ]
+        },
+        "ply": 81,
+        "original_move": [
+          1,
+          0
+        ],
+        "original_completed_depth": 3,
+        "original_score_error": 0.0,
+        "same_depth_move_is_best": true,
+        "soft_rankings": {
+          "1": {
+            "chosen": [
+              1,
+              2
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.2889387520785626,
+            "best_value": -0.27164294980210996
+          },
+          "2": {
+            "chosen": [
+              8,
+              9
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.8931512820334646,
+            "best_value": -0.6827852243897122
+          },
+          "3": {
+            "chosen": [
+              1,
+              0
+            ],
+            "saved_move_is_best": true,
+            "saved_move_value": -0.6849632119979888,
+            "best_value": -0.6849632119979888
+          },
+          "4": {
+            "chosen": [
+              1,
+              0
+            ],
+            "saved_move_is_best": true,
+            "saved_move_value": -9996.0,
+            "best_value": -9996.0
+          }
+        },
+        "saved_move_four_ply_result": "loss",
+        "all_moves_four_ply_loss": true,
+        "avoidable_four_ply_loss": false,
+        "four_ply_reference_best_moves": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            15,
+            14
+          ],
+          [
+            15,
+            16
+          ]
+        ]
+      },
+      {
+        "case": "pair1-opening1-swap1-turn2",
+        "source": {
+          "id": "pair1-opening1-swap1",
+          "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap1.json",
+          "sha256": "2d865b8022afea0d749e9e649b326e27812f6059a19bdf0671ca3f458d6c7b80",
+          "turn_index": 2,
+          "state_index": 6,
+          "reasons": [
+            "early"
+          ]
+        },
+        "ply": 6,
+        "original_move": [
+          46,
+          53
+        ],
+        "original_completed_depth": 1,
+        "original_score_error": 0.0,
+        "same_depth_move_is_best": true,
+        "soft_rankings": {
+          "1": {
+            "chosen": [
+              46,
+              53
+            ],
+            "saved_move_is_best": true,
+            "saved_move_value": -0.3282554839115828,
+            "best_value": -0.3282554839115828
+          },
+          "2": {
+            "chosen": [
+              46,
+              45
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.06775605817657442,
+            "best_value": -0.03446257005862721
+          },
+          "3": {
+            "chosen": [
+              57,
+              50
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.2846061597308876,
+            "best_value": -0.1042374654927052
+          },
+          "4": {
+            "chosen": [
+              57,
+              50
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.10315024781573104,
+            "best_value": -0.016559403858566225
+          }
+        },
+        "saved_move_four_ply_result": "unresolved_or_draw",
+        "all_moves_four_ply_loss": false,
+        "avoidable_four_ply_loss": false,
+        "four_ply_reference_best_moves": [
+          [
+            42,
+            35
+          ],
+          [
+            42,
+            43
+          ],
+          [
+            42,
+            49
+          ],
+          [
+            44,
+            43
+          ],
+          [
+            44,
+            45
+          ],
+          [
+            44,
+            51
+          ],
+          [
+            46,
+            45
+          ],
+          [
+            46,
+            53
+          ],
+          [
+            47,
+            54
+          ],
+          [
+            48,
+            41
+          ],
+          [
+            55,
+            54
+          ],
+          [
+            55,
+            62
+          ],
+          [
+            56,
+            49
+          ],
+          [
+            57,
+            50
+          ],
+          [
+            57,
+            58
+          ]
+        ]
+      },
+      {
+        "case": "pair1-opening1-swap1-turn14",
+        "source": {
+          "id": "pair1-opening1-swap1",
+          "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap1.json",
+          "sha256": "2d865b8022afea0d749e9e649b326e27812f6059a19bdf0671ca3f458d6c7b80",
+          "turn_index": 14,
+          "state_index": 18,
+          "reasons": [
+            "middle"
+          ]
+        },
+        "ply": 18,
+        "original_move": [
+          55,
+          54
+        ],
+        "original_completed_depth": 1,
+        "original_score_error": 0.0,
+        "same_depth_move_is_best": true,
+        "soft_rankings": {
+          "1": {
+            "chosen": [
+              55,
+              54
+            ],
+            "saved_move_is_best": true,
+            "saved_move_value": 0.0056142809548463506,
+            "best_value": 0.0056142809548463506
+          },
+          "2": {
+            "chosen": [
+              48,
+              47
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.1207386282743905,
+            "best_value": -0.03858156749025826
+          },
+          "3": {
+            "chosen": [
+              46,
+              45
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.01791084474514908,
+            "best_value": 0.0013492813826354623
+          },
+          "4": {
+            "chosen": [
+              48,
+              47
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.10426354680406451,
+            "best_value": -0.04014437346139853
+          }
+        },
+        "saved_move_four_ply_result": "unresolved_or_draw",
+        "all_moves_four_ply_loss": false,
+        "avoidable_four_ply_loss": false,
+        "four_ply_reference_best_moves": [
+          [
+            43,
+            42
+          ],
+          [
+            44,
+            45
+          ],
+          [
+            44,
+            51
+          ],
+          [
+            46,
+            45
+          ],
+          [
+            46,
+            47
+          ],
+          [
+            48,
+            41
+          ],
+          [
+            48,
+            47
+          ],
+          [
+            50,
+            49
+          ],
+          [
+            50,
+            51
+          ],
+          [
+            50,
+            57
+          ],
+          [
+            53,
+            52
+          ],
+          [
+            53,
+            54
+          ],
+          [
+            53,
+            60
+          ],
+          [
+            55,
+            54
+          ],
+          [
+            55,
+            62
+          ],
+          [
+            56,
+            49
+          ],
+          [
+            56,
+            57
+          ]
+        ]
+      },
+      {
+        "case": "pair1-opening1-swap1-turn24",
+        "source": {
+          "id": "pair1-opening1-swap1",
+          "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap1.json",
+          "sha256": "2d865b8022afea0d749e9e649b326e27812f6059a19bdf0671ca3f458d6c7b80",
+          "turn_index": 24,
+          "state_index": 28,
+          "reasons": [
+            "late"
+          ]
+        },
+        "ply": 28,
+        "original_move": [
+          50,
+          49
+        ],
+        "original_completed_depth": 2,
+        "original_score_error": 0.0,
+        "same_depth_move_is_best": true,
+        "soft_rankings": {
+          "1": {
+            "chosen": [
+              56,
+              57
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.06034833979227014,
+            "best_value": 0.022441299712749725
+          },
+          "2": {
+            "chosen": [
+              50,
+              49
+            ],
+            "saved_move_is_best": true,
+            "saved_move_value": 0.07785282110506586,
+            "best_value": 0.07785282110506586
+          },
+          "3": {
+            "chosen": [
+              56,
+              57
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.09641881904829921,
+            "best_value": -0.039023638992565196
+          },
+          "4": {
+            "chosen": [
+              50,
+              51
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.0746589925261984,
+            "best_value": -0.026785479503756496
+          }
+        },
+        "saved_move_four_ply_result": "unresolved_or_draw",
+        "all_moves_four_ply_loss": false,
+        "avoidable_four_ply_loss": false,
+        "four_ply_reference_best_moves": [
+          [
+            43,
+            42
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            47,
+            40
+          ],
+          [
+            47,
+            46
+          ],
+          [
+            47,
+            48
+          ],
+          [
+            50,
+            49
+          ],
+          [
+            50,
+            51
+          ],
+          [
+            50,
+            57
+          ],
+          [
+            54,
+            55
+          ],
+          [
+            54,
+            61
+          ],
+          [
+            56,
+            49
+          ],
+          [
+            56,
+            57
+          ]
+        ]
+      },
+      {
+        "case": "pair1-opening2-swap0-turn9",
+        "source": {
+          "id": "pair1-opening2-swap0",
+          "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap0.json",
+          "sha256": "9561a5ef573e7d65046b2a9f570e137432d6aa03ac1533196af5a1398aa77e28",
+          "turn_index": 9,
+          "state_index": 17,
+          "reasons": [
+            "early"
+          ]
+        },
+        "ply": 17,
+        "original_move": [
+          8,
+          15
+        ],
+        "original_completed_depth": 1,
+        "original_score_error": 0.0,
+        "same_depth_move_is_best": true,
+        "soft_rankings": {
+          "1": {
+            "chosen": [
+              8,
+              15
+            ],
+            "saved_move_is_best": true,
+            "saved_move_value": -0.40786862106051186,
+            "best_value": -0.40786862106051186
+          },
+          "2": {
+            "chosen": [
+              14,
+              15
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.13788253676324758,
+            "best_value": -0.019767866098959676
+          },
+          "3": {
+            "chosen": [
+              14,
+              21
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.46805463507745015,
+            "best_value": -0.4223663295475656
+          },
+          "4": {
+            "chosen": [
+              14,
+              15
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.09883791588166282,
+            "best_value": -0.039733151128848766
+          }
+        },
+        "saved_move_four_ply_result": "unresolved_or_draw",
+        "all_moves_four_ply_loss": false,
+        "avoidable_four_ply_loss": false,
+        "four_ply_reference_best_moves": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            8,
+            15
+          ],
+          [
+            12,
+            5
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            14,
+            21
+          ],
+          [
+            19,
+            18
+          ],
+          [
+            19,
+            20
+          ]
+        ]
+      },
+      {
+        "case": "pair1-opening2-swap0-turn15",
+        "source": {
+          "id": "pair1-opening2-swap0",
+          "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap0.json",
+          "sha256": "9561a5ef573e7d65046b2a9f570e137432d6aa03ac1533196af5a1398aa77e28",
+          "turn_index": 15,
+          "state_index": 23,
+          "reasons": [
+            "middle"
+          ]
+        },
+        "ply": 23,
+        "original_move": [
+          1,
+          8
+        ],
+        "original_completed_depth": 2,
+        "original_score_error": 0.0,
+        "same_depth_move_is_best": true,
+        "soft_rankings": {
+          "1": {
+            "chosen": [
+              21,
+              22
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.5694866771267894,
+            "best_value": -0.2648232920215313
+          },
+          "2": {
+            "chosen": [
+              1,
+              8
+            ],
+            "saved_move_is_best": true,
+            "saved_move_value": -0.3533277520420022,
+            "best_value": -0.3533277520420022
+          },
+          "3": {
+            "chosen": [
+              15,
+              16
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.6471004489248449,
+            "best_value": -0.11820383267789333
+          },
+          "4": {
+            "chosen": [
+              12,
+              11
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -9996.0,
+            "best_value": -0.6443149118624245
+          }
+        },
+        "saved_move_four_ply_result": "loss",
+        "all_moves_four_ply_loss": false,
+        "avoidable_four_ply_loss": true,
+        "four_ply_reference_best_moves": [
+          [
+            12,
+            11
+          ]
+        ]
+      },
+      {
+        "case": "pair1-opening2-swap0-turn27",
+        "source": {
+          "id": "pair1-opening2-swap0",
+          "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap0.json",
+          "sha256": "9561a5ef573e7d65046b2a9f570e137432d6aa03ac1533196af5a1398aa77e28",
+          "turn_index": 27,
+          "state_index": 35,
+          "reasons": [
+            "late"
+          ]
+        },
+        "ply": 35,
+        "original_move": [
+          13,
+          20
+        ],
+        "original_completed_depth": 2,
+        "original_score_error": 0.0,
+        "same_depth_move_is_best": true,
+        "soft_rankings": {
+          "1": {
+            "chosen": [
+              15,
+              43
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.9122346738110262,
+            "best_value": -0.7546398178614445
+          },
+          "2": {
+            "chosen": [
+              13,
+              20
+            ],
+            "saved_move_is_best": true,
+            "saved_move_value": -0.14294701488379052,
+            "best_value": -0.14294701488379052
+          },
+          "3": {
+            "chosen": [
+              15,
+              43
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.8340525811763976,
+            "best_value": -0.5750969236816659
+          },
+          "4": {
+            "chosen": [
+              4,
+              11
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -9996.0,
+            "best_value": -0.3355434181372552
+          }
+        },
+        "saved_move_four_ply_result": "loss",
+        "all_moves_four_ply_loss": false,
+        "avoidable_four_ply_loss": true,
+        "four_ply_reference_best_moves": [
+          [
+            4,
+            11
+          ]
+        ]
+      },
+      {
+        "case": "pair1-opening2-swap1-turn6",
+        "source": {
+          "id": "pair1-opening2-swap1",
+          "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap1.json",
+          "sha256": "0e13cda1c5c08e93c9e1aa1c832944d41e5d14e51c026b1e536e4dd3ca911c2c",
+          "turn_index": 6,
+          "state_index": 14,
+          "reasons": [
+            "early"
+          ]
+        },
+        "ply": 14,
+        "original_move": [
+          40,
+          33
+        ],
+        "original_completed_depth": 1,
+        "original_score_error": 0.0,
+        "same_depth_move_is_best": true,
+        "soft_rankings": {
+          "1": {
+            "chosen": [
+              40,
+              33
+            ],
+            "saved_move_is_best": true,
+            "saved_move_value": 0.024453571489652784,
+            "best_value": 0.024453571489652784
+          },
+          "2": {
+            "chosen": [
+              40,
+              47
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": 0.0010206434438690716,
+            "best_value": 0.01339788340656449
+          },
+          "3": {
+            "chosen": [
+              40,
+              33
+            ],
+            "saved_move_is_best": true,
+            "saved_move_value": 0.00128879801704335,
+            "best_value": 0.00128879801704335
+          },
+          "4": {
+            "chosen": [
+              42,
+              49
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": 0.0013676394967429388,
+            "best_value": 0.01829508102974078
+          }
+        },
+        "saved_move_four_ply_result": "unresolved_or_draw",
+        "all_moves_four_ply_loss": false,
+        "avoidable_four_ply_loss": false,
+        "four_ply_reference_best_moves": [
+          [
+            40,
+            33
+          ],
+          [
+            40,
+            39
+          ],
+          [
+            40,
+            41
+          ],
+          [
+            40,
+            47
+          ],
+          [
+            42,
+            35
+          ],
+          [
+            42,
+            49
+          ],
+          [
+            43,
+            50
+          ],
+          [
+            44,
+            45
+          ],
+          [
+            44,
+            51
+          ],
+          [
+            46,
+            45
+          ],
+          [
+            46,
+            47
+          ],
+          [
+            46,
+            53
+          ],
+          [
+            54,
+            47
+          ],
+          [
+            54,
+            53
+          ],
+          [
+            54,
+            55
+          ],
+          [
+            54,
+            61
+          ],
+          [
+            56,
+            49
+          ],
+          [
+            56,
+            57
+          ],
+          [
+            62,
+            55
+          ],
+          [
+            62,
+            61
+          ]
+        ]
+      },
+      {
+        "case": "pair1-opening2-swap1-turn122",
+        "source": {
+          "id": "pair1-opening2-swap1",
+          "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap1.json",
+          "sha256": "0e13cda1c5c08e93c9e1aa1c832944d41e5d14e51c026b1e536e4dd3ca911c2c",
+          "turn_index": 122,
+          "state_index": 130,
+          "reasons": [
+            "middle"
+          ]
+        },
+        "ply": 130,
+        "original_move": [
+          46,
+          53
+        ],
+        "original_completed_depth": 2,
+        "original_score_error": 0.0,
+        "same_depth_move_is_best": true,
+        "soft_rankings": {
+          "1": {
+            "chosen": [
+              45,
+              52
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.11550321009889958,
+            "best_value": 0.15502918264841514
+          },
+          "2": {
+            "chosen": [
+              46,
+              53
+            ],
+            "saved_move_is_best": true,
+            "saved_move_value": -0.3527254868154032,
+            "best_value": -0.3527254868154032
+          },
+          "3": {
+            "chosen": [
+              49,
+              50
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.032575827437666655,
+            "best_value": 0.5823521359258013
+          },
+          "4": {
+            "chosen": [
+              45,
+              38
+            ],
+            "saved_move_is_best": true,
+            "saved_move_value": -9996.0,
+            "best_value": -9996.0
+          }
+        },
+        "saved_move_four_ply_result": "loss",
+        "all_moves_four_ply_loss": true,
+        "avoidable_four_ply_loss": false,
+        "four_ply_reference_best_moves": [
+          [
+            45,
+            38
+          ],
+          [
+            45,
+            44
+          ],
+          [
+            45,
+            52
+          ],
+          [
+            46,
+            53
+          ],
+          [
+            47,
+            40
+          ],
+          [
+            47,
+            48
+          ],
+          [
+            49,
+            42
+          ],
+          [
+            49,
+            50
+          ],
+          [
+            49,
+            56
+          ],
+          [
+            54,
+            53
+          ],
+          [
+            54,
+            55
+          ],
+          [
+            54,
+            61
+          ]
+        ]
+      },
+      {
+        "case": "pair1-opening2-swap1-turn238",
+        "source": {
+          "id": "pair1-opening2-swap1",
+          "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap1.json",
+          "sha256": "0e13cda1c5c08e93c9e1aa1c832944d41e5d14e51c026b1e536e4dd3ca911c2c",
+          "turn_index": 238,
+          "state_index": 246,
+          "reasons": [
+            "late"
+          ]
+        },
+        "ply": 246,
+        "original_move": [
+          46,
+          47
+        ],
+        "original_completed_depth": 2,
+        "original_score_error": 0.0,
+        "same_depth_move_is_best": true,
+        "soft_rankings": {
+          "1": {
+            "chosen": [
+              61,
+              62
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.03808292849793793,
+            "best_value": 0.033824086357470105
+          },
+          "2": {
+            "chosen": [
+              46,
+              47
+            ],
+            "saved_move_is_best": true,
+            "saved_move_value": -0.1904333875347101,
+            "best_value": -0.1904333875347101
+          },
+          "3": {
+            "chosen": [
+              49,
+              50
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.0004914850472857862,
+            "best_value": 0.10934537372851433
+          },
+          "4": {
+            "chosen": [
+              45,
+              38
+            ],
+            "saved_move_is_best": true,
+            "saved_move_value": -9996.0,
+            "best_value": -9996.0
+          }
+        },
+        "saved_move_four_ply_result": "loss",
+        "all_moves_four_ply_loss": true,
+        "avoidable_four_ply_loss": false,
+        "four_ply_reference_best_moves": [
+          [
+            45,
+            38
+          ],
+          [
+            45,
+            44
+          ],
+          [
+            45,
+            52
+          ],
+          [
+            46,
+            47
+          ],
+          [
+            46,
+            53
+          ],
+          [
+            49,
+            42
+          ],
+          [
+            49,
+            50
+          ],
+          [
+            49,
+            56
+          ],
+          [
+            54,
+            47
+          ],
+          [
+            54,
+            53
+          ],
+          [
+            54,
+            55
+          ],
+          [
+            61,
+            60
+          ],
+          [
+            61,
+            62
+          ]
+        ]
+      },
+      {
+        "case": "pair1-opening3-swap1-turn2",
+        "source": {
+          "id": "pair1-opening3-swap1",
+          "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening3-swap1.json",
+          "sha256": "b7a47155839c2c4e8bd72db610ea1afa5baf3c7fa29ac3d88a32c5e9df32afad",
+          "turn_index": 2,
+          "state_index": 14,
+          "reasons": [
+            "early"
+          ]
+        },
+        "ply": 14,
+        "original_move": [
+          55,
+          48
+        ],
+        "original_completed_depth": 1,
+        "original_score_error": 0.0,
+        "same_depth_move_is_best": true,
+        "soft_rankings": {
+          "1": {
+            "chosen": [
+              55,
+              48
+            ],
+            "saved_move_is_best": true,
+            "saved_move_value": 0.03512193452447458,
+            "best_value": 0.03512193452447458
+          },
+          "2": {
+            "chosen": [
+              50,
+              43
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": 0.0371154108896354,
+            "best_value": 0.1013251305229573
+          },
+          "3": {
+            "chosen": [
+              55,
+              48
+            ],
+            "saved_move_is_best": true,
+            "saved_move_value": 0.0040002554317223465,
+            "best_value": 0.0040002554317223465
+          },
+          "4": {
+            "chosen": [
+              42,
+              35
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": 0.04772570608261789,
+            "best_value": 0.08128980980364621
+          }
+        },
+        "saved_move_four_ply_result": "unresolved_or_draw",
+        "all_moves_four_ply_loss": false,
+        "avoidable_four_ply_loss": false,
+        "four_ply_reference_best_moves": [
+          [
+            42,
+            35
+          ],
+          [
+            42,
+            43
+          ],
+          [
+            42,
+            49
+          ],
+          [
+            44,
+            43
+          ],
+          [
+            44,
+            45
+          ],
+          [
+            44,
+            51
+          ],
+          [
+            47,
+            40
+          ],
+          [
+            47,
+            46
+          ],
+          [
+            47,
+            48
+          ],
+          [
+            47,
+            54
+          ],
+          [
+            50,
+            43
+          ],
+          [
+            50,
+            49
+          ],
+          [
+            50,
+            51
+          ],
+          [
+            50,
+            57
+          ],
+          [
+            53,
+            46
+          ],
+          [
+            53,
+            52
+          ],
+          [
+            53,
+            54
+          ],
+          [
+            53,
+            60
+          ],
+          [
+            55,
+            48
+          ],
+          [
+            55,
+            54
+          ],
+          [
+            56,
+            49
+          ],
+          [
+            56,
+            57
+          ],
+          [
+            62,
+            61
+          ]
+        ]
+      },
+      {
+        "case": "pair1-opening3-swap1-turn18",
+        "source": {
+          "id": "pair1-opening3-swap1",
+          "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening3-swap1.json",
+          "sha256": "b7a47155839c2c4e8bd72db610ea1afa5baf3c7fa29ac3d88a32c5e9df32afad",
+          "turn_index": 18,
+          "state_index": 30,
+          "reasons": [
+            "middle"
+          ]
+        },
+        "ply": 30,
+        "original_move": [
+          55,
+          48
+        ],
+        "original_completed_depth": 2,
+        "original_score_error": 0.0,
+        "same_depth_move_is_best": true,
+        "soft_rankings": {
+          "1": {
+            "chosen": [
+              47,
+              54
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.03503197983889256,
+            "best_value": -0.019057370660516847
+          },
+          "2": {
+            "chosen": [
+              55,
+              48
+            ],
+            "saved_move_is_best": true,
+            "saved_move_value": 0.28569440194022466,
+            "best_value": 0.28569440194022466
+          },
+          "3": {
+            "chosen": [
+              45,
+              38
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.06226845197734554,
+            "best_value": -0.03962337598612001
+          },
+          "4": {
+            "chosen": [
+              45,
+              38
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.08021691794866026,
+            "best_value": -0.01249766714086481
+          }
+        },
+        "saved_move_four_ply_result": "unresolved_or_draw",
+        "all_moves_four_ply_loss": false,
+        "avoidable_four_ply_loss": false,
+        "four_ply_reference_best_moves": [
+          [
+            28,
+            21
+          ],
+          [
+            28,
+            35
+          ],
+          [
+            45,
+            38
+          ],
+          [
+            45,
+            46
+          ],
+          [
+            45,
+            52
+          ],
+          [
+            47,
+            40
+          ],
+          [
+            47,
+            46
+          ],
+          [
+            47,
+            48
+          ],
+          [
+            47,
+            54
+          ],
+          [
+            49,
+            42
+          ],
+          [
+            49,
+            50
+          ],
+          [
+            53,
+            46
+          ],
+          [
+            53,
+            52
+          ],
+          [
+            53,
+            54
+          ],
+          [
+            53,
+            60
+          ],
+          [
+            55,
+            48
+          ],
+          [
+            55,
+            54
+          ],
+          [
+            55,
+            62
+          ],
+          [
+            56,
+            57
+          ]
+        ]
+      },
+      {
+        "case": "pair1-opening3-swap1-turn30",
+        "source": {
+          "id": "pair1-opening3-swap1",
+          "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening3-swap1.json",
+          "sha256": "b7a47155839c2c4e8bd72db610ea1afa5baf3c7fa29ac3d88a32c5e9df32afad",
+          "turn_index": 30,
+          "state_index": 42,
+          "reasons": [
+            "late"
+          ]
+        },
+        "ply": 42,
+        "original_move": [
+          61,
+          60
+        ],
+        "original_completed_depth": 2,
+        "original_score_error": 0.0,
+        "same_depth_move_is_best": true,
+        "soft_rankings": {
+          "1": {
+            "chosen": [
+              55,
+              54
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.15768587610237145,
+            "best_value": -0.11729286949675698
+          },
+          "2": {
+            "chosen": [
+              61,
+              60
+            ],
+            "saved_move_is_best": true,
+            "saved_move_value": -0.388910714696601,
+            "best_value": -0.388910714696601
+          },
+          "3": {
+            "chosen": [
+              55,
+              54
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.3034447950416772,
+            "best_value": -0.20910189331690845
+          },
+          "4": {
+            "chosen": [
+              56,
+              57
+            ],
+            "saved_move_is_best": false,
+            "saved_move_value": -0.579138715029172,
+            "best_value": -0.5738811996057382
+          }
+        },
+        "saved_move_four_ply_result": "unresolved_or_draw",
+        "all_moves_four_ply_loss": false,
+        "avoidable_four_ply_loss": false,
+        "four_ply_reference_best_moves": [
+          [
+            28,
+            21
+          ],
+          [
+            35,
+            42
+          ],
+          [
+            55,
+            48
+          ],
+          [
+            55,
+            54
+          ],
+          [
+            55,
+            62
+          ],
+          [
+            56,
+            49
+          ],
+          [
+            56,
+            57
+          ],
+          [
+            61,
+            54
+          ],
+          [
+            61,
+            60
+          ],
+          [
+            61,
+            62
+          ]
+        ]
+      }
+    ],
+    "fixtures": [
+      {
+        "case": "noncapture-den-progress",
+        "evaluator": "handcrafted",
+        "depth": 1,
+        "required_depth": 3,
+        "chosen": [
+          17,
+          16
+        ],
+        "chosen_matches_expected": false,
+        "root_value_span": 0.008523717960836119
+      },
+      {
+        "case": "noncapture-den-progress",
+        "evaluator": "handcrafted",
+        "depth": 2,
+        "required_depth": 3,
+        "chosen": [
+          17,
+          16
+        ],
+        "chosen_matches_expected": false,
+        "root_value_span": 0.008479843522408603
+      },
+      {
+        "case": "noncapture-den-progress",
+        "evaluator": "handcrafted",
+        "depth": 3,
+        "required_depth": 3,
+        "chosen": [
+          17,
+          10
+        ],
+        "chosen_matches_expected": true,
+        "root_value_span": 9997.379948962256
+      },
+      {
+        "case": "noncapture-den-progress",
+        "evaluator": "handcrafted",
+        "depth": 4,
+        "required_depth": 3,
+        "chosen": [
+          17,
+          10
+        ],
+        "chosen_matches_expected": true,
+        "root_value_span": 9997.374230303078
+      },
+      {
+        "case": "noncapture-den-progress",
+        "evaluator": "f1-h64-soft",
+        "depth": 1,
+        "required_depth": 3,
+        "chosen": [
+          17,
+          18
+        ],
+        "chosen_matches_expected": false,
+        "root_value_span": 0.6803161896411132
+      },
+      {
+        "case": "noncapture-den-progress",
+        "evaluator": "f1-h64-soft",
+        "depth": 2,
+        "required_depth": 3,
+        "chosen": [
+          17,
+          16
+        ],
+        "chosen_matches_expected": false,
+        "root_value_span": 0.42011381293260885
+      },
+      {
+        "case": "noncapture-den-progress",
+        "evaluator": "f1-h64-soft",
+        "depth": 3,
+        "required_depth": 3,
+        "chosen": [
+          17,
+          10
+        ],
+        "chosen_matches_expected": true,
+        "root_value_span": 9997.848212133822
+      },
+      {
+        "case": "noncapture-den-progress",
+        "evaluator": "f1-h64-soft",
+        "depth": 4,
+        "required_depth": 3,
+        "chosen": [
+          17,
+          10
+        ],
+        "chosen_matches_expected": true,
+        "root_value_span": 9997.642261515264
+      },
+      {
+        "case": "noncapture-den-progress",
+        "evaluator": "presence-h64-soft",
+        "depth": 1,
+        "required_depth": 3,
+        "chosen": [
+          17,
+          10
+        ],
+        "chosen_matches_expected": true,
+        "root_value_span": 0.0
+      },
+      {
+        "case": "noncapture-den-progress",
+        "evaluator": "presence-h64-soft",
+        "depth": 2,
+        "required_depth": 3,
+        "chosen": [
+          17,
+          10
+        ],
+        "chosen_matches_expected": true,
+        "root_value_span": 0.0
+      },
+      {
+        "case": "noncapture-den-progress",
+        "evaluator": "presence-h64-soft",
+        "depth": 3,
+        "required_depth": 3,
+        "chosen": [
+          17,
+          10
+        ],
+        "chosen_matches_expected": true,
+        "root_value_span": 9997.706903291364
+      },
+      {
+        "case": "noncapture-den-progress",
+        "evaluator": "presence-h64-soft",
+        "depth": 4,
+        "required_depth": 3,
+        "chosen": [
+          17,
+          10
+        ],
+        "chosen_matches_expected": true,
+        "root_value_span": 9997.609380647982
+      },
+      {
+        "case": "noncapture-den-progress-mirror",
+        "evaluator": "handcrafted",
+        "depth": 1,
+        "required_depth": 3,
+        "chosen": [
+          17,
+          16
+        ],
+        "chosen_matches_expected": false,
+        "root_value_span": 0.008523717960836119
+      },
+      {
+        "case": "noncapture-den-progress-mirror",
+        "evaluator": "handcrafted",
+        "depth": 2,
+        "required_depth": 3,
+        "chosen": [
+          17,
+          16
+        ],
+        "chosen_matches_expected": false,
+        "root_value_span": 0.008479843522408603
+      },
+      {
+        "case": "noncapture-den-progress-mirror",
+        "evaluator": "handcrafted",
+        "depth": 3,
+        "required_depth": 3,
+        "chosen": [
+          17,
+          10
+        ],
+        "chosen_matches_expected": true,
+        "root_value_span": 9997.379948962256
+      },
+      {
+        "case": "noncapture-den-progress-mirror",
+        "evaluator": "handcrafted",
+        "depth": 4,
+        "required_depth": 3,
+        "chosen": [
+          17,
+          10
+        ],
+        "chosen_matches_expected": true,
+        "root_value_span": 9997.374230303078
+      },
+      {
+        "case": "noncapture-den-progress-mirror",
+        "evaluator": "f1-h64-soft",
+        "depth": 1,
+        "required_depth": 3,
+        "chosen": [
+          17,
+          16
+        ],
+        "chosen_matches_expected": false,
+        "root_value_span": 1.0506210892691628
+      },
+      {
+        "case": "noncapture-den-progress-mirror",
+        "evaluator": "f1-h64-soft",
+        "depth": 2,
+        "required_depth": 3,
+        "chosen": [
+          17,
+          16
+        ],
+        "chosen_matches_expected": false,
+        "root_value_span": 0.12758494136358478
+      },
+      {
+        "case": "noncapture-den-progress-mirror",
+        "evaluator": "f1-h64-soft",
+        "depth": 3,
+        "required_depth": 3,
+        "chosen": [
+          17,
+          10
+        ],
+        "chosen_matches_expected": true,
+        "root_value_span": 9997.459200137515
+      },
+      {
+        "case": "noncapture-den-progress-mirror",
+        "evaluator": "f1-h64-soft",
+        "depth": 4,
+        "required_depth": 3,
+        "chosen": [
+          17,
+          10
+        ],
+        "chosen_matches_expected": true,
+        "root_value_span": 9997.746161235884
+      },
+      {
+        "case": "noncapture-den-progress-mirror",
+        "evaluator": "presence-h64-soft",
+        "depth": 1,
+        "required_depth": 3,
+        "chosen": [
+          17,
+          10
+        ],
+        "chosen_matches_expected": true,
+        "root_value_span": 0.0
+      },
+      {
+        "case": "noncapture-den-progress-mirror",
+        "evaluator": "presence-h64-soft",
+        "depth": 2,
+        "required_depth": 3,
+        "chosen": [
+          17,
+          10
+        ],
+        "chosen_matches_expected": true,
+        "root_value_span": 0.0
+      },
+      {
+        "case": "noncapture-den-progress-mirror",
+        "evaluator": "presence-h64-soft",
+        "depth": 3,
+        "required_depth": 3,
+        "chosen": [
+          17,
+          10
+        ],
+        "chosen_matches_expected": true,
+        "root_value_span": 9997.706903291364
+      },
+      {
+        "case": "noncapture-den-progress-mirror",
+        "evaluator": "presence-h64-soft",
+        "depth": 4,
+        "required_depth": 3,
+        "chosen": [
+          17,
+          10
+        ],
+        "chosen_matches_expected": true,
+        "root_value_span": 9997.609380647982
+      },
+      {
+        "case": "noncapture-two-route-defense",
+        "evaluator": "handcrafted",
+        "depth": 1,
+        "required_depth": 4,
+        "chosen": [
+          45,
+          38
+        ],
+        "chosen_matches_expected": false,
+        "root_value_span": 0.009690918737976228
+      },
+      {
+        "case": "noncapture-two-route-defense",
+        "evaluator": "handcrafted",
+        "depth": 2,
+        "required_depth": 4,
+        "chosen": [
+          45,
+          38
+        ],
+        "chosen_matches_expected": false,
+        "root_value_span": 0.009623310759931392
+      },
+      {
+        "case": "noncapture-two-route-defense",
+        "evaluator": "handcrafted",
+        "depth": 3,
+        "required_depth": 4,
+        "chosen": [
+          61,
+          54
+        ],
+        "chosen_matches_expected": false,
+        "root_value_span": 0.01663309324265494
+      },
+      {
+        "case": "noncapture-two-route-defense",
+        "evaluator": "handcrafted",
+        "depth": 4,
+        "required_depth": 4,
+        "chosen": [
+          61,
+          60
+        ],
+        "chosen_matches_expected": true,
+        "root_value_span": 9996.532288740445
+      },
+      {
+        "case": "noncapture-two-route-defense",
+        "evaluator": "f1-h64-soft",
+        "depth": 1,
+        "required_depth": 4,
+        "chosen": [
+          61,
+          54
+        ],
+        "chosen_matches_expected": false,
+        "root_value_span": 0.4991968991846613
+      },
+      {
+        "case": "noncapture-two-route-defense",
+        "evaluator": "f1-h64-soft",
+        "depth": 2,
+        "required_depth": 4,
+        "chosen": [
+          45,
+          46
+        ],
+        "chosen_matches_expected": false,
+        "root_value_span": 1.0903963698336445
+      },
+      {
+        "case": "noncapture-two-route-defense",
+        "evaluator": "f1-h64-soft",
+        "depth": 3,
+        "required_depth": 4,
+        "chosen": [
+          61,
+          54
+        ],
+        "chosen_matches_expected": false,
+        "root_value_span": 0.25171912065452096
+      },
+      {
+        "case": "noncapture-two-route-defense",
+        "evaluator": "f1-h64-soft",
+        "depth": 4,
+        "required_depth": 4,
+        "chosen": [
+          45,
+          52
+        ],
+        "chosen_matches_expected": true,
+        "root_value_span": 9996.70980423157
+      },
+      {
+        "case": "noncapture-two-route-defense",
+        "evaluator": "presence-h64-soft",
+        "depth": 1,
+        "required_depth": 4,
+        "chosen": [
+          45,
+          38
+        ],
+        "chosen_matches_expected": false,
+        "root_value_span": 0.0
+      },
+      {
+        "case": "noncapture-two-route-defense",
+        "evaluator": "presence-h64-soft",
+        "depth": 2,
+        "required_depth": 4,
+        "chosen": [
+          45,
+          38
+        ],
+        "chosen_matches_expected": false,
+        "root_value_span": 0.0
+      },
+      {
+        "case": "noncapture-two-route-defense",
+        "evaluator": "presence-h64-soft",
+        "depth": 3,
+        "required_depth": 4,
+        "chosen": [
+          45,
+          38
+        ],
+        "chosen_matches_expected": false,
+        "root_value_span": 0.0
+      },
+      {
+        "case": "noncapture-two-route-defense",
+        "evaluator": "presence-h64-soft",
+        "depth": 4,
+        "required_depth": 4,
+        "chosen": [
+          45,
+          52
+        ],
+        "chosen_matches_expected": true,
+        "root_value_span": 9996.762139256443
+      },
+      {
+        "case": "noncapture-two-route-defense-mirror",
+        "evaluator": "handcrafted",
+        "depth": 1,
+        "required_depth": 4,
+        "chosen": [
+          45,
+          38
+        ],
+        "chosen_matches_expected": false,
+        "root_value_span": 0.009690918737976228
+      },
+      {
+        "case": "noncapture-two-route-defense-mirror",
+        "evaluator": "handcrafted",
+        "depth": 2,
+        "required_depth": 4,
+        "chosen": [
+          45,
+          38
+        ],
+        "chosen_matches_expected": false,
+        "root_value_span": 0.009623310759931392
+      },
+      {
+        "case": "noncapture-two-route-defense-mirror",
+        "evaluator": "handcrafted",
+        "depth": 3,
+        "required_depth": 4,
+        "chosen": [
+          57,
+          50
+        ],
+        "chosen_matches_expected": false,
+        "root_value_span": 0.01663309324265494
+      },
+      {
+        "case": "noncapture-two-route-defense-mirror",
+        "evaluator": "handcrafted",
+        "depth": 4,
+        "required_depth": 4,
+        "chosen": [
+          57,
+          58
+        ],
+        "chosen_matches_expected": true,
+        "root_value_span": 9996.532288740445
+      },
+      {
+        "case": "noncapture-two-route-defense-mirror",
+        "evaluator": "f1-h64-soft",
+        "depth": 1,
+        "required_depth": 4,
+        "chosen": [
+          57,
+          50
+        ],
+        "chosen_matches_expected": false,
+        "root_value_span": 0.5389878759658416
+      },
+      {
+        "case": "noncapture-two-route-defense-mirror",
+        "evaluator": "f1-h64-soft",
+        "depth": 2,
+        "required_depth": 4,
+        "chosen": [
+          45,
+          44
+        ],
+        "chosen_matches_expected": false,
+        "root_value_span": 0.49156315773891623
+      },
+      {
+        "case": "noncapture-two-route-defense-mirror",
+        "evaluator": "f1-h64-soft",
+        "depth": 3,
+        "required_depth": 4,
+        "chosen": [
+          57,
+          58
+        ],
+        "chosen_matches_expected": true,
+        "root_value_span": 0.46403458033989264
+      },
+      {
+        "case": "noncapture-two-route-defense-mirror",
+        "evaluator": "f1-h64-soft",
+        "depth": 4,
+        "required_depth": 4,
+        "chosen": [
+          57,
+          58
+        ],
+        "chosen_matches_expected": true,
+        "root_value_span": 9996.643719285285
+      },
+      {
+        "case": "noncapture-two-route-defense-mirror",
+        "evaluator": "presence-h64-soft",
+        "depth": 1,
+        "required_depth": 4,
+        "chosen": [
+          45,
+          38
+        ],
+        "chosen_matches_expected": false,
+        "root_value_span": 0.0
+      },
+      {
+        "case": "noncapture-two-route-defense-mirror",
+        "evaluator": "presence-h64-soft",
+        "depth": 2,
+        "required_depth": 4,
+        "chosen": [
+          45,
+          38
+        ],
+        "chosen_matches_expected": false,
+        "root_value_span": 0.0
+      },
+      {
+        "case": "noncapture-two-route-defense-mirror",
+        "evaluator": "presence-h64-soft",
+        "depth": 3,
+        "required_depth": 4,
+        "chosen": [
+          45,
+          38
+        ],
+        "chosen_matches_expected": false,
+        "root_value_span": 0.0
+      },
+      {
+        "case": "noncapture-two-route-defense-mirror",
+        "evaluator": "presence-h64-soft",
+        "depth": 4,
+        "required_depth": 4,
+        "chosen": [
+          45,
+          52
+        ],
+        "chosen_matches_expected": true,
+        "root_value_span": 9996.762139256443
+      }
+    ]
+  },
+  "new_training": false,
+  "new_games": false,
+  "old_d_e_opened": false,
+  "scope": "observed-loss development states; exact finite-depth rankings, not optimal global values or new strength confirmation",
+  "artifact_bytes": 1167571
+}

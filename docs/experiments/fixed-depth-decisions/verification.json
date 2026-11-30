@@ -1,0 +1,18 @@
+{
+  "schema": "jungle-decision-independent-verification-v1",
+  "result_sha256": "e6a648c2481824c3f9554c7ff8319b39da4b31a8bef825e23e1b76b73aa89d92",
+  "complete": true,
+  "cases_checked": 40,
+  "tables_checked": 376,
+  "source_game_moves_replayed": 534,
+  "pv_moves": 14660,
+  "exhaustive_moves": 2606,
+  "oracle_moves": 602,
+  "proof_states": 127416,
+  "max_score_error": 0.0,
+  "seconds": 28.515944459009916,
+  "new_training": false,
+  "new_games": false,
+  "old_d_e_opened": false,
+  "scope": "independent extraction/replay; all candidate PVs; exhaustive low depths/fixtures; AND/OR all terminal-reference claims; independent summary"
+}

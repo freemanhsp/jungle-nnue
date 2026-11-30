@@ -2,6 +2,8 @@
 
 更新日期：2026-12-01。
 
+最新完整深度诊断位于 runs/fixed-depth-decisions/v1：完整来源历史/镜像状态、376张根走法表、运行结果及独立复核，共1,168,210字节，约1.17MB；均被Git忽略。轻量来源、结果、案例和分析在docs/experiments/fixed-depth-decisions随Git保存。本轮没有新权重或训练数据。
+
 新增完整规则/搜索诊断位于 runs/rules-search-baseline：source-check-v1.json（源码差分）、exports-v1（3份冻结便携权重及清单）、v1（24局完整日志、关键局面、结果及复核）。合计8,101,344字节，约8.10MB；均被Git忽略。轻量结果在docs/experiments/rules-search-baseline。未生成新训练数据，旧权重/E证据保持冻结。
 
 大小快照日期：2026-12-01。以下按本机文件清单统计，按文件字节数求和，1 GB = 1,000,000,000 字节；磁盘实际分配空间可能不同。表中路径相对于主项目根目录。
@@ -11,10 +13,10 @@
 | 路径 | 内容 | 大小 | Git 状态 |
 |---|---|---:|---|
 | `artifacts/data/` | 从来源抽取的 NPZ 分片、处理后的 JSONL、划分清单与审计 | 2.236 GB | 忽略 |
-| `artifacts/runs/` | 模型权重/训练断点、预测、曲线、计时与完整复核记录 | 8.266 GB | 忽略 |
+| `artifacts/runs/` | 模型权重/训练断点、预测、曲线、计时与完整复核记录 | 8.267 GB | 忽略 |
 | `../references/research/datasets/katago-animalchess-2025/selfplay.zip` | 外部自弈原始数据压缩包 | 12.633 GB | 位于主仓库外 |
 
-`data/` 与 `runs/` 合计 10,502,153,746 字节，约10.502 GB，其中 `runs/pikafish-stability/` 为 4.764 GB，`runs/pikafish-adaptation/` 为 2.424 GB。这些大小包含中间权重与保存预测，不能当作单个最终模型的大小；外部原始压缩包来自下载，训练没有重新生成该包。
+`data/` 与 `runs/` 合计 10,503,321,956 字节，约10.503 GB，其中 `runs/pikafish-stability/` 为 4.764 GB，`runs/pikafish-adaptation/` 为 2.424 GB。这些大小包含中间权重与保存预测，不能当作单个最终模型的大小；外部原始压缩包来自下载，训练没有重新生成该包。
 
 最新 [来源参照诊断](../docs/experiments/source-values/results.md) 复用既有数据与F1预测，新增 `artifacts/runs/source-values/v1/` 共1,016,432字节（约1.02MB），已计入上表；没有新权重或训练数据。匹配行保留在该目录，三份轻量JSON共142,346字节在 `docs/experiments/source-values/` 随Git管理。
 

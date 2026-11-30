@@ -2,7 +2,7 @@
 
 更新日期：2026-12-01。
 
-完整深度走法诊断：PYTHONPATH=src python3 -B -S -m unittest discover -s tests -p test_decision_diagnostic.py -v。4项独立风险检查逐候选精确值（避免剪枝界限冒充评分）、中断隐藏排序/累计预算、按元信息选点及捕获历史镜像计数，以及独立复核拒绝漏走法/伪终局值。既有14项引擎快速测试也已通过；真实40状态诊断和终局AND/OR证明另行运行。
+完整深度走法诊断：PYTHONPATH=src python3 -B -S -m unittest discover -s tests -p test_decision_diagnostic.py -v。4项独立风险检查逐候选精确值（避免剪枝界限冒充评分）、中断隐藏排序/累计预算、按元信息选点及捕获历史镜像计数，以及独立复核拒绝漏走法/伪终局值。既有14项引擎快速测试也已通过；真实40状态/376表诊断和602条终局AND/OR证明已独立复核，见[结果](../docs/experiments/fixed-depth-decisions/results.md)，不加入默认测试。
 
 比赛与独立复核：test_engine_diagnostic.py 的2项风险检查短完整对局/预算中断仍可重放，以及另一套全起终点方法的水陆/跳河/捕获转移。14项引擎快速测试统一入口：PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_engine*.py' -v。24局真实诊断通过独立入口执行。
 
