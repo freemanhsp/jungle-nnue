@@ -2,6 +2,8 @@
 
 更新日期：2026-12-01。
 
+[共同搜索与冻结评价接口](engine-search.md) 规定评分换方、终局优先、完整加深结果、节点/时间截止和已有权重导出。
+
 [完整来源规则](ruleset-v1.md) 与 [完整局面/重放格式](position-format.md) 已由0015固定；实现和实际验收见项目状态。
 
 [双目标观察与独立 E 准备](paired-supervision.md) 规定搜索／终局标签并存、hint 排除、来源信息核验与历史关联图隔离；实际门槛及首次E结果见[本批报告](../experiments/supervision-feature-study/results.md)。

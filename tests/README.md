@@ -2,6 +2,8 @@
 
 更新日期：2026-12-01。
 
+共同搜索：test_engine_search.py 的5项风险覆盖穷举minimax一致、终局优先/两层防守、预算中断保留完整迭代/合法兜底、错误尺度拒绝，以及冻结WLD/白方映射。真实冻结导出和24局小比赛单独执行，不进入默认测试。
+
 完整来源规则：test_engine_rules.py 的7项风险检查覆盖地形/捕获、跳河、换方/上下文、计步终局、NONE重复、撤销/重放篡改及非法完整状态。标准库 unittest 可运行；258个局面的可选来源编译差分另行执行，见 [规则核验](../docs/experiments/rules-search-baseline/rules-check.md)。
 
 双目标准备与训练：test_paired_supervision.py 的三项风险覆盖候选筛选等价、hint／空间平面及新桥接隔离；test_dataset_sampling.py 补首次未用成员与冻结名单。test_paired_training.py 的三项风险覆盖 CNN 坐标／边界手算与独立前向、软优化仍按硬结果选点／相同初值批次，以及分量等权教师指标。真实 30 条件训练和保存概率复核另行执行，不加入默认测试。

@@ -1,0 +1,42 @@
+{
+  "schema": "jungle-engine-export-check-v1",
+  "models": [
+    {
+      "condition": "presence-h64-soft",
+      "seed": 1729,
+      "path": "artifacts/runs/rules-search-baseline/exports-v1/presence-h64-soft.json",
+      "sha256": "7a9d8c4b59ac0dcee0f65883e6af69f4307ce2ab7dabd3d26f49bed72b5b743b",
+      "bytes": 1346879,
+      "checkpoint_sha256": "611df6f5fded0fa5d4611ca8c2b145ebabece5ae2119a6eb4e9c1c7766cb6fbb",
+      "selected_step": 1536,
+      "probability_checks": 70,
+      "max_probability_error": 9.494562591694233e-08
+    },
+    {
+      "condition": "f1-h64-hard",
+      "seed": 1729,
+      "path": "artifacts/runs/rules-search-baseline/exports-v1/f1-h64-hard.json",
+      "sha256": "f99a43c255ff4b3470aa9d65a4b9a4c29736d6cebb3218e6941a3b22a6c9b76a",
+      "bytes": 1385020,
+      "checkpoint_sha256": "35032466466a070388d7fbff8315dbb3b88885cf4f47a2645b7ed10ddd84ea51",
+      "selected_step": 88,
+      "probability_checks": 70,
+      "max_probability_error": 8.297997267092683e-08
+    },
+    {
+      "condition": "f1-h64-soft",
+      "seed": 1729,
+      "path": "artifacts/runs/rules-search-baseline/exports-v1/f1-h64-soft.json",
+      "sha256": "53c0920cdfb0defc190076485e28d54a5adcb851b28c8bd843fc8c00aac787cd",
+      "bytes": 1361873,
+      "checkpoint_sha256": "7d6d489de060314a5c51b14805d96af1f4a6865412e416978cfdbf180f2dfc1f",
+      "selected_step": 2048,
+      "probability_checks": 70,
+      "max_probability_error": 1.2614007571798425e-07
+    }
+  ],
+  "new_training": false,
+  "checked_positions": 70,
+  "old_dataset_rows_opened": false,
+  "scope": "copy frozen float32 tensors; Python float64 inference; presence expanded over squares; no quantization or native speed claim"
+}
