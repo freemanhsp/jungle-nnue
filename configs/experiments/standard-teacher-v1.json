@@ -1,0 +1,41 @@
+{
+  "schema": "jungle-standard-teacher-protocol-v1",
+  "source": {
+    "path": "reference-sources/katago-animalchess",
+    "revision": "f7743af9e29bdc27c1dcef17e42086edf07cb076",
+    "provenance_sha256": "99944b8e1a421c6647e8f51cacb86a814d2daf7d44dfd34cbd8c8dd45d2d2a20"
+  },
+  "inputs": {},
+  "assets": {
+    "path": "artifacts/runs/teacher-interface/v1/assets.json",
+    "sha256": "42d99e6c61802c8eca679b73603d4d8680c81e68a0227775ef82d93967d43ec9"
+  },
+  "generation": {
+    "seed": 2026120107,
+    "policies": ["random", "random", "random", "hand-epsilon", "hand-epsilon", "hand-epsilon"],
+    "epsilon": 0.2,
+    "max_plies": 128,
+    "sample_plies": [16, 32, 64, 96, 128],
+    "alternatives": 2,
+    "search_nodes": 100000,
+    "diagnostic_prefix_cut": 16
+  },
+  "teacher": {
+    "main_visits_per_stage": 64,
+    "probe_visits_per_stage": [32, 64],
+    "probe_selection": "paths 0 and 3, nearest anchors to plies 16/64/128, unique IDs then metadata-order fill to six",
+    "label": "stage0 root WLD in current-side perspective; terminal exact WLD",
+    "failure_policy": "preserve raw prefix, mark failing request and continue remaining tail at most three processes; initialization/timeout stops batch",
+    "cost_gate": "main only if all pilot requests audit OK and 2 * max pilot64 NN+two-stage seconds * remaining unique requests + 3 * observed overhead <= 480 seconds"
+  },
+  "limits": {
+    "generation_seconds": 180,
+    "pilot_seconds": 180,
+    "main_seconds": 480,
+    "verification_seconds": 180,
+    "max_processes": 3,
+    "artifact_bytes": 50000000
+  },
+  "output": "artifacts/runs/standard-teacher/v1",
+  "scope": "development feasibility only; max 97 candidate rows and 103 teacher requests; no train/dev/test split, new training or old D/E reads"
+}

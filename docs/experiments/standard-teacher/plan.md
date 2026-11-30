@@ -1,0 +1,25 @@
+# 标准开局分支教师核验施工方案
+
+方案日期：2026-12-01。研究问题与停止边界见[0020](../../decisions/0020-standard-teacher-pilot.md)，[配置](../../../configs/experiments/standard-teacher-v1.json)在运行前提交。
+
+创建src/jungle_nnue/data/standard_teacher.py，负责确定性标准轨迹/子分支、去重/覆盖/关联审查、复用已有教师资产、有界批次、成本门槛与描述性标签分析。创建同目录standard_teacher_verification.py，以已有另一套全起终点规则重放所有历史，独立穷举检查生成手工搜索的最优值、审查原生两阶段/完整走法/PV，再独立换算标签/稳定性/分支差。
+
+scripts/run_standard_teacher.py只转发generate/pilot/main/analyze；verify_standard_teacher.py只复核保存产物，不调用GPU。新规范在docs/specs，实际轻量证据在本目录，完整包/传输在artifacts/runs/standard-teacher/v1。旧模型、旧数据和参考快照不改。三个新增快速用例覆盖共享根导致伪独立、计数去重/视角，以及批次失败后保留前缀/续跑和初始化失败语义；真实6轨迹/教师评分另行执行。
+
+主项目目录下依次执行：
+
+```sh
+PYTHONPATH=src python3 -B -S -m unittest discover -s tests -p test_standard_teacher.py -v
+python3 -B -S scripts/run_standard_teacher.py generate
+python3 -B -S scripts/run_standard_teacher.py pilot
+```
+
+成本门槛proceed=true才执行main。既有Mac OpenCL运行需要本机设备权限；不联网。若成本门槛未过或主要恢复边界失败，报告可行性障碍，不扩大预算。
+
+```sh
+python3 -B -S scripts/run_standard_teacher.py main
+python3 -B -S scripts/run_standard_teacher.py analyze
+python3 -B -S scripts/verify_standard_teacher.py
+```
+
+验收先看覆盖和失败，再看标签分布、相同子力分支差、32/64预算变化和成本。没有自动训练步骤；下一轮应根据真实覆盖/关联/预算问题确定生成策略及新的隔离协议。

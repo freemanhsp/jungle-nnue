@@ -2,6 +2,8 @@
 
 更新日期：2026-12-01。
 
+下一批[标准开局分支教师核验](docs/experiments/standard-teacher/plan.md)先检查新局面的覆盖、标签预算变化、关联隔离与成本；入口run_standard_teacher.py/verify_standard_teacher.py，无新训练。
+
 最新[外部教师完整状态接口](docs/experiments/teacher-interface/results.md)与[冻结CNN共同搜索](docs/experiments/cnn-common-search/results.md)已完成：原V201本机可运行；CNN75状态前向与12局完整两层复核通过，对手工4和、对F1为3和1负，尚未确认架构棋力优势。下一候选先核验新标准开局分支与固定教师监督的小包，不重用旧E继续选择。
 
 此前[浅/深搜索交叉对局](docs/experiments/search-depth-matches/results.md)已完成：32份棋谱及57状态独立复核通过。只加深F1为4胜3和1负，双方完整四层仍1胜1和6负；预算改善不能替代评价器/数据改进。其教师/CNN参照建议已由0018/0019推进。
