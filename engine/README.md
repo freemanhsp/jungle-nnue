@@ -2,7 +2,7 @@
 
 更新日期：2026-12-01。
 
-Python规则基准已建立于 [src/jungle_nnue/engine](../src/jungle_nnue/engine/)，完整状态、走子/撤销、日志与来源上下文见 [0015](../docs/decisions/0015-rules-search-baseline.md)。共同搜索与冻结模型接入正在推进，实际状态见 [项目状态](../docs/status.md)。
+Python规则基准已建立于 [src/jungle_nnue/engine](../src/jungle_nnue/engine/)，完整状态、走子/撤销、日志与来源上下文见 [0015](../docs/decisions/0015-rules-search-baseline.md)。共同搜索与冻结模型接入已建立，预定诊断正在推进，实际状态见 [项目状态](../docs/status.md)。
 
 本目录保留给后续C++等原生推理/搜索实现；当前没有原生源码或构建入口。采用原生实现时对照Python规则/推理基准，再建立实际构建入口。
 

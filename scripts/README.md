@@ -1,6 +1,8 @@
 # 维护与复现脚本
 
-更新日期：2026-11-30。
+更新日期：2026-12-01。
+
+完整规则/共同搜索入口：check_engine_reference.py（可选本地源码差分）、export_engine_models.py（冻结权重导出）、search_position.py（完整局面选着）、run_engine_diagnostic.py（已提交协议的关键局面/成对比赛）、verify_engine_diagnostic.py（保存棋谱的独立复核）。运行方式与边界见 [事前计划](../docs/experiments/rules-search-baseline/plan.md) 和 [搜索接口](../docs/specs/engine-search.md)。
 
 audit_source_values.py 在冻结 D 上回取生成时原始网络/搜索值并复用 F1 预测；verify_source_values.py 用标准库独立复算保存的误差、切片、WLD 和配对区间。只读现有来源，不训练或打开 C，命令和预算见 [来源参照协议](../docs/experiments/source-values/plan.md)。
 

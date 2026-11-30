@@ -2,6 +2,8 @@
 
 更新日期：2026-12-01。
 
+比赛与独立复核：test_engine_diagnostic.py 的2项风险检查短完整对局/预算中断仍可重放，以及另一套全起终点方法的水陆/跳河/捕获转移。14项引擎快速测试统一入口：PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_engine*.py' -v。24局真实诊断通过独立入口执行。
+
 共同搜索：test_engine_search.py 的5项风险覆盖穷举minimax一致、终局优先/两层防守、预算中断保留完整迭代/合法兜底、错误尺度拒绝，以及冻结WLD/白方映射。真实冻结导出和24局小比赛单独执行，不进入默认测试。
 
 完整来源规则：test_engine_rules.py 的7项风险检查覆盖地形/捕获、跳河、换方/上下文、计步终局、NONE重复、撤销/重放篡改及非法完整状态。标准库 unittest 可运行；258个局面的可选来源编译差分另行执行，见 [规则核验](../docs/experiments/rules-search-baseline/rules-check.md)。
