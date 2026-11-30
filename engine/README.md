@@ -1,7 +1,9 @@
 # 引擎目录
 
-此目录为规则、搜索及 CPU 推理的候选实现位置，当前没有源码、构建入口或可运行引擎。
+更新日期：2026-12-01。
 
-Python 与 C++ 的职责、规则实现的唯一基准以及接口形式，待论文实验目的与开发路线确定后记录。采用 C++ 时再添加根目录 `CMakeLists.txt` 和实际所需的源码层级。
+Python规则基准已建立于 [src/jungle_nnue/engine](../src/jungle_nnue/engine/)，完整状态、走子/撤销、日志与来源上下文见 [0015](../docs/decisions/0015-rules-search-baseline.md)。共同搜索与冻结模型接入正在推进，实际状态见 [项目状态](../docs/status.md)。
 
-规则与编码依据统一维护在 [docs/specs/](../docs/specs/README.md)，避免两端各自定义不一致的棋子、坐标和特征语义。
+本目录保留给后续C++等原生推理/搜索实现；当前没有原生源码或构建入口。采用原生实现时对照Python规则/推理基准，再建立实际构建入口。
+
+规则与编码依据统一维护在 [docs/specs](../docs/specs/README.md)，避免两端各自定义不一致的棋子、坐标和特征语义。

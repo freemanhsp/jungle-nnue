@@ -1,6 +1,8 @@
 # 测试约定与入口
 
-更新日期：2026-11-30。
+更新日期：2026-12-01。
+
+完整来源规则：test_engine_rules.py 的7项风险检查覆盖地形/捕获、跳河、换方/上下文、计步终局、NONE重复、撤销/重放篡改及非法完整状态。标准库 unittest 可运行；258个局面的可选来源编译差分另行执行，见 [规则核验](../docs/experiments/rules-search-baseline/rules-check.md)。
 
 双目标准备与训练：test_paired_supervision.py 的三项风险覆盖候选筛选等价、hint／空间平面及新桥接隔离；test_dataset_sampling.py 补首次未用成员与冻结名单。test_paired_training.py 的三项风险覆盖 CNN 坐标／边界手算与独立前向、软优化仍按硬结果选点／相同初值批次，以及分量等权教师指标。真实 30 条件训练和保存概率复核另行执行，不加入默认测试。
 
@@ -68,7 +70,7 @@ PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_katago_v201.py'
 
 9 个小用例覆盖手工局面的视角/坐标、位填充/碰撞/水域、规则/部分历史、阶段、标签/元数据、镜像族、同种多子、固定数值容器和一次端到端筛选/分组；本机约 0.02 秒。无需真实下载分片、NumPy 或 PyTorch。PowerShell 未安装包时先设置 `$env:PYTHONPATH = 'src'`。
 
-真实分片的逐行审计属于有界数据检查，用独立 CLI 按需运行，见 [报告](../docs/experiments/data-adaptation/README.md)，不把大数据扫描加入默认单元测试。规则引擎的算法测试尚未建立。
+真实分片的逐行审计属于有界数据检查，用独立 CLI 按需运行，见 [报告](../docs/experiments/data-adaptation/README.md)，不把大数据扫描加入默认单元测试。完整来源规则测试已建立，见本文开头。
 
 有限抽样：`PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_dataset_sampling.py' -v`。三个小 ZIP 用例覆盖确定性时期/字典序选择、历史核验与既有内容保护、缺少时期/大小上限失败；不读取真实 12.63 GB 数据包。
 

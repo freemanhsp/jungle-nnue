@@ -1,0 +1,23 @@
+{
+  "schema": "jungle-rule-source-check-v1",
+  "positions": 258,
+  "source_target_candidates": 116802,
+  "mismatches": 0,
+  "max_context_error": 0.0,
+  "source_revision": "f7743af9e29bdc27c1dcef17e42086edf07cb076",
+  "source_sha256": {
+    "cpp/game/gamelogic.cpp": "8396a117db22381183b66b8db28150330043484291d594c305f28e51b75e1de9",
+    "cpp/game/board.cpp": "be025baab7c233b762d564d8fc1bf65dc9c02d6136cf3ec35e76fa740212e08f",
+    "cpp/game/boardhistory.cpp": "843a899296c912c408ae8d1ee770913f8c2cfcce08886e664db21fdfeb812f61",
+    "cpp/game/rules.cpp": "a105849da0d7fc6d2045e922662c7e3cc6f4de7ce195db3711750b1b9fa6eebb",
+    "cpp/neuralnet/nninputs.cpp": "6e72d3f76ead28407d5f15b380b6dd5660fe2013aaf80026f109910e761ac05f",
+    "cpp/neuralnet/nninputs.h": "6c476d06a16bf357fd2fff33e4e75b0581938e665dcd02d7f851a5f84a890055",
+    "cpp/game/board.h": "cd56198003c3a62f02477ca37a08b2479398c03b5a23df75c31d04b6e5d5565e",
+    "cpp/game/boardhistory.h": "dcab2e12d7eebd71fc0e712d9bb74eacb562b1e665af5ce54db629421bd4e620",
+    "cpp/game/rules.h": "354f27ab9c0d22cabdeca7114f944d04545a9caa2bdc606705576fdb1e667371",
+    "cpp/game/gamelogic.h": "f159dd43f9954f1b064f918ab3d587dafa0e96f85f23c943334facd25319a893"
+  },
+  "adapter_sha256": "1656e448b4004cb134bf04b689626c8cccbd068cbd6e0d2b99b0c0ad4a381938",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.0.123.102)",
+  "scope": "unchanged scoring0 stage1 legality, NONE post-move terminal and V201 input; minimal board/history adapter, no network or source state evolution; no-moves uses forced-pass equivalence"
+}
