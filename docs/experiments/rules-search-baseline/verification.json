@@ -1,0 +1,40 @@
+{
+  "schema": "jungle-engine-independent-verification-v1",
+  "result_sha256": "8883ad0e15d7edf594a9de7752d8dfb3d3aab9e0eba4702212d3f21e13ddb9d7",
+  "games_checked": 24,
+  "complete": true,
+  "turns_checked": 5684,
+  "pv_moves_checked": 10680,
+  "total_nodes": 1085221,
+  "depth_counts": {
+    "2": 4949,
+    "1": 685,
+    "3": 50
+  },
+  "board_side_repeats": 3741,
+  "avoidable_immediate_den": 0,
+  "tactical_rows_checked": 72,
+  "sufficient_depth_solutions": 60,
+  "max_minimax_score_error": 0.0,
+  "paired_results": {
+    "handcrafted / f1-h64-hard": {
+      "handcrafted": 1,
+      "games": 8,
+      "draw": 7
+    },
+    "handcrafted / f1-h64-soft": {
+      "f1-h64-soft": 1,
+      "games": 8,
+      "handcrafted": 6,
+      "draw": 1
+    },
+    "f1-h64-hard / f1-h64-soft": {
+      "draw": 7,
+      "games": 8,
+      "f1-h64-soft": 1
+    }
+  },
+  "new_training": false,
+  "old_e_opened": false,
+  "scope": "all-target independent rules/replay/adjudication/PV; exhaustive tactical minimax, descriptive paired-game counts only"
+}

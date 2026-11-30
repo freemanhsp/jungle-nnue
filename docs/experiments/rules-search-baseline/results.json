@@ -1,0 +1,3691 @@
+{
+  "schema": "jungle-rules-search-result-v1",
+  "created_utc": "2026-11-30T16:13:31.775538+00:00",
+  "git_head": "28526e92b799da6e188231414599b362eca11006",
+  "protocol_path": "configs/experiments/rules-search-baseline-v1.json",
+  "protocol_sha256": "d58d7a682fa76cbdf60e4e06646bb3125047635d6d207fc937147600fb1b895d",
+  "protocol": {
+    "schema": "jungle-rules-search-diagnostic-v1",
+    "rules": {
+      "schema": "jungle-scoring0-draw-none-v1",
+      "max_plies": 400,
+      "max_no_capture": 200
+    },
+    "freeze": "docs/experiments/supervision-feature-study/frozen-models.json",
+    "models": [
+      {
+        "condition": "presence-h64-soft",
+        "seed": 1729,
+        "spec": {
+          "input": "presence",
+          "hidden": 64,
+          "schema": "jungle-f1-piece-square-context-v1"
+        },
+        "selected_step": 1536,
+        "checkpoint": "artifacts/runs/paired-supervision/v2/presence-h64-soft-seed1729/selected.pt",
+        "sha256": "611df6f5fded0fa5d4611ca8c2b145ebabece5ae2119a6eb4e9c1c7766cb6fbb",
+        "bytes": 17764,
+        "trial_result_sha256": "aa9ec6ca45b3a9c77334820ab76a124454e66400a92a29f0e07f689beebf8cbf"
+      },
+      {
+        "condition": "f1-h64-hard",
+        "seed": 1729,
+        "spec": {
+          "input": "full",
+          "hidden": 64,
+          "schema": "jungle-f1-piece-square-context-v1"
+        },
+        "selected_step": 88,
+        "checkpoint": "artifacts/runs/paired-supervision/v2/f1-h64-hard-seed1729/selected.pt",
+        "sha256": "35032466466a070388d7fbff8315dbb3b88885cf4f47a2645b7ed10ddd84ea51",
+        "bytes": 271716,
+        "trial_result_sha256": "b4d335ddc33afb5a84b8e4b9b85d12c255e806747ea5f63f21304e9abc374524"
+      },
+      {
+        "condition": "f1-h64-soft",
+        "seed": 1729,
+        "spec": {
+          "input": "full",
+          "hidden": 64,
+          "schema": "jungle-f1-piece-square-context-v1"
+        },
+        "selected_step": 2048,
+        "checkpoint": "artifacts/runs/paired-supervision/v2/f1-h64-soft-seed1729/selected.pt",
+        "sha256": "7d6d489de060314a5c51b14805d96af1f4a6865412e416978cfdbf180f2dfc1f",
+        "bytes": 271716,
+        "trial_result_sha256": "8a8540a590327086156b87c51938fa31f5b4d97f7e68214897a77d9debd7f633"
+      }
+    ],
+    "cases": [
+      {
+        "id": "enter-den",
+        "position": {
+          "schema": "jungle-position-v1",
+          "board": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -7,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "side": 1,
+          "ply": 0,
+          "no_capture": 0,
+          "rules": {
+            "schema": "jungle-scoring0-draw-none-v1",
+            "max_plies": 400,
+            "max_no_capture": 200
+          }
+        },
+        "best_moves": [
+          [
+            10,
+            3
+          ]
+        ],
+        "required_depth": 1
+      },
+      {
+        "id": "defend-den",
+        "position": {
+          "schema": "jungle-position-v1",
+          "board": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -7,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "side": 1,
+          "ply": 0,
+          "no_capture": 0,
+          "rules": {
+            "schema": "jungle-scoring0-draw-none-v1",
+            "max_plies": 400,
+            "max_no_capture": 200
+          }
+        },
+        "best_moves": [
+          [
+            51,
+            52
+          ]
+        ],
+        "required_depth": 2
+      },
+      {
+        "id": "rat-last-elephant",
+        "position": {
+          "schema": "jungle-position-v1",
+          "board": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            -8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "side": 1,
+          "ply": 0,
+          "no_capture": 0,
+          "rules": {
+            "schema": "jungle-scoring0-draw-none-v1",
+            "max_plies": 400,
+            "max_no_capture": 200
+          }
+        },
+        "best_moves": [
+          [
+            8,
+            9
+          ]
+        ],
+        "required_depth": 1
+      },
+      {
+        "id": "tiger-jump-last-piece",
+        "position": {
+          "schema": "jungle-position-v1",
+          "board": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0,
+            -2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "side": 1,
+          "ply": 0,
+          "no_capture": 0,
+          "rules": {
+            "schema": "jungle-scoring0-draw-none-v1",
+            "max_plies": 400,
+            "max_no_capture": 200
+          }
+        },
+        "best_moves": [
+          [
+            21,
+            24
+          ]
+        ],
+        "required_depth": 1
+      },
+      {
+        "id": "elephant-rat-own-trap",
+        "position": {
+          "schema": "jungle-position-v1",
+          "board": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            -1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "side": 1,
+          "ply": 0,
+          "no_capture": 0,
+          "rules": {
+            "schema": "jungle-scoring0-draw-none-v1",
+            "max_plies": 400,
+            "max_no_capture": 200
+          }
+        },
+        "best_moves": [
+          [
+            51,
+            52
+          ]
+        ],
+        "required_depth": 1
+      },
+      {
+        "id": "enter-den-in-three",
+        "position": {
+          "schema": "jungle-position-v1",
+          "board": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -8
+          ],
+          "side": 1,
+          "ply": 0,
+          "no_capture": 0,
+          "rules": {
+            "schema": "jungle-scoring0-draw-none-v1",
+            "max_plies": 400,
+            "max_no_capture": 200
+          }
+        },
+        "best_moves": [
+          [
+            17,
+            10
+          ]
+        ],
+        "required_depth": 3
+      }
+    ],
+    "tactical_depths": [
+      1,
+      2,
+      3
+    ],
+    "tactical_nodes": 2048,
+    "opening_lengths": [
+      0,
+      4,
+      8,
+      12
+    ],
+    "opening_seed": 31415,
+    "pairs": [
+      [
+        "handcrafted",
+        "f1-h64-hard"
+      ],
+      [
+        "handcrafted",
+        "f1-h64-soft"
+      ],
+      [
+        "f1-h64-hard",
+        "f1-h64-soft"
+      ]
+    ],
+    "search": {
+      "max_depth": 3,
+      "max_nodes": 192
+    },
+    "runtime_limit_seconds": 1800,
+    "max_artifact_bytes": 100000000,
+    "output": "artifacts/runs/rules-search-baseline/v1"
+  },
+  "code_sha256": {
+    "src/jungle_nnue/engine/__init__.py": "8f8a63ff4a6854fa5330587653d545c3e4b0885b31f899aaaa6c27964429df52",
+    "src/jungle_nnue/engine/context.py": "284374bad1671a9f7ec01411c4313ebe61a8eed2cc71e152e2df73ddfa92835d",
+    "src/jungle_nnue/engine/diagnostic.py": "b6187d8770923a35cb8097cd6c1034e4a9cb4638f90838f6811a001103b4e399",
+    "src/jungle_nnue/engine/evaluation.py": "987cdf5e2ee6222f86c4e0a9fb66909266a21b5557bce4922feaa7b17c487644",
+    "src/jungle_nnue/engine/export.py": "66db3b66f3231712592b12f104504531183f2bf51fce6af5b536a8d9287405f6",
+    "src/jungle_nnue/engine/game.py": "b4e34d075167578213f9947e50e7ee73de5bb6f4a17454143f1e011acdb4e29f",
+    "src/jungle_nnue/engine/reference_check.py": "ad58b7f6c3389a577171895bc67ab7efdb22901491576dc7c9a8290589f42d00",
+    "src/jungle_nnue/engine/rules.py": "b179ee76f99bd20749524ec0c9b9381ebdc22391505c7d2060804ded26ac27f3",
+    "src/jungle_nnue/engine/search.py": "6253f5c55a403a03333a2d365eef0af39dae7160aba17dcd845184ae8b08ec7b",
+    "src/jungle_nnue/engine/verification.py": "f4e57f0f89f5834ac54542c73838b6acbe2c4999fde2642e655f393071c7f602",
+    "src/jungle_nnue/captures.py": "04b9effaa37cabd04f7405c12352a3c69a3dc1d5205ff0faa94fd4bb6f29c2c4",
+    "src/jungle_nnue/features.py": "275e2e97a961d0ec1183c4af641ef06850a2970ddec4e33ee2a1874fba5cf633",
+    "src/jungle_nnue/inference.py": "85519c6c8e205601640dad5e07cf6865a52a3affd046c5971632e925adedf04f",
+    "scripts/run_engine_diagnostic.py": "cc52c5d349893b366c523b752592ecc4c5338a89072a1f1c5904cf65888324f3",
+    "scripts/verify_engine_diagnostic.py": "b0d3cfb9fb2e2563f1493673fa00eacc9952bb3f1616ad19f4df37d6f0be026f"
+  },
+  "export_manifest_sha256": "798621d59dd82012f59ee83691d898fa76b85feb40fc8b1f54f905f1b9307226",
+  "handcrafted_schema": "jungle-handcrafted-rank-distance-v1",
+  "python": "3.12.10",
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "complete": true,
+  "tactics_path": "artifacts/runs/rules-search-baseline/v1/tactics.json",
+  "tactics_sha256": "10d2a5de90db7d3cf0f36082779d86b48b7effa34fedaf665cc9d377f0ee892b",
+  "tactics": [
+    {
+      "case": "enter-den",
+      "evaluator": "handcrafted",
+      "requested_depth": 1,
+      "expected_moves": [
+        [
+          10,
+          3
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          10,
+          3
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 6.71250163577497e-05,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            10,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "case": "enter-den",
+      "evaluator": "handcrafted",
+      "requested_depth": 2,
+      "expected_moves": [
+        [
+          10,
+          3
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          10,
+          3
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 4.0040991734713316e-05,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            10,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "case": "enter-den",
+      "evaluator": "handcrafted",
+      "requested_depth": 3,
+      "expected_moves": [
+        [
+          10,
+          3
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          10,
+          3
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 4.233402432873845e-05,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            10,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "case": "enter-den",
+      "evaluator": "presence-h64-soft",
+      "requested_depth": 1,
+      "expected_moves": [
+        [
+          10,
+          3
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          10,
+          3
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.00031087498064152896,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            10,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "case": "enter-den",
+      "evaluator": "presence-h64-soft",
+      "requested_depth": 2,
+      "expected_moves": [
+        [
+          10,
+          3
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          10,
+          3
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.00031141701037995517,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            10,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "case": "enter-den",
+      "evaluator": "presence-h64-soft",
+      "requested_depth": 3,
+      "expected_moves": [
+        [
+          10,
+          3
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          10,
+          3
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.0002025419962592423,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            10,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "case": "enter-den",
+      "evaluator": "f1-h64-hard",
+      "requested_depth": 1,
+      "expected_moves": [
+        [
+          10,
+          3
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          10,
+          3
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.0002100830024573952,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            10,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "case": "enter-den",
+      "evaluator": "f1-h64-hard",
+      "requested_depth": 2,
+      "expected_moves": [
+        [
+          10,
+          3
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          10,
+          3
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.00019587500719353557,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            10,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "case": "enter-den",
+      "evaluator": "f1-h64-hard",
+      "requested_depth": 3,
+      "expected_moves": [
+        [
+          10,
+          3
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          10,
+          3
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.0001949580037035048,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            10,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "case": "enter-den",
+      "evaluator": "f1-h64-soft",
+      "requested_depth": 1,
+      "expected_moves": [
+        [
+          10,
+          3
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          10,
+          3
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.00019625001004897058,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            10,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "case": "enter-den",
+      "evaluator": "f1-h64-soft",
+      "requested_depth": 2,
+      "expected_moves": [
+        [
+          10,
+          3
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          10,
+          3
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.00019449999672360718,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            10,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "case": "enter-den",
+      "evaluator": "f1-h64-soft",
+      "requested_depth": 3,
+      "expected_moves": [
+        [
+          10,
+          3
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          10,
+          3
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.0002324579982087016,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            10,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "case": "defend-den",
+      "evaluator": "handcrafted",
+      "requested_depth": 1,
+      "expected_moves": [
+        [
+          51,
+          52
+        ]
+      ],
+      "required_depth": 2,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": -0.2974016099781538,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 4,
+        "seconds": 5.7792000006884336e-05,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            51,
+            52
+          ]
+        ]
+      }
+    },
+    {
+      "case": "defend-den",
+      "evaluator": "handcrafted",
+      "requested_depth": 2,
+      "expected_moves": [
+        [
+          51,
+          52
+        ]
+      ],
+      "required_depth": 2,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": -0.3034665106025228,
+        "completed_depth": 2,
+        "nodes": 15,
+        "evaluations": 6,
+        "seconds": 0.00010237499373033643,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            51,
+            52
+          ],
+          [
+            6,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "case": "defend-den",
+      "evaluator": "handcrafted",
+      "requested_depth": 3,
+      "expected_moves": [
+        [
+          51,
+          52
+        ]
+      ],
+      "required_depth": 2,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": -0.2974016099781538,
+        "completed_depth": 3,
+        "nodes": 29,
+        "evaluations": 10,
+        "seconds": 0.0001683750015217811,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            51,
+            52
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            52,
+            45
+          ]
+        ]
+      }
+    },
+    {
+      "case": "defend-den",
+      "evaluator": "presence-h64-soft",
+      "requested_depth": 1,
+      "expected_moves": [
+        [
+          51,
+          52
+        ]
+      ],
+      "required_depth": 2,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": -0.5521232399160595,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 4,
+        "seconds": 0.00026887498097494245,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            51,
+            52
+          ]
+        ]
+      }
+    },
+    {
+      "case": "defend-den",
+      "evaluator": "presence-h64-soft",
+      "requested_depth": 2,
+      "expected_moves": [
+        [
+          51,
+          52
+        ]
+      ],
+      "required_depth": 2,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": -0.7910598315349481,
+        "completed_depth": 2,
+        "nodes": 15,
+        "evaluations": 6,
+        "seconds": 0.00042758299969136715,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            51,
+            52
+          ],
+          [
+            6,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "case": "defend-den",
+      "evaluator": "presence-h64-soft",
+      "requested_depth": 3,
+      "expected_moves": [
+        [
+          51,
+          52
+        ]
+      ],
+      "required_depth": 2,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": -0.551253381765884,
+        "completed_depth": 3,
+        "nodes": 29,
+        "evaluations": 10,
+        "seconds": 0.0007300410070456564,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            51,
+            52
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            52,
+            45
+          ]
+        ]
+      }
+    },
+    {
+      "case": "defend-den",
+      "evaluator": "f1-h64-hard",
+      "requested_depth": 1,
+      "expected_moves": [
+        [
+          51,
+          52
+        ]
+      ],
+      "required_depth": 2,
+      "matches_expected": false,
+      "search": {
+        "move": [
+          51,
+          50
+        ],
+        "value": 0.11210963404394225,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 4,
+        "seconds": 0.0002948750043287873,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            51,
+            50
+          ]
+        ]
+      }
+    },
+    {
+      "case": "defend-den",
+      "evaluator": "f1-h64-hard",
+      "requested_depth": 2,
+      "expected_moves": [
+        [
+          51,
+          52
+        ]
+      ],
+      "required_depth": 2,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": -0.07411736837446486,
+        "completed_depth": 2,
+        "nodes": 15,
+        "evaluations": 6,
+        "seconds": 0.00042908400064334273,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            51,
+            52
+          ],
+          [
+            6,
+            13
+          ]
+        ]
+      }
+    },
+    {
+      "case": "defend-den",
+      "evaluator": "f1-h64-hard",
+      "requested_depth": 3,
+      "expected_moves": [
+        [
+          51,
+          52
+        ]
+      ],
+      "required_depth": 2,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": 0.061951493568253135,
+        "completed_depth": 3,
+        "nodes": 31,
+        "evaluations": 12,
+        "seconds": 0.000844082998810336,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            51,
+            52
+          ],
+          [
+            6,
+            13
+          ],
+          [
+            52,
+            45
+          ]
+        ]
+      }
+    },
+    {
+      "case": "defend-den",
+      "evaluator": "f1-h64-soft",
+      "requested_depth": 1,
+      "expected_moves": [
+        [
+          51,
+          52
+        ]
+      ],
+      "required_depth": 2,
+      "matches_expected": false,
+      "search": {
+        "move": [
+          51,
+          50
+        ],
+        "value": -0.3342668821662288,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 4,
+        "seconds": 0.0002651250106282532,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            51,
+            50
+          ]
+        ]
+      }
+    },
+    {
+      "case": "defend-den",
+      "evaluator": "f1-h64-soft",
+      "requested_depth": 2,
+      "expected_moves": [
+        [
+          51,
+          52
+        ]
+      ],
+      "required_depth": 2,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": -0.5360292252554352,
+        "completed_depth": 2,
+        "nodes": 15,
+        "evaluations": 6,
+        "seconds": 0.0004231249913573265,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            51,
+            52
+          ],
+          [
+            6,
+            13
+          ]
+        ]
+      }
+    },
+    {
+      "case": "defend-den",
+      "evaluator": "f1-h64-soft",
+      "requested_depth": 3,
+      "expected_moves": [
+        [
+          51,
+          52
+        ]
+      ],
+      "required_depth": 2,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": -0.7335022910008199,
+        "completed_depth": 3,
+        "nodes": 31,
+        "evaluations": 12,
+        "seconds": 0.0008432500180788338,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            51,
+            52
+          ],
+          [
+            6,
+            13
+          ],
+          [
+            52,
+            53
+          ]
+        ]
+      }
+    },
+    {
+      "case": "rat-last-elephant",
+      "evaluator": "handcrafted",
+      "requested_depth": 1,
+      "expected_moves": [
+        [
+          8,
+          9
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          8,
+          9
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 3.9166014175862074e-05,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            8,
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "case": "rat-last-elephant",
+      "evaluator": "handcrafted",
+      "requested_depth": 2,
+      "expected_moves": [
+        [
+          8,
+          9
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          8,
+          9
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 3.6250014090910554e-05,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            8,
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "case": "rat-last-elephant",
+      "evaluator": "handcrafted",
+      "requested_depth": 3,
+      "expected_moves": [
+        [
+          8,
+          9
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          8,
+          9
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 3.554098657332361e-05,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            8,
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "case": "rat-last-elephant",
+      "evaluator": "presence-h64-soft",
+      "requested_depth": 1,
+      "expected_moves": [
+        [
+          8,
+          9
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          8,
+          9
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.00022449999232776463,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            8,
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "case": "rat-last-elephant",
+      "evaluator": "presence-h64-soft",
+      "requested_depth": 2,
+      "expected_moves": [
+        [
+          8,
+          9
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          8,
+          9
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.00019870899268426,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            8,
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "case": "rat-last-elephant",
+      "evaluator": "presence-h64-soft",
+      "requested_depth": 3,
+      "expected_moves": [
+        [
+          8,
+          9
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          8,
+          9
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.00019854199490509927,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            8,
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "case": "rat-last-elephant",
+      "evaluator": "f1-h64-hard",
+      "requested_depth": 1,
+      "expected_moves": [
+        [
+          8,
+          9
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          8,
+          9
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.00019774999236688018,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            8,
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "case": "rat-last-elephant",
+      "evaluator": "f1-h64-hard",
+      "requested_depth": 2,
+      "expected_moves": [
+        [
+          8,
+          9
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          8,
+          9
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.00021412500063888729,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            8,
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "case": "rat-last-elephant",
+      "evaluator": "f1-h64-hard",
+      "requested_depth": 3,
+      "expected_moves": [
+        [
+          8,
+          9
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          8,
+          9
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.0002217079745605588,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            8,
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "case": "rat-last-elephant",
+      "evaluator": "f1-h64-soft",
+      "requested_depth": 1,
+      "expected_moves": [
+        [
+          8,
+          9
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          8,
+          9
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.00019975000759586692,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            8,
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "case": "rat-last-elephant",
+      "evaluator": "f1-h64-soft",
+      "requested_depth": 2,
+      "expected_moves": [
+        [
+          8,
+          9
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          8,
+          9
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.0002097910037264228,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            8,
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "case": "rat-last-elephant",
+      "evaluator": "f1-h64-soft",
+      "requested_depth": 3,
+      "expected_moves": [
+        [
+          8,
+          9
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          8,
+          9
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.00022616700152866542,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            8,
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "case": "tiger-jump-last-piece",
+      "evaluator": "handcrafted",
+      "requested_depth": 1,
+      "expected_moves": [
+        [
+          21,
+          24
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          21,
+          24
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 4,
+        "evaluations": 2,
+        "seconds": 3.3334014005959034e-05,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            21,
+            24
+          ]
+        ]
+      }
+    },
+    {
+      "case": "tiger-jump-last-piece",
+      "evaluator": "handcrafted",
+      "requested_depth": 2,
+      "expected_moves": [
+        [
+          21,
+          24
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          21,
+          24
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 4,
+        "evaluations": 2,
+        "seconds": 2.762500662356615e-05,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            21,
+            24
+          ]
+        ]
+      }
+    },
+    {
+      "case": "tiger-jump-last-piece",
+      "evaluator": "handcrafted",
+      "requested_depth": 3,
+      "expected_moves": [
+        [
+          21,
+          24
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          21,
+          24
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 4,
+        "evaluations": 2,
+        "seconds": 2.629202208481729e-05,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            21,
+            24
+          ]
+        ]
+      }
+    },
+    {
+      "case": "tiger-jump-last-piece",
+      "evaluator": "presence-h64-soft",
+      "requested_depth": 1,
+      "expected_moves": [
+        [
+          21,
+          24
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          21,
+          24
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 4,
+        "evaluations": 2,
+        "seconds": 0.00016262501594610512,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            21,
+            24
+          ]
+        ]
+      }
+    },
+    {
+      "case": "tiger-jump-last-piece",
+      "evaluator": "presence-h64-soft",
+      "requested_depth": 2,
+      "expected_moves": [
+        [
+          21,
+          24
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          21,
+          24
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 4,
+        "evaluations": 2,
+        "seconds": 0.000155624991748482,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            21,
+            24
+          ]
+        ]
+      }
+    },
+    {
+      "case": "tiger-jump-last-piece",
+      "evaluator": "presence-h64-soft",
+      "requested_depth": 3,
+      "expected_moves": [
+        [
+          21,
+          24
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          21,
+          24
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 4,
+        "evaluations": 2,
+        "seconds": 0.0001543340040370822,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            21,
+            24
+          ]
+        ]
+      }
+    },
+    {
+      "case": "tiger-jump-last-piece",
+      "evaluator": "f1-h64-hard",
+      "requested_depth": 1,
+      "expected_moves": [
+        [
+          21,
+          24
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          21,
+          24
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 4,
+        "evaluations": 2,
+        "seconds": 0.00021100000594742596,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            21,
+            24
+          ]
+        ]
+      }
+    },
+    {
+      "case": "tiger-jump-last-piece",
+      "evaluator": "f1-h64-hard",
+      "requested_depth": 2,
+      "expected_moves": [
+        [
+          21,
+          24
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          21,
+          24
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 4,
+        "evaluations": 2,
+        "seconds": 0.00021620799088850617,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            21,
+            24
+          ]
+        ]
+      }
+    },
+    {
+      "case": "tiger-jump-last-piece",
+      "evaluator": "f1-h64-hard",
+      "requested_depth": 3,
+      "expected_moves": [
+        [
+          21,
+          24
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          21,
+          24
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 4,
+        "evaluations": 2,
+        "seconds": 0.00019925000378862023,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            21,
+            24
+          ]
+        ]
+      }
+    },
+    {
+      "case": "tiger-jump-last-piece",
+      "evaluator": "f1-h64-soft",
+      "requested_depth": 1,
+      "expected_moves": [
+        [
+          21,
+          24
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          21,
+          24
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 4,
+        "evaluations": 2,
+        "seconds": 0.0001803330087568611,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            21,
+            24
+          ]
+        ]
+      }
+    },
+    {
+      "case": "tiger-jump-last-piece",
+      "evaluator": "f1-h64-soft",
+      "requested_depth": 2,
+      "expected_moves": [
+        [
+          21,
+          24
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          21,
+          24
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 4,
+        "evaluations": 2,
+        "seconds": 0.0001747499918565154,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            21,
+            24
+          ]
+        ]
+      }
+    },
+    {
+      "case": "tiger-jump-last-piece",
+      "evaluator": "f1-h64-soft",
+      "requested_depth": 3,
+      "expected_moves": [
+        [
+          21,
+          24
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          21,
+          24
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 4,
+        "evaluations": 2,
+        "seconds": 0.00019016599981114268,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            21,
+            24
+          ]
+        ]
+      }
+    },
+    {
+      "case": "elephant-rat-own-trap",
+      "evaluator": "handcrafted",
+      "requested_depth": 1,
+      "expected_moves": [
+        [
+          51,
+          52
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 5.354202585294843e-05,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            51,
+            52
+          ]
+        ]
+      }
+    },
+    {
+      "case": "elephant-rat-own-trap",
+      "evaluator": "handcrafted",
+      "requested_depth": 2,
+      "expected_moves": [
+        [
+          51,
+          52
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 4.470898420549929e-05,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            51,
+            52
+          ]
+        ]
+      }
+    },
+    {
+      "case": "elephant-rat-own-trap",
+      "evaluator": "handcrafted",
+      "requested_depth": 3,
+      "expected_moves": [
+        [
+          51,
+          52
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 4.208300379104912e-05,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            51,
+            52
+          ]
+        ]
+      }
+    },
+    {
+      "case": "elephant-rat-own-trap",
+      "evaluator": "presence-h64-soft",
+      "requested_depth": 1,
+      "expected_moves": [
+        [
+          51,
+          52
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.0012323330156505108,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            51,
+            52
+          ]
+        ]
+      }
+    },
+    {
+      "case": "elephant-rat-own-trap",
+      "evaluator": "presence-h64-soft",
+      "requested_depth": 2,
+      "expected_moves": [
+        [
+          51,
+          52
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.00024412499624304473,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            51,
+            52
+          ]
+        ]
+      }
+    },
+    {
+      "case": "elephant-rat-own-trap",
+      "evaluator": "presence-h64-soft",
+      "requested_depth": 3,
+      "expected_moves": [
+        [
+          51,
+          52
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.00022958300542086363,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            51,
+            52
+          ]
+        ]
+      }
+    },
+    {
+      "case": "elephant-rat-own-trap",
+      "evaluator": "f1-h64-hard",
+      "requested_depth": 1,
+      "expected_moves": [
+        [
+          51,
+          52
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.0002431670145597309,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            51,
+            52
+          ]
+        ]
+      }
+    },
+    {
+      "case": "elephant-rat-own-trap",
+      "evaluator": "f1-h64-hard",
+      "requested_depth": 2,
+      "expected_moves": [
+        [
+          51,
+          52
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.00022808299399912357,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            51,
+            52
+          ]
+        ]
+      }
+    },
+    {
+      "case": "elephant-rat-own-trap",
+      "evaluator": "f1-h64-hard",
+      "requested_depth": 3,
+      "expected_moves": [
+        [
+          51,
+          52
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.00023670800146646798,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            51,
+            52
+          ]
+        ]
+      }
+    },
+    {
+      "case": "elephant-rat-own-trap",
+      "evaluator": "f1-h64-soft",
+      "requested_depth": 1,
+      "expected_moves": [
+        [
+          51,
+          52
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.00024091600789688528,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            51,
+            52
+          ]
+        ]
+      }
+    },
+    {
+      "case": "elephant-rat-own-trap",
+      "evaluator": "f1-h64-soft",
+      "requested_depth": 2,
+      "expected_moves": [
+        [
+          51,
+          52
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.00022712501231580973,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            51,
+            52
+          ]
+        ]
+      }
+    },
+    {
+      "case": "elephant-rat-own-trap",
+      "evaluator": "f1-h64-soft",
+      "requested_depth": 3,
+      "expected_moves": [
+        [
+          51,
+          52
+        ]
+      ],
+      "required_depth": 1,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": 9999.0,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 3,
+        "seconds": 0.00022687501041218638,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            51,
+            52
+          ]
+        ]
+      }
+    },
+    {
+      "case": "enter-den-in-three",
+      "evaluator": "handcrafted",
+      "requested_depth": 1,
+      "expected_moves": [
+        [
+          17,
+          10
+        ]
+      ],
+      "required_depth": 3,
+      "matches_expected": false,
+      "search": {
+        "move": [
+          17,
+          16
+        ],
+        "value": -0.3799489622552249,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 4,
+        "seconds": 3.866699989885092e-05,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            17,
+            16
+          ]
+        ]
+      }
+    },
+    {
+      "case": "enter-den-in-three",
+      "evaluator": "handcrafted",
+      "requested_depth": 2,
+      "expected_moves": [
+        [
+          17,
+          10
+        ]
+      ],
+      "required_depth": 3,
+      "matches_expected": false,
+      "search": {
+        "move": [
+          17,
+          16
+        ],
+        "value": -0.38563872440840596,
+        "completed_depth": 2,
+        "nodes": 18,
+        "evaluations": 12,
+        "seconds": 0.00012199999764561653,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            17,
+            16
+          ],
+          [
+            62,
+            61
+          ]
+        ]
+      }
+    },
+    {
+      "case": "enter-den-in-three",
+      "evaluator": "handcrafted",
+      "requested_depth": 3,
+      "expected_moves": [
+        [
+          17,
+          10
+        ]
+      ],
+      "required_depth": 3,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          17,
+          10
+        ],
+        "value": 9997.0,
+        "completed_depth": 3,
+        "nodes": 41,
+        "evaluations": 23,
+        "seconds": 0.0002649999805726111,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            17,
+            10
+          ],
+          [
+            62,
+            55
+          ],
+          [
+            10,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "case": "enter-den-in-three",
+      "evaluator": "presence-h64-soft",
+      "requested_depth": 1,
+      "expected_moves": [
+        [
+          17,
+          10
+        ]
+      ],
+      "required_depth": 3,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          17,
+          10
+        ],
+        "value": -0.7079045699378166,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 4,
+        "seconds": 0.0003004999889526516,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            17,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "case": "enter-den-in-three",
+      "evaluator": "presence-h64-soft",
+      "requested_depth": 2,
+      "expected_moves": [
+        [
+          17,
+          10
+        ]
+      ],
+      "required_depth": 3,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          17,
+          10
+        ],
+        "value": -0.6102807574393132,
+        "completed_depth": 2,
+        "nodes": 15,
+        "evaluations": 9,
+        "seconds": 0.0006733330083079636,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            17,
+            10
+          ],
+          [
+            62,
+            55
+          ]
+        ]
+      }
+    },
+    {
+      "case": "enter-den-in-three",
+      "evaluator": "presence-h64-soft",
+      "requested_depth": 3,
+      "expected_moves": [
+        [
+          17,
+          10
+        ]
+      ],
+      "required_depth": 3,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          17,
+          10
+        ],
+        "value": 9997.0,
+        "completed_depth": 3,
+        "nodes": 38,
+        "evaluations": 20,
+        "seconds": 0.0017021670064423233,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            17,
+            10
+          ],
+          [
+            62,
+            55
+          ],
+          [
+            10,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "case": "enter-den-in-three",
+      "evaluator": "f1-h64-hard",
+      "requested_depth": 1,
+      "expected_moves": [
+        [
+          17,
+          10
+        ]
+      ],
+      "required_depth": 3,
+      "matches_expected": false,
+      "search": {
+        "move": [
+          17,
+          24
+        ],
+        "value": 0.24801008946398145,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 4,
+        "seconds": 0.0003195000172127038,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            17,
+            24
+          ]
+        ]
+      }
+    },
+    {
+      "case": "enter-den-in-three",
+      "evaluator": "f1-h64-hard",
+      "requested_depth": 2,
+      "expected_moves": [
+        [
+          17,
+          10
+        ]
+      ],
+      "required_depth": 3,
+      "matches_expected": false,
+      "search": {
+        "move": [
+          17,
+          16
+        ],
+        "value": -0.11812340364281992,
+        "completed_depth": 2,
+        "nodes": 16,
+        "evaluations": 10,
+        "seconds": 0.0008372919983230531,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            17,
+            16
+          ],
+          [
+            62,
+            55
+          ]
+        ]
+      }
+    },
+    {
+      "case": "enter-den-in-three",
+      "evaluator": "f1-h64-hard",
+      "requested_depth": 3,
+      "expected_moves": [
+        [
+          17,
+          10
+        ]
+      ],
+      "required_depth": 3,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          17,
+          10
+        ],
+        "value": 9997.0,
+        "completed_depth": 3,
+        "nodes": 39,
+        "evaluations": 21,
+        "seconds": 0.00145795798744075,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            17,
+            10
+          ],
+          [
+            62,
+            55
+          ],
+          [
+            10,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "case": "enter-den-in-three",
+      "evaluator": "f1-h64-soft",
+      "requested_depth": 1,
+      "expected_moves": [
+        [
+          17,
+          10
+        ]
+      ],
+      "required_depth": 3,
+      "matches_expected": false,
+      "search": {
+        "move": [
+          17,
+          18
+        ],
+        "value": -0.12852990831276517,
+        "completed_depth": 1,
+        "nodes": 5,
+        "evaluations": 4,
+        "seconds": 0.00037724999128840864,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            17,
+            18
+          ]
+        ]
+      }
+    },
+    {
+      "case": "enter-den-in-three",
+      "evaluator": "f1-h64-soft",
+      "requested_depth": 2,
+      "expected_moves": [
+        [
+          17,
+          10
+        ]
+      ],
+      "required_depth": 3,
+      "matches_expected": false,
+      "search": {
+        "move": [
+          17,
+          16
+        ],
+        "value": -0.4611204211811655,
+        "completed_depth": 2,
+        "nodes": 16,
+        "evaluations": 10,
+        "seconds": 0.0007692500075791031,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            17,
+            16
+          ],
+          [
+            62,
+            61
+          ]
+        ]
+      }
+    },
+    {
+      "case": "enter-den-in-three",
+      "evaluator": "f1-h64-soft",
+      "requested_depth": 3,
+      "expected_moves": [
+        [
+          17,
+          10
+        ]
+      ],
+      "required_depth": 3,
+      "matches_expected": true,
+      "search": {
+        "move": [
+          17,
+          10
+        ],
+        "value": 9997.0,
+        "completed_depth": 3,
+        "nodes": 39,
+        "evaluations": 21,
+        "seconds": 0.0016027500096242875,
+        "stop_reason": "proven_win",
+        "pv": [
+          [
+            17,
+            10
+          ],
+          [
+            62,
+            55
+          ],
+          [
+            10,
+            3
+          ]
+        ]
+      }
+    }
+  ],
+  "openings_path": "artifacts/runs/rules-search-baseline/v1/openings.json",
+  "openings_sha256": "805259da5a5c119b9f830814d5136f378ebccfcee5f0a53ae63d035ec624c5bc",
+  "games": [
+    {
+      "id": "pair0-opening0-swap0",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair0-opening0-swap0.json",
+      "sha256": "18f969099d5efa47513c9b5df833ab5013293298286aa41bbbdeb4e1eb160db9",
+      "black": "handcrafted",
+      "white": "f1-h64-hard",
+      "pair": [
+        "handcrafted",
+        "f1-h64-hard"
+      ],
+      "opening_index": 0,
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "plies_played": 99,
+      "nodes": 18697,
+      "seconds": 0.9617160407651681,
+      "completed_depth_counts": {
+        "2": 94,
+        "1": 2,
+        "3": 3
+      },
+      "board_side_repeats": 0,
+      "avoidable_immediate_den": 0
+    },
+    {
+      "id": "pair0-opening0-swap1",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair0-opening0-swap1.json",
+      "sha256": "189da5623403f4f9d0a63e3b320ca2a6902215b538c5ba2b953dd5bbdd2224b3",
+      "black": "f1-h64-hard",
+      "white": "handcrafted",
+      "pair": [
+        "handcrafted",
+        "f1-h64-hard"
+      ],
+      "opening_index": 0,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "plies_played": 240,
+      "nodes": 45858,
+      "seconds": 2.429896407847991,
+      "completed_depth_counts": {
+        "2": 232,
+        "1": 6,
+        "3": 2
+      },
+      "board_side_repeats": 169,
+      "avoidable_immediate_den": 0
+    },
+    {
+      "id": "pair0-opening1-swap0",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair0-opening1-swap0.json",
+      "sha256": "ce00f27ff3aa073c35526078f30490ae2fbac8299beb9721b2cb90c7f320d22e",
+      "black": "handcrafted",
+      "white": "f1-h64-hard",
+      "pair": [
+        "handcrafted",
+        "f1-h64-hard"
+      ],
+      "opening_index": 1,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "plies_played": 269,
+      "nodes": 51443,
+      "seconds": 2.428389571956359,
+      "completed_depth_counts": {
+        "2": 267,
+        "3": 2
+      },
+      "board_side_repeats": 191,
+      "avoidable_immediate_den": 0
+    },
+    {
+      "id": "pair0-opening1-swap1",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair0-opening1-swap1.json",
+      "sha256": "f99add239185a64e513c70b7a6a0cf1bc617d13d707044ed619036e469a2b1fc",
+      "black": "f1-h64-hard",
+      "white": "handcrafted",
+      "pair": [
+        "handcrafted",
+        "f1-h64-hard"
+      ],
+      "opening_index": 1,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "plies_played": 262,
+      "nodes": 50063,
+      "seconds": 2.2889517578005325,
+      "completed_depth_counts": {
+        "2": 258,
+        "1": 2,
+        "3": 2
+      },
+      "board_side_repeats": 179,
+      "avoidable_immediate_den": 0
+    },
+    {
+      "id": "pair0-opening2-swap0",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair0-opening2-swap0.json",
+      "sha256": "f7168044fa8b8a8db4cd63466f9899304c3ec1e63a7361d7090915424596b7a4",
+      "black": "handcrafted",
+      "white": "f1-h64-hard",
+      "pair": [
+        "handcrafted",
+        "f1-h64-hard"
+      ],
+      "opening_index": 2,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "plies_played": 392,
+      "nodes": 74926,
+      "seconds": 3.275355845427839,
+      "completed_depth_counts": {
+        "2": 388,
+        "1": 1,
+        "3": 3
+      },
+      "board_side_repeats": 295,
+      "avoidable_immediate_den": 0
+    },
+    {
+      "id": "pair0-opening2-swap1",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair0-opening2-swap1.json",
+      "sha256": "8774a668f2e1cd40f21d1932ac00f0414ffa038c2f4c427f6cd986b18d0dd1cb",
+      "black": "f1-h64-hard",
+      "white": "handcrafted",
+      "pair": [
+        "handcrafted",
+        "f1-h64-hard"
+      ],
+      "opening_index": 2,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "plies_played": 274,
+      "nodes": 52365,
+      "seconds": 2.4353672958968673,
+      "completed_depth_counts": {
+        "2": 270,
+        "1": 2,
+        "3": 2
+      },
+      "board_side_repeats": 193,
+      "avoidable_immediate_den": 0
+    },
+    {
+      "id": "pair0-opening3-swap0",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair0-opening3-swap0.json",
+      "sha256": "511d0a6e7b5a2e7791b51f6f99cbc14a155d2411dc12ccd2e89b6ad985bf6d92",
+      "black": "handcrafted",
+      "white": "f1-h64-hard",
+      "pair": [
+        "handcrafted",
+        "f1-h64-hard"
+      ],
+      "opening_index": 3,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "plies_played": 388,
+      "nodes": 74101,
+      "seconds": 3.210261288768379,
+      "completed_depth_counts": {
+        "2": 383,
+        "3": 5
+      },
+      "board_side_repeats": 261,
+      "avoidable_immediate_den": 0
+    },
+    {
+      "id": "pair0-opening3-swap1",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair0-opening3-swap1.json",
+      "sha256": "24d9d7ba30fab4cc20be80e73a1c8a676320bd6a201d8677a4b2e665698b4486",
+      "black": "f1-h64-hard",
+      "white": "handcrafted",
+      "pair": [
+        "handcrafted",
+        "f1-h64-hard"
+      ],
+      "opening_index": 3,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "plies_played": 272,
+      "nodes": 51963,
+      "seconds": 2.3907164229021873,
+      "completed_depth_counts": {
+        "2": 270,
+        "3": 2
+      },
+      "board_side_repeats": 191,
+      "avoidable_immediate_den": 0
+    },
+    {
+      "id": "pair1-opening0-swap0",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening0-swap0.json",
+      "sha256": "4de90a41c473c888c400798ad22581b8f703355c7739862f4c0a0008c0c9edc5",
+      "black": "handcrafted",
+      "white": "f1-h64-soft",
+      "pair": [
+        "handcrafted",
+        "f1-h64-soft"
+      ],
+      "opening_index": 0,
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "plies_played": 100,
+      "nodes": 18959,
+      "seconds": 0.9571877102134749,
+      "completed_depth_counts": {
+        "2": 90,
+        "1": 9,
+        "3": 1
+      },
+      "board_side_repeats": 0,
+      "avoidable_immediate_den": 0
+    },
+    {
+      "id": "pair1-opening0-swap1",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening0-swap1.json",
+      "sha256": "d81d5c8ca4968ed75cb66a28618dfe967e88365d6ea08e991c3180107e359435",
+      "black": "f1-h64-soft",
+      "white": "handcrafted",
+      "pair": [
+        "handcrafted",
+        "f1-h64-soft"
+      ],
+      "opening_index": 0,
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "plies_played": 72,
+      "nodes": 13580,
+      "seconds": 0.706604798004264,
+      "completed_depth_counts": {
+        "2": 66,
+        "1": 5,
+        "3": 1
+      },
+      "board_side_repeats": 0,
+      "avoidable_immediate_den": 0
+    },
+    {
+      "id": "pair1-opening1-swap0",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap0.json",
+      "sha256": "d50d459f614b27feaaaf57d499477a715fed9d1fac9977160f057e846ab666d0",
+      "black": "handcrafted",
+      "white": "f1-h64-soft",
+      "pair": [
+        "handcrafted",
+        "f1-h64-soft"
+      ],
+      "opening_index": 1,
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "plies_played": 83,
+      "nodes": 15454,
+      "seconds": 0.6812232460069936,
+      "completed_depth_counts": {
+        "2": 73,
+        "1": 3,
+        "3": 7
+      },
+      "board_side_repeats": 0,
+      "avoidable_immediate_den": 0
+    },
+    {
+      "id": "pair1-opening1-swap1",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap1.json",
+      "sha256": "2d865b8022afea0d749e9e649b326e27812f6059a19bdf0671ca3f458d6c7b80",
+      "black": "f1-h64-soft",
+      "white": "handcrafted",
+      "pair": [
+        "handcrafted",
+        "f1-h64-soft"
+      ],
+      "opening_index": 1,
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "plies_played": 30,
+      "nodes": 5501,
+      "seconds": 0.2856110809079837,
+      "completed_depth_counts": {
+        "2": 24,
+        "1": 5,
+        "3": 1
+      },
+      "board_side_repeats": 0,
+      "avoidable_immediate_den": 0
+    },
+    {
+      "id": "pair1-opening2-swap0",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap0.json",
+      "sha256": "9561a5ef573e7d65046b2a9f570e137432d6aa03ac1533196af5a1398aa77e28",
+      "black": "handcrafted",
+      "white": "f1-h64-soft",
+      "pair": [
+        "handcrafted",
+        "f1-h64-soft"
+      ],
+      "opening_index": 2,
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "plies_played": 33,
+      "nodes": 6124,
+      "seconds": 0.3099791618587915,
+      "completed_depth_counts": {
+        "2": 26,
+        "1": 6,
+        "3": 1
+      },
+      "board_side_repeats": 0,
+      "avoidable_immediate_den": 0
+    },
+    {
+      "id": "pair1-opening2-swap1",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap1.json",
+      "sha256": "0e13cda1c5c08e93c9e1aa1c832944d41e5d14e51c026b1e536e4dd3ca911c2c",
+      "black": "f1-h64-soft",
+      "white": "handcrafted",
+      "pair": [
+        "handcrafted",
+        "f1-h64-soft"
+      ],
+      "opening_index": 2,
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "plies_played": 244,
+      "nodes": 46571,
+      "seconds": 2.21056649426464,
+      "completed_depth_counts": {
+        "2": 235,
+        "1": 8,
+        "3": 1
+      },
+      "board_side_repeats": 147,
+      "avoidable_immediate_den": 0
+    },
+    {
+      "id": "pair1-opening3-swap0",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening3-swap0.json",
+      "sha256": "9698fb03db2331891b4a682835aedfcdb9330ec6ffdc375ed4e288d9a858a379",
+      "black": "handcrafted",
+      "white": "f1-h64-soft",
+      "pair": [
+        "handcrafted",
+        "f1-h64-soft"
+      ],
+      "opening_index": 3,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "plies_played": 295,
+      "nodes": 56368,
+      "seconds": 2.4232083779061213,
+      "completed_depth_counts": {
+        "2": 280,
+        "1": 13,
+        "3": 2
+      },
+      "board_side_repeats": 175,
+      "avoidable_immediate_den": 0
+    },
+    {
+      "id": "pair1-opening3-swap1",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening3-swap1.json",
+      "sha256": "b7a47155839c2c4e8bd72db610ea1afa5baf3c7fa29ac3d88a32c5e9df32afad",
+      "black": "f1-h64-soft",
+      "white": "handcrafted",
+      "pair": [
+        "handcrafted",
+        "f1-h64-soft"
+      ],
+      "opening_index": 3,
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "plies_played": 36,
+      "nodes": 6653,
+      "seconds": 0.33712212395039387,
+      "completed_depth_counts": {
+        "2": 29,
+        "1": 6,
+        "3": 1
+      },
+      "board_side_repeats": 0,
+      "avoidable_immediate_den": 0
+    },
+    {
+      "id": "pair2-opening0-swap0",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair2-opening0-swap0.json",
+      "sha256": "1f0ec6b28de7005059ce7c5a77ed2dd4126263f35ec52ad6d1c17b4b9589eeff",
+      "black": "f1-h64-hard",
+      "white": "f1-h64-soft",
+      "pair": [
+        "f1-h64-hard",
+        "f1-h64-soft"
+      ],
+      "opening_index": 0,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "plies_played": 400,
+      "nodes": 76600,
+      "seconds": 6.609150128788315,
+      "completed_depth_counts": {
+        "2": 166,
+        "1": 232,
+        "3": 2
+      },
+      "board_side_repeats": 284,
+      "avoidable_immediate_den": 0
+    },
+    {
+      "id": "pair2-opening0-swap1",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair2-opening0-swap1.json",
+      "sha256": "ff1773478b85a67e1993e282b36e39b539da71d1e6327d81b45fc8afee2ee606",
+      "black": "f1-h64-soft",
+      "white": "f1-h64-hard",
+      "pair": [
+        "f1-h64-hard",
+        "f1-h64-soft"
+      ],
+      "opening_index": 0,
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "plies_played": 367,
+      "nodes": 70239,
+      "seconds": 5.870541954092914,
+      "completed_depth_counts": {
+        "2": 280,
+        "1": 86,
+        "3": 1
+      },
+      "board_side_repeats": 278,
+      "avoidable_immediate_den": 0
+    },
+    {
+      "id": "pair2-opening1-swap0",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair2-opening1-swap0.json",
+      "sha256": "6d00f691bc5cfdba2f51d7dfe9d25f4d77ce354626ed4f90f4dd44d88b63de4d",
+      "black": "f1-h64-hard",
+      "white": "f1-h64-soft",
+      "pair": [
+        "f1-h64-hard",
+        "f1-h64-soft"
+      ],
+      "opening_index": 1,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "plies_played": 196,
+      "nodes": 37442,
+      "seconds": 3.199330622999696,
+      "completed_depth_counts": {
+        "2": 98,
+        "1": 96,
+        "3": 2
+      },
+      "board_side_repeats": 149,
+      "avoidable_immediate_den": 0
+    },
+    {
+      "id": "pair2-opening1-swap1",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair2-opening1-swap1.json",
+      "sha256": "ba8832a5364b367da48f23336b9b2349ded1b80dd9ca53d3b7ce35edc02241e9",
+      "black": "f1-h64-soft",
+      "white": "f1-h64-hard",
+      "pair": [
+        "f1-h64-hard",
+        "f1-h64-soft"
+      ],
+      "opening_index": 1,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "plies_played": 350,
+      "nodes": 67050,
+      "seconds": 5.597648792114342,
+      "completed_depth_counts": {
+        "2": 294,
+        "1": 55,
+        "3": 1
+      },
+      "board_side_repeats": 269,
+      "avoidable_immediate_den": 0
+    },
+    {
+      "id": "pair2-opening2-swap0",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair2-opening2-swap0.json",
+      "sha256": "dd7c0e56f54c9c815e0e589ec3fe35233caf0cbfb832997fef0fe2d28bd48d8f",
+      "black": "f1-h64-hard",
+      "white": "f1-h64-soft",
+      "pair": [
+        "f1-h64-hard",
+        "f1-h64-soft"
+      ],
+      "opening_index": 2,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "plies_played": 192,
+      "nodes": 36639,
+      "seconds": 3.0872547501930967,
+      "completed_depth_counts": {
+        "2": 186,
+        "1": 4,
+        "3": 2
+      },
+      "board_side_repeats": 152,
+      "avoidable_immediate_den": 0
+    },
+    {
+      "id": "pair2-opening2-swap1",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair2-opening2-swap1.json",
+      "sha256": "382a20ae2afa1cc18b0a66c021138d4ad0cfbf98e1f0323221853cf7d9bbd019",
+      "black": "f1-h64-soft",
+      "white": "f1-h64-hard",
+      "pair": [
+        "f1-h64-hard",
+        "f1-h64-soft"
+      ],
+      "opening_index": 2,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "plies_played": 392,
+      "nodes": 75024,
+      "seconds": 6.158231992129004,
+      "completed_depth_counts": {
+        "2": 280,
+        "1": 110,
+        "3": 2
+      },
+      "board_side_repeats": 247,
+      "avoidable_immediate_den": 0
+    },
+    {
+      "id": "pair2-opening3-swap0",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair2-opening3-swap0.json",
+      "sha256": "914389758bd2c5cf19dd4238af71468161cb812e25b0e28b4448b47a7007c20b",
+      "black": "f1-h64-hard",
+      "white": "f1-h64-soft",
+      "pair": [
+        "f1-h64-hard",
+        "f1-h64-soft"
+      ],
+      "opening_index": 3,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "plies_played": 310,
+      "nodes": 59315,
+      "seconds": 4.878835466835881,
+      "completed_depth_counts": {
+        "2": 305,
+        "1": 3,
+        "3": 2
+      },
+      "board_side_repeats": 264,
+      "avoidable_immediate_den": 0
+    },
+    {
+      "id": "pair2-opening3-swap1",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair2-opening3-swap1.json",
+      "sha256": "8a2a85334f4e4d376cc17245e850382dc82e9e7898224376187cbd35da5ccd29",
+      "black": "f1-h64-soft",
+      "white": "f1-h64-hard",
+      "pair": [
+        "f1-h64-hard",
+        "f1-h64-soft"
+      ],
+      "opening_index": 3,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "plies_played": 388,
+      "nodes": 74286,
+      "seconds": 6.186362749198452,
+      "completed_depth_counts": {
+        "2": 355,
+        "1": 31,
+        "3": 2
+      },
+      "board_side_repeats": 297,
+      "avoidable_immediate_den": 0
+    }
+  ],
+  "throughput_probe": [
+    {
+      "evaluator": "handcrafted",
+      "move": [
+        42,
+        35
+      ],
+      "value": 0.0,
+      "completed_depth": 2,
+      "nodes": 192,
+      "evaluations": 137,
+      "seconds": 0.0045132910017855465,
+      "stop_reason": "node_budget",
+      "pv": [
+        [
+          42,
+          35
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "evaluator": "f1-h64-hard",
+      "move": [
+        42,
+        35
+      ],
+      "value": 0.27231682813439473,
+      "completed_depth": 2,
+      "nodes": 192,
+      "evaluations": 139,
+      "seconds": 0.014126666996162385,
+      "stop_reason": "node_budget",
+      "pv": [
+        [
+          42,
+          35
+        ],
+        [
+          0,
+          7
+        ]
+      ]
+    },
+    {
+      "evaluator": "f1-h64-soft",
+      "move": [
+        50,
+        43
+      ],
+      "value": 0.05693490995883367,
+      "completed_depth": 2,
+      "nodes": 192,
+      "evaluations": 163,
+      "seconds": 0.017807167023420334,
+      "stop_reason": "node_budget",
+      "pv": [
+        [
+          50,
+          43
+        ],
+        [
+          8,
+          15
+        ]
+      ]
+    }
+  ],
+  "total_seconds": 70.65198233298725,
+  "new_training": false,
+  "old_e_opened": false,
+  "scope": "development games, paired related openings, fixed node budget; no human/strong-engine or independent feature-strength claim",
+  "artifact_bytes": 4003278
+}
