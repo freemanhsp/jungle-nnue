@@ -6,6 +6,7 @@
 
 ## 从这里开始
 
+- [探索清单：做过什么、还缺什么、下一步哪些值得试](docs/experiments/2026-11-30-exploration-map.md)
 - [来源网络、搜索与F1的同局面误差：结果与下一步](docs/experiments/source-values/results.md)
 - [完整实验复盘：每一步的目的、发现与论文边界](docs/experiments/2026-11-30-experiment-retrospective.md)
 - [本批收束结果：共同预算、首次C评价与结论边界](docs/experiments/feature-convergence/results.md)
