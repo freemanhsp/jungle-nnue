@@ -2,6 +2,8 @@
 
 更新日期：2026-12-01。
 
+当前正推进[浅/深搜索交叉对局](docs/experiments/search-depth-matches/plan.md)：保持模型不变，成本探测44次均完整四层；原浅/浅8局复用，新增最多24局，实施及复核独立入口已准备。
+
 最新 [完整深度失败棋谱诊断](docs/experiments/fixed-depth-decisions/results.md) 已完成：40状态/376表独立复核通过，三处原两层选择会允许四层强制入穴，冻结软F1完整四层可避开。左右镜像一致性仍有问题；下一步建议保持模型不变，另定完整四层小比赛，尚未启动新训练或对局。
 
 此前 [完整规则与共同搜索验收](docs/experiments/rules-search-baseline/results.md) 已完成：Python规则/重放/上下文与冻结NNUE可运行，24局全部复核。软F1对手工评价1胜1和6负，离线CE改善没有自动变成棋力。

@@ -1,0 +1,1557 @@
+{
+  "schema": "jungle-search-depth-cost-v1",
+  "created_utc": "2026-11-30T17:42:16.028767+00:00",
+  "git_head": "03aa18db94e508906f01eb8007d71000041efac5",
+  "protocol_path": "configs/experiments/search-depth-cost-v1.json",
+  "protocol_sha256": "ab0e42a3dced566fbdc466e032cd1668a516453afb0b4c01e68b37533c9e0c94",
+  "protocol": {
+    "schema": "jungle-search-depth-cost-protocol-v1",
+    "inputs": {
+      "previous_result": {
+        "path": "docs/experiments/fixed-depth-decisions/results.json",
+        "sha256": "e6a648c2481824c3f9554c7ff8319b39da4b31a8bef825e23e1b76b73aa89d92"
+      },
+      "cases": {
+        "path": "artifacts/runs/fixed-depth-decisions/v1/cases.json",
+        "sha256": "7756a4adce64fa20ee29ccf20228f13da138013515b5bab70c4083383ad99cc4"
+      },
+      "openings": {
+        "path": "artifacts/runs/rules-search-baseline/v1/openings.json",
+        "sha256": "805259da5a5c119b9f830814d5136f378ebccfcee5f0a53ae63d035ec624c5bc"
+      },
+      "exports": {
+        "path": "artifacts/runs/rules-search-baseline/exports-v1/manifest.json",
+        "sha256": "798621d59dd82012f59ee83691d898fa76b85feb40fc8b1f54f905f1b9307226"
+      }
+    },
+    "evaluators": [
+      "handcrafted",
+      "f1-h64-soft"
+    ],
+    "depth": 4,
+    "max_nodes": 250000,
+    "runtime_limit_seconds": 120,
+    "output": "artifacts/runs/search-depth-matches/cost-v1.json"
+  },
+  "code_sha256": {
+    "src/jungle_nnue/engine/__init__.py": "8f8a63ff4a6854fa5330587653d545c3e4b0885b31f899aaaa6c27964429df52",
+    "src/jungle_nnue/engine/context.py": "284374bad1671a9f7ec01411c4313ebe61a8eed2cc71e152e2df73ddfa92835d",
+    "src/jungle_nnue/engine/decision_diagnostic.py": "2c169ccad30f16e917704cac32482ee73b2ef7dfd865dde5dc10c0dd48448e7f",
+    "src/jungle_nnue/engine/decision_verification.py": "edac3a253359ecec9b8ecce0d95f60b68965b72a2f25507919af586ec7ccba22",
+    "src/jungle_nnue/engine/diagnostic.py": "b6187d8770923a35cb8097cd6c1034e4a9cb4638f90838f6811a001103b4e399",
+    "src/jungle_nnue/engine/evaluation.py": "987cdf5e2ee6222f86c4e0a9fb66909266a21b5557bce4922feaa7b17c487644",
+    "src/jungle_nnue/engine/export.py": "66db3b66f3231712592b12f104504531183f2bf51fce6af5b536a8d9287405f6",
+    "src/jungle_nnue/engine/game.py": "b4e34d075167578213f9947e50e7ee73de5bb6f4a17454143f1e011acdb4e29f",
+    "src/jungle_nnue/engine/reference_check.py": "ad58b7f6c3389a577171895bc67ab7efdb22901491576dc7c9a8290589f42d00",
+    "src/jungle_nnue/engine/rules.py": "b179ee76f99bd20749524ec0c9b9381ebdc22391505c7d2060804ded26ac27f3",
+    "src/jungle_nnue/engine/search.py": "6253f5c55a403a03333a2d365eef0af39dae7160aba17dcd845184ae8b08ec7b",
+    "src/jungle_nnue/engine/verification.py": "f4e57f0f89f5834ac54542c73838b6acbe2c4999fde2642e655f393071c7f602",
+    "scripts/probe_depth_search.py": "c0f20daeb7311cc349add6646e37928d024b4f15b15441ba13225f366daf8aa9"
+  },
+  "python": "3.12.10",
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "rows": [
+    {
+      "case": "pair1-opening0-swap1-turn8",
+      "evaluator": "handcrafted",
+      "search": {
+        "move": [
+          43,
+          44
+        ],
+        "value": -0.026660347476464806,
+        "completed_depth": 4,
+        "nodes": 2615,
+        "evaluations": 1961,
+        "seconds": 0.05427395799779333,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            43,
+            44
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            44,
+            45
+          ],
+          [
+            4,
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening0-swap1-turn8",
+      "evaluator": "f1-h64-soft",
+      "search": {
+        "move": [
+          48,
+          47
+        ],
+        "value": 0.061583209450485836,
+        "completed_depth": 4,
+        "nodes": 12215,
+        "evaluations": 10351,
+        "seconds": 0.9943840829946566,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            48,
+            47
+          ],
+          [
+            20,
+            27
+          ],
+          [
+            51,
+            50
+          ],
+          [
+            12,
+            19
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening0-swap1-turn36",
+      "evaluator": "handcrafted",
+      "search": {
+        "move": [
+          40,
+          33
+        ],
+        "value": -0.11942729853438588,
+        "completed_depth": 4,
+        "nodes": 4634,
+        "evaluations": 3804,
+        "seconds": 0.08812370800296776,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            40,
+            33
+          ],
+          [
+            23,
+            30
+          ],
+          [
+            33,
+            26
+          ],
+          [
+            24,
+            31
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening0-swap1-turn36",
+      "evaluator": "f1-h64-soft",
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": 0.06838868586794604,
+        "completed_depth": 4,
+        "nodes": 4410,
+        "evaluations": 3307,
+        "seconds": 0.31904500001110137,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            51,
+            52
+          ],
+          [
+            19,
+            12
+          ],
+          [
+            54,
+            47
+          ],
+          [
+            16,
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening0-swap1-turn66",
+      "evaluator": "handcrafted",
+      "search": {
+        "move": [
+          40,
+          33
+        ],
+        "value": -0.14562398314002767,
+        "completed_depth": 4,
+        "nodes": 1524,
+        "evaluations": 1059,
+        "seconds": 0.02933895800379105,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            40,
+            33
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            33,
+            26
+          ],
+          [
+            9,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening0-swap1-turn66",
+      "evaluator": "f1-h64-soft",
+      "search": {
+        "move": [
+          53,
+          60
+        ],
+        "value": 0.7145774448775976,
+        "completed_depth": 4,
+        "nodes": 5848,
+        "evaluations": 4514,
+        "seconds": 0.44087399999261834,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            53,
+            60
+          ],
+          [
+            31,
+            28
+          ],
+          [
+            52,
+            53
+          ],
+          [
+            24,
+            31
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening1-swap0-turn3",
+      "evaluator": "handcrafted",
+      "search": {
+        "move": [
+          14,
+          21
+        ],
+        "value": 0.0066665679029903665,
+        "completed_depth": 4,
+        "nodes": 4343,
+        "evaluations": 3082,
+        "seconds": 0.08269370900234208,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            14,
+            21
+          ],
+          [
+            28,
+            35
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            35,
+            28
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening1-swap0-turn3",
+      "evaluator": "f1-h64-soft",
+      "search": {
+        "move": [
+          14,
+          21
+        ],
+        "value": 0.4814794395483461,
+        "completed_depth": 4,
+        "nodes": 20496,
+        "evaluations": 17313,
+        "seconds": 1.6555795000167564,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            14,
+            21
+          ],
+          [
+            57,
+            50
+          ],
+          [
+            21,
+            28
+          ],
+          [
+            50,
+            43
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening1-swap0-turn41",
+      "evaluator": "handcrafted",
+      "search": {
+        "move": [
+          18,
+          11
+        ],
+        "value": -0.46211715726000974,
+        "completed_depth": 4,
+        "nodes": 2137,
+        "evaluations": 1566,
+        "seconds": 0.03208229198935442,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            18,
+            11
+          ],
+          [
+            17,
+            16
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            16,
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening1-swap0-turn41",
+      "evaluator": "f1-h64-soft",
+      "search": {
+        "move": [
+          8,
+          9
+        ],
+        "value": 0.3852667055102864,
+        "completed_depth": 4,
+        "nodes": 3536,
+        "evaluations": 2744,
+        "seconds": 0.23887045797891915,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            8,
+            9
+          ],
+          [
+            17,
+            16
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            45,
+            52
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening1-swap0-turn77",
+      "evaluator": "handcrafted",
+      "search": {
+        "move": [
+          1,
+          0
+        ],
+        "value": -9996.0,
+        "completed_depth": 4,
+        "nodes": 584,
+        "evaluations": 390,
+        "seconds": 0.006451791996369138,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening1-swap0-turn77",
+      "evaluator": "f1-h64-soft",
+      "search": {
+        "move": [
+          1,
+          0
+        ],
+        "value": -9996.0,
+        "completed_depth": 4,
+        "nodes": 503,
+        "evaluations": 329,
+        "seconds": 0.026717333996202797,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            1,
+            0
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening1-swap1-turn2",
+      "evaluator": "handcrafted",
+      "search": {
+        "move": [
+          42,
+          35
+        ],
+        "value": 0.0,
+        "completed_depth": 4,
+        "nodes": 2029,
+        "evaluations": 1497,
+        "seconds": 0.03876779199345037,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            42,
+            35
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            35,
+            28
+          ],
+          [
+            2,
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening1-swap1-turn2",
+      "evaluator": "f1-h64-soft",
+      "search": {
+        "move": [
+          57,
+          50
+        ],
+        "value": -0.016559403858566225,
+        "completed_depth": 4,
+        "nodes": 18112,
+        "evaluations": 16084,
+        "seconds": 1.5134828340087552,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            57,
+            50
+          ],
+          [
+            20,
+            27
+          ],
+          [
+            50,
+            43
+          ],
+          [
+            19,
+            20
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening1-swap1-turn14",
+      "evaluator": "handcrafted",
+      "search": {
+        "move": [
+          48,
+          41
+        ],
+        "value": -0.0466328196077002,
+        "completed_depth": 4,
+        "nodes": 5954,
+        "evaluations": 4731,
+        "seconds": 0.11662320801406167,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            48,
+            41
+          ],
+          [
+            9,
+            16
+          ],
+          [
+            44,
+            45
+          ],
+          [
+            16,
+            44
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening1-swap1-turn14",
+      "evaluator": "f1-h64-soft",
+      "search": {
+        "move": [
+          48,
+          47
+        ],
+        "value": -0.04014437346139853,
+        "completed_depth": 4,
+        "nodes": 26316,
+        "evaluations": 23474,
+        "seconds": 2.20819741699961,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            48,
+            47
+          ],
+          [
+            20,
+            27
+          ],
+          [
+            50,
+            49
+          ],
+          [
+            19,
+            20
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening1-swap1-turn24",
+      "evaluator": "handcrafted",
+      "search": {
+        "move": [
+          47,
+          40
+        ],
+        "value": -0.5274940056109125,
+        "completed_depth": 4,
+        "nodes": 2461,
+        "evaluations": 1893,
+        "seconds": 0.04768400001921691,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            47,
+            40
+          ],
+          [
+            11,
+            18
+          ],
+          [
+            40,
+            33
+          ],
+          [
+            14,
+            21
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening1-swap1-turn24",
+      "evaluator": "f1-h64-soft",
+      "search": {
+        "move": [
+          50,
+          51
+        ],
+        "value": -0.026785479503756496,
+        "completed_depth": 4,
+        "nodes": 16517,
+        "evaluations": 14391,
+        "seconds": 1.3461869159946218,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            50,
+            51
+          ],
+          [
+            20,
+            27
+          ],
+          [
+            51,
+            44
+          ],
+          [
+            19,
+            20
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening2-swap0-turn9",
+      "evaluator": "handcrafted",
+      "search": {
+        "move": [
+          1,
+          2
+        ],
+        "value": -0.5322887404457523,
+        "completed_depth": 4,
+        "nodes": 2026,
+        "evaluations": 1594,
+        "seconds": 0.03768779200618155,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            1,
+            2
+          ],
+          [
+            26,
+            25
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            25,
+            18
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening2-swap0-turn9",
+      "evaluator": "f1-h64-soft",
+      "search": {
+        "move": [
+          14,
+          15
+        ],
+        "value": -0.039733151128848766,
+        "completed_depth": 4,
+        "nodes": 15294,
+        "evaluations": 13709,
+        "seconds": 1.2841627500019968,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            14,
+            15
+          ],
+          [
+            26,
+            33
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            62,
+            55
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening2-swap0-turn15",
+      "evaluator": "handcrafted",
+      "search": {
+        "move": [
+          12,
+          11
+        ],
+        "value": -0.5417764250076493,
+        "completed_depth": 4,
+        "nodes": 3287,
+        "evaluations": 2345,
+        "seconds": 0.06221091601764783,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            12,
+            11
+          ],
+          [
+            42,
+            35
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            35,
+            28
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening2-swap0-turn15",
+      "evaluator": "f1-h64-soft",
+      "search": {
+        "move": [
+          12,
+          11
+        ],
+        "value": -0.6443149118624245,
+        "completed_depth": 4,
+        "nodes": 5014,
+        "evaluations": 3939,
+        "seconds": 0.38316324999323115,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            12,
+            11
+          ],
+          [
+            44,
+            43
+          ],
+          [
+            20,
+            19
+          ],
+          [
+            17,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening2-swap0-turn27",
+      "evaluator": "handcrafted",
+      "search": {
+        "move": [
+          4,
+          11
+        ],
+        "value": -0.5417764250076493,
+        "completed_depth": 4,
+        "nodes": 3492,
+        "evaluations": 2641,
+        "seconds": 0.06622150001931004,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            4,
+            11
+          ],
+          [
+            35,
+            42
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            42,
+            35
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening2-swap0-turn27",
+      "evaluator": "f1-h64-soft",
+      "search": {
+        "move": [
+          4,
+          11
+        ],
+        "value": -0.3355434181372552,
+        "completed_depth": 4,
+        "nodes": 3500,
+        "evaluations": 2727,
+        "seconds": 0.2627342499908991,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            4,
+            11
+          ],
+          [
+            35,
+            28
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            50,
+            43
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening2-swap1-turn6",
+      "evaluator": "handcrafted",
+      "search": {
+        "move": [
+          40,
+          33
+        ],
+        "value": -0.03332099313882286,
+        "completed_depth": 4,
+        "nodes": 4373,
+        "evaluations": 3372,
+        "seconds": 0.08962449998944066,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            40,
+            33
+          ],
+          [
+            9,
+            16
+          ],
+          [
+            44,
+            45
+          ],
+          [
+            16,
+            44
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening2-swap1-turn6",
+      "evaluator": "f1-h64-soft",
+      "search": {
+        "move": [
+          42,
+          49
+        ],
+        "value": 0.01829508102974078,
+        "completed_depth": 4,
+        "nodes": 15838,
+        "evaluations": 13774,
+        "seconds": 1.334916791995056,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            42,
+            49
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            62,
+            61
+          ],
+          [
+            20,
+            27
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening2-swap1-turn122",
+      "evaluator": "handcrafted",
+      "search": {
+        "move": [
+          45,
+          38
+        ],
+        "value": -9996.0,
+        "completed_depth": 4,
+        "nodes": 3146,
+        "evaluations": 2277,
+        "seconds": 0.04608770800405182,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            45,
+            38
+          ],
+          [
+            51,
+            52
+          ],
+          [
+            38,
+            31
+          ],
+          [
+            52,
+            59
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening2-swap1-turn122",
+      "evaluator": "f1-h64-soft",
+      "search": {
+        "move": [
+          45,
+          38
+        ],
+        "value": -9996.0,
+        "completed_depth": 4,
+        "nodes": 8465,
+        "evaluations": 7170,
+        "seconds": 0.6038695409952197,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            45,
+            38
+          ],
+          [
+            51,
+            52
+          ],
+          [
+            38,
+            31
+          ],
+          [
+            52,
+            59
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening2-swap1-turn238",
+      "evaluator": "handcrafted",
+      "search": {
+        "move": [
+          45,
+          38
+        ],
+        "value": -9996.0,
+        "completed_depth": 4,
+        "nodes": 3406,
+        "evaluations": 2462,
+        "seconds": 0.050345625000773,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            45,
+            38
+          ],
+          [
+            51,
+            52
+          ],
+          [
+            38,
+            31
+          ],
+          [
+            52,
+            59
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening2-swap1-turn238",
+      "evaluator": "f1-h64-soft",
+      "search": {
+        "move": [
+          45,
+          38
+        ],
+        "value": -9996.0,
+        "completed_depth": 4,
+        "nodes": 9644,
+        "evaluations": 8178,
+        "seconds": 0.6894815830164589,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            45,
+            38
+          ],
+          [
+            51,
+            52
+          ],
+          [
+            38,
+            31
+          ],
+          [
+            52,
+            59
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening3-swap1-turn2",
+      "evaluator": "handcrafted",
+      "search": {
+        "move": [
+          42,
+          35
+        ],
+        "value": -0.013332543266059059,
+        "completed_depth": 4,
+        "nodes": 3487,
+        "evaluations": 2500,
+        "seconds": 0.07018345801043324,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            42,
+            35
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            35,
+            28
+          ],
+          [
+            6,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening3-swap1-turn2",
+      "evaluator": "f1-h64-soft",
+      "search": {
+        "move": [
+          42,
+          35
+        ],
+        "value": 0.08128980980364621,
+        "completed_depth": 4,
+        "nodes": 21278,
+        "evaluations": 18708,
+        "seconds": 1.778463541995734,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            42,
+            35
+          ],
+          [
+            20,
+            13
+          ],
+          [
+            50,
+            43
+          ],
+          [
+            13,
+            12
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening3-swap1-turn18",
+      "evaluator": "handcrafted",
+      "search": {
+        "move": [
+          45,
+          38
+        ],
+        "value": -0.2790639362144646,
+        "completed_depth": 4,
+        "nodes": 2711,
+        "evaluations": 2077,
+        "seconds": 0.05089491599937901,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            45,
+            38
+          ],
+          [
+            14,
+            21
+          ],
+          [
+            28,
+            35
+          ],
+          [
+            10,
+            17
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening3-swap1-turn18",
+      "evaluator": "f1-h64-soft",
+      "search": {
+        "move": [
+          45,
+          38
+        ],
+        "value": -0.01249766714086481,
+        "completed_depth": 4,
+        "nodes": 4315,
+        "evaluations": 3542,
+        "seconds": 0.33120466698892415,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            45,
+            38
+          ],
+          [
+            14,
+            21
+          ],
+          [
+            38,
+            31
+          ],
+          [
+            20,
+            13
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening3-swap1-turn30",
+      "evaluator": "handcrafted",
+      "search": {
+        "move": [
+          35,
+          42
+        ],
+        "value": -0.7671371980583223,
+        "completed_depth": 4,
+        "nodes": 3567,
+        "evaluations": 2955,
+        "seconds": 0.06013404199620709,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            35,
+            42
+          ],
+          [
+            14,
+            21
+          ],
+          [
+            28,
+            35
+          ],
+          [
+            46,
+            53
+          ]
+        ]
+      }
+    },
+    {
+      "case": "pair1-opening3-swap1-turn30",
+      "evaluator": "f1-h64-soft",
+      "search": {
+        "move": [
+          56,
+          57
+        ],
+        "value": -0.5738811996057382,
+        "completed_depth": 4,
+        "nodes": 14133,
+        "evaluations": 12803,
+        "seconds": 1.1182656250020955,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            56,
+            57
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            57,
+            50
+          ],
+          [
+            45,
+            52
+          ]
+        ]
+      }
+    },
+    {
+      "case": "opening0",
+      "evaluator": "handcrafted",
+      "search": {
+        "move": [
+          42,
+          35
+        ],
+        "value": 0.0,
+        "completed_depth": 4,
+        "nodes": 2551,
+        "evaluations": 1845,
+        "seconds": 0.06988141700276174,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            42,
+            35
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            35,
+            28
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "case": "opening0",
+      "evaluator": "f1-h64-soft",
+      "search": {
+        "move": [
+          42,
+          49
+        ],
+        "value": 0.03253886631950107,
+        "completed_depth": 4,
+        "nodes": 8108,
+        "evaluations": 6895,
+        "seconds": 0.6672710420098156,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            42,
+            49
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            50,
+            43
+          ],
+          [
+            8,
+            15
+          ]
+        ]
+      }
+    },
+    {
+      "case": "opening1",
+      "evaluator": "handcrafted",
+      "search": {
+        "move": [
+          42,
+          35
+        ],
+        "value": 0.0,
+        "completed_depth": 4,
+        "nodes": 1561,
+        "evaluations": 1149,
+        "seconds": 0.029448042012518272,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            42,
+            35
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            35,
+            28
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "case": "opening1",
+      "evaluator": "f1-h64-soft",
+      "search": {
+        "move": [
+          57,
+          50
+        ],
+        "value": -0.0479845720063964,
+        "completed_depth": 4,
+        "nodes": 16077,
+        "evaluations": 14222,
+        "seconds": 1.3310421250062063,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            57,
+            50
+          ],
+          [
+            20,
+            27
+          ],
+          [
+            50,
+            43
+          ],
+          [
+            19,
+            20
+          ]
+        ]
+      }
+    },
+    {
+      "case": "opening2",
+      "evaluator": "handcrafted",
+      "search": {
+        "move": [
+          41,
+          34
+        ],
+        "value": 0.0,
+        "completed_depth": 4,
+        "nodes": 4232,
+        "evaluations": 3192,
+        "seconds": 0.08723175001796335,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            41,
+            34
+          ],
+          [
+            8,
+            15
+          ],
+          [
+            34,
+            27
+          ],
+          [
+            9,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "case": "opening2",
+      "evaluator": "f1-h64-soft",
+      "search": {
+        "move": [
+          41,
+          40
+        ],
+        "value": 0.04254505278543076,
+        "completed_depth": 4,
+        "nodes": 5576,
+        "evaluations": 4608,
+        "seconds": 0.45084200002020225,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            41,
+            40
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            50,
+            43
+          ],
+          [
+            8,
+            15
+          ]
+        ]
+      }
+    },
+    {
+      "case": "opening3",
+      "evaluator": "handcrafted",
+      "search": {
+        "move": [
+          42,
+          35
+        ],
+        "value": -0.013332543266059059,
+        "completed_depth": 4,
+        "nodes": 1909,
+        "evaluations": 1375,
+        "seconds": 0.03847762499935925,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            42,
+            35
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            35,
+            28
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "case": "opening3",
+      "evaluator": "f1-h64-soft",
+      "search": {
+        "move": [
+          48,
+          47
+        ],
+        "value": 0.08185508222123916,
+        "completed_depth": 4,
+        "nodes": 7150,
+        "evaluations": 6157,
+        "seconds": 0.5866942080028821,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            48,
+            47
+          ],
+          [
+            20,
+            19
+          ],
+          [
+            50,
+            43
+          ],
+          [
+            6,
+            5
+          ]
+        ]
+      }
+    }
+  ],
+  "expected_rows": 44,
+  "seconds": 20.91056383299292,
+  "new_training": false,
+  "new_games": false,
+  "old_d_e_opened": false,
+  "scope": "cost/depth feasibility on observed states; no model selection"
+}

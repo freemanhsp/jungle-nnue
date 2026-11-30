@@ -1,0 +1,97 @@
+{
+  "schema": "jungle-search-depth-match-protocol-v1",
+  "inputs": {
+    "source_result": {
+      "path": "artifacts/runs/rules-search-baseline/v1/result.json",
+      "sha256": "8883ad0e15d7edf594a9de7752d8dfb3d3aab9e0eba4702212d3f21e13ddb9d7"
+    },
+    "decision_result": {
+      "path": "docs/experiments/fixed-depth-decisions/results.json",
+      "sha256": "e6a648c2481824c3f9554c7ff8319b39da4b31a8bef825e23e1b76b73aa89d92"
+    },
+    "openings": {
+      "path": "artifacts/runs/rules-search-baseline/v1/openings.json",
+      "sha256": "805259da5a5c119b9f830814d5136f378ebccfcee5f0a53ae63d035ec624c5bc"
+    },
+    "exports": {
+      "path": "artifacts/runs/rules-search-baseline/exports-v1/manifest.json",
+      "sha256": "798621d59dd82012f59ee83691d898fa76b85feb40fc8b1f54f905f1b9307226"
+    },
+    "cost": {
+      "path": "artifacts/runs/search-depth-matches/cost-v1.json",
+      "sha256": "5e03c406cd483067240f9962372d04a86ff0fd6f204708bc3a8250418221c3fe"
+    }
+  },
+  "conditions": [
+    "shallow-shallow",
+    "deep-shallow",
+    "shallow-deep",
+    "deep-deep"
+  ],
+  "reused_games": [
+    {
+      "id": "pair1-opening0-swap0",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening0-swap0.json",
+      "sha256": "4de90a41c473c888c400798ad22581b8f703355c7739862f4c0a0008c0c9edc5"
+    },
+    {
+      "id": "pair1-opening0-swap1",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening0-swap1.json",
+      "sha256": "d81d5c8ca4968ed75cb66a28618dfe967e88365d6ea08e991c3180107e359435"
+    },
+    {
+      "id": "pair1-opening1-swap0",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap0.json",
+      "sha256": "d50d459f614b27feaaaf57d499477a715fed9d1fac9977160f057e846ab666d0"
+    },
+    {
+      "id": "pair1-opening1-swap1",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening1-swap1.json",
+      "sha256": "2d865b8022afea0d749e9e649b326e27812f6059a19bdf0671ca3f458d6c7b80"
+    },
+    {
+      "id": "pair1-opening2-swap0",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap0.json",
+      "sha256": "9561a5ef573e7d65046b2a9f570e137432d6aa03ac1533196af5a1398aa77e28"
+    },
+    {
+      "id": "pair1-opening2-swap1",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening2-swap1.json",
+      "sha256": "0e13cda1c5c08e93c9e1aa1c832944d41e5d14e51c026b1e536e4dd3ca911c2c"
+    },
+    {
+      "id": "pair1-opening3-swap0",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening3-swap0.json",
+      "sha256": "9698fb03db2331891b4a682835aedfcdb9330ec6ffdc375ed4e288d9a858a379"
+    },
+    {
+      "id": "pair1-opening3-swap1",
+      "path": "artifacts/runs/rules-search-baseline/v1/pair1-opening3-swap1.json",
+      "sha256": "b7a47155839c2c4e8bd72db610ea1afa5baf3c7fa29ac3d88a32c5e9df32afad"
+    }
+  ],
+  "settings": {
+    "shallow": {
+      "max_depth": 3,
+      "max_nodes": 192
+    },
+    "deep": {
+      "max_depth": 4,
+      "max_nodes": 250000,
+      "time_limit": 60
+    }
+  },
+  "max_total_nodes": 40000000,
+  "runtime_limit_seconds": 1800,
+  "verification_limit_seconds": 600,
+  "max_artifact_bytes": 100000000,
+  "threat_selection": "first_last_soft_enemy_manhattan_le2",
+  "diagnostic": {
+    "depth": 4,
+    "max_cases": 64,
+    "max_nodes_per_table": 250000,
+    "max_total_nodes": 4000000,
+    "runtime_limit_seconds": 180
+  },
+  "output": "artifacts/runs/search-depth-matches/v1"
+}
