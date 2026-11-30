@@ -2,6 +2,8 @@
 
 更新日期：2026-11-30。
 
+audit_source_values.py 在冻结 D 上回取生成时原始网络/搜索值并复用 F1 预测；verify_source_values.py 用标准库独立复算保存的误差、切片、WLD 和配对区间。只读现有来源，不训练或打开 C，命令和预算见 [来源参照协议](../docs/experiments/source-values/plan.md)。
+
 `converge_features.py` 分budget/freeze/evaluate执行三组共同预算、生成具体冻结清单和首次C评价；freeze/evaluate及 `verify_convergence.py` 复核可在禁用site-packages下运行。命令和C前提交要求见 [收束协议](../docs/experiments/feature-convergence/plan.md)。
 
 `run_piece_sharing.py` 按已提交协议执行棋种/位置五组两档共30次短训练，包含九次旧控制重放；`verify_piece_sharing.py` 在禁用site-packages下复算保存概率、初值匹配、历史控制和预定开发切片，不读取C。入口见 [协议](../docs/experiments/piece-sharing/plan.md)。

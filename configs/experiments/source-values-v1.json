@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "experiment_id": "source-values-v1",
+  "dataset": "artifacts/data/data-supervision-v1/prepared",
+  "dataset_manifest_sha256": "53c9831eb1273918db2870a07da33ab0be82384e230f4a6dd8c4059a09f731d1",
+  "source": "artifacts/data/data-supervision-v1/source",
+  "source_manifest_sha256": "428e74d12ef348740998db0da9b68baf9cb85eee77ba93354d83b9d465409563",
+  "training": "artifacts/runs/feature-convergence/budget-v1",
+  "training_result_sha256": "2291c26277724dc6e2dd6c778ee56ae1964c47299e2697e027d3bb527ec476c1",
+  "split": "dev",
+  "rows": 4312,
+  "groups": 135,
+  "seeds": [1729, 1730, 1731],
+  "limits": {
+    "max_shards": 100,
+    "max_compressed_bytes": 600000000,
+    "max_rows_per_shard": 100000
+  },
+  "bootstrap": {
+    "seed": 3951,
+    "resamples": 5000,
+    "indices": [124, 4874],
+    "scope": "descriptive paired component percentile intervals on reused D; no formal selection or significance claim"
+  },
+  "slices": ["outcome", "pieces", "turn_after_start", "utility", "visits", "period"],
+  "scope": "generation-time raw and search W-L against final outcome; frozen F1 and medium priors; no training, no C read, no unseen-network or playing-strength claim"
+}
