@@ -26,7 +26,7 @@ def stability(root,protocol):
     cfg=committed_config(root,protocol); inputs(root,cfg); output=root/cfg['output']
     package=json.loads((output/'expanded-package.json').read_text()); candidates={c['id']:c for c in package['candidates']}
     episodes={e['id']:e for e in package['games']}; decisions=json.loads((output/'prepared/decisions.json').read_text())
-    chosen=sorted((d for d in decisions if d['gap']>=.05),key=lambda d:d['parent_id'])[:6]
+    chosen=sorted((d for d in decisions if d['gap']>=.05 and d['all_children_nonterminal']),key=lambda d:d['parent_id'])[:6]
     requests=[]; pairs=[]
     for d in chosen:
         order=sorted(range(len(d['children'])),key=lambda i:d['parent_utilities'][i]); ids=[d['children'][order[0]],d['children'][order[-1]]]
@@ -116,7 +116,7 @@ def audit(root,protocol):
     stability_report=json.loads((output/'stability.json').read_text()); generation=json.loads((output/'generation.json').read_text())
     gates={'components':all(plan['roles'][r]['components']>=n for r,n in cfg['gates']['min_components'].items()),
            'labeled_rows':len(rows)>=cfg['gates']['min_rows'],'decision_groups':len(decisions)>=cfg['gates']['min_decisions'],
-           'position_discrimination':sum(d['gap']>=.05 for d in decisions)>=cfg['gates']['min_informative_decisions'],
+           'position_discrimination':sum(d['gap']>=.05 and d['all_children_nonterminal'] for d in decisions)>=cfg['gates']['min_informative_decisions'],
            'sparse_coverage':any(sum(v!=0 for v in r['position']['board'])<=8 for r in rows),
            'complete_terminal_coverage':len(generation['terminals'])>0 and sum(r['teacher']['visits']==0 for r in rows)>0,
            'local_budget_stability':bool(stability_report['pairs']) and all(p['ordering_kept'] for p in stability_report['pairs']),

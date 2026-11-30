@@ -258,6 +258,7 @@ def build_rows(package,responses):
         if len(ids)<2: continue
         utilities=[label(responses[i])[1]-label(responses[i])[0] for i in ids]
         decisions.append({**d,'children':ids,'parent_utilities':utilities,'gap':max(utilities)-min(utilities),
+                          'all_children_nonterminal':all(responses[i]['winner'] is None for i in ids),
                           'group_id':assignments[d['episode_id']]['group_id'],'split':assignments[d['episode_id']]['role']})
     return rows,decisions
 

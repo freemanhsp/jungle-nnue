@@ -2,6 +2,8 @@
 
 更新日期：2026-12-01。
 
+新软目标加载：test_standard_training_inputs.py检查软目标、终局不进优化/质量重算和确认集合拒绝；不导入优化器。真实四个候选的输入/独立初始前向与标签元信息隔离使用scripts/check_standard_training_inputs.py，无backward或训练步。
+
 新标准包：PYTHONPATH=src python3 -B -S -m unittest discover -s tests -p 'test_standard_dataset.py' -v。两项新风险检查公开前缀后的跨角色关联必须隔离整局、历史命中隔离，以及锚点不读标签/不进入前缀。真实24盘、教师transport、分组/标签/特征前向检查单独运行，见[施工](../docs/experiments/training-readiness/plan.md)。
 
 训练前教师v2：

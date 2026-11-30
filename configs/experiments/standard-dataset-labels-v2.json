@@ -1,0 +1,75 @@
+{
+  "schema": "jungle-standard-dataset-label-protocol-v2",
+  "inputs": {
+    "historical_graph": {
+      "path": "artifacts/data/paired-supervision-v1/prepared/graph-anchors.json.gz",
+      "sha256": "c4253203da189ed719bdf351cb4f1c33709469c8871c0cceb9b3dcb6de832c0b"
+    },
+    "pilot_package": {
+      "path": "artifacts/runs/standard-teacher/v1/package.json",
+      "sha256": "6b9a5383183354877c54270d88f66c73072291a54949fe7eaf15c65946f4134c"
+    },
+    "frozen_f1": {
+      "path": "artifacts/runs/rules-search-baseline/exports-v1/f1-h64-soft.json",
+      "sha256": "53c0920cdfb0defc190076485e28d54a5adcb851b28c8bd843fc8c00aac787cd"
+    },
+    "teacher_protocol": {
+      "path": "configs/experiments/teacher-v2-v1.json",
+      "sha256": "c2b2761d50e4bfa3f47fe7086c87739b0968ed792b6e8658f37c0c6cfe007329"
+    },
+    "cost_pilot": {
+      "path": "artifacts/runs/teacher-v2/v1/pilot-audit.json",
+      "sha256": "a7800edbb17f985107c30864fb3ca630a1984664f26135273f2613484c6d049e"
+    },
+    "generated_package": {
+      "path": "artifacts/runs/standard-dataset/v1/package.json",
+      "sha256": "3ae99a96b86d18460fdda1dc2a6f6791f5ffb7b47877ef227111e751161bd72f"
+    }
+  },
+  "output": "artifacts/runs/standard-dataset/v1",
+  "generation": {
+    "seed": 2026120121,
+    "profiles": [
+      [
+        "random",
+        "random"
+      ],
+      [
+        "hand",
+        "hand"
+      ],
+      [
+        "f1",
+        "hand"
+      ],
+      [
+        "hand",
+        "f1"
+      ]
+    ],
+    "epsilon": 0.2,
+    "public_prefix_plies": 16,
+    "anchors_per_game": 8,
+    "search_nodes": 100000
+  },
+  "gates": {
+    "min_components": {
+      "train": 12,
+      "dev": 3,
+      "confirmation": 3
+    },
+    "min_rows": 300,
+    "min_decisions": 40,
+    "min_informative_decisions": 10,
+    "informative_scope": "all compared children nonterminal, not exact terminal wins"
+  },
+  "limits": {
+    "generation_seconds": 600,
+    "anchor_seconds": 1300,
+    "child_seconds": 2200,
+    "stability_seconds": 60,
+    "artifact_bytes": 500000000
+  },
+  "teacher_batch_name": "standard-dataset-v1",
+  "scope": "bound complete package; train/dev fixed64 teacher only, first6 informative nonterminal groups32 diagnostic; no new training or confirmation scoring"
+}
