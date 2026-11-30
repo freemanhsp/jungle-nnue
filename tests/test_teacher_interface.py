@@ -42,6 +42,9 @@ class TeacherTests(unittest.TestCase):
         p=Position(tuple(board),ply=399,no_capture=199)
         self.assertEqual(audit_pv(p,-1,[10,3]),2)
         self.assertEqual(audit_pv(p,10,[3]),1)
+        self.assertEqual(audit_pv(p,-1,[10,-1]),2)
+        self.assertEqual(audit_pv(p,10,[-1]),1)
+        with self.assertRaises(ValueError):audit_pv(p,-1,[10,-1,6])
         for pv in ([10,3,6],[10,12],[6]):
             with self.assertRaises(ValueError):audit_pv(p,-1,pv)
 

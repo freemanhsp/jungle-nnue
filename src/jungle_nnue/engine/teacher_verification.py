@@ -1,9 +1,43 @@
 """Audit saved native outputs, with a second all-target rule replay and no GPU rerun."""
 import json
+import subprocess
 from pathlib import Path
 from ..data.development import sha256_file
 from .teacher import audit_response, checked_request, checked_sources, write_json
 from .verification import independent_moves, independent_outcome, independent_play
+
+
+def recover_validation(root, protocol, folder):
+    """Recover the one complete native batch whose original validator rejected pass PVs."""
+    import hashlib
+    from .teacher import checked_sources
+    output=folder/'result.json'
+    if output.exists():raise ValueError('preserve previous result')
+    cfg=json.loads(protocol.read_text());checked_sources(root,cfg)
+    requests=[json.loads(x) for x in (folder/'requests.jsonl').read_text().splitlines()]
+    responses=[json.loads(x) for x in (folder/'responses.jsonl').read_text().splitlines()]
+    if (len(responses)!=14 or len(requests)!=14 or any(r['visits']!=64 for r in requests) or
+            'finishing, processed 560 rows 560 batches' not in (folder/'stderr.log').read_text()):
+        raise ValueError('recovery limited to the completed 0018 native batch')
+    audits=[audit_response(r,s,True) for r,s in zip(requests,responses)]
+    assets=json.loads((root/cfg['output']/'assets.json').read_text())
+    execution_head='9a762c9'
+    paths=('engine/teacher_bridge.cpp','src/jungle_nnue/engine/teacher.py')
+    result={'schema':'jungle-teacher-interface-result-v1','name':folder.name,'gpu':True,
+            'status':'complete','error':None,'git_head':execution_head,'protocol_sha256':sha256_file(protocol),
+            'visits_per_stage':64,'requested':14,'returned':14,'elapsed_seconds':None,
+            'assets':assets,'audit':audits,'requests_sha256':sha256_file(folder/'requests.jsonl'),
+            'responses_sha256':sha256_file(folder/'responses.jsonl'),
+            'code_sha256':{p:hashlib.sha256(subprocess.check_output(['git','show',execution_head+':'+p],cwd=root)).hexdigest() for p in paths},
+            'validation_recovery':{'reason':'original validator rejected upstream voluntary surrender in PV; native model returned all cases and finished normally',
+                                   'gpu_rerun':False,'elapsed_time':'not preserved by failed original validator; no reconstruction',
+                                   'git_head':subprocess.check_output(['git','rev-parse','HEAD'],cwd=root,text=True).strip(),
+                                   'validator_sha256':sha256_file(Path(__file__))},
+            'cost':[{'id':s['id'],'neural_seconds':s.get('neural_seconds'),
+                     'stage_search_seconds':[a['seconds'] for a in s.get('search_stages',[])],
+                     'nn_rows':s.get('nn_rows')} for s in responses],
+            'artifact_bytes':sum(p.stat().st_size for p in (root/cfg['output']).rglob('*') if p.is_file())}
+    write_json(output,result);return result
 
 
 def verify(root, folder, output):
@@ -14,7 +48,12 @@ def verify(root, folder, output):
     if len(configs)!=1: raise ValueError('missing unique frozen teacher protocol')
     cfg=json.loads(configs[0].read_text());checked_sources(root,cfg)
     for path,expected in result['code_sha256'].items():
-        if sha256_file(root/path)!=expected:raise ValueError('teacher implementation changed')
+        # Preserve early pilot evidence after a validation-only fix: check its actual commit.
+        if sha256_file(root/path)!=expected:
+            import hashlib
+            historical=subprocess.check_output(['git','show',result['git_head']+':'+path],cwd=root)
+            if hashlib.sha256(historical).hexdigest()!=expected:
+                raise ValueError('teacher implementation provenance differs')
     for name in ('requests','responses'):
         if sha256_file(folder/(name+'.jsonl'))!=result[name+'_sha256']:
             raise ValueError('saved transport changed')

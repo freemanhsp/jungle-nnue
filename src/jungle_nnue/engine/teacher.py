@@ -46,19 +46,24 @@ def native_state(p, source=-1):
 
 def audit_pv(p, source, halfmoves):
     count = 0
-    for square in halfmoves:
+    for index, square in enumerate(halfmoves):
         if type(square) is not int:
             raise ValueError('invalid PV square')
+        # Upstream pass is always legal and means immediate surrender, in either stage.
+        # It is an extra action of that engine, never a complete board move in ours.
+        if square == -1:
+            if index != len(halfmoves)-1:
+                raise ValueError('PV continues after source-engine surrender')
+            return count+1
         outcome = adjudicate(p)
         if outcome is not None:
-            # Source engine permits a terminal forced pass when no geometric move.
-            if square == -1 and source == -1 and outcome.reason == 'no_moves':
-                return count
             raise ValueError('PV continues after terminal')
         moves = legal_moves(p)
         if source == -1:
-            if square not in {m.source for m in moves}:
+            if not 0 <= square < 63 or p.board[square]*p.side <= 0:
                 raise ValueError('illegal source in PV')
+            if square not in {m.source for m in moves} and halfmoves[index+1:] != [-1]:
+                raise ValueError('immobile source requires immediate surrender')
             source = square
         else:
             m = Move(source, square)
