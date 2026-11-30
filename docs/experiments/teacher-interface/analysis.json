@@ -1,0 +1,396 @@
+{
+  "schema": "jungle-teacher-interface-analysis-v1",
+  "record_date": "2026-12-01",
+  "execution_head": "9a762c9",
+  "result_sha256": "7122f8e0373a0879341219f4eb47320fb77ffe2b5c1f36b2672f1ece4741462f",
+  "model_name": "animalchessV3-b10c384n_sgd-s233204736-d263512651",
+  "model_sha256": "8cb07eff56893f1d93115cbbc7925a0f97c80343af5bd6022812f07eee6b2b20",
+  "binary_sha256": "78f0b540921bc4e893caba4e743536320c7229145432b527271ad8201ec47dd3",
+  "tuner_sha256": "1ac3fb8f289f45c4e7c45ba059e1eb7c4dd6606449308b00cadc2abb8837b69c",
+  "visits_per_stage": 64,
+  "native_rows_total": 560,
+  "neural_seconds_sum": 0.481630251,
+  "source_target_seconds_sum": 23.085827748,
+  "batch_elapsed_seconds": null,
+  "rows": [
+    {
+      "id": "standard-black",
+      "side": 1,
+      "ply": 0,
+      "no_capture": 0,
+      "winner": null,
+      "precheck_winner": 3,
+      "chosen": [
+        62,
+        55
+      ],
+      "teacher_neural_side_wld": [
+        0.0015192629070952535,
+        0.00028354281676001847,
+        0.9981971979141235
+      ],
+      "f1_side_wld": [
+        0.21131214622838562,
+        0.15174740661670397,
+        0.6369404471549104
+      ],
+      "hand_utility": 0.0,
+      "teacher_source_search_white_wld": [
+        0.00040203766131362636,
+        0.0005573371296510135,
+        0.9990406252090354
+      ],
+      "source_search_seconds": 2.646909166,
+      "target_search_seconds": 1.21959825,
+      "nn_rows": 93
+    },
+    {
+      "id": "standard-white",
+      "side": -1,
+      "ply": 1,
+      "no_capture": 1,
+      "winner": null,
+      "precheck_winner": 3,
+      "chosen": [
+        0,
+        7
+      ],
+      "teacher_neural_side_wld": [
+        0.002036426914855838,
+        0.00032351521076634526,
+        0.997640073299408
+      ],
+      "f1_side_wld": [
+        0.17413040682679262,
+        0.22707535892535938,
+        0.5987942342478481
+      ],
+      "hand_utility": -0.0066665679029903665,
+      "teacher_source_search_white_wld": [
+        0.0012285533837700733,
+        0.000804303689656413,
+        0.9979671429265735
+      ],
+      "source_search_seconds": 2.649642917,
+      "target_search_seconds": 1.219060958,
+      "nn_rows": 93
+    },
+    {
+      "id": "deep-deep-opening0-swap0-turn169",
+      "side": -1,
+      "ply": 169,
+      "no_capture": 6,
+      "winner": null,
+      "precheck_winner": 3,
+      "chosen": [
+        16,
+        9
+      ],
+      "teacher_neural_side_wld": [
+        0.03306804969906807,
+        0.7220306992530823,
+        0.24490122497081757
+      ],
+      "f1_side_wld": [
+        0.8869371667578171,
+        0.07338620461839614,
+        0.03967662862378687
+      ],
+      "hand_utility": -0.7442768673618373,
+      "teacher_source_search_white_wld": [
+        0.015117698174670458,
+        0.8636206480258755,
+        0.12126165379945404
+      ],
+      "source_search_seconds": 2.56529125,
+      "target_search_seconds": 0.126180834,
+      "nn_rows": 65,
+      "teacher_chosen_four_turn_terminal_value": 0.0,
+      "already_forced_four_turn_loss": false
+    },
+    {
+      "id": "deep-deep-opening0-swap0-turn393",
+      "side": -1,
+      "ply": 393,
+      "no_capture": 8,
+      "winner": null,
+      "precheck_winner": 3,
+      "chosen": [
+        46,
+        53
+      ],
+      "teacher_neural_side_wld": [
+        0.5618039965629578,
+        0.0071005322970449924,
+        0.4310954809188843
+      ],
+      "f1_side_wld": [
+        0.6253963540199343,
+        0.06890945069844656,
+        0.305694195281619
+      ],
+      "hand_utility": -0.6996765874203054,
+      "teacher_source_search_white_wld": [
+        0.8727406420884316,
+        0.0049043683769575686,
+        0.12235498953461074
+      ],
+      "source_search_seconds": 2.102836208,
+      "target_search_seconds": 0.084442792,
+      "nn_rows": 53,
+      "teacher_chosen_four_turn_terminal_value": 0.0,
+      "already_forced_four_turn_loss": false
+    },
+    {
+      "id": "deep-deep-opening0-swap1-turn82",
+      "side": 1,
+      "ply": 82,
+      "no_capture": 0,
+      "winner": null,
+      "precheck_winner": 3,
+      "chosen": [
+        52,
+        53
+      ],
+      "teacher_neural_side_wld": [
+        0.0021248406264930964,
+        0.9600622653961182,
+        0.03781290352344513
+      ],
+      "f1_side_wld": [
+        0.34591746498761194,
+        0.024107854386915966,
+        0.6299746806254721
+      ],
+      "hand_utility": -0.6291451614140354,
+      "teacher_source_search_white_wld": [
+        0.995205615902099,
+        0.0004183582661937968,
+        0.004376025831707302
+      ],
+      "source_search_seconds": 2.275881583,
+      "target_search_seconds": 0.671865458,
+      "nn_rows": 71,
+      "teacher_chosen_four_turn_terminal_value": 0.0,
+      "already_forced_four_turn_loss": false
+    },
+    {
+      "id": "deep-deep-opening0-swap1-turn364",
+      "side": 1,
+      "ply": 364,
+      "no_capture": 0,
+      "winner": null,
+      "precheck_winner": 3,
+      "chosen": [
+        43,
+        44
+      ],
+      "teacher_neural_side_wld": [
+        0.00017416212358511984,
+        0.9995231032371521,
+        0.0003027100465260446
+      ],
+      "f1_side_wld": [
+        0.2519522267577448,
+        0.06080670528329905,
+        0.6872410679589561
+      ],
+      "hand_utility": -0.3363755443363322,
+      "teacher_source_search_white_wld": [
+        0.9997698348524752,
+        0.0001672181926257732,
+        6.294695489905195e-05
+      ],
+      "source_search_seconds": 1.680695375,
+      "target_search_seconds": 1.177082708,
+      "nn_rows": 69,
+      "teacher_chosen_four_turn_terminal_value": -9998.0,
+      "already_forced_four_turn_loss": true
+    },
+    {
+      "id": "capture-reset",
+      "side": -1,
+      "ply": 18,
+      "no_capture": 0,
+      "winner": null,
+      "precheck_winner": 3,
+      "chosen": [
+        62,
+        55
+      ],
+      "teacher_neural_side_wld": [
+        0.00020487300935201347,
+        0.9995225667953491,
+        0.0002725843514781445
+      ],
+      "f1_side_wld": [
+        0.009678208886153807,
+        0.6295092202942468,
+        0.3608125708195993
+      ],
+      "hand_utility": 0.059928103529143496,
+      "teacher_source_search_white_wld": [
+        0.0002189465818596137,
+        0.9997255930277003,
+        5.546039044010712e-05
+      ],
+      "source_search_seconds": 0.967581041,
+      "target_search_seconds": 0.294575875,
+      "nn_rows": 31
+    },
+    {
+      "id": "jump-river",
+      "side": -1,
+      "ply": 1,
+      "no_capture": 0,
+      "winner": null,
+      "precheck_winner": 3,
+      "chosen": [
+        6,
+        5
+      ],
+      "teacher_neural_side_wld": [
+        0.0004372352559585124,
+        0.9990701675415039,
+        0.0004925763350911438
+      ],
+      "f1_side_wld": [
+        0.23788045392398682,
+        0.5319437510608791,
+        0.23017579501513405
+      ],
+      "hand_utility": 0.013332543266059059,
+      "teacher_source_search_white_wld": [
+        0.00019268606156880308,
+        0.9997115866578188,
+        9.572728061246573e-05
+      ],
+      "source_search_seconds": 0.715133417,
+      "target_search_seconds": 0.210829709,
+      "nn_rows": 23
+    },
+    {
+      "id": "rat-blocks-jump",
+      "side": 1,
+      "ply": 0,
+      "no_capture": 0,
+      "winner": null,
+      "precheck_winner": 3,
+      "chosen": [
+        21,
+        14
+      ],
+      "teacher_neural_side_wld": [
+        0.23152674734592438,
+        0.35090842843055725,
+        0.41756483912467957
+      ],
+      "f1_side_wld": [
+        0.046015899641280486,
+        0.8355590840787193,
+        0.11842501628000035
+      ],
+      "hand_utility": -0.2913126124515909,
+      "teacher_source_search_white_wld": [
+        0.9690068533172964,
+        0.013009957480636714,
+        0.017983189202066863
+      ],
+      "source_search_seconds": 1.471367583,
+      "target_search_seconds": 0.083656958,
+      "nn_rows": 38
+    },
+    {
+      "id": "repeat-none",
+      "side": 1,
+      "ply": 12,
+      "no_capture": 12,
+      "winner": null,
+      "precheck_winner": 3,
+      "chosen": [
+        0,
+        1
+      ],
+      "teacher_neural_side_wld": [
+        0.997660756111145,
+        0.0021733688190579414,
+        0.0001658766996115446
+      ],
+      "f1_side_wld": [
+        0.14387908863020954,
+        0.6397190701663465,
+        0.2164018412034439
+      ],
+      "hand_utility": 0.0,
+      "teacher_source_search_white_wld": [
+        0.00035769435221427726,
+        0.9996053361696495,
+        3.69694781361444e-05
+      ],
+      "source_search_seconds": 0.839011,
+      "target_search_seconds": 0.000102708,
+      "nn_rows": 21
+    },
+    {
+      "id": "no-moves",
+      "side": 1,
+      "ply": 0,
+      "no_capture": 0,
+      "winner": -1,
+      "precheck_winner": 3,
+      "chosen": null
+    },
+    {
+      "id": "den-before-limit",
+      "side": -1,
+      "ply": 400,
+      "no_capture": 200,
+      "winner": 1,
+      "precheck_winner": 3,
+      "chosen": null
+    },
+    {
+      "id": "near-no-capture-limit",
+      "side": 1,
+      "ply": 199,
+      "no_capture": 199,
+      "winner": null,
+      "precheck_winner": 3,
+      "chosen": [
+        62,
+        61
+      ],
+      "teacher_neural_side_wld": [
+        6.004325405228883e-05,
+        6.483324978034943e-05,
+        0.9998751282691956
+      ],
+      "f1_side_wld": [
+        3.0062180873348635e-05,
+        0.015172306279576211,
+        0.9847976315395504
+      ],
+      "hand_utility": 0.0,
+      "teacher_source_search_white_wld": [
+        6.330260807485821e-06,
+        1.920325541082413e-06,
+        0.9999917494136514
+      ],
+      "source_search_seconds": 0.084041666,
+      "target_search_seconds": 4.0292e-05,
+      "nn_rows": 3
+    },
+    {
+      "id": "draw-count-limit",
+      "side": -1,
+      "ply": 400,
+      "no_capture": 199,
+      "winner": 0,
+      "precheck_winner": 3,
+      "chosen": null
+    }
+  ],
+  "artifact_bytes": 63360509,
+  "new_training": false,
+  "D_E_read": false
+}

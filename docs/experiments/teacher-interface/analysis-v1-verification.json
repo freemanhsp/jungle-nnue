@@ -1,0 +1,12 @@
+{
+  "schema": "jungle-teacher-saved-verification-v1",
+  "result_sha256": "7122f8e0373a0879341219f4eb47320fb77ffe2b5c1f36b2672f1ece4741462f",
+  "cases": 14,
+  "replayed_complete_turns": 1024,
+  "pv_halfmoves": 278,
+  "common_max_error": 0.0,
+  "terminal_cases": 3,
+  "gpu_rerun": false,
+  "new_training": false,
+  "scope": "fixed assets/transport; original-native vs two Python rule methods; all saved PVs and perspectives"
+}
