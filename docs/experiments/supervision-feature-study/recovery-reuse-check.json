@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-30",
+  "unchanged_function_AST": {
+    "build_tensors": true,
+    "make_model": true,
+    "numpy_probabilities": true,
+    "convolution": true,
+    "complete_inference_cost": true
+  },
+  "NNUE_shared_modules_byte_identical_to": "1e97e7f",
+  "original_weights_preserved": true,
+  "CNN_only_evaluation_precision_changed": true
+}

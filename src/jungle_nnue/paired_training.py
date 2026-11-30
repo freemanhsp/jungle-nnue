@@ -4,10 +4,12 @@ import json
 from pathlib import Path
 import platform
 import statistics
+import shutil
 import time
 import numpy as np
 import torch
 from torch import nn
+from torch.nn import functional as F
 from .data.development import sha256_file
 from .data.paired_supervision import checked_json
 from .data.supervision_study import committed_config, provenance, write_json
@@ -31,6 +33,13 @@ class ValueCNN(nn.Module):
         self.output=nn.Linear(64,3)
 
     def forward(self,board,context):
+        if not self.training:
+            # Preserve float32 training/state; avoid batched float32 inference
+            # accumulation exceeding the independent float64 1e-5 gate.
+            x=F.conv2d(board.double(),self.conv1.weight.double(),self.conv1.bias.double(),padding=1).clamp(0,1)
+            x=F.conv2d(x,self.conv2.weight.double(),self.conv2.bias.double(),padding=1).clamp(0,1).flatten(1)
+            hidden=F.linear(torch.cat((x,context.double()),1),self.hidden.weight.double(),self.hidden.bias.double()).clamp(0,1)
+            return F.linear(hidden,self.output.weight.double(),self.output.bias.double())
         x=self.conv1(board).clamp(0,1)
         x=self.conv2(x).clamp(0,1).flatten(1)
         return self.output(self.hidden(torch.cat((x,context),1)).clamp(0,1))
@@ -134,12 +143,31 @@ def run(root,protocol):
     tested=probe(rows['train'],config['training'],config['limits']); write_json(output/'cnn-probe.json',tested)
     print('CNN probe',tested,flush=True)
     if not tested['fits_budget']: raise ValueError('fixed CNN forecast exceeds authorized training budget')
-    trials=[]; elapsed=tested['update_elapsed_seconds']
+    recovery=config.get('recovery')
+    if recovery:
+        previous_protocol=checked_json(root/recovery['original_protocol'],recovery['original_protocol_sha256'])
+        for key in ('dataset_manifest_sha256','training','models','targets','seeds','confirmation'):
+            if config[key]!=previous_protocol[key]: raise ValueError('recovery changed scientific condition')
+    trials=[]; elapsed=tested['update_elapsed_seconds']+(recovery['original_elapsed_upper_seconds'] if recovery else 0)
     for item in config['models']:
         for target in config['targets']:
             for seed in config['seeds']:
                 if elapsed>=config['limits']['training_seconds']: raise ValueError('aggregate training budget reached')
                 folder=output/f'{item["id"]}-{target}-seed{seed}'
+                if recovery and item['id']!='cnn-h64':
+                    name=folder.name; original=root/recovery['original_run']/name
+                    result=checked_json(original/'result.json',recovery['nnue_result_sha256'][name])
+                    if (result['spec']!=item['spec'] or result['target']!=target or result['seed']!=seed):
+                        raise ValueError('reused NNUE condition differs')
+                    for file,record in result['artifacts'].items():
+                        if sha256_file(original/file)!=record['sha256']: raise ValueError('reused NNUE asset changed')
+                    shutil.copytree(original,folder)
+                    result['execution_origin']={'reused':True,'source':original.relative_to(root).as_posix(),
+                        'source_result_sha256':recovery['nnue_result_sha256'][name],
+                        'git_head':recovery['original_git_head'],'reason':'CNN-only evaluation precision repair; NNUE code/inputs/updates/selection unchanged'}
+                    write_json(folder/'result.json',result); trials.append(result)
+                    print('reused verified NNUE',name,flush=True)
+                    continue
                 result=train_trial(rows,item['spec'],seed,config['training'],folder,prov,
                     model_factory=make_model,numpy_forward=numpy_probabilities,checkpoint_schema=CHECKPOINT_SCHEMA,
                     tensor_builder=build_tensors,optimization_target=target)
@@ -173,7 +201,11 @@ def run(root,protocol):
     selected=min(allowed,key=lambda s:(s['metrics']['dev']['group']['hard_ce'],s['condition']))['condition']
     result={'protocol':config,'provenance':prov,'trials':trials,'summaries':summaries,
             'D_selected_nnue_condition':selected,'cnn_probe':tested,'elapsed_trial_seconds_including_probe':elapsed,
-            'e_opened':False,'old_test_opened':False,'new_trials':len(trials),
+            'e_opened':False,'old_test_opened':False,'new_trials':6 if recovery else len(trials),
+            'condition_results':len(trials),
+            'execution':{'final_conditions':len(trials),'original_optimization_attempts':30 if recovery else 0,
+                         'reused_nnue_trials':24 if recovery else 0,'new_optimization_trials':6 if recovery else len(trials),
+                         'elapsed_is_conservative_recovery_bound':bool(recovery)},
             'environment':{'python':platform.python_version(),'numpy':np.__version__,'torch':str(torch.__version__),
                 'threads':torch.get_num_threads(),'device':'cpu','deterministic_algorithms':True}}
     write_json(output/'result.json',result); return result

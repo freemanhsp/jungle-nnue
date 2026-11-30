@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "experiment_id": "paired-supervision-training-v1",
+  "dataset": "artifacts/data/paired-supervision-v1/prepared",
+  "dataset_manifest_sha256": "f9187cdc84fa83189c3d398841882555b2d2ef50347e0a5beaf0c65c2ab6733c",
+  "data_verification_sha256": "97bfbd7981ba9673aef9e23a94ca1bdf967e7857847c23e4b4a3e6bc86646d01",
+  "allowed_splits": [
+    "train",
+    "dev"
+  ],
+  "output": "artifacts/runs/paired-supervision/v2",
+  "seeds": [
+    1729,
+    1730,
+    1731
+  ],
+  "targets": [
+    "hard",
+    "soft"
+  ],
+  "training": {
+    "learning_rate": 0.003,
+    "batch_size": 256,
+    "threads": 2,
+    "evaluation_batch_size": 512,
+    "checkpoints": [
+      0,
+      4,
+      8,
+      16,
+      24,
+      32,
+      44,
+      66,
+      88,
+      132,
+      256,
+      384,
+      512,
+      768,
+      1024,
+      1536,
+      2048,
+      3072,
+      4096
+    ]
+  },
+  "models": [
+    {
+      "id": "presence-h64",
+      "spec": {
+        "input": "presence",
+        "hidden": 64,
+        "schema": "jungle-f1-piece-square-context-v1"
+      },
+      "parameters": 2371
+    },
+    {
+      "id": "f1-h64",
+      "spec": {
+        "input": "full",
+        "hidden": 64,
+        "schema": "jungle-f1-piece-square-context-v1"
+      },
+      "parameters": 65859
+    },
+    {
+      "id": "shared-h64",
+      "spec": {
+        "input": "full",
+        "hidden": 64,
+        "schema": "jungle-f2-shared-capture-context-v1"
+      },
+      "parameters": 74051
+    },
+    {
+      "id": "f1-h72",
+      "spec": {
+        "input": "full",
+        "hidden": 72,
+        "schema": "jungle-f1-piece-square-context-v1"
+      },
+      "parameters": 74091
+    },
+    {
+      "id": "cnn-h64",
+      "spec": {
+        "input": "cnn",
+        "hidden": 64,
+        "schema": "jungle-cnn22-c16-c16-h64-v1"
+      },
+      "parameters": 71363
+    }
+  ],
+  "optimization": "source weights -> mean-one equal component; CE without temperature/mixing",
+  "selection": "earliest strict minimum D hard-outcome equal-group CE",
+  "reuse": {
+    "enabled": false,
+    "reason": "new E anchors bridge 152 historical training rows to old nontraining; common train is now31630/968 rather than31782/976"
+  },
+  "limits": {
+    "new_artifact_bytes": 2000000000,
+    "training_seconds": 7200,
+    "probe_updates": 64,
+    "probe_rows": 256,
+    "cnn_forecast_safety_factor": 2
+  },
+  "confirmation": {
+    "resamples": 10000,
+    "seed": 3952,
+    "percentile_algorithm": "sorted bootstrap means; zero-based floor((B-1)*q)",
+    "family_coverage_per_effect": 0.9916666666666667,
+    "family_indices": [
+      41,
+      9957
+    ],
+    "descriptive_indices": [
+      249,
+      9749
+    ],
+    "effects": [
+      {
+        "id": "supervision_f1",
+        "terms": {
+          "f1-h64-soft": 1,
+          "f1-h64-hard": -1
+        }
+      },
+      {
+        "id": "supervision_position_interaction",
+        "terms": {
+          "f1-h64-soft": 1,
+          "presence-h64-soft": -1,
+          "f1-h64-hard": -1,
+          "presence-h64-hard": 1
+        }
+      },
+      {
+        "id": "shared_vs_f1_soft",
+        "terms": {
+          "shared-h64-soft": 1,
+          "f1-h64-soft": -1
+        }
+      },
+      {
+        "id": "shared_vs_capacity_soft",
+        "terms": {
+          "shared-h64-soft": 1,
+          "f1-h72-soft": -1
+        }
+      },
+      {
+        "id": "supervision_shared_interaction",
+        "terms": {
+          "shared-h64-soft": 1,
+          "f1-h64-soft": -1,
+          "shared-h64-hard": -1,
+          "f1-h64-hard": 1
+        }
+      },
+      {
+        "id": "cnn_vs_f1_soft",
+        "terms": {
+          "cnn-h64-soft": 1,
+          "f1-h64-soft": -1
+        }
+      }
+    ]
+  },
+  "recovery": {
+    "original_run": "artifacts/runs/paired-supervision/v1",
+    "original_protocol": "configs/experiments/paired-supervision-v1.json",
+    "original_protocol_sha256": "2c06dcd2aa94aeaf643a636cbabf790ad40d49e3e6c86ad4b46c8eaa87d95725",
+    "original_git_head": "1e97e7f6ec5ba3f668cb8f6d248789cc02b561ad",
+    "original_elapsed_upper_seconds": 602,
+    "elapsed_bound_method": "ceil(failure log mtime - initial output directory birthtime +5 seconds); includes preparation/inference/IO within initial run, conservative training elapsed bound",
+    "nnue_result_sha256": {
+      "f1-h64-hard-seed1729": "100e2793a1bbc4f21a422085386a8cce00fb906a6c1910ed26d161103dc65141",
+      "f1-h64-hard-seed1730": "d62f42c36bf258634fbd4d9b3cc84e3aca6b04462362c87d382ee0973720614d",
+      "f1-h64-hard-seed1731": "209b3e113d18f44843c955115e02f39fb93f2d77d8d01a27f63ce37c9fd8760d",
+      "f1-h64-soft-seed1729": "61ccb8bfd4a13371165638897c3112995a4ed322914d02eedbebb84bdd1392df",
+      "f1-h64-soft-seed1730": "2149b709f61ba6583ba299eb85724de4b71a70d7dc461856840e60398efde78b",
+      "f1-h64-soft-seed1731": "b9ad50cf51c22d9d221d17a405ccef4d65fdc802fff45c5465a9f43f607791ff",
+      "f1-h72-hard-seed1729": "d7b051fc35cde53acac6c3dc438941559d6f70f6b722da8309b321a6973d0003",
+      "f1-h72-hard-seed1730": "7d6d0f7b460dcf9bc7837e58fb38d09bf79f1a8c0982d8a41aef122528482e09",
+      "f1-h72-hard-seed1731": "3007bdd10b1a595cb8ab13c30efd4cd94035e084af06c66322f8cb0e8a13844e",
+      "f1-h72-soft-seed1729": "184e0e6b39f68adc3a03b852a34107ac1ebfa76c58126c56c2496849fb9fcafc",
+      "f1-h72-soft-seed1730": "9a48f01e44a5c58538d1eee73134526e67e9559301c09154f5b3eab5c565539f",
+      "f1-h72-soft-seed1731": "b8535661cf00fab6d5003ece922e080ca881bd73590df744cb5e7d93aa997cf5",
+      "presence-h64-hard-seed1729": "12d59a2d6cf5b7387d4b7617ddabaebb16096b199721a5c617c007aa030ffce8",
+      "presence-h64-hard-seed1730": "4f94131306034341e979df8fcab3f38db52bfaacaddf183e72b78edc635bbcd6",
+      "presence-h64-hard-seed1731": "bd4ccc4a0d65a301f4b93ba7863cc31c340f075314b2e916f5ef0d4be24cb3b6",
+      "presence-h64-soft-seed1729": "35bea6214135f87fa03317a40db958b80e88cd9ccc6a792feeafcf8c95ab3532",
+      "presence-h64-soft-seed1730": "d2c445dfc186b38449266d3c1cd6094d1ec5d5a392ee66c65b41daa3a263e122",
+      "presence-h64-soft-seed1731": "d2c602adb6aa06a6e5a05173091faedfb93e5c84a84fd327441689dc77b54549",
+      "shared-h64-hard-seed1729": "d290c66e6adad4461200c73003bb332760f6f60c3c38e91c861342b34f70204d",
+      "shared-h64-hard-seed1730": "1e4a17514ee3e284ff2a8cacccf2fd54523f393e0ed8e200578ca08d34ebb1ba",
+      "shared-h64-hard-seed1731": "bdc15dd1c7e84089bd30a24c95a562a41a9c779b580806648c63db3766da55d1",
+      "shared-h64-soft-seed1729": "cfe744cd1291bf2b0997dfca3fd8d2b1a8c3548132071a4ba510c82de8e11fbc",
+      "shared-h64-soft-seed1730": "a23bea72a30bd8cfc231dbc1523748ce2439b9a8fcd860111ff771355c05b31d",
+      "shared-h64-soft-seed1731": "2af8aa6e4cd8bb8d3992ae3a0065675c84ea4b4af0776ab16b8c1d5466182e1f"
+    },
+    "reason": "last CNN selected train output float32 vs float64 error1.10449e-5 >1e-5; all six CNN replay with float64 evaluation, unchanged float32 optimization and weights; preserve v1 failure"
+  }
+}

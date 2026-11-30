@@ -35,6 +35,12 @@ class PairedTrainingTests(unittest.TestCase):
         expected=torch.tensor([[.4,-.4,0.]]).softmax(1).numpy()
         np.testing.assert_allclose(m(*data[0]).softmax(1).detach().numpy(),expected,atol=1e-7)
         np.testing.assert_allclose(numpy_probabilities(m,data[0]),expected,atol=1e-7)
+        m.eval()
+        self.assertEqual(m(*data[0]).dtype,torch.float64)
+        self.assertEqual(m.conv1.weight.dtype,torch.float32)
+        np.testing.assert_allclose(m(*data[0]).detach().softmax(1).numpy(),numpy_probabilities(m,data[0]),atol=1e-12)
+        m.train()
+        self.assertEqual(m(*data[0]).dtype,torch.float32)
 
     def test_soft_optimization_keeps_hard_selection_and_identical_initialization_batches(self):
         torch.set_num_threads(1)

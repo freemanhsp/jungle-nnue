@@ -99,6 +99,6 @@ def verify(folder):
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--run',type=Path,default=ROOT/'artifacts/runs/paired-supervision/v1')
+    parser.add_argument('--run',type=Path,default=ROOT/'artifacts/runs/paired-supervision/v2')
     parser.add_argument('--output',type=Path,required=True)
     args=parser.parse_args(); r=verify(args.run); args.output.write_text(json.dumps(r,indent=2)+'\n'); print(r)

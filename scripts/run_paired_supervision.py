@@ -8,5 +8,5 @@ sys.path.insert(0,str(ROOT/'src'))
 from jungle_nnue.paired_training import run
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--protocol',type=Path,default=ROOT/'configs/experiments/paired-supervision-v1.json')
+    p.add_argument('--protocol',type=Path,default=ROOT/'configs/experiments/paired-supervision-v2.json')
     args=p.parse_args(); run(ROOT,args.protocol)

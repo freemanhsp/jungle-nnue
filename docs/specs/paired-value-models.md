@@ -2,6 +2,8 @@
 
 更新日期：2026-11-30。依据 [执行方案](../experiments/supervision-feature-study/plan.md)，实际数据绑定见 [准备报告](../experiments/supervision-feature-study/preparation.md)。
 
+实际运行遇到 CNN 批量 float32 评估舍入超出独立前向容差，按 [数值修复记录](../experiments/supervision-feature-study/numerical-repair.md) 将 CNN eval 计算统一为 float64，训练和保存权重保持 float32；六份 CNN 全部重放，24 份 NNUE 原计算不变并保留来源。正式机器协议与输出更新为 paired-supervision-v2.json／artifacts/runs/paired-supervision/v2，原 v1 故障记录保留。
+
 四个稀疏模型使用原 StudyNetwork：存在性 H64、位置 F1 H64、F1＋128 共享捕获 H64、位置 F1 H72。参数分别为 2,371／65,859／74,051／74,091；共享沿用既有 jungle-f2-shared-capture-context-v1，不改变关系定义。
 
 固定 CNN 输入为 N×22×9×7，先 16 个“行棋方／对方×棋种”位置通道，再 mask、己方穴、对方穴、己方陷阱、对方陷阱、河流。棋盘索引 square=y*7+x。两层 3×3、16 输出通道、padding=1、stride=1，每层 clip[0,1]；按通道／y／x 展平，拼接 17 公共值，Linear1025→64、clip[0,1]、Linear64→3。参数 71,363，不加入策略头、搜索、历史或教师预分析。
