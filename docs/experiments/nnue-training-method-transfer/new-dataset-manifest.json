@@ -1,0 +1,348 @@
+{
+  "schema": "jungle-standard-teacher-manifest-v1",
+  "splits": {
+    "train": {
+      "path": "artifacts/runs/method-transfer/v2/dataset/prepared/train.jsonl",
+      "sha256": "ba85565f4984b00f10a810422d09581b15c31508e0577f29300e6e0be9ad6da2",
+      "bytes": 907557,
+      "rows": 620,
+      "components": 32
+    },
+    "dev": {
+      "path": "artifacts/runs/method-transfer/v2/dataset/prepared/dev.jsonl",
+      "sha256": "3455f21642e5d932aa9567e9309e251af083a8577e95807dc9444bdc90e27e48",
+      "bytes": 220346,
+      "rows": 151,
+      "components": 8
+    }
+  },
+  "package_sha256": "c77506c157c45fd1e58a28e8016db6a50f04935de8a9021973846eff0a2b4163",
+  "protocol": {
+    "git_head": "cd943b561f051ab9931484651a01a788e7910443",
+    "protocol_sha256": "b07ca11192f0a0dabe4eb0f8c129800db49abbab8be3fcec2e1189bfde0a29c7",
+    "code_sha256": {
+      "src/jungle_nnue/data/standard_dataset.py": "309378e8235f73a80dbd4bd4f7d406b71aa4ebb00c9d5362563f1384fdf5a118",
+      "src/jungle_nnue/data/standard_dataset_audit.py": "8abdaf85acbe5b5846ad1f15389c376b130d4097dbf98cddc00dbda2df2dc4e9",
+      "src/jungle_nnue/engine/__init__.py": "8f8a63ff4a6854fa5330587653d545c3e4b0885b31f899aaaa6c27964429df52",
+      "src/jungle_nnue/engine/cnn.py": "ca668c63090794be3cec86dcc353f5a85a5694a5ffca004d7c28140b60cf7951",
+      "src/jungle_nnue/engine/cnn_match.py": "4a05c20818eb363138202a8a0e3a212dd198ab3cf6d19ed0ec10be6dd017215d",
+      "src/jungle_nnue/engine/cnn_match_verification.py": "b69085bd6727859e26ea72ab8363132fef91f53c3479f4c12befa773bd6b8dff",
+      "src/jungle_nnue/engine/context.py": "284374bad1671a9f7ec01411c4313ebe61a8eed2cc71e152e2df73ddfa92835d",
+      "src/jungle_nnue/engine/decision_diagnostic.py": "2c169ccad30f16e917704cac32482ee73b2ef7dfd865dde5dc10c0dd48448e7f",
+      "src/jungle_nnue/engine/decision_verification.py": "edac3a253359ecec9b8ecce0d95f60b68965b72a2f25507919af586ec7ccba22",
+      "src/jungle_nnue/engine/depth_match.py": "4fe94957b99b65609bc8454e4ea6b0934d2d1c6409da2fc147e024221a5425fa",
+      "src/jungle_nnue/engine/depth_match_verification.py": "5fef7bcdf20e5b0816038b9e1569af3c2d134ea4330f60168cd437a55d8aa638",
+      "src/jungle_nnue/engine/diagnostic.py": "b6187d8770923a35cb8097cd6c1034e4a9cb4638f90838f6811a001103b4e399",
+      "src/jungle_nnue/engine/evaluation.py": "987cdf5e2ee6222f86c4e0a9fb66909266a21b5557bce4922feaa7b17c487644",
+      "src/jungle_nnue/engine/export.py": "66db3b66f3231712592b12f104504531183f2bf51fce6af5b536a8d9287405f6",
+      "src/jungle_nnue/engine/game.py": "b4e34d075167578213f9947e50e7ee73de5bb6f4a17454143f1e011acdb4e29f",
+      "src/jungle_nnue/engine/reference_check.py": "ad58b7f6c3389a577171895bc67ab7efdb22901491576dc7c9a8290589f42d00",
+      "src/jungle_nnue/engine/rules.py": "b179ee76f99bd20749524ec0c9b9381ebdc22391505c7d2060804ded26ac27f3",
+      "src/jungle_nnue/engine/search.py": "6253f5c55a403a03333a2d365eef0af39dae7160aba17dcd845184ae8b08ec7b",
+      "src/jungle_nnue/engine/teacher.py": "6df2f3d9ea609b5d0a1302216bc1d4c8f48c6575cb7d5d9df197c4a9404a2410",
+      "src/jungle_nnue/engine/teacher_v2.py": "6514ba43b4bc68de788bca3d1a5dc933e4ef351961c6c627ef443fc2488185ed",
+      "src/jungle_nnue/engine/teacher_verification.py": "c4d05cfc1342e6049d35d0e2dacdcd1c550a5a828596c9c118451b2a99663d3c",
+      "src/jungle_nnue/engine/verification.py": "f4e57f0f89f5834ac54542c73838b6acbe2c4999fde2642e655f393071c7f602",
+      "src/jungle_nnue/data/transfer_dataset.py": "bda04928af7a782b5e8ffb71b45a70c5103bf31d4b753f735fe4a9047ae8e3f5"
+    }
+  },
+  "teacher_seconds": {
+    "anchors": 583.4610714589944,
+    "children": 1135.683736625011
+  },
+  "split_plan": {
+    "assignments": {
+      "mt2-p0-g0": {
+        "group_id": "mt2-p0-g0",
+        "role": "train"
+      },
+      "mt2-p0-g1": {
+        "group_id": "mt2-p0-g1",
+        "role": "train"
+      },
+      "mt2-p0-g2": {
+        "group_id": "mt2-p0-g2",
+        "role": "train"
+      },
+      "mt2-p0-g3": {
+        "group_id": "mt2-p0-g3",
+        "role": "train"
+      },
+      "mt2-p0-g4": {
+        "group_id": "mt2-p0-g4",
+        "role": "dev"
+      },
+      "mt2-p0-g5": {
+        "group_id": "mt2-p0-g5",
+        "role": "confirmation"
+      },
+      "mt2-p1-g0": {
+        "group_id": "mt2-p1-g0",
+        "role": "train"
+      },
+      "mt2-p1-g1": {
+        "group_id": "mt2-p1-g1",
+        "role": "train"
+      },
+      "mt2-p1-g2": {
+        "group_id": "mt2-p1-g2",
+        "role": "train"
+      },
+      "mt2-p1-g3": {
+        "group_id": "mt2-p1-g3",
+        "role": "train"
+      },
+      "mt2-p1-g4": {
+        "group_id": "mt2-p1-g4",
+        "role": "dev"
+      },
+      "mt2-p1-g5": {
+        "group_id": "mt2-p1-g5",
+        "role": "confirmation"
+      },
+      "mt2-p2-g0": {
+        "group_id": "mt2-p2-g0",
+        "role": "train"
+      },
+      "mt2-p2-g1": {
+        "group_id": "mt2-p2-g1",
+        "role": "train"
+      },
+      "mt2-p2-g2": {
+        "group_id": "mt2-p2-g2",
+        "role": "train"
+      },
+      "mt2-p2-g3": {
+        "group_id": "mt2-p2-g3",
+        "role": "train"
+      },
+      "mt2-p2-g4": {
+        "group_id": "mt2-p2-g4",
+        "role": "dev"
+      },
+      "mt2-p2-g5": {
+        "group_id": "mt2-p2-g5",
+        "role": "confirmation"
+      },
+      "mt2-p3-g0": {
+        "group_id": "mt2-p3-g0",
+        "role": "train"
+      },
+      "mt2-p3-g1": {
+        "group_id": "mt2-p3-g1",
+        "role": "train"
+      },
+      "mt2-p3-g2": {
+        "group_id": "mt2-p3-g2",
+        "role": "train"
+      },
+      "mt2-p3-g3": {
+        "group_id": "mt2-p3-g3",
+        "role": "train"
+      },
+      "mt2-p3-g4": {
+        "group_id": "mt2-p3-g4",
+        "role": "dev"
+      },
+      "mt2-p3-g5": {
+        "group_id": "mt2-p3-g5",
+        "role": "confirmation"
+      },
+      "mt2-p4-g0": {
+        "group_id": "mt2-p4-g0",
+        "role": "train"
+      },
+      "mt2-p4-g1": {
+        "group_id": "mt2-p4-g1",
+        "role": "train"
+      },
+      "mt2-p4-g2": {
+        "group_id": "mt2-p4-g2",
+        "role": "train"
+      },
+      "mt2-p4-g3": {
+        "group_id": "mt2-p4-g3",
+        "role": "train"
+      },
+      "mt2-p4-g4": {
+        "group_id": "mt2-p4-g4",
+        "role": "dev"
+      },
+      "mt2-p4-g5": {
+        "group_id": "mt2-p4-g5",
+        "role": "confirmation"
+      },
+      "mt2-p5-g0": {
+        "group_id": "mt2-p5-g0",
+        "role": "train"
+      },
+      "mt2-p5-g1": {
+        "group_id": "mt2-p5-g1",
+        "role": "train"
+      },
+      "mt2-p5-g2": {
+        "group_id": "mt2-p5-g2",
+        "role": "train"
+      },
+      "mt2-p5-g3": {
+        "group_id": "mt2-p5-g3",
+        "role": "train"
+      },
+      "mt2-p5-g4": {
+        "group_id": "mt2-p5-g4",
+        "role": "dev"
+      },
+      "mt2-p5-g5": {
+        "group_id": "mt2-p5-g5",
+        "role": "confirmation"
+      },
+      "mt2-p6-g0": {
+        "group_id": "mt2-p6-g0",
+        "role": "train"
+      },
+      "mt2-p6-g1": {
+        "group_id": "mt2-p6-g1",
+        "role": "train"
+      },
+      "mt2-p6-g2": {
+        "group_id": "mt2-p6-g2",
+        "role": "train"
+      },
+      "mt2-p6-g3": {
+        "group_id": "mt2-p6-g3",
+        "role": "train"
+      },
+      "mt2-p6-g4": {
+        "group_id": "mt2-p6-g4",
+        "role": "dev"
+      },
+      "mt2-p6-g5": {
+        "group_id": "mt2-p6-g5",
+        "role": "confirmation"
+      },
+      "mt2-p7-g0": {
+        "group_id": "mt2-p7-g0",
+        "role": "train"
+      },
+      "mt2-p7-g1": {
+        "group_id": "mt2-p7-g1",
+        "role": "train"
+      },
+      "mt2-p7-g2": {
+        "group_id": "mt2-p7-g2",
+        "role": "train"
+      },
+      "mt2-p7-g3": {
+        "group_id": "mt2-p7-g3",
+        "role": "train"
+      },
+      "mt2-p7-g4": {
+        "group_id": "mt2-p7-g4",
+        "role": "dev"
+      },
+      "mt2-p7-g5": {
+        "group_id": "mt2-p7-g5",
+        "role": "confirmation"
+      }
+    },
+    "quarantined": {},
+    "historical_hits": {
+      "mt2-p0-g0": 0,
+      "mt2-p0-g1": 0,
+      "mt2-p0-g2": 0,
+      "mt2-p0-g3": 0,
+      "mt2-p0-g4": 0,
+      "mt2-p0-g5": 0,
+      "mt2-p1-g0": 0,
+      "mt2-p1-g1": 0,
+      "mt2-p1-g2": 0,
+      "mt2-p1-g3": 0,
+      "mt2-p1-g4": 0,
+      "mt2-p1-g5": 0,
+      "mt2-p2-g0": 0,
+      "mt2-p2-g1": 0,
+      "mt2-p2-g2": 0,
+      "mt2-p2-g3": 0,
+      "mt2-p2-g4": 0,
+      "mt2-p2-g5": 0,
+      "mt2-p3-g0": 0,
+      "mt2-p3-g1": 0,
+      "mt2-p3-g2": 0,
+      "mt2-p3-g3": 0,
+      "mt2-p3-g4": 0,
+      "mt2-p3-g5": 0,
+      "mt2-p4-g0": 0,
+      "mt2-p4-g1": 0,
+      "mt2-p4-g2": 0,
+      "mt2-p4-g3": 0,
+      "mt2-p4-g4": 0,
+      "mt2-p4-g5": 0,
+      "mt2-p5-g0": 0,
+      "mt2-p5-g1": 0,
+      "mt2-p5-g2": 0,
+      "mt2-p5-g3": 0,
+      "mt2-p5-g4": 0,
+      "mt2-p5-g5": 0,
+      "mt2-p6-g0": 0,
+      "mt2-p6-g1": 0,
+      "mt2-p6-g2": 0,
+      "mt2-p6-g3": 0,
+      "mt2-p6-g4": 0,
+      "mt2-p6-g5": 0,
+      "mt2-p7-g0": 0,
+      "mt2-p7-g1": 0,
+      "mt2-p7-g2": 0,
+      "mt2-p7-g3": 0,
+      "mt2-p7-g4": 0,
+      "mt2-p7-g5": 0
+    },
+    "post_prefix_components": {
+      "unique_games": 48,
+      "board_reflection_families": 7852,
+      "repeated_board_family_rows": 0,
+      "cross_game_board_links": 0,
+      "connected_components": 48,
+      "largest_component_rows": 393,
+      "largest_component_fraction": 0.050050942435048394,
+      "largest_component_games": 1,
+      "top_component_row_counts": [
+        393,
+        391,
+        391,
+        391,
+        389,
+        385,
+        299,
+        297,
+        293,
+        209
+      ],
+      "scope": "sample only; board-only grouping includes x-reflection and ignores history/context, conservatively"
+    },
+    "overlap_families": {
+      "dev__train": 0,
+      "confirmation__train": 0,
+      "confirmation__dev": 0
+    },
+    "roles": {
+      "train": {
+        "episodes": 32,
+        "components": 32,
+        "families": 5146
+      },
+      "dev": {
+        "episodes": 8,
+        "components": 8,
+        "families": 1363
+      },
+      "confirmation": {
+        "episodes": 8,
+        "components": 8,
+        "families": 1343
+      }
+    },
+    "public_prefix_exception": "common standard root and first 16 complete turns; no rows before turn 17"
+  },
+  "decisions_sha256": "d5c61efd5fed907aed005659a092fe4fa933d98eeeefac581be30d1f50331edc",
+  "confirmation_structure_sha256": "e815f41e5c79b5b2cd69e3b2f4f52b0d9a2b7f59a87726f036a1323c22aad5b7"
+}

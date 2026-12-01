@@ -1,0 +1,60 @@
+{
+  "rows": {
+    "train": 620,
+    "dev": 151
+  },
+  "components": {
+    "train": {
+      "episodes": 32,
+      "components": 32,
+      "families": 5146
+    },
+    "dev": {
+      "episodes": 8,
+      "components": 8,
+      "families": 1363
+    },
+    "confirmation": {
+      "episodes": 8,
+      "components": 8,
+      "families": 1343
+    }
+  },
+  "teacher_max_category": {
+    "draw": 283,
+    "loss": 218,
+    "win": 270
+  },
+  "sample_kinds": {
+    "anchor": 240,
+    "natural": 200,
+    "uniform-alternative": 200,
+    "teacher-recommendation": 131
+  },
+  "piece_counts": {
+    "16": 207,
+    "15": 162,
+    "12": 131,
+    "11": 62,
+    "10": 40,
+    "8": 67,
+    "7": 25,
+    "3": 15,
+    "14": 18,
+    "13": 24,
+    "9": 15,
+    "6": 5
+  },
+  "terminal_rows": 91,
+  "decision_groups": 200,
+  "decision_gaps": {
+    "ge_0.01": 79,
+    "ge_0.05": 59,
+    "ge_0.1": 56
+  },
+  "new_training": false,
+  "confirmation_scored": false,
+  "manifest_sha256": "e6dba6ee5ee16b111f6c97c07fefce2a84551455cf1257f5e7481791aacfc4bb",
+  "same_inventory_decisions": 182,
+  "old_confirmation_labels_opened": false
+}

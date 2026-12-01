@@ -1,0 +1,24 @@
+{
+  "anchor_requests": 240,
+  "child_requests": 531,
+  "added_recommendations": 131,
+  "roles": {
+    "train": {
+      "episodes": 32,
+      "components": 32,
+      "families": 5146
+    },
+    "dev": {
+      "episodes": 8,
+      "components": 8,
+      "families": 1363
+    },
+    "confirmation": {
+      "episodes": 8,
+      "components": 8,
+      "families": 1343
+    }
+  },
+  "child_seconds": 1135.683736625011,
+  "confirmation_teacher_scored": false
+}

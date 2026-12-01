@@ -1,0 +1,105 @@
+{
+  "schema": "jungle-method-transfer-protocol-v1",
+  "record_date": "2026-12-01",
+  "inputs": {
+    "source1729": {
+      "path": "artifacts/runs/paired-supervision/v2/f1-h64-soft-seed1729/selected.pt",
+      "sha256": "7d6d489de060314a5c51b14805d96af1f4a6865412e416978cfdbf180f2dfc1f",
+      "selected_step": 2048
+    },
+    "source1730": {
+      "path": "artifacts/runs/paired-supervision/v2/f1-h64-soft-seed1730/selected.pt",
+      "sha256": "325aa793ae360596d1439a12e406b768df815696856fe10f97f153e7a3fae64f",
+      "selected_step": 4096
+    },
+    "source1731": {
+      "path": "artifacts/runs/paired-supervision/v2/f1-h64-soft-seed1731/selected.pt",
+      "sha256": "31a7c9c9f2972d664a34047febe451252e7b24a6086c11fd920c7835a6bd8691",
+      "selected_step": 768
+    },
+    "manifest": {
+      "path": "artifacts/runs/method-transfer/v2/dataset/prepared/manifest.json",
+      "sha256": "e6dba6ee5ee16b111f6c97c07fefce2a84551455cf1257f5e7481791aacfc4bb"
+    },
+    "audit": {
+      "path": "artifacts/runs/method-transfer/v2/dataset/audit.json",
+      "sha256": "d718710a11e4e9ef71203603ab216627f0ecabeac86736b1f445567368c86b0b"
+    },
+    "decisions": {
+      "path": "artifacts/runs/method-transfer/v2/dataset/prepared/decisions.json",
+      "sha256": "d5c61efd5fed907aed005659a092fe4fa933d98eeeefac581be30d1f50331edc"
+    },
+    "code0": {
+      "path": "src/jungle_nnue/method_transfer.py",
+      "sha256": "ae93f64cc856b59450c22941b742a4cf907de981ec1430ef6698755acce5e4dd"
+    },
+    "code1": {
+      "path": "src/jungle_nnue/supervision_training.py",
+      "sha256": "8c1e555df370eefb6ab21165301e852284483847d93092172ecb3f7bab34d481"
+    },
+    "code2": {
+      "path": "src/jungle_nnue/training.py",
+      "sha256": "fdfb6c1135f5360c010c27969a38ab1ecbf04ae4976f1c5951c3a18159effaf6"
+    },
+    "code3": {
+      "path": "src/jungle_nnue/model.py",
+      "sha256": "fbc1c574a484d75eba9269104e7f3b3747feafa495a910d007c6ec7ac3e44c26"
+    },
+    "code4": {
+      "path": "src/jungle_nnue/features.py",
+      "sha256": "275e2e97a961d0ec1183c4af641ef06850a2970ddec4e33ee2a1874fba5cf633"
+    },
+    "code5": {
+      "path": "src/jungle_nnue/data/standard_training_inputs.py",
+      "sha256": "ce5270d9373c4f0c58d6ad84f0ecf73e16fe09bb63c40051a1f8184ccf23093d"
+    }
+  },
+  "seeds": [
+    1729,
+    1730,
+    1731
+  ],
+  "training": {
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "checkpoints": [
+      0,
+      16,
+      32,
+      64,
+      128,
+      256,
+      512
+    ]
+  },
+  "limits": {
+    "seconds": 300,
+    "artifact_bytes": 150000000
+  },
+  "selection": "earliest strict dev equal-component teacher KL minimum; no confirmation labels",
+  "match_candidate_rule": "lowest mean dev KL among full source, transfer, transfer-trunk; seed1729 fixed for matches; ties use listed order",
+  "conditions": [
+    "scratch-f1",
+    "transfer",
+    "scratch-presence"
+  ],
+  "training_episode_ids": [
+    "mt2-p0-g0",
+    "mt2-p0-g1",
+    "mt2-p1-g0",
+    "mt2-p1-g1",
+    "mt2-p2-g0",
+    "mt2-p2-g1",
+    "mt2-p3-g0",
+    "mt2-p3-g1",
+    "mt2-p4-g0",
+    "mt2-p4-g1",
+    "mt2-p5-g0",
+    "mt2-p5-g1",
+    "mt2-p6-g0",
+    "mt2-p6-g1",
+    "mt2-p7-g0",
+    "mt2-p7-g1"
+  ],
+  "output": "artifacts/runs/method-transfer/v2/half-target"
+}

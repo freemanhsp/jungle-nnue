@@ -1,0 +1,45 @@
+{
+  "schema": "jungle-transfer-dataset-verification-v1",
+  "passed": true,
+  "independent_generation_turns": 8550,
+  "certified_replayed_turns": 82777,
+  "independent_pv_halfmoves": 14807,
+  "response_count": 771,
+  "rows_audited": 771,
+  "training_rows": {
+    "train": 548,
+    "dev": 132
+  },
+  "roles": {
+    "train": {
+      "episodes": 32,
+      "components": 32,
+      "families": 5146
+    },
+    "dev": {
+      "episodes": 8,
+      "components": 8,
+      "families": 1363
+    },
+    "confirmation": {
+      "episodes": 8,
+      "components": 8,
+      "families": 1343
+    }
+  },
+  "confirmation_structural_rows": 168,
+  "same_inventory_decisions": 182,
+  "gates": {
+    "components": true,
+    "labeled_rows": true,
+    "decision_groups": true,
+    "informative_decisions": true
+  },
+  "ready_for_training": true,
+  "manifest_sha256": "e6dba6ee5ee16b111f6c97c07fefce2a84551455cf1257f5e7481791aacfc4bb",
+  "protocol_sha256": "b07ca11192f0a0dabe4eb0f8c129800db49abbab8be3fcec2e1189bfde0a29c7",
+  "elapsed_seconds": 16.94817845802754,
+  "old_confirmation_labels_opened": false,
+  "confirmation_teacher_scored": false,
+  "optimization_steps": 0
+}
