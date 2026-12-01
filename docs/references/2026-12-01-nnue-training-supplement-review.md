@@ -60,4 +60,4 @@ Pikafish“self-learning”网页中“主流棋类都使用离线监督”等�
 
 没有复现Rapfi/Fairy/Stockfish训练、跑它们的棋力实验、验证它们原论文模型、获得Pikafish专用训练器、确认本地包等于Dandelion全训练数据。没有新教师请求、NPZ逐行审计、硬件吞吐实测或NNUE训练。上述矩阵是定向静态方法审计，不是全部源码逐文件审查。
 
-对长期任务书的取舍和下一步建议单独记录，不因参考资源导入自动启动实验。
+对长期任务书的取舍和下一步建议见 [本地评审](../experiments/2026-12-01-long-term-guidance-assessment.md)，不因参考资源导入自动启动实验。

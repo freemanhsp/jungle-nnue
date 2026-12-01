@@ -2,6 +2,8 @@
 
 更新日期：2026-12-01。
 
+新增[长期训练方法迁移指导原文](2026-12-01-ai-review-long-term-training-method-transfer.md)，用户提供，英文日期命名，35,045字节正文保持原样。[本地评审](../experiments/2026-12-01-long-term-guidance-assessment.md)赞同先研究成熟方法、区分根因，建议缩小下一轮任务范围并先检验旧预训练的迁移；没有启动原文建议的8～12小时长跑或更改开发规则。
+
 [最新训练结果与后续流程评审任务](2026-12-01-training-results-and-next-steps-brief.md)可单独交给没有上下文的外部 AI，覆盖0022～0024、新旧数据区别、原始362／2,327成员用量、合法采集与本地模型、预训练／标准补充候选、成本和具体问题。它是项目编写的委托材料，后续方案尚未执行。
 
 [最近一次复审之后的实际成果](../experiments/2026-12-01-post-review-retrospective.md)汇总0014～0021，逐项对应监督审查、交叉训练、CNN和搜索建议；其后的12次训练／确认／32盘对局见[本轮验收](../experiments/standard-training/round-summary.md)。下文收录说明保留评审当时的状态，当前以[项目状态](../status.md)为准。
