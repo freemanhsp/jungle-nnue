@@ -10,6 +10,7 @@ if __name__=='__main__':
     p=argparse.ArgumentParser(); p.add_argument('action', choices=['run','verify'])
     p.add_argument('--protocol',type=Path,default=Path('configs/experiments/standard-confirmation-v1.json'))
     args=p.parse_args(); root=Path(__file__).resolve().parents[1]
+    args.protocol=args.protocol.resolve()
     if args.action=='run':
         r=run(root,args.protocol); print(json.dumps({k:r[k] for k in ['rows','components','informative_decisions','summary','teacher_seconds','elapsed_seconds']},ensure_ascii=False))
     else:
