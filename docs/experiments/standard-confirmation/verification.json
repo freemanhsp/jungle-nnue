@@ -1,0 +1,8 @@
+{
+  "trials": 12,
+  "probability_vectors": 1260,
+  "result_sha256": "9ba3468172dc2d4efcb9691ffc8e1997a0bc2fb95db95ebf9d17621669d9c612",
+  "metrics_and_comparisons_recomputed": true,
+  "model_inference_repeated": false,
+  "training_performed": false
+}
