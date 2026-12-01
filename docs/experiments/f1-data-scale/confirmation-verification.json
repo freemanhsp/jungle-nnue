@@ -1,0 +1,7 @@
+{
+  "trials": 9,
+  "vectors": 5436,
+  "result_sha256": "a9e6f9cef65c314cc8ab6d6fc2021df6c58958fe4e07bd8829e165bc7f9d6cab",
+  "saved_metrics_recomputed": true,
+  "inference_repeated": false
+}
