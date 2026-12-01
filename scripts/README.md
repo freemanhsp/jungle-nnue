@@ -4,7 +4,7 @@
 
 训练前准备：run_teacher_v2.py构建/检查/成本试跑；prepare_standard_dataset.py依次generate、labels、prepare、stability、audit；check_standard_training_inputs.py只作初始前向，verify_standard_readiness.py追加独立核验。生成默认v1，评分及后续默认绑定v2；输出版本须新建，保留已冻结证据。GPU仅Mac OpenCL实际验证。
 
-run_standard_training.py已准备，使用standard-training-proposal-v1.json；本轮未执行。用户要求先评审[清单](../docs/experiments/training-readiness/review-checklist.md)，不要直接运行该训练入口。CPU预检用.venv/bin/python，标准库采集/教师入口用python3；平台路径差异见setup。
+run_standard_training.py已按standard-training-proposal-v1.json完成12次训练，verify_standard_training.py核验并冻结权重；confirm_standard_training.py运行固定确认／保存结果复算，GPU设备访问及归档恢复分别记录v2／recovery-v3。run_standard_matches.py依次probe、提交实际成本、run、verify完成32盘共同搜索。已有输出拒绝覆盖，新设备复现需复制冻结资产或另建协议；实际入口／结果见[本轮验收](../docs/experiments/standard-training/round-summary.md)。CPU入口使用.venv/bin/python，平台差异见setup。
 
 `run_standard_teacher.py`按已提交协议生成标准可达分支、成本试跑、有界教师评分和分析；`verify_standard_teacher.py`独立复核完整历史/生成最优值/原生走法/PV/标签计算。只做数据可行性，见[方案](../docs/experiments/standard-teacher/plan.md)。
 

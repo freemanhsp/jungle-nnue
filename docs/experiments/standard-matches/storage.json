@@ -1,0 +1,17 @@
+{
+  "record_date": "2026-12-01",
+  "new_paths_bytes": {
+    "artifacts/runs/standard-training/v1": 27991094,
+    "artifacts/runs/standard-confirmation/v1": 90,
+    "artifacts/runs/standard-confirmation/v2": 379557,
+    "artifacts/runs/teacher-v2/v1/standard-confirmation-v1-root": 133137,
+    "artifacts/runs/teacher-v2/v1/standard-confirmation-v2-root": 7476469,
+    "artifacts/runs/standard-matches/v1": 4658742
+  },
+  "new_total_bytes": 40639089,
+  "all_paths_bytes": {
+    "artifacts/data": 2236090700,
+    "artifacts/runs": 8458095439
+  },
+  "all_total_bytes": 10694186139
+}

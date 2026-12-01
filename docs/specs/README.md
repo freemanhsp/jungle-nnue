@@ -2,7 +2,9 @@
 
 更新日期：2026-12-01。
 
-[新标准完整对局教师数据](standard-teacher-dataset.md)规定24盘、多策略/分支、公开前缀例外、整盘/历史族隔离、固定根WLD与非终局优化权重。0021已通过准备门槛，实际[清单](../experiments/training-readiness/review-checklist.md)等待用户评审，无新训练。
+[标准教师冻结与评价契约](standard-teacher-evaluation.md)记录12模型断点／便携权重、确认权重与KL／走法换方、恢复报告及共同完整深度。0022～0024已执行，见[验收总结](../experiments/standard-training/round-summary.md)。
+
+[新标准完整对局教师数据](standard-teacher-dataset.md)规定24盘、多策略/分支、公开前缀例外、整盘/历史族隔离、固定根WLD与非终局优化权重。0021的[准备清单](../experiments/training-readiness/review-checklist.md)保留当时停止点，后续训练／确认／搜索已完成。
 
 [标准开局分支教师试验包](standard-teacher-pilot.md)规定完整可达历史、候选/镜像/关联、缺失标签、WLD换方、32/64预算变化与分支差；当前只做开发可行性，不建新训练划分。
 

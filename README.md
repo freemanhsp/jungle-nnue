@@ -2,7 +2,9 @@
 
 更新日期：2026-12-01。
 
-最新[新一轮训练前验收清单](docs/experiments/training-readiness/review-checklist.md)已完成：24盘完整比赛、548教师标签；排除终局后训练399/开发102行，另4盘确认未评分。37组同子力非终局备选有明显效用差，6组预算排序及560响应独立复核通过。四模型训练入口/提案已准备，优化步数0；按用户要求等待评审，再决定启动。
+最新[新教师训练／确认／共同搜索验收](docs/experiments/standard-training/round-summary.md)已收束：12次训练、105非终局确认行及32盘对局核验完成，全部模型冻结。确认位置／共享平均KL较低，走法优势未稳定保持；F1对手工0胜4和4负，共享0胜7和1负，未确认可靠冠军或普通人棋力。新增约40.64MB产物被Git忽略。
+
+此前[训练前验收清单](docs/experiments/training-readiness/review-checklist.md)是0021准备阶段记录，“0优化／待评审”已由用户授权和0022实际训练推进；原数据、预算及边界继续保留。
 
 最新[标准开局分支教师核验](docs/experiments/standard-teacher/results.md)已完成：91可达状态/67标签/79响应复核通过，同子力分支有位置差，三对预算排序保持；覆盖/分组尚不足直接训练。完整包约27.37MB忽略，下一步完善多策略采集与隔离，无新权重。
 
@@ -20,6 +22,7 @@
 
 ## 从这里开始
 
+- [本轮验收：12次新训练、独立确认、32盘对局与下一步](docs/experiments/standard-training/round-summary.md)
 - [新一轮训练前清单：已做什么、检查结果、限制和待评审提案](docs/experiments/training-readiness/review-checklist.md)
 - [冻结CNN实战对照：结果、教师参照与下一步](docs/experiments/cnn-common-search/results.md)
 - [外部教师新完整状态：原生接口、计步/历史和成本](docs/experiments/teacher-interface/results.md)

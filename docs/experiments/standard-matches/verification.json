@@ -1,0 +1,14 @@
+{
+  "games": 32,
+  "checks": {
+    "probe_searches": 40,
+    "turns": 5072,
+    "pv_moves": 10112,
+    "terminal_proofs": 26
+  },
+  "maximum_score_error": 0.0,
+  "terminal_proof_states": 138,
+  "verification_seconds": 1.9209408329916187,
+  "result_sha256": "8e8052475831b5653d4a7fef4757ee26d276bb70592e5e1547943d7feaf4abfe",
+  "training_performed": false
+}

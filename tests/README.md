@@ -2,7 +2,9 @@
 
 更新日期：2026-12-01。
 
-新训练预检：虚拟环境运行test_standard_training_preflight.py，四项风险覆盖同宽度同初始函数、软CE与KL区别、子局面效用换方/预测并列，以及存在性展开和非零共享关系导出到独立CPU。只构造夹具和前向，不执行backward/Adam更新。真实输入预检使用check_standard_training_inputs.py；新训练入口本轮保持未执行。
+新教师训练／确认／比赛新增5项独立风险用例：test_standard_evaluation.py检查独立分量／行权重及模型元信息拒绝；test_standard_confirmation.py检查确认角色边界和终局排除后的质量；test_standard_matches.py检查共享对手参与32盘的成本计算。虚拟环境unittest按上述pattern运行，均已通过。真实12断点／115教师评分／32棋谱核验单独执行，见[本轮验收](../docs/experiments/standard-training/round-summary.md)，不进入默认重实验。
+
+新训练预检：虚拟环境运行test_standard_training_preflight.py，四项风险覆盖同宽度同初始函数、软CE与KL区别、子局面效用换方/预测并列，以及存在性展开和非零共享关系导出到独立CPU。只构造夹具和前向，不执行backward/Adam更新。真实输入预检使用check_standard_training_inputs.py；0022后已完成真实训练与独立核验。
 
 追加准备复核：test_standard_readiness_verification.py检查合法棋谱仍必须匹配声明种子/双方策略；scripts/verify_standard_readiness.py另核实真实完整走法集合、元信息选定的搜索最优值、模型资产和资源预算，不调用教师或训练。
 

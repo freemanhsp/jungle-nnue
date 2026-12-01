@@ -1,0 +1,705 @@
+{
+  "schema": "jungle-standard-feature-matches-v1",
+  "protocol_path": "configs/experiments/standard-matches-v1.json",
+  "protocol_sha256": "d2b606adb6a503a84efce94ec41439c9f864adde2a7be67698c71543af20cd4d",
+  "cost_sha256": "319a4310768fb50bb8067cf6d4462cfcf43f8f7f9a3f1a1b070887a1e13daeff",
+  "settings": {
+    "max_depth": 2,
+    "max_nodes": 250000,
+    "time_limit": 10.0
+  },
+  "games": [
+    {
+      "id": "pair0-opening0-swap0",
+      "pair": [
+        "presence-h64",
+        "handcrafted"
+      ],
+      "opening_index": 0,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "presence-h64",
+      "path": "artifacts/runs/standard-matches/v1/games/pair0-opening0-swap0.json",
+      "sha256": "b78fe2e8631161b30b8cc6c253d336ba5e9cba3a7b9649df88f57324544c93df",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 77,
+      "nodes": 6341
+    },
+    {
+      "id": "pair0-opening0-swap1",
+      "pair": [
+        "presence-h64",
+        "handcrafted"
+      ],
+      "opening_index": 0,
+      "swap": 1,
+      "black": "presence-h64",
+      "white": "handcrafted",
+      "path": "artifacts/runs/standard-matches/v1/games/pair0-opening0-swap1.json",
+      "sha256": "5313350dfb163c3efec63820ca37d5355e29b6478ee6f4bb68c39354076abd22",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 17,
+      "nodes": 1390
+    },
+    {
+      "id": "pair0-opening1-swap0",
+      "pair": [
+        "presence-h64",
+        "handcrafted"
+      ],
+      "opening_index": 1,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "presence-h64",
+      "path": "artifacts/runs/standard-matches/v1/games/pair0-opening1-swap0.json",
+      "sha256": "09e8404c1cc27cd2a059430856838f9261cd45d57ee4ca28cb0e41531184957a",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 63,
+      "nodes": 5074
+    },
+    {
+      "id": "pair0-opening1-swap1",
+      "pair": [
+        "presence-h64",
+        "handcrafted"
+      ],
+      "opening_index": 1,
+      "swap": 1,
+      "black": "presence-h64",
+      "white": "handcrafted",
+      "path": "artifacts/runs/standard-matches/v1/games/pair0-opening1-swap1.json",
+      "sha256": "bb6abedea831b72a462a7015076c087f12d66e550dd54e18446c48ed4352bf89",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 224,
+      "nodes": 14660
+    },
+    {
+      "id": "pair0-opening2-swap0",
+      "pair": [
+        "presence-h64",
+        "handcrafted"
+      ],
+      "opening_index": 2,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "presence-h64",
+      "path": "artifacts/runs/standard-matches/v1/games/pair0-opening2-swap0.json",
+      "sha256": "9f08e38790c3bf48b00a4d76f7ff7d574c2ffd73fee03cbd6651c1d1120acaeb",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 14564
+    },
+    {
+      "id": "pair0-opening2-swap1",
+      "pair": [
+        "presence-h64",
+        "handcrafted"
+      ],
+      "opening_index": 2,
+      "swap": 1,
+      "black": "presence-h64",
+      "white": "handcrafted",
+      "path": "artifacts/runs/standard-matches/v1/games/pair0-opening2-swap1.json",
+      "sha256": "84120379b23be1a266d2fb0795acb7797401a0fe4b1bdcbdc42b984eb38779d3",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 212,
+      "nodes": 13005
+    },
+    {
+      "id": "pair0-opening3-swap0",
+      "pair": [
+        "presence-h64",
+        "handcrafted"
+      ],
+      "opening_index": 3,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "presence-h64",
+      "path": "artifacts/runs/standard-matches/v1/games/pair0-opening3-swap0.json",
+      "sha256": "f6e3c848b9d3878806f09e5d524ef249bccf1f38da4abdea45138815d4d4e19e",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 249,
+      "nodes": 16865
+    },
+    {
+      "id": "pair0-opening3-swap1",
+      "pair": [
+        "presence-h64",
+        "handcrafted"
+      ],
+      "opening_index": 3,
+      "swap": 1,
+      "black": "presence-h64",
+      "white": "handcrafted",
+      "path": "artifacts/runs/standard-matches/v1/games/pair0-opening3-swap1.json",
+      "sha256": "c271cbd88277302ba6ac20947630f79827d7b9f7c20b0d0611e4b63c76886b94",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 14034
+    },
+    {
+      "id": "pair1-opening0-swap0",
+      "pair": [
+        "f1-h64",
+        "handcrafted"
+      ],
+      "opening_index": 0,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "f1-h64",
+      "path": "artifacts/runs/standard-matches/v1/games/pair1-opening0-swap0.json",
+      "sha256": "c4663ed705024c8946703d060077df4c132d020ee2c197d095c2b2def359cc5b",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 299,
+      "nodes": 26873
+    },
+    {
+      "id": "pair1-opening0-swap1",
+      "pair": [
+        "f1-h64",
+        "handcrafted"
+      ],
+      "opening_index": 0,
+      "swap": 1,
+      "black": "f1-h64",
+      "white": "handcrafted",
+      "path": "artifacts/runs/standard-matches/v1/games/pair1-opening0-swap1.json",
+      "sha256": "5316ffd70a5de41abb03e760d9ba63c1b560f1da92fa32c12d1973aaf270c9d0",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 32,
+      "nodes": 4583
+    },
+    {
+      "id": "pair1-opening1-swap0",
+      "pair": [
+        "f1-h64",
+        "handcrafted"
+      ],
+      "opening_index": 1,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "f1-h64",
+      "path": "artifacts/runs/standard-matches/v1/games/pair1-opening1-swap0.json",
+      "sha256": "137a05cf60678fc07cf84aea77afb8dbf3b316ad447d7ac6e974adf04a4bb7e7",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 20337
+    },
+    {
+      "id": "pair1-opening1-swap1",
+      "pair": [
+        "f1-h64",
+        "handcrafted"
+      ],
+      "opening_index": 1,
+      "swap": 1,
+      "black": "f1-h64",
+      "white": "handcrafted",
+      "path": "artifacts/runs/standard-matches/v1/games/pair1-opening1-swap1.json",
+      "sha256": "290a6cfe212be894687dae2720e7277abacb5ec64ca88b5e34e419d77d85bddf",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 40,
+      "nodes": 4820
+    },
+    {
+      "id": "pair1-opening2-swap0",
+      "pair": [
+        "f1-h64",
+        "handcrafted"
+      ],
+      "opening_index": 2,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "f1-h64",
+      "path": "artifacts/runs/standard-matches/v1/games/pair1-opening2-swap0.json",
+      "sha256": "36841c716ed5aafad4ada078d9d0cd5f6543c7e686621e8c556be3ebe4ece598",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 75,
+      "nodes": 8731
+    },
+    {
+      "id": "pair1-opening2-swap1",
+      "pair": [
+        "f1-h64",
+        "handcrafted"
+      ],
+      "opening_index": 2,
+      "swap": 1,
+      "black": "f1-h64",
+      "white": "handcrafted",
+      "path": "artifacts/runs/standard-matches/v1/games/pair1-opening2-swap1.json",
+      "sha256": "efebeec771bc97e3cc82be05a535ac464d53474c0dbd81293241c9cfa5c9c26f",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 22,
+      "nodes": 2987
+    },
+    {
+      "id": "pair1-opening3-swap0",
+      "pair": [
+        "f1-h64",
+        "handcrafted"
+      ],
+      "opening_index": 3,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "f1-h64",
+      "path": "artifacts/runs/standard-matches/v1/games/pair1-opening3-swap0.json",
+      "sha256": "c12646f4f1847042be63309bd193e8e342fd0f0d95126df4bc6eba5116af380e",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 284,
+      "nodes": 22987
+    },
+    {
+      "id": "pair1-opening3-swap1",
+      "pair": [
+        "f1-h64",
+        "handcrafted"
+      ],
+      "opening_index": 3,
+      "swap": 1,
+      "black": "f1-h64",
+      "white": "handcrafted",
+      "path": "artifacts/runs/standard-matches/v1/games/pair1-opening3-swap1.json",
+      "sha256": "73d43433d472d9af14029b930347b8cfdc01cc28c367bcd3c1fd6ea745057fe7",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 16808
+    },
+    {
+      "id": "pair2-opening0-swap0",
+      "pair": [
+        "shared-h64",
+        "handcrafted"
+      ],
+      "opening_index": 0,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "shared-h64",
+      "path": "artifacts/runs/standard-matches/v1/games/pair2-opening0-swap0.json",
+      "sha256": "90ba7c745bc034ad1d6e11c3496ec7d4635acde3f5666ab9340c4fd45c15c07a",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 34652
+    },
+    {
+      "id": "pair2-opening0-swap1",
+      "pair": [
+        "shared-h64",
+        "handcrafted"
+      ],
+      "opening_index": 0,
+      "swap": 1,
+      "black": "shared-h64",
+      "white": "handcrafted",
+      "path": "artifacts/runs/standard-matches/v1/games/pair2-opening0-swap1.json",
+      "sha256": "51cb0a9890c917fe5a0264fe3f2855ca276a10d4c6adba7f8d03f79b7725beed",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 35231
+    },
+    {
+      "id": "pair2-opening1-swap0",
+      "pair": [
+        "shared-h64",
+        "handcrafted"
+      ],
+      "opening_index": 1,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "shared-h64",
+      "path": "artifacts/runs/standard-matches/v1/games/pair2-opening1-swap0.json",
+      "sha256": "2fb86bcf98f194a78ea850cca52259ac549154915dacf14843cda788274fcd68",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 19329
+    },
+    {
+      "id": "pair2-opening1-swap1",
+      "pair": [
+        "shared-h64",
+        "handcrafted"
+      ],
+      "opening_index": 1,
+      "swap": 1,
+      "black": "shared-h64",
+      "white": "handcrafted",
+      "path": "artifacts/runs/standard-matches/v1/games/pair2-opening1-swap1.json",
+      "sha256": "ee8a81e537ae6669584cddac6e4f79d29568fb7b93289e548da1e15739059dc0",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 32,
+      "nodes": 4020
+    },
+    {
+      "id": "pair2-opening2-swap0",
+      "pair": [
+        "shared-h64",
+        "handcrafted"
+      ],
+      "opening_index": 2,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "shared-h64",
+      "path": "artifacts/runs/standard-matches/v1/games/pair2-opening2-swap0.json",
+      "sha256": "0f9ca30af678285b368c753cf471efea91a2fe61f9b2f365cd130606bec97fa4",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 17907
+    },
+    {
+      "id": "pair2-opening2-swap1",
+      "pair": [
+        "shared-h64",
+        "handcrafted"
+      ],
+      "opening_index": 2,
+      "swap": 1,
+      "black": "shared-h64",
+      "white": "handcrafted",
+      "path": "artifacts/runs/standard-matches/v1/games/pair2-opening2-swap1.json",
+      "sha256": "715a0e541f4b458d1b9f04964ac4128f7c16238acdd9777277f87b135911b985",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 216,
+      "nodes": 18212
+    },
+    {
+      "id": "pair2-opening3-swap0",
+      "pair": [
+        "shared-h64",
+        "handcrafted"
+      ],
+      "opening_index": 3,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "shared-h64",
+      "path": "artifacts/runs/standard-matches/v1/games/pair2-opening3-swap0.json",
+      "sha256": "9b15b3f19d2b5deb9d5160c04b0dffb901348558534e62f520638c3f8794da08",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 19837
+    },
+    {
+      "id": "pair2-opening3-swap1",
+      "pair": [
+        "shared-h64",
+        "handcrafted"
+      ],
+      "opening_index": 3,
+      "swap": 1,
+      "black": "shared-h64",
+      "white": "handcrafted",
+      "path": "artifacts/runs/standard-matches/v1/games/pair2-opening3-swap1.json",
+      "sha256": "67e2dc574fa52feeb3dc1624c5faa66124caa4d948356d42c60b128593c0b636",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 16486
+    },
+    {
+      "id": "pair3-opening0-swap0",
+      "pair": [
+        "capacity-f1-h72",
+        "handcrafted"
+      ],
+      "opening_index": 0,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "capacity-f1-h72",
+      "path": "artifacts/runs/standard-matches/v1/games/pair3-opening0-swap0.json",
+      "sha256": "d586de7028f633afd66b12c9b88dfb2de50cb0d27209010325baa0ca995844ef",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 75,
+      "nodes": 8088
+    },
+    {
+      "id": "pair3-opening0-swap1",
+      "pair": [
+        "capacity-f1-h72",
+        "handcrafted"
+      ],
+      "opening_index": 0,
+      "swap": 1,
+      "black": "capacity-f1-h72",
+      "white": "handcrafted",
+      "path": "artifacts/runs/standard-matches/v1/games/pair3-opening0-swap1.json",
+      "sha256": "745fdbd1dfba044b35e9e40244349ef758dfb261ccf26a2e0ceaa73ff4815094",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 64,
+      "nodes": 8064
+    },
+    {
+      "id": "pair3-opening1-swap0",
+      "pair": [
+        "capacity-f1-h72",
+        "handcrafted"
+      ],
+      "opening_index": 1,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "capacity-f1-h72",
+      "path": "artifacts/runs/standard-matches/v1/games/pair3-opening1-swap0.json",
+      "sha256": "0124da36b0fcee7f99017398052fc71e537de6fa4fa0628f74683152318dd5b6",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 63,
+      "nodes": 7551
+    },
+    {
+      "id": "pair3-opening1-swap1",
+      "pair": [
+        "capacity-f1-h72",
+        "handcrafted"
+      ],
+      "opening_index": 1,
+      "swap": 1,
+      "black": "capacity-f1-h72",
+      "white": "handcrafted",
+      "path": "artifacts/runs/standard-matches/v1/games/pair3-opening1-swap1.json",
+      "sha256": "a3fa0bac1bd44492a12770331c467c32434c1b59f78e065edb35c4f8f9928bc4",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 40,
+      "nodes": 4904
+    },
+    {
+      "id": "pair3-opening2-swap0",
+      "pair": [
+        "capacity-f1-h72",
+        "handcrafted"
+      ],
+      "opening_index": 2,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "capacity-f1-h72",
+      "path": "artifacts/runs/standard-matches/v1/games/pair3-opening2-swap0.json",
+      "sha256": "451073d01b43a654f77d4aca11629a25355bf4090f4076e61b4b9103078a82c8",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 22672
+    },
+    {
+      "id": "pair3-opening2-swap1",
+      "pair": [
+        "capacity-f1-h72",
+        "handcrafted"
+      ],
+      "opening_index": 2,
+      "swap": 1,
+      "black": "capacity-f1-h72",
+      "white": "handcrafted",
+      "path": "artifacts/runs/standard-matches/v1/games/pair3-opening2-swap1.json",
+      "sha256": "d840eb5c6d2a0360e623e6bf8baf06549230f0a247afff667e031685ab4ac2f7",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 22,
+      "nodes": 2508
+    },
+    {
+      "id": "pair3-opening3-swap0",
+      "pair": [
+        "capacity-f1-h72",
+        "handcrafted"
+      ],
+      "opening_index": 3,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "capacity-f1-h72",
+      "path": "artifacts/runs/standard-matches/v1/games/pair3-opening3-swap0.json",
+      "sha256": "0ddbc420cafd2590f4f758969d187cdc88b7d9379b71eed2c6a1a763a39e5ee2",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 288,
+      "nodes": 23601
+    },
+    {
+      "id": "pair3-opening3-swap1",
+      "pair": [
+        "capacity-f1-h72",
+        "handcrafted"
+      ],
+      "opening_index": 3,
+      "swap": 1,
+      "black": "capacity-f1-h72",
+      "white": "handcrafted",
+      "path": "artifacts/runs/standard-matches/v1/games/pair3-opening3-swap1.json",
+      "sha256": "739d5822f4c917dfdb60568bfe459947b5a696f09232a3a0837655263ac139bf",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 254,
+      "nodes": 18917
+    }
+  ],
+  "pairs": [
+    [
+      "presence-h64",
+      "handcrafted"
+    ],
+    [
+      "f1-h64",
+      "handcrafted"
+    ],
+    [
+      "shared-h64",
+      "handcrafted"
+    ],
+    [
+      "capacity-f1-h72",
+      "handcrafted"
+    ]
+  ],
+  "summary": {
+    "presence-h64 / handcrafted": {
+      "games": 8,
+      "wins": 1,
+      "draws": 5,
+      "losses": 2,
+      "score_fraction": 0.4375
+    },
+    "f1-h64 / handcrafted": {
+      "games": 8,
+      "wins": 0,
+      "draws": 4,
+      "losses": 4,
+      "score_fraction": 0.25
+    },
+    "shared-h64 / handcrafted": {
+      "games": 8,
+      "wins": 0,
+      "draws": 7,
+      "losses": 1,
+      "score_fraction": 0.4375
+    },
+    "capacity-f1-h72 / handcrafted": {
+      "games": 8,
+      "wins": 0,
+      "draws": 3,
+      "losses": 5,
+      "score_fraction": 0.1875
+    }
+  },
+  "nodes": 456038,
+  "elapsed_seconds": 30.534393707988784,
+  "complete": true,
+  "artifact_bytes": 4640088
+}
