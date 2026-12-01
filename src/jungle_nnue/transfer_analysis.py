@@ -129,6 +129,11 @@ def confirmation_diagnostic(root, protocol):
                 'teacher_argmax_counts_wld': dict(counts),
                 'mean_teacher_wld': [weighted_mean(selected, [r['target_wld'][i] for r in selected])
                                      for i in range(3)],
+                'weighted_pieces_mass': [weighted_mean(selected, [
+                    float(predicate(r)) for r in selected]) for predicate in (
+                        lambda r: sum(bool(x) for x in r['board']) <= 8,
+                        lambda r: 8 < sum(bool(x) for x in r['board']) <= 12,
+                        lambda r: sum(bool(x) for x in r['board']) > 12)],
                 'pieces_01_08': sum(sum(bool(x) for x in r['board']) <= 8 for r in selected),
                 'pieces_09_12': sum(8 < sum(bool(x) for x in r['board']) <= 12 for r in selected),
                 'pieces_13_16': sum(sum(bool(x) for x in r['board']) > 12 for r in selected),
@@ -153,7 +158,7 @@ def confirmation_diagnostic(root, protocol):
                 any(f not in support[prefix] for f in extract_features(r, FEATURE_SCHEMA).active_ids)
                 for r in rows[split])
 
-    trials = []
+    trials, predictions = [], {}
     for trial in report['trials']:
         path = root / trial['prediction_path']
         if sha256_file(path) != trial['prediction_sha256']:
@@ -164,6 +169,7 @@ def confirmation_diagnostic(root, protocol):
         if saved['ids'] != [r['id'] for r in selected]:
             raise ValueError('observed confirmation membership differs')
         probabilities = saved['probabilities']
+        predictions[(trial['condition'], trial['seed'])] = probabilities
         prefix = trial['condition'].split('-')[0]
         predicates = {
             'pieces-01-08': lambda r: sum(bool(x) for x in r['board']) <= 8,
@@ -213,11 +219,54 @@ def confirmation_diagnostic(root, protocol):
                           'leave_one_component_out_mean_difference_range': [
                               float(min(np.mean([v for h, v in differences.items() if h != g]) for g in groups)),
                               float(max(np.mean([v for h, v in differences.items() if h != g]) for g in groups))]}
+    additive = {}
+    selected = rows['confirmation']
+    masses = defaultdict(float)
+    for row in selected:
+        masses[row['group_id']] += row['weight']
+    global_weights = [r['weight'] / masses[r['group_id']] / len(masses) for r in selected]
+    for prefix in training:
+        differences = []
+        for i, row in enumerate(selected):
+            q = np.asarray(row['target_wld'])
+            losses = {}
+            for condition in ('transfer', 'scratch-f1'):
+                losses[condition] = float(np.mean([
+                    -np.sum(q * np.log(np.maximum(predictions[(prefix + '-' + condition, seed)][i], 1e-12)))
+                    for seed in cfg['seeds']]))
+            differences.append(losses['transfer'] - losses['scratch-f1'])
+        total = sum(w * v for w, v in zip(global_weights, differences))
+        if abs(total - paired[prefix]['transfer_minus_scratch_kl']) > 1e-12:
+            raise ValueError('additive global-weight decomposition differs')
+        partitions = {
+            'position_support': lambda r: 'unseen' if any(f not in support[prefix] for f in
+                extract_features(r, FEATURE_SCHEMA).active_ids) else 'seen',
+            'teacher_argmax': lambda r: ('win', 'loss', 'draw')[int(np.argmax(r['target_wld']))],
+            'ply': lambda r: '17-63' if r['position']['ply'] < 64 else (
+                '64-127' if r['position']['ply'] < 128 else '128plus')}
+        additive[prefix] = {}
+        for name, partition in partitions.items():
+            groups = defaultdict(lambda: {'rows': 0, 'global_weight': 0., 'kl_difference_contribution': 0.})
+            for row, weight, difference in zip(selected, global_weights, differences):
+                group = groups[partition(row)]
+                group['rows'] += 1
+                group['global_weight'] += weight
+                group['kl_difference_contribution'] += weight * difference
+            if abs(sum(g['kl_difference_contribution'] for g in groups.values()) - total) > 1e-12:
+                raise ValueError('partition contributions do not sum to main effect')
+            additive[prefix][name] = dict(groups)
+    examples = []
+    for i, row in enumerate(selected):
+        if row['id'] in ('mt2-p1-g5-t84', 'mt2-p2-g5-t118'):
+            examples.append({'id': row['id'], 'teacher_wld': row['target_wld'], 'seed': 1729,
+                             'transfer_wld': predictions[('full-transfer', 1729)][i],
+                             'scratch_wld': predictions[('full-scratch-f1', 1729)][i]})
     result = {'schema': 'jungle-observed-transfer-diagnostic-v1',
               'protocol_sha256': sha256_file(protocol),
               'analysis_code_sha256': sha256_file(root / 'src/jungle_nnue/transfer_analysis.py'),
               'confirmation_result_sha256': sha256_file(folder / 'result.json'),
               'profiles': profiles, 'coverage': coverage, 'trials': trials, 'paired_confirmation': paired,
+              'additive_global_weight_contributions': additive, 'illustrative_confident_errors': examples,
               'scope': 'post-observation description; slices do not establish causes or independent confirmation',
               'training_performed': False, 'inference_performed': False, 'selection_performed': False}
     write_json(output, result)
