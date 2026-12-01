@@ -1,0 +1,378 @@
+{
+  "results": [
+    {
+      "condition": "presence-h64",
+      "seed": 1729,
+      "selected_step": 512,
+      "dev": {
+        "teacher_cross_entropy": 0.7337811886091326,
+        "teacher_entropy": 0.09146792802232105,
+        "teacher_kl": 0.6423132605868115,
+        "utility_mse": 0.3969117250809262,
+        "components": 4,
+        "rows": 102
+      },
+      "dev_decisions": {
+        "decision_groups": 5,
+        "components": 3,
+        "teacher_utility_regret": 0.7430461174586286,
+        "top_choice_accuracy": 0.4074074074074074,
+        "prediction_tie_fraction": 0.8888888888888888,
+        "tie_policy": "average teacher utility and success across predicted ties; no arbitrary favorable tie break"
+      },
+      "parameters": 2371,
+      "initial_sha256": "083c30644d3e14be2f261b8b0a3520da20d546d547d725911bf57092daa448f2",
+      "order_sha256": "97cbd8841f6698c4d9f954ddaefecfe8fc823fcea78677e067238cd2d3de0172",
+      "independent_forward_max_error": 1.1714197944989735e-07,
+      "files_sha256": {
+        "model.json": "317cf6d386a3a77e154dadd70f6753c2756cfb84321ffc34e453e398f766bc83",
+        "curve.json": "bd83051d08866e9450b36000ee96ba33d225e5a0abfefbe4c74e8aedcf39823b",
+        "selected.pt": "31c013bff007d3c72f8d0ea4067cd9c7a398f4578a54bf0ad4809b87c1f251de",
+        "dev-predictions.json.gz": "f842e36009e55897e6c141e6f68724689931a8ff526f8a68e4dcbfb2f0ae6cf3"
+      }
+    },
+    {
+      "condition": "f1-h64",
+      "seed": 1729,
+      "selected_step": 128,
+      "dev": {
+        "teacher_cross_entropy": 0.9480639151879414,
+        "teacher_entropy": 0.09146792802232105,
+        "teacher_kl": 0.8565959871656204,
+        "utility_mse": 0.5460415305711493,
+        "components": 4,
+        "rows": 102
+      },
+      "dev_decisions": {
+        "decision_groups": 5,
+        "components": 3,
+        "teacher_utility_regret": 0.08283740993373347,
+        "top_choice_accuracy": 0.7777777777777777,
+        "prediction_tie_fraction": 0.0,
+        "tie_policy": "average teacher utility and success across predicted ties; no arbitrary favorable tie break"
+      },
+      "parameters": 65859,
+      "initial_sha256": "804ff960e28178a41cd1d3ee68da3ea9feaab945a0c812756046fdc6339a83e4",
+      "order_sha256": "97cbd8841f6698c4d9f954ddaefecfe8fc823fcea78677e067238cd2d3de0172",
+      "independent_forward_max_error": 1.1186086246173232e-07,
+      "files_sha256": {
+        "model.json": "f35abf14942613e21b87614448acab0726e6c09f62c67259c137c314b2567517",
+        "curve.json": "6bd3def367d6010338e2bb2ab2f749c625013d36306b03f7e2aa69f98137823f",
+        "selected.pt": "d05e58af069eaef3caebc9bfcef42f31e98f0798c9a3b371668838bd93ba9a30",
+        "dev-predictions.json.gz": "0747b4c8f5ffd14cddf37cc418905661042cc893d097babaaa7564b502ba8808"
+      }
+    },
+    {
+      "condition": "shared-h64",
+      "seed": 1729,
+      "selected_step": 128,
+      "dev": {
+        "teacher_cross_entropy": 0.9058389936442732,
+        "teacher_entropy": 0.09146792802232105,
+        "teacher_kl": 0.8143710656219523,
+        "utility_mse": 0.5120813683115041,
+        "components": 4,
+        "rows": 102
+      },
+      "dev_decisions": {
+        "decision_groups": 5,
+        "components": 3,
+        "teacher_utility_regret": 0.08283740993373347,
+        "top_choice_accuracy": 0.7777777777777777,
+        "prediction_tie_fraction": 0.0,
+        "tie_policy": "average teacher utility and success across predicted ties; no arbitrary favorable tie break"
+      },
+      "parameters": 74051,
+      "initial_sha256": "fdc991b1a2faa551782899f9ed898fdee31769142f59c5779e5b0b910e34b172",
+      "order_sha256": "97cbd8841f6698c4d9f954ddaefecfe8fc823fcea78677e067238cd2d3de0172",
+      "independent_forward_max_error": 1.0543286788067263e-07,
+      "files_sha256": {
+        "model.json": "717d658e356332f4b9ba5c780ee1f82af6d7b0a710e6499e8a263f3574f762a3",
+        "curve.json": "14f103413ad324ddf1f5ce9baecb0495e8951653362fb13b5a0a4a6f445c5c12",
+        "selected.pt": "75e26f46049abf32b3acc737872b9a387947b8e39138e3d1b1e876136e4ea697",
+        "dev-predictions.json.gz": "9aead3943df84a38f7929cd1a2572869b6226eded0c596085e85e3325d5e1acc"
+      }
+    },
+    {
+      "condition": "capacity-f1-h72",
+      "seed": 1729,
+      "selected_step": 128,
+      "dev": {
+        "teacher_cross_entropy": 0.9288576049838453,
+        "teacher_entropy": 0.09146792802232105,
+        "teacher_kl": 0.8373896769615246,
+        "utility_mse": 0.5455073265321768,
+        "components": 4,
+        "rows": 102
+      },
+      "dev_decisions": {
+        "decision_groups": 5,
+        "components": 3,
+        "teacher_utility_regret": 0.015469469103284346,
+        "top_choice_accuracy": 0.8888888888888888,
+        "prediction_tie_fraction": 0.0,
+        "tie_policy": "average teacher utility and success across predicted ties; no arbitrary favorable tie break"
+      },
+      "parameters": 74091,
+      "initial_sha256": "20237c29a92a6aa8c4a5af6f4569a215db00e0b8877df9fd71c3c1d4402e149d",
+      "order_sha256": "97cbd8841f6698c4d9f954ddaefecfe8fc823fcea78677e067238cd2d3de0172",
+      "independent_forward_max_error": 1.0037585784772318e-07,
+      "files_sha256": {
+        "model.json": "6cf506d06a5f53afc5557a2ebd1e9774f0897174ad4c3649d48d8bb4c32b50bd",
+        "curve.json": "d2fe0972620aced7c3331f2d4aa5bf40d9d5c855794f33ed8ef8c35234014730",
+        "selected.pt": "a14e16dd22d17bf5c4f77d2e22c7d8015d14e1788b47da4ec4a695949a55d0f5",
+        "dev-predictions.json.gz": "dc7443abe664e80247ab418f48faf6101ef9a6928b77c541f32b8a76ea83e9d0"
+      }
+    },
+    {
+      "condition": "presence-h64",
+      "seed": 1730,
+      "selected_step": 512,
+      "dev": {
+        "teacher_cross_entropy": 0.7137183461691354,
+        "teacher_entropy": 0.09146792802232105,
+        "teacher_kl": 0.6222504181468145,
+        "utility_mse": 0.37825028978344677,
+        "components": 4,
+        "rows": 102
+      },
+      "dev_decisions": {
+        "decision_groups": 5,
+        "components": 3,
+        "teacher_utility_regret": 0.7430461174586286,
+        "top_choice_accuracy": 0.4074074074074074,
+        "prediction_tie_fraction": 0.8888888888888888,
+        "tie_policy": "average teacher utility and success across predicted ties; no arbitrary favorable tie break"
+      },
+      "parameters": 2371,
+      "initial_sha256": "61a6be3d522bd30aeffaa58cf980b70e75cd6fd724ad66c572708a8f03e06f10",
+      "order_sha256": "28786750f0279a2962ec4734c8298c6ce7b3213b505da615354400246b654b98",
+      "independent_forward_max_error": 9.06714442416856e-08,
+      "files_sha256": {
+        "model.json": "49fa30708357adae4955f28a39795e2e076b141ce08defc205831da22e200695",
+        "curve.json": "ddef0fe684f3179e2413fd6451fd73a80925442ffab8e0ed98f10e11d4d35bb6",
+        "selected.pt": "746de0b02b2937b1a50f5f8fa0aadde52223ff218ff12381c5c737ae1abe898f",
+        "dev-predictions.json.gz": "99d05a6724dd718b25d7d2a46b130fca3dc3f39bc04bedb69511fac2cb0217a8"
+      }
+    },
+    {
+      "condition": "f1-h64",
+      "seed": 1730,
+      "selected_step": 128,
+      "dev": {
+        "teacher_cross_entropy": 0.9625018437596903,
+        "teacher_entropy": 0.09146792802232105,
+        "teacher_kl": 0.8710339157373692,
+        "utility_mse": 0.5439947061848364,
+        "components": 4,
+        "rows": 102
+      },
+      "dev_decisions": {
+        "decision_groups": 5,
+        "components": 3,
+        "teacher_utility_regret": 0.08283740993373347,
+        "top_choice_accuracy": 0.7777777777777777,
+        "prediction_tie_fraction": 0.0,
+        "tie_policy": "average teacher utility and success across predicted ties; no arbitrary favorable tie break"
+      },
+      "parameters": 65859,
+      "initial_sha256": "6b05af27cfc3575af07128047ed555bb8fbb2e82be4cca16bda6e32960e87c1a",
+      "order_sha256": "28786750f0279a2962ec4734c8298c6ce7b3213b505da615354400246b654b98",
+      "independent_forward_max_error": 1.4220154953559216e-07,
+      "files_sha256": {
+        "model.json": "5d459ab158a2eece3d56c0df4df7e34cfeeb9c96a76cdddb747fd6c19c03b358",
+        "curve.json": "7e36bd3ffe725b4dcd4dec1e026379f2a4c49fe6da4dcce1d5f6d57b40231db2",
+        "selected.pt": "e1c079f766bbce0bb9a2f54462c6d7ec2e80611cf4437f0ac8e187f7b0dfd670",
+        "dev-predictions.json.gz": "81200b2fa08ab0c4f92dc2135da6ab315df7d2fffcb82dec296fa2c89c38ede9"
+      }
+    },
+    {
+      "condition": "shared-h64",
+      "seed": 1730,
+      "selected_step": 128,
+      "dev": {
+        "teacher_cross_entropy": 0.9232370745934908,
+        "teacher_entropy": 0.09146792802232105,
+        "teacher_kl": 0.8317691465711696,
+        "utility_mse": 0.5107477684108471,
+        "components": 4,
+        "rows": 102
+      },
+      "dev_decisions": {
+        "decision_groups": 5,
+        "components": 3,
+        "teacher_utility_regret": 0.08283740993373347,
+        "top_choice_accuracy": 0.7777777777777777,
+        "prediction_tie_fraction": 0.0,
+        "tie_policy": "average teacher utility and success across predicted ties; no arbitrary favorable tie break"
+      },
+      "parameters": 74051,
+      "initial_sha256": "b9499756b5f467d78f6f505659aad1a06458942dab4f92b4402ca60de0e7fc76",
+      "order_sha256": "28786750f0279a2962ec4734c8298c6ce7b3213b505da615354400246b654b98",
+      "independent_forward_max_error": 8.199262124808371e-08,
+      "files_sha256": {
+        "model.json": "b39133b1ae66095c8fce45b399ae88655b66e51a8ec6c0516b7b7b5c34f97b77",
+        "curve.json": "46bc73e3d32946f721fbff73ac832602f03730b1f94b61ef6f776f250ba439c9",
+        "selected.pt": "3b888f003e2ac7e64c305838082d7af135dbc3f3484254651d756d2845bea3a3",
+        "dev-predictions.json.gz": "04755a65f61a05fdd2045ef5ccdee4f22753f4e74e448239300a03c20075539f"
+      }
+    },
+    {
+      "condition": "capacity-f1-h72",
+      "seed": 1730,
+      "selected_step": 128,
+      "dev": {
+        "teacher_cross_entropy": 0.9334938856114405,
+        "teacher_entropy": 0.09146792802232105,
+        "teacher_kl": 0.8420259575891195,
+        "utility_mse": 0.5207609336650546,
+        "components": 4,
+        "rows": 102
+      },
+      "dev_decisions": {
+        "decision_groups": 5,
+        "components": 3,
+        "teacher_utility_regret": 0.08283740993373347,
+        "top_choice_accuracy": 0.7777777777777777,
+        "prediction_tie_fraction": 0.0,
+        "tie_policy": "average teacher utility and success across predicted ties; no arbitrary favorable tie break"
+      },
+      "parameters": 74091,
+      "initial_sha256": "18e6332bc19650be402166cd745d3263969c0a7d2bff9d57e309122a3aae412e",
+      "order_sha256": "28786750f0279a2962ec4734c8298c6ce7b3213b505da615354400246b654b98",
+      "independent_forward_max_error": 1.1708399128007585e-07,
+      "files_sha256": {
+        "model.json": "e5def8ac78c14df427ecc3b618d5b2692af57b099ec00195f73d94233663c657",
+        "curve.json": "7ab733136c4fab3532f54ae30a1ceef7171521c1b8dc14c9d4f26c27ce774060",
+        "selected.pt": "02da3dd6834c30faa27e9c8b8ed0d1b012e69ff6c5a61872ac871d7395925ebf",
+        "dev-predictions.json.gz": "bf8be88a7f408d80c7842abefcf12d3bbc51ed9d7f8b26326ae5b0e8f95280f3"
+      }
+    },
+    {
+      "condition": "presence-h64",
+      "seed": 1731,
+      "selected_step": 512,
+      "dev": {
+        "teacher_cross_entropy": 0.7248554644450294,
+        "teacher_entropy": 0.09146792802232105,
+        "teacher_kl": 0.6333875364227085,
+        "utility_mse": 0.39588218154880805,
+        "components": 4,
+        "rows": 102
+      },
+      "dev_decisions": {
+        "decision_groups": 5,
+        "components": 3,
+        "teacher_utility_regret": 0.7430461174586286,
+        "top_choice_accuracy": 0.4074074074074074,
+        "prediction_tie_fraction": 0.8888888888888888,
+        "tie_policy": "average teacher utility and success across predicted ties; no arbitrary favorable tie break"
+      },
+      "parameters": 2371,
+      "initial_sha256": "efea016ffea5ef2159f8c360bb281b37187e8a5a59b8f6ed39bd0ff3423e45a3",
+      "order_sha256": "3a2ffc48c64d0d3ca738ceda7252c2cae093ccc89169260d406bfe27c9838b96",
+      "independent_forward_max_error": 1.1419372869525546e-07,
+      "files_sha256": {
+        "model.json": "2a7087ef0a0a89e46707e5d821918b9d9c74b3390b04b9b3364ffa7b88e4d3ff",
+        "curve.json": "aabd68ba0313a0fc303297fdea3de84f76f3aadcc0b0bccd5b2ec4dba0e3f0fd",
+        "selected.pt": "7f033f16b76ef40598bd07795591f49480b98852be5dd1056b9e5724c95b63f1",
+        "dev-predictions.json.gz": "9a19deebfe24fbd1e54a095cb6456bff118647f844edc4252645fa15b4b0f533"
+      }
+    },
+    {
+      "condition": "f1-h64",
+      "seed": 1731,
+      "selected_step": 128,
+      "dev": {
+        "teacher_cross_entropy": 0.9391119328013621,
+        "teacher_entropy": 0.09146792802232105,
+        "teacher_kl": 0.8476440047790408,
+        "utility_mse": 0.5405238204833254,
+        "components": 4,
+        "rows": 102
+      },
+      "dev_decisions": {
+        "decision_groups": 5,
+        "components": 3,
+        "teacher_utility_regret": 0.013612148425176896,
+        "top_choice_accuracy": 0.8888888888888888,
+        "prediction_tie_fraction": 0.0,
+        "tie_policy": "average teacher utility and success across predicted ties; no arbitrary favorable tie break"
+      },
+      "parameters": 65859,
+      "initial_sha256": "f08f23cfcf10b3068e8a659d5faf4a8c7d00015e338cef7e5758f1605f30796f",
+      "order_sha256": "3a2ffc48c64d0d3ca738ceda7252c2cae093ccc89169260d406bfe27c9838b96",
+      "independent_forward_max_error": 1.3367776297013023e-07,
+      "files_sha256": {
+        "model.json": "ef1df9b159d4c87ada31d9a61e72b037c6240961fa577caa411c431f6b27108e",
+        "curve.json": "cfb24d03bbe45f59352d21b49c19d5a7f249f192c3567c594d83d7941a6aa5cf",
+        "selected.pt": "f0e3db9288ddf3b3f00c5d08953093a45a855395edd84aa2698b5f21a90ad835",
+        "dev-predictions.json.gz": "23c56a3d184ccac71538815a9dcaee13320dc177348f4ed4f24a0efe9217706b"
+      }
+    },
+    {
+      "condition": "shared-h64",
+      "seed": 1731,
+      "selected_step": 128,
+      "dev": {
+        "teacher_cross_entropy": 0.9011992369248054,
+        "teacher_entropy": 0.09146792802232105,
+        "teacher_kl": 0.8097313089024843,
+        "utility_mse": 0.5032261897537095,
+        "components": 4,
+        "rows": 102
+      },
+      "dev_decisions": {
+        "decision_groups": 5,
+        "components": 3,
+        "teacher_utility_regret": 0.08283740993373347,
+        "top_choice_accuracy": 0.7777777777777777,
+        "prediction_tie_fraction": 0.0,
+        "tie_policy": "average teacher utility and success across predicted ties; no arbitrary favorable tie break"
+      },
+      "parameters": 74051,
+      "initial_sha256": "5848ddaeaf75a2e7dd08b87bdf77e4aa345daa1752b0408ade14a5c42b09d4b4",
+      "order_sha256": "3a2ffc48c64d0d3ca738ceda7252c2cae093ccc89169260d406bfe27c9838b96",
+      "independent_forward_max_error": 1.307672239381219e-07,
+      "files_sha256": {
+        "model.json": "eaff4dbd4042852deec57f077a902798d7460d50ec78c01503430b4288a80192",
+        "curve.json": "70e91cab72df569e243c079bf6f8924322c71b9bb562d345afb7a76d70e8ca17",
+        "selected.pt": "dfe4a93688e4ed52f37a242e946d4cc8cdc58f6f2af162558bc322a16200ee8d",
+        "dev-predictions.json.gz": "d99bc977f078ac660b35f6cc107e01533471230a18002053876c53fd2968b9b6"
+      }
+    },
+    {
+      "condition": "capacity-f1-h72",
+      "seed": 1731,
+      "selected_step": 128,
+      "dev": {
+        "teacher_cross_entropy": 0.9403644654359222,
+        "teacher_entropy": 0.09146792802232105,
+        "teacher_kl": 0.8488965374136013,
+        "utility_mse": 0.5627264055753574,
+        "components": 4,
+        "rows": 102
+      },
+      "dev_decisions": {
+        "decision_groups": 5,
+        "components": 3,
+        "teacher_utility_regret": 0.08283740993373347,
+        "top_choice_accuracy": 0.7777777777777777,
+        "prediction_tie_fraction": 0.0,
+        "tie_policy": "average teacher utility and success across predicted ties; no arbitrary favorable tie break"
+      },
+      "parameters": 74091,
+      "initial_sha256": "b20bb80b0d94c4d5968e4dfc0d3df1efdc8f9d0353fae8bdf318f3c8ec16ad38",
+      "order_sha256": "3a2ffc48c64d0d3ca738ceda7252c2cae093ccc89169260d406bfe27c9838b96",
+      "independent_forward_max_error": 1.1547656264543349e-07,
+      "files_sha256": {
+        "model.json": "e6906c99b6c8b0483f5bb73cc6857f932ec14e60da507ce0739d172a73da52ac",
+        "curve.json": "44b65d95a86a7a2f6f015d04647291202e45d3abd086370f41f7aff7a1fdde69",
+        "selected.pt": "e9ef7ec51977d972147c0a8b531a5f8aaea17421f4eda5cb60587317d21f8246",
+        "dev-predictions.json.gz": "9b516194c2742e9e1d997ba2e54e76ddf77a882cff381aa3b9d8df0520cb48a7"
+      }
+    }
+  ],
+  "confirmation_opened": false,
+  "protocol_sha256": "81437d0fbc77ce62d7ad6617d11d8dd629169c629837f4887b67b785de32b8d5"
+}

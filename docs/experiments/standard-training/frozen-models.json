@@ -1,0 +1,125 @@
+{
+  "schema": "jungle-standard-teacher-frozen-models-v1",
+  "record_date": "2026-12-01",
+  "frozen_utc": "2026-12-01T12:55:25.427663+00:00",
+  "protocol_path": "configs/experiments/standard-training-proposal-v1.json",
+  "protocol_sha256": "81437d0fbc77ce62d7ad6617d11d8dd629169c629837f4887b67b785de32b8d5",
+  "verification_path": "docs/experiments/standard-training/verification.json",
+  "verification_sha256": "4604acfc103f75d3d891215789a78414b25488009f4138edf63d65b4882a3b4e",
+  "training_result_sha256": "fbb3615764fa9bf2a2a4bc56fd0ebe3f742f8ac83c5522683fb61955a98aaf96",
+  "manifest_sha256": "10e89e2b3499f3e18a358fef54e79704662b86701955b5ef6e39df0b3ecb10c0",
+  "confirmation_structure_sha256": "88c20b7873433071b0144cf9a919b971738ebb223f3644b7c2447113e657ea47",
+  "models": [
+    {
+      "condition": "presence-h64",
+      "seed": 1729,
+      "selected_step": 512,
+      "path": "artifacts/runs/standard-training/v1/presence-h64-seed1729/model.json",
+      "sha256": "317cf6d386a3a77e154dadd70f6753c2756cfb84321ffc34e453e398f766bc83",
+      "checkpoint_path": "artifacts/runs/standard-training/v1/presence-h64-seed1729/selected.pt",
+      "checkpoint_sha256": "31c013bff007d3c72f8d0ea4067cd9c7a398f4578a54bf0ad4809b87c1f251de"
+    },
+    {
+      "condition": "f1-h64",
+      "seed": 1729,
+      "selected_step": 128,
+      "path": "artifacts/runs/standard-training/v1/f1-h64-seed1729/model.json",
+      "sha256": "f35abf14942613e21b87614448acab0726e6c09f62c67259c137c314b2567517",
+      "checkpoint_path": "artifacts/runs/standard-training/v1/f1-h64-seed1729/selected.pt",
+      "checkpoint_sha256": "d05e58af069eaef3caebc9bfcef42f31e98f0798c9a3b371668838bd93ba9a30"
+    },
+    {
+      "condition": "shared-h64",
+      "seed": 1729,
+      "selected_step": 128,
+      "path": "artifacts/runs/standard-training/v1/shared-h64-seed1729/model.json",
+      "sha256": "717d658e356332f4b9ba5c780ee1f82af6d7b0a710e6499e8a263f3574f762a3",
+      "checkpoint_path": "artifacts/runs/standard-training/v1/shared-h64-seed1729/selected.pt",
+      "checkpoint_sha256": "75e26f46049abf32b3acc737872b9a387947b8e39138e3d1b1e876136e4ea697"
+    },
+    {
+      "condition": "capacity-f1-h72",
+      "seed": 1729,
+      "selected_step": 128,
+      "path": "artifacts/runs/standard-training/v1/capacity-f1-h72-seed1729/model.json",
+      "sha256": "6cf506d06a5f53afc5557a2ebd1e9774f0897174ad4c3649d48d8bb4c32b50bd",
+      "checkpoint_path": "artifacts/runs/standard-training/v1/capacity-f1-h72-seed1729/selected.pt",
+      "checkpoint_sha256": "a14e16dd22d17bf5c4f77d2e22c7d8015d14e1788b47da4ec4a695949a55d0f5"
+    },
+    {
+      "condition": "presence-h64",
+      "seed": 1730,
+      "selected_step": 512,
+      "path": "artifacts/runs/standard-training/v1/presence-h64-seed1730/model.json",
+      "sha256": "49fa30708357adae4955f28a39795e2e076b141ce08defc205831da22e200695",
+      "checkpoint_path": "artifacts/runs/standard-training/v1/presence-h64-seed1730/selected.pt",
+      "checkpoint_sha256": "746de0b02b2937b1a50f5f8fa0aadde52223ff218ff12381c5c737ae1abe898f"
+    },
+    {
+      "condition": "f1-h64",
+      "seed": 1730,
+      "selected_step": 128,
+      "path": "artifacts/runs/standard-training/v1/f1-h64-seed1730/model.json",
+      "sha256": "5d459ab158a2eece3d56c0df4df7e34cfeeb9c96a76cdddb747fd6c19c03b358",
+      "checkpoint_path": "artifacts/runs/standard-training/v1/f1-h64-seed1730/selected.pt",
+      "checkpoint_sha256": "e1c079f766bbce0bb9a2f54462c6d7ec2e80611cf4437f0ac8e187f7b0dfd670"
+    },
+    {
+      "condition": "shared-h64",
+      "seed": 1730,
+      "selected_step": 128,
+      "path": "artifacts/runs/standard-training/v1/shared-h64-seed1730/model.json",
+      "sha256": "b39133b1ae66095c8fce45b399ae88655b66e51a8ec6c0516b7b7b5c34f97b77",
+      "checkpoint_path": "artifacts/runs/standard-training/v1/shared-h64-seed1730/selected.pt",
+      "checkpoint_sha256": "3b888f003e2ac7e64c305838082d7af135dbc3f3484254651d756d2845bea3a3"
+    },
+    {
+      "condition": "capacity-f1-h72",
+      "seed": 1730,
+      "selected_step": 128,
+      "path": "artifacts/runs/standard-training/v1/capacity-f1-h72-seed1730/model.json",
+      "sha256": "e5def8ac78c14df427ecc3b618d5b2692af57b099ec00195f73d94233663c657",
+      "checkpoint_path": "artifacts/runs/standard-training/v1/capacity-f1-h72-seed1730/selected.pt",
+      "checkpoint_sha256": "02da3dd6834c30faa27e9c8b8ed0d1b012e69ff6c5a61872ac871d7395925ebf"
+    },
+    {
+      "condition": "presence-h64",
+      "seed": 1731,
+      "selected_step": 512,
+      "path": "artifacts/runs/standard-training/v1/presence-h64-seed1731/model.json",
+      "sha256": "2a7087ef0a0a89e46707e5d821918b9d9c74b3390b04b9b3364ffa7b88e4d3ff",
+      "checkpoint_path": "artifacts/runs/standard-training/v1/presence-h64-seed1731/selected.pt",
+      "checkpoint_sha256": "7f033f16b76ef40598bd07795591f49480b98852be5dd1056b9e5724c95b63f1"
+    },
+    {
+      "condition": "f1-h64",
+      "seed": 1731,
+      "selected_step": 128,
+      "path": "artifacts/runs/standard-training/v1/f1-h64-seed1731/model.json",
+      "sha256": "ef1df9b159d4c87ada31d9a61e72b037c6240961fa577caa411c431f6b27108e",
+      "checkpoint_path": "artifacts/runs/standard-training/v1/f1-h64-seed1731/selected.pt",
+      "checkpoint_sha256": "f0e3db9288ddf3b3f00c5d08953093a45a855395edd84aa2698b5f21a90ad835"
+    },
+    {
+      "condition": "shared-h64",
+      "seed": 1731,
+      "selected_step": 128,
+      "path": "artifacts/runs/standard-training/v1/shared-h64-seed1731/model.json",
+      "sha256": "eaff4dbd4042852deec57f077a902798d7460d50ec78c01503430b4288a80192",
+      "checkpoint_path": "artifacts/runs/standard-training/v1/shared-h64-seed1731/selected.pt",
+      "checkpoint_sha256": "dfe4a93688e4ed52f37a242e946d4cc8cdc58f6f2af162558bc322a16200ee8d"
+    },
+    {
+      "condition": "capacity-f1-h72",
+      "seed": 1731,
+      "selected_step": 128,
+      "path": "artifacts/runs/standard-training/v1/capacity-f1-h72-seed1731/model.json",
+      "sha256": "e6906c99b6c8b0483f5bb73cc6857f932ec14e60da507ce0739d172a73da52ac",
+      "checkpoint_path": "artifacts/runs/standard-training/v1/capacity-f1-h72-seed1731/selected.pt",
+      "checkpoint_sha256": "e9ef7ec51977d972147c0a8b531a5f8aaea17421f4eda5cb60587317d21f8246"
+    }
+  ],
+  "confirmation_opened": false,
+  "match_seed": 1729,
+  "match_seed_selection": "predeclared first seed, not dev performance selection"
+}
