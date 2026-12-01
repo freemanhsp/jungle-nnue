@@ -11,11 +11,11 @@ from .data.supervision_study import committed_config, provenance
 from .engine.cnn_match import play_game, summarize as match_summary
 from .engine.depth_match import deep_accepted
 from .engine.depth_match_verification import audit_turn
-from .engine.decision_verification import TerminalProof
+from .engine.decision_verification import TerminalProof, flip_move
 from .engine.evaluation import handcrafted
 from .engine.game import Game
 from .engine.rules import Move, Position
-from .engine.search import search
+from .engine.search import search, MATE
 from .engine.teacher import write_json
 from .engine.teacher_v2 import batch, audit
 from .engine.verification import replay, digest
@@ -233,3 +233,47 @@ def verify_matches(root,protocol):
     result={'games':len(report['games']),'checks':dict(counts),'maximum_score_error':maximum,
             'result_sha256':sha256_file(output/'result.json'),'search_repeated':False}
     write_json(output/'verification.json',result);return result
+
+
+def tactical(root,protocol):
+    cfg=committed_config(root,protocol);models=evaluators(root,cfg)
+    output=root/cfg['tactical_output'];output.mkdir(parents=True,exist_ok=False)
+    cases=json.loads((root/cfg['inputs']['tactical_cases']['path']).read_text())['cases']
+    tables=[json.loads(line) for line in (root/cfg['inputs']['tactical_tables']['path']).read_text().splitlines()]
+    oracle={t['case']:t for t in tables if t['evaluator']=='terminal-only' and t['depth']==4}
+    start=time.perf_counter();deadline=start+cfg['tactical_seconds'];rows=[];stopped=False
+    for depth in (2,4):
+        for case in cases:
+            for name,evaluator in models.items():
+                remaining=deadline-time.perf_counter()
+                if remaining<=0:stopped=True;break
+                p=Position.from_dict(case['position'])
+                s=search(p,evaluator,max_depth=depth,max_nodes=250000,time_limit=min(10.,remaining))
+                reference=oracle[case['id']];value=next(r['value'] for r in reference['rows'] if r['move']==s.move.to_list())
+                avoidable=max(r['value'] for r in reference['rows'])>-MATE+4
+                rows.append({'case':case['id'],'depth':depth,'evaluator':name,'position':case['position'],
+                             'static_value':evaluator(p),'search':s.to_dict(),'complete':deep_accepted(s.to_dict(),depth),
+                             'four_ply_terminal_reference':value,'avoidable_four_ply_loss':value<=-MATE+4 and avoidable})
+                if len(rows)%12==0:write_json(output/'progress.json',{'rows':len(rows),'elapsed_seconds':time.perf_counter()-start})
+            if stopped:break
+        if stopped:break
+    proof=TerminalProof(time.perf_counter()+cfg['verification_seconds']);counts=Counter();maximum=0.
+    for row in rows:
+        if not row['complete']:counts['incomplete_searches']+=1;continue
+        p=row['position'];t={'ply_before':p['ply'],'side':p['side'],'evaluator':row['evaluator'],'search':row['search']}
+        a=audit_turn(p,t,row['evaluator'],'tactical',{'max_depth':row['depth'],'max_nodes':250000},models[row['evaluator']],proof)
+        counts['verified_searches']+=1;counts['pv_moves']+=a['pv_moves'];maximum=max(maximum,a['score_error'])
+    summary={};mirrors={}
+    for name in models:
+        for depth in (2,4):
+            selected=[r for r in rows if r['evaluator']==name and r['depth']==depth and r['complete']]
+            summary[name+f'/depth{depth}']={'complete_searches':len(selected),'avoidable_four_ply_loss_choices':sum(r['avoidable_four_ply_loss'] for r in selected)}
+        selected={r['case']:r for r in rows if r['evaluator']==name and r['depth']==2}
+        pairs=[(r,selected[k+'-mirror']) for k,r in selected.items() if k+'-mirror' in selected]
+        mirrors[name]={'pairs':len(pairs),'mean_absolute_static_value_difference':statistics.mean(abs(a['static_value']-b['static_value']) for a,b in pairs),
+                       'depth2_chosen_mirror_agreement':sum(flip_move(a['search']['move'])==b['search']['move'] for a,b in pairs),
+                       'interpretation':'chosen move disagreement can include tied optima; it does not prove disjoint best sets'}
+    result={'protocol_sha256':sha256_file(protocol),'rows':rows,'summary':summary,'mirrors':mirrors,'complete':len(rows)==len(cases)*2*len(models),
+            'independent_audit':dict(counts),'maximum_score_error':maximum,'elapsed_seconds':time.perf_counter()-start,
+            'scope':'previously observed failure and artificial cases; diagnostic only, no model selection or fresh-strength claim'}
+    write_json(output/'result.json',result);return result
