@@ -1,0 +1,181 @@
+{
+  "schema": "jungle-method-transfer-freeze-v1",
+  "record_date": "2026-12-02",
+  "experiment": "F1 data scale",
+  "confirmation_opened": false,
+  "target_inputs": {
+    "manifest": {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/prepared/manifest.json",
+      "sha256": "a1597b8b8c461d1c1481f8dbfe3c279ad969dd2613ef3d5038874df229ffa639"
+    },
+    "structure": {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/prepared/confirmation-structure.json",
+      "sha256": "97e189b9cb568c757b8a45fada33169975c85c96a64c547c5db077fba4f87b92"
+    },
+    "package": {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/expanded-package.json",
+      "sha256": "2b9d3ee20b60b55accc132fb8c80b68699aa853a85b8f0810b80024e7af28e1f"
+    }
+  },
+  "models": [
+    {
+      "condition": "scale-A",
+      "level": "A",
+      "seed": 1729,
+      "selected_epoch": 12,
+      "selected_step": 108,
+      "path": "artifacts/runs/f1-data-scale/v1/training/scale-A-seed1729/model.json",
+      "sha256": "274c22c7a0b1ddbb27c0597e59875fd350804ec75db7b62905bc85e4392a6193",
+      "checkpoint_path": "artifacts/runs/f1-data-scale/v1/training/scale-A-seed1729/selected.pt",
+      "checkpoint_sha256": "423134814f9add9fe30d2d6cdd4f100b4310394fb40b6be4190d6f17045a65eb",
+      "initial_sha256": "804ff960e28178a41cd1d3ee68da3ea9feaab945a0c812756046fdc6339a83e4",
+      "selected_sha256": "b7b4bb6379e2105d8fab1036d1168890e177516a177161b7d2ccd4f6464026e5",
+      "parameters": 65859,
+      "protocol_sha256": "fbc96d9c1eead2a91aebe41cfcdc9c45f9bc4db09e6a43953a03457e342bf798"
+    },
+    {
+      "condition": "scale-B",
+      "level": "B",
+      "seed": 1729,
+      "selected_epoch": 4,
+      "selected_step": 132,
+      "path": "artifacts/runs/f1-data-scale/v1/training/scale-B-seed1729/model.json",
+      "sha256": "5a353b9bb25f35eae2cca1499e967b2dfbd7df2f0dd0d523d3f772904f1f10d5",
+      "checkpoint_path": "artifacts/runs/f1-data-scale/v1/training/scale-B-seed1729/selected.pt",
+      "checkpoint_sha256": "0a4275f85ee1e2a79981e953ea7b845920bb722b003709b26d176bd3bc38a73b",
+      "initial_sha256": "804ff960e28178a41cd1d3ee68da3ea9feaab945a0c812756046fdc6339a83e4",
+      "selected_sha256": "50c5a64732a5256012291635405b2361917eca225bd54af26449e31809eda358",
+      "parameters": 65859,
+      "protocol_sha256": "fbc96d9c1eead2a91aebe41cfcdc9c45f9bc4db09e6a43953a03457e342bf798"
+    },
+    {
+      "condition": "scale-C",
+      "level": "C",
+      "seed": 1729,
+      "selected_epoch": 8,
+      "selected_step": 720,
+      "path": "artifacts/runs/f1-data-scale/v1/training/scale-C-seed1729/model.json",
+      "sha256": "5486abef2b1309150a0c186adb7b42483342e0898fa3ef64387baeca8463ba57",
+      "checkpoint_path": "artifacts/runs/f1-data-scale/v1/training/scale-C-seed1729/selected.pt",
+      "checkpoint_sha256": "4b8c5431f1bd7d5e79e41c6bbc630ea0f1bd2c1b13c409fcd2c1eeea91866fda",
+      "initial_sha256": "804ff960e28178a41cd1d3ee68da3ea9feaab945a0c812756046fdc6339a83e4",
+      "selected_sha256": "3717e746391feac9abfa227e14525572624a4c7e04112568286a05c8bd851778",
+      "parameters": 65859,
+      "protocol_sha256": "fbc96d9c1eead2a91aebe41cfcdc9c45f9bc4db09e6a43953a03457e342bf798"
+    },
+    {
+      "condition": "scale-A",
+      "level": "A",
+      "seed": 1730,
+      "selected_epoch": 12,
+      "selected_step": 108,
+      "path": "artifacts/runs/f1-data-scale/v1/training/scale-A-seed1730/model.json",
+      "sha256": "950980d1cc35831c975d961491eee7e8a2db2caf81fff05887b2dea6e99b1bfd",
+      "checkpoint_path": "artifacts/runs/f1-data-scale/v1/training/scale-A-seed1730/selected.pt",
+      "checkpoint_sha256": "1beda7503dc5c37bac3a7710f15acd8b943555e1b07a635fe2c073b63c926285",
+      "initial_sha256": "6b05af27cfc3575af07128047ed555bb8fbb2e82be4cca16bda6e32960e87c1a",
+      "selected_sha256": "1d4c60563e631d69b32b2f730f4b561a6d010ee717c954d17c474f96381e89da",
+      "parameters": 65859,
+      "protocol_sha256": "fbc96d9c1eead2a91aebe41cfcdc9c45f9bc4db09e6a43953a03457e342bf798"
+    },
+    {
+      "condition": "scale-B",
+      "level": "B",
+      "seed": 1730,
+      "selected_epoch": 4,
+      "selected_step": 132,
+      "path": "artifacts/runs/f1-data-scale/v1/training/scale-B-seed1730/model.json",
+      "sha256": "06841f379f95023d7ef67a991e8e8ff1ffdccd1d89b47eb0f0eb73132272162b",
+      "checkpoint_path": "artifacts/runs/f1-data-scale/v1/training/scale-B-seed1730/selected.pt",
+      "checkpoint_sha256": "f289770461aeba756787ec3f7703e1df02a2a67400b958d55a0412fc780dc787",
+      "initial_sha256": "6b05af27cfc3575af07128047ed555bb8fbb2e82be4cca16bda6e32960e87c1a",
+      "selected_sha256": "b8f03269a501c92f59951a67fadcd003dc1f505878f564e8db1c0f8905b136bd",
+      "parameters": 65859,
+      "protocol_sha256": "fbc96d9c1eead2a91aebe41cfcdc9c45f9bc4db09e6a43953a03457e342bf798"
+    },
+    {
+      "condition": "scale-C",
+      "level": "C",
+      "seed": 1730,
+      "selected_epoch": 8,
+      "selected_step": 720,
+      "path": "artifacts/runs/f1-data-scale/v1/training/scale-C-seed1730/model.json",
+      "sha256": "057a840f568b54f1dc28b5385cd33182b30878d3a90e92dabc6cdcc77daf6b39",
+      "checkpoint_path": "artifacts/runs/f1-data-scale/v1/training/scale-C-seed1730/selected.pt",
+      "checkpoint_sha256": "bc30c5a530182afa3da338460bacfed62d91f035c2379488d181356303c30349",
+      "initial_sha256": "6b05af27cfc3575af07128047ed555bb8fbb2e82be4cca16bda6e32960e87c1a",
+      "selected_sha256": "5ecc98f332a7dbbfb5fe5f9cff0e97363284624a98ae7ebff6cde85559be5c73",
+      "parameters": 65859,
+      "protocol_sha256": "fbc96d9c1eead2a91aebe41cfcdc9c45f9bc4db09e6a43953a03457e342bf798"
+    },
+    {
+      "condition": "scale-A",
+      "level": "A",
+      "seed": 1731,
+      "selected_epoch": 12,
+      "selected_step": 108,
+      "path": "artifacts/runs/f1-data-scale/v1/training/scale-A-seed1731/model.json",
+      "sha256": "847ac201a47f68006a9e70aac848965f56f7dc7517ec2e63bade11869e07a343",
+      "checkpoint_path": "artifacts/runs/f1-data-scale/v1/training/scale-A-seed1731/selected.pt",
+      "checkpoint_sha256": "107afbc1b69382401ee9b4cf620a40b3a7d0372c17e054a899932f81656588cb",
+      "initial_sha256": "f08f23cfcf10b3068e8a659d5faf4a8c7d00015e338cef7e5758f1605f30796f",
+      "selected_sha256": "5c35d3affc5eb009fb547e717f30482538c6507ac1b271ffa7b72db90e97a494",
+      "parameters": 65859,
+      "protocol_sha256": "fbc96d9c1eead2a91aebe41cfcdc9c45f9bc4db09e6a43953a03457e342bf798"
+    },
+    {
+      "condition": "scale-B",
+      "level": "B",
+      "seed": 1731,
+      "selected_epoch": 8,
+      "selected_step": 264,
+      "path": "artifacts/runs/f1-data-scale/v1/training/scale-B-seed1731/model.json",
+      "sha256": "23bacdda7ace638440a181ab6d63718c55a6dba3bc71f898deef7d9b2bb0615c",
+      "checkpoint_path": "artifacts/runs/f1-data-scale/v1/training/scale-B-seed1731/selected.pt",
+      "checkpoint_sha256": "f39eaf28661b172f0051ede5ed25bbb0db7cedac3c0a15ac06fd771a6c4539af",
+      "initial_sha256": "f08f23cfcf10b3068e8a659d5faf4a8c7d00015e338cef7e5758f1605f30796f",
+      "selected_sha256": "822fec8e66f0aa4f68d24d37804cba70a503c3b9a2175b5dcf19b636d512b52c",
+      "parameters": 65859,
+      "protocol_sha256": "fbc96d9c1eead2a91aebe41cfcdc9c45f9bc4db09e6a43953a03457e342bf798"
+    },
+    {
+      "condition": "scale-C",
+      "level": "C",
+      "seed": 1731,
+      "selected_epoch": 8,
+      "selected_step": 720,
+      "path": "artifacts/runs/f1-data-scale/v1/training/scale-C-seed1731/model.json",
+      "sha256": "35b19e5ed322464d0472b7f9b3f978176778b363a6c2a003fe71b26954e94b2b",
+      "checkpoint_path": "artifacts/runs/f1-data-scale/v1/training/scale-C-seed1731/selected.pt",
+      "checkpoint_sha256": "9f989cbdaa87bf344bfe858cc96b4e3e6cef9cdd87cb46fbedcf1becb7240a75",
+      "initial_sha256": "f08f23cfcf10b3068e8a659d5faf4a8c7d00015e338cef7e5758f1605f30796f",
+      "selected_sha256": "70a8ca1b4774f826d3973e848370b0e5e724b53523ec9d9dc312fadfaf762636",
+      "parameters": 65859,
+      "protocol_sha256": "fbc96d9c1eead2a91aebe41cfcdc9c45f9bc4db09e6a43953a03457e342bf798"
+    }
+  ],
+  "training_inputs": [
+    {
+      "path": "configs/experiments/f1-scale-training-v1.json",
+      "sha256": "fbc96d9c1eead2a91aebe41cfcdc9c45f9bc4db09e6a43953a03457e342bf798"
+    },
+    {
+      "path": "artifacts/runs/f1-data-scale/v1/training/result.json",
+      "sha256": "c54c73a25918d4bba1538c64da6c336404b19d7fa3bc1962b6af88e362148b13"
+    },
+    {
+      "path": "artifacts/runs/f1-data-scale/v1/training/verification.json",
+      "sha256": "e487a8a4b18dfe7e5ccb040598250c130f084994b7a95a014a31793d54408156"
+    },
+    {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/prepared/levels.json",
+      "sha256": "df6f463f9e309e4c5c70448dd1f9b5d9e940f02cab499ebf0d87bb7254280eff"
+    }
+  ],
+  "train_prior": [
+    0.3921286483095666,
+    0.24827849177574943,
+    0.35959285991468404
+  ],
+  "no_seed_selection": true
+}

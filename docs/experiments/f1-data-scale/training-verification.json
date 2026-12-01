@@ -1,0 +1,10 @@
+{
+  "schema": "jungle-scale-training-verification-v1",
+  "passed": true,
+  "trials": 9,
+  "prediction_vectors": 29961,
+  "maximum_restore_difference": 0.0,
+  "epoch0_allowed": true,
+  "result_sha256": "c54c73a25918d4bba1538c64da6c336404b19d7fa3bc1962b6af88e362148b13",
+  "optimization_repeated": false
+}

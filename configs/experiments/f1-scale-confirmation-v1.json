@@ -1,0 +1,42 @@
+{
+  "schema": "jungle-method-transfer-evaluation-protocol-v1",
+  "record_date": "2026-12-02",
+  "inputs": {
+    "manifest": {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/prepared/manifest.json",
+      "sha256": "a1597b8b8c461d1c1481f8dbfe3c279ad969dd2613ef3d5038874df229ffa639"
+    },
+    "structure": {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/prepared/confirmation-structure.json",
+      "sha256": "97e189b9cb568c757b8a45fada33169975c85c96a64c547c5db077fba4f87b92"
+    },
+    "package": {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/expanded-package.json",
+      "sha256": "2b9d3ee20b60b55accc132fb8c80b68699aa853a85b8f0810b80024e7af28e1f"
+    },
+    "freeze": {
+      "path": "docs/experiments/f1-data-scale/frozen-models.json",
+      "sha256": "7c7c5025549dc7a92d3ebcb89bc4bf8f7826f5b02c764c269fffb4855018e52a"
+    },
+    "teacher_protocol": {
+      "path": "configs/experiments/teacher-v2-v1.json",
+      "sha256": "c2b2761d50e4bfa3f47fe7086c87739b0968ed792b6e8658f37c0c6cfe007329"
+    }
+  },
+  "conditions": [
+    "scale-A",
+    "scale-B",
+    "scale-C"
+  ],
+  "seeds": [
+    1729,
+    1730,
+    1731
+  ],
+  "candidate_count": 672,
+  "visits": 64,
+  "teacher_seconds": 3600,
+  "artifact_bytes": 250000000,
+  "teacher_batch_name": "f1-scale-v1-confirmation",
+  "output": "artifacts/runs/f1-data-scale/v1/confirmation"
+}

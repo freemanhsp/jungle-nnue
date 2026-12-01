@@ -1,0 +1,28 @@
+{
+  "record_date": "2026-12-02",
+  "pairs": [
+    [
+      "scale-B",
+      "scale-A"
+    ],
+    [
+      "scale-C",
+      "scale-A"
+    ],
+    [
+      "scale-C",
+      "scale-B"
+    ]
+  ],
+  "metrics": [
+    "teacher_kl",
+    "same_inventory_teacher_utility_regret"
+  ],
+  "bootstrap_samples": 10000,
+  "seed": 6412,
+  "family_percentiles": [
+    0.004166666666666667,
+    0.9958333333333333
+  ],
+  "success": "report all six paired intervals; static improvement requires KL upper bound below0; ranking/chess agreement separate; no Elo/human claim"
+}
