@@ -859,5 +859,11 @@
     "inventory_path": "docs/references/recovered-resources.json",
     "review_path": "docs/references/recovered-resource-review.md",
     "note": "Initial summary/tasks retain original downloader outcomes; current local recovery recorded separately"
+  },
+  "nnue_training_supplement": {
+    "imported_on": "2026-12-01",
+    "inventory_path": "docs/references/nnue-training-supplement/import-report.json",
+    "review_path": "docs/references/2026-12-01-nnue-training-supplement-review.md",
+    "note": "Historical downloader summary/tasks retained; 7 extra source snapshots, 2 wiki snapshots, Rapfi paper and Pikafish pages imported offline without replacing earlier versions."
   }
 }

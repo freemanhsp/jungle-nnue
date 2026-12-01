@@ -341,6 +341,282 @@
       "archive_member": "3.1/使用说明Readme.txt",
       "original_member_sha256": "d4b8fbcf3c7853386a1cf04113db0a6cb45b40d297e6f4c1c9446cef63a4728f",
       "method": "Decoded utf-8-sig; CRLF and literal escaped CRLF to LF"
+    },
+    {
+      "id": "nnue-training-supplement/repos/fairy-stockfish-trainer-wiki/FAQ.md",
+      "status": "available_local",
+      "local_path": "docs/references/wiki/fairy-stockfish-trainer/FAQ.md",
+      "sha256": "fef4f47f47632cc60b3ebce5b2ba148f43bed6e32702a91e89e089abca327262",
+      "bytes": 4266,
+      "acquired_on": "2026-12-01",
+      "source": "https://github.com/fairy-stockfish/variant-nnue-pytorch.wiki.git",
+      "license_status": "not_confirmed_for_redistribution"
+    },
+    {
+      "id": "nnue-training-supplement/repos/fairy-stockfish-trainer-wiki/Home.md",
+      "status": "available_local",
+      "local_path": "docs/references/wiki/fairy-stockfish-trainer/Home.md",
+      "sha256": "760eb27c802e05a2f1c958a55f1db40a0c63c33860a301f853654c29737fda64",
+      "bytes": 241,
+      "acquired_on": "2026-12-01",
+      "source": "https://github.com/fairy-stockfish/variant-nnue-pytorch.wiki.git",
+      "license_status": "not_confirmed_for_redistribution"
+    },
+    {
+      "id": "nnue-training-supplement/repos/fairy-stockfish-trainer-wiki/Introduction.md",
+      "status": "available_local",
+      "local_path": "docs/references/wiki/fairy-stockfish-trainer/Introduction.md",
+      "sha256": "c5ea69c55399834eda00291898a8fadcc7c08375408c79b74b527af29adfd28a",
+      "bytes": 4849,
+      "acquired_on": "2026-12-01",
+      "source": "https://github.com/fairy-stockfish/variant-nnue-pytorch.wiki.git",
+      "license_status": "not_confirmed_for_redistribution"
+    },
+    {
+      "id": "nnue-training-supplement/repos/fairy-stockfish-trainer-wiki/NNUE-training.md",
+      "status": "available_local",
+      "local_path": "docs/references/wiki/fairy-stockfish-trainer/NNUE-training.md",
+      "sha256": "70b2bf13e8e97859d2db5fae0aaf0c7cad6d8fb78c1022a45724a1dc6112d786",
+      "bytes": 3461,
+      "acquired_on": "2026-12-01",
+      "source": "https://github.com/fairy-stockfish/variant-nnue-pytorch.wiki.git",
+      "license_status": "not_confirmed_for_redistribution"
+    },
+    {
+      "id": "nnue-training-supplement/repos/fairy-stockfish-trainer-wiki/Step-by-Step-Guide.md",
+      "status": "available_local",
+      "local_path": "docs/references/wiki/fairy-stockfish-trainer/Step-by-Step-Guide.md",
+      "sha256": "a73154ef8373f1064213f61aeab252b90b288943ee1aac0ecccc348f6438634b",
+      "bytes": 2920,
+      "acquired_on": "2026-12-01",
+      "source": "https://github.com/fairy-stockfish/variant-nnue-pytorch.wiki.git",
+      "license_status": "not_confirmed_for_redistribution"
+    },
+    {
+      "id": "nnue-training-supplement/repos/fairy-stockfish-trainer-wiki/Technical-details.md",
+      "status": "available_local",
+      "local_path": "docs/references/wiki/fairy-stockfish-trainer/Technical-details.md",
+      "sha256": "dc3f31e24e2aa12a8fda971c135146752a15747c5db65a9ae779c8350dc76134",
+      "bytes": 6518,
+      "acquired_on": "2026-12-01",
+      "source": "https://github.com/fairy-stockfish/variant-nnue-pytorch.wiki.git",
+      "license_status": "not_confirmed_for_redistribution"
+    },
+    {
+      "id": "nnue-training-supplement/repos/fairy-stockfish-trainer-wiki/Training-data-generation.md",
+      "status": "available_local",
+      "local_path": "docs/references/wiki/fairy-stockfish-trainer/Training-data-generation.md",
+      "sha256": "9341899651188787a180f90e68fa7cce6568ea8ff728fbb0cb25e6419b208629",
+      "bytes": 5025,
+      "acquired_on": "2026-12-01",
+      "source": "https://github.com/fairy-stockfish/variant-nnue-pytorch.wiki.git",
+      "license_status": "not_confirmed_for_redistribution"
+    },
+    {
+      "id": "nnue-training-supplement/repos/fairy-stockfish-trainer-wiki/Training-through-Kaggle-GPU.md",
+      "status": "available_local",
+      "local_path": "docs/references/wiki/fairy-stockfish-trainer/Training-through-Kaggle-GPU.md",
+      "sha256": "c09debad7afeeb4718f626ad8f71e756400023fb5cc3d15f721aed2415c40993",
+      "bytes": 4607,
+      "acquired_on": "2026-12-01",
+      "source": "https://github.com/fairy-stockfish/variant-nnue-pytorch.wiki.git",
+      "license_status": "not_confirmed_for_redistribution"
+    },
+    {
+      "id": "nnue-training-supplement/repos/fairy-stockfish-trainer-wiki/中文.md",
+      "status": "available_local",
+      "local_path": "docs/references/wiki/fairy-stockfish-trainer/中文.md",
+      "sha256": "bc604e181aa69f813e1bd65726140737db0b1ae66c6feb125294344a2a04b111",
+      "bytes": 2019,
+      "acquired_on": "2026-12-01",
+      "source": "https://github.com/fairy-stockfish/variant-nnue-pytorch.wiki.git",
+      "license_status": "not_confirmed_for_redistribution"
+    },
+    {
+      "id": "nnue-training-supplement/repos/stockfish-nnue-pytorch-wiki/Basic-training-procedure-(train.py).md",
+      "status": "available_local",
+      "local_path": "docs/references/wiki/stockfish-nnue-pytorch/Basic-training-procedure-(train.py).md",
+      "sha256": "ca9fa792a7572d94d658c50db958f932446e046847915ee874dec9dd5ea844b3",
+      "bytes": 3612,
+      "acquired_on": "2026-12-01",
+      "source": "https://github.com/official-stockfish/nnue-pytorch.wiki.git",
+      "license_status": "not_confirmed_for_redistribution"
+    },
+    {
+      "id": "nnue-training-supplement/repos/stockfish-nnue-pytorch-wiki/Basic-training-procedure-(training-workflows).md",
+      "status": "available_local",
+      "local_path": "docs/references/wiki/stockfish-nnue-pytorch/Basic-training-procedure-(training-workflows).md",
+      "sha256": "ea2055c5d0982bbdee8ff52518e03597c26c5638b9cf63c914f1dbc18dd483d5",
+      "bytes": 1311,
+      "acquired_on": "2026-12-01",
+      "source": "https://github.com/official-stockfish/nnue-pytorch.wiki.git",
+      "license_status": "not_confirmed_for_redistribution"
+    },
+    {
+      "id": "nnue-training-supplement/repos/stockfish-nnue-pytorch-wiki/Developing-and-testing-with-Docker.md",
+      "status": "available_local",
+      "local_path": "docs/references/wiki/stockfish-nnue-pytorch/Developing-and-testing-with-Docker.md",
+      "sha256": "c0ca73af90cd83d4d15ee4404dfdae2e7729578140872b07c4de8544c4ee6964",
+      "bytes": 3705,
+      "acquired_on": "2026-12-01",
+      "source": "https://github.com/official-stockfish/nnue-pytorch.wiki.git",
+      "license_status": "not_confirmed_for_redistribution"
+    },
+    {
+      "id": "nnue-training-supplement/repos/stockfish-nnue-pytorch-wiki/Hardware-requirements.md",
+      "status": "available_local",
+      "local_path": "docs/references/wiki/stockfish-nnue-pytorch/Hardware-requirements.md",
+      "sha256": "e5b4c3cb30cafe52eff35461a9cd1360e84419a067dced9c8a2b73539600469a",
+      "bytes": 1575,
+      "acquired_on": "2026-12-01",
+      "source": "https://github.com/official-stockfish/nnue-pytorch.wiki.git",
+      "license_status": "not_confirmed_for_redistribution"
+    },
+    {
+      "id": "nnue-training-supplement/repos/stockfish-nnue-pytorch-wiki/Home.md",
+      "status": "available_local",
+      "local_path": "docs/references/wiki/stockfish-nnue-pytorch/Home.md",
+      "sha256": "426bf08ec6af61613aadb47b1ba3c1ddeb432300f6afc00a88a8f585b343fa21",
+      "bytes": 819,
+      "acquired_on": "2026-12-01",
+      "source": "https://github.com/official-stockfish/nnue-pytorch.wiki.git",
+      "license_status": "not_confirmed_for_redistribution"
+    },
+    {
+      "id": "nnue-training-supplement/repos/stockfish-nnue-pytorch-wiki/Training-datasets.md",
+      "status": "available_local",
+      "local_path": "docs/references/wiki/stockfish-nnue-pytorch/Training-datasets.md",
+      "sha256": "f666a9513bb41a8b7acde7043325158847a60bd9c4c0587fea2e62c4d34d8ef1",
+      "bytes": 6781,
+      "acquired_on": "2026-12-01",
+      "source": "https://github.com/official-stockfish/nnue-pytorch.wiki.git",
+      "license_status": "not_confirmed_for_redistribution"
+    },
+    {
+      "id": "nnue-training-supplement/repos/stockfish-nnue-pytorch-wiki/Training-examples.md",
+      "status": "available_local",
+      "local_path": "docs/references/wiki/stockfish-nnue-pytorch/Training-examples.md",
+      "sha256": "665be752a740d122c14b68789239d060fb8187b87467135135a39ee7e51025af",
+      "bytes": 461,
+      "acquired_on": "2026-12-01",
+      "source": "https://github.com/official-stockfish/nnue-pytorch.wiki.git",
+      "license_status": "not_confirmed_for_redistribution"
+    },
+    {
+      "id": "nnue-training-supplement/repos/stockfish-nnue-pytorch-wiki/Training-infrastructure.md",
+      "status": "available_local",
+      "local_path": "docs/references/wiki/stockfish-nnue-pytorch/Training-infrastructure.md",
+      "sha256": "7d088a119030ba6d65b31a69df19cc2cb30d3888e182f88de4824d64111714a3",
+      "bytes": 7776,
+      "acquired_on": "2026-12-01",
+      "source": "https://github.com/official-stockfish/nnue-pytorch.wiki.git",
+      "license_status": "not_confirmed_for_redistribution"
+    },
+    {
+      "id": "nnue-training-supplement/papers/Rapfi_2503.13178v1.pdf",
+      "status": "available_local",
+      "local_path": "docs/references/papers/Rapfi_2503.13178v1.pdf",
+      "sha256": "aa6dc41915384691421571796a47124578ae83015598de27a34b7fc86dace659",
+      "bytes": 1287205,
+      "acquired_on": "2026-12-01",
+      "source": "https://arxiv.org/pdf/2503.13178v1",
+      "license_status": "not_confirmed_for_redistribution"
+    },
+    {
+      "id": "nnue-training-supplement/papers/Rapfi_2503.13178v1.txt",
+      "status": "available_local",
+      "local_path": "docs/references/text/Rapfi_2503.13178v1.txt",
+      "sha256": "1da6533fd7c50bcfff923c9aaa9cc31c81507d9390540a8215c3734f0135c598",
+      "bytes": 64559,
+      "acquired_on": "2026-12-01",
+      "source": "https://arxiv.org/pdf/2503.13178v1",
+      "license_status": "not_confirmed_for_redistribution"
+    },
+    {
+      "id": "nnue-training-supplement/docs/pikafish-self-learning.html",
+      "status": "available_local",
+      "local_path": "docs/references/web-html/pikafish-self-learning.html",
+      "sha256": "b41f58845a168c5e15b4ac0592a1f23e5d67979f06536c84500f97ac3b839dd7",
+      "bytes": 49357,
+      "acquired_on": "2026-12-01",
+      "source": "https://www.pikafish.com/wiki/en/faq/self-learning.html",
+      "license_status": "not_confirmed_for_redistribution"
+    },
+    {
+      "id": "nnue-training-supplement/docs/pikafish-evaluation.html",
+      "status": "available_local",
+      "local_path": "docs/references/web-html/pikafish-evaluation.html",
+      "sha256": "6b08ff7dc47b87dbfae8146dcf188b05aee75a33f9d2eaa6a4a7e87322366caf",
+      "bytes": 58982,
+      "acquired_on": "2026-12-01",
+      "source": "https://www.pikafish.com/wiki/en/reference/evaluation.html",
+      "license_status": "not_confirmed_for_redistribution"
+    },
+    {
+      "id": "nnue-training-supplement/docs/pikafish-nnue.html",
+      "status": "available_local",
+      "local_path": "docs/references/web-html/pikafish-nnue.html",
+      "sha256": "f1aa6990cfc7a51804e616e5dbf44d16010d9a91a09405e782a674a5ccc17811",
+      "bytes": 54112,
+      "acquired_on": "2026-12-01",
+      "source": "https://www.pikafish.com/wiki/en/faq/nnue.html",
+      "license_status": "not_confirmed_for_redistribution"
+    },
+    {
+      "id": "nnue-training-supplement/README_先读我.md",
+      "status": "available_local",
+      "local_path": "docs/references/nnue-training-supplement/README_先读我.md",
+      "sha256": "73ba1421bd80e6c5ceeac6f33be47dcc3f651637d2ec253ec25f74d9836bc686",
+      "bytes": 4449,
+      "acquired_on": "2026-12-01",
+      "source": "user_supplied_offline_bundle",
+      "license_status": "not_confirmed_for_redistribution"
+    },
+    {
+      "id": "nnue-training-supplement/versions.json",
+      "status": "available_local",
+      "local_path": "docs/references/nnue-training-supplement/versions.json",
+      "sha256": "664c47d7056df1f6e9297f527ca89f97a648aaf2bf98b9ae953df459fdc4e1e2",
+      "bytes": 5943,
+      "acquired_on": "2026-12-01",
+      "source": "user_supplied_offline_bundle",
+      "license_status": "not_confirmed_for_redistribution"
+    },
+    {
+      "id": "nnue-training-supplement/derived/pikafish-evaluation.txt",
+      "status": "available_local",
+      "local_path": "docs/references/web-text/pikafish-evaluation.txt",
+      "sha256": "07f770849bd4ed52c32c243f9260a3cd32c19af428a6aa5ffbebc8eeb667d92a",
+      "bytes": 7685,
+      "source": "docs/references/web-html/pikafish-evaluation.html",
+      "kind": "extracted_html_text",
+      "acquired_on": "2026-12-01",
+      "license_status": "not_confirmed_for_redistribution",
+      "extraction_method": "Python stdlib HTMLParser; vp-doc article only"
+    },
+    {
+      "id": "nnue-training-supplement/derived/pikafish-nnue.txt",
+      "status": "available_local",
+      "local_path": "docs/references/web-text/pikafish-nnue.txt",
+      "sha256": "bde5d507526fa95c75891000577933fc7b3fc0ddd86cd15261b6abe9aeefa51a",
+      "bytes": 4145,
+      "source": "docs/references/web-html/pikafish-nnue.html",
+      "kind": "extracted_html_text",
+      "acquired_on": "2026-12-01",
+      "license_status": "not_confirmed_for_redistribution",
+      "extraction_method": "Python stdlib HTMLParser; vp-doc article only"
+    },
+    {
+      "id": "nnue-training-supplement/derived/pikafish-self-learning.txt",
+      "status": "available_local",
+      "local_path": "docs/references/web-text/pikafish-self-learning.txt",
+      "sha256": "d2f021f487ea1c830c1c3bdb247f9140d41fa6789c78024fdc0b027d3716c4c3",
+      "bytes": 1698,
+      "source": "docs/references/web-html/pikafish-self-learning.html",
+      "kind": "extracted_html_text",
+      "acquired_on": "2026-12-01",
+      "license_status": "not_confirmed_for_redistribution",
+      "extraction_method": "Python stdlib HTMLParser; vp-doc article only"
     }
   ],
   "repositories": [
@@ -569,6 +845,208 @@
           "LICENSE"
         ]
       }
+    },
+    {
+      "id": "fairy-stockfish-datagen",
+      "source_url": "https://github.com/fairy-stockfish/variant-nnue-tools",
+      "local_path": "reference-sources/fairy-stockfish-datagen",
+      "status": "imported",
+      "commit": "1809b9debe20a560b17ce819a9685ff131c8f488",
+      "downloaded_commit": "1809b9debe20a560b17ce819a9685ff131c8f488",
+      "ref": "tools",
+      "enabled": false,
+      "purpose": "Fixed offline training-method reference; retain existing reference versions",
+      "validated_for_project": false,
+      "license_status": "license_files_identified",
+      "source_review": {
+        "status": "targeted_static_review",
+        "reviewed_on": "2026-12-01",
+        "notes_path": "docs/references/2026-12-01-nnue-training-supplement-review.md",
+        "runtime_validated": false
+      },
+      "snapshot": {
+        "commit": "1809b9debe20a560b17ce819a9685ff131c8f488",
+        "files": 145,
+        "bytes": 1926821,
+        "sha256": "8502622fba1721f9c39a769acef692380afdfa7be90a81955728e87510e87e77",
+        "provenance_path": "reference-sources/fairy-stockfish-datagen/.reference-provenance.json",
+        "license_files": [
+          "Copying.txt"
+        ]
+      }
+    },
+    {
+      "id": "fairy-stockfish-trainer",
+      "source_url": "https://github.com/fairy-stockfish/variant-nnue-pytorch",
+      "local_path": "reference-sources/fairy-stockfish-trainer",
+      "status": "imported",
+      "commit": "8f3167a5ecc7311b74a79ac7ea7af33ed339e32f",
+      "downloaded_commit": "8f3167a5ecc7311b74a79ac7ea7af33ed339e32f",
+      "ref": null,
+      "enabled": false,
+      "purpose": "Fixed offline training-method reference; retain existing reference versions",
+      "validated_for_project": false,
+      "license_status": "no_root_license_file_in_supplied_snapshot",
+      "source_review": {
+        "status": "targeted_static_review",
+        "reviewed_on": "2026-12-01",
+        "notes_path": "docs/references/2026-12-01-nnue-training-supplement-review.md",
+        "runtime_validated": false
+      },
+      "snapshot": {
+        "commit": "8f3167a5ecc7311b74a79ac7ea7af33ed339e32f",
+        "files": 78,
+        "bytes": 840666,
+        "sha256": "542f1d74c2ed562fa47bf6b33ab3de36b4db8665da38744d50059fa90394c37f",
+        "provenance_path": "reference-sources/fairy-stockfish-trainer/.reference-provenance.json",
+        "license_files": []
+      }
+    },
+    {
+      "id": "rapfi",
+      "source_url": "https://github.com/dotb1ue/rapfi",
+      "local_path": "reference-sources/rapfi",
+      "status": "imported",
+      "commit": "1387d11312190ec66665d361ff07a7c70221b78a",
+      "downloaded_commit": "1387d11312190ec66665d361ff07a7c70221b78a",
+      "ref": null,
+      "enabled": false,
+      "purpose": "Fixed offline training-method reference; retain existing reference versions",
+      "validated_for_project": false,
+      "license_status": "license_files_identified",
+      "source_review": {
+        "status": "targeted_static_review",
+        "reviewed_on": "2026-12-01",
+        "notes_path": "docs/references/2026-12-01-nnue-training-supplement-review.md",
+        "runtime_validated": false
+      },
+      "snapshot": {
+        "commit": "1387d11312190ec66665d361ff07a7c70221b78a",
+        "files": 237,
+        "bytes": 4767879,
+        "sha256": "5617918f85b667aae20dd99844e4fa7c76100a53eead1f504ba02516031c7289",
+        "provenance_path": "reference-sources/rapfi/.reference-provenance.json",
+        "license_files": [
+          "Copying.txt",
+          "Rapfi/external/cpptoml/LICENSE",
+          "Rapfi/external/cxxopts/LICENSE",
+          "Rapfi/external/flat.hpp/LICENSE.md",
+          "Rapfi/external/libnpy/LICENSE",
+          "Rapfi/external/lz4/LICENSE"
+        ]
+      }
+    },
+    {
+      "id": "rapfi-trainer",
+      "source_url": "https://github.com/dotb1ue/pytorch-nnue-trainer",
+      "local_path": "reference-sources/rapfi-trainer",
+      "status": "imported",
+      "commit": "3aaf991663bd415fae10618588acf6eead7e35de",
+      "downloaded_commit": "3aaf991663bd415fae10618588acf6eead7e35de",
+      "ref": null,
+      "enabled": false,
+      "purpose": "Fixed offline training-method reference; retain existing reference versions",
+      "validated_for_project": false,
+      "license_status": "no_root_license_file_in_supplied_snapshot",
+      "source_review": {
+        "status": "targeted_static_review",
+        "reviewed_on": "2026-12-01",
+        "notes_path": "docs/references/2026-12-01-nnue-training-supplement-review.md",
+        "runtime_validated": false
+      },
+      "snapshot": {
+        "commit": "3aaf991663bd415fae10618588acf6eead7e35de",
+        "files": 131,
+        "bytes": 2166799,
+        "sha256": "fbee7e7340f5bb342787dffdde92dcbecbab3523654ad25c4507130b4cf33d29",
+        "provenance_path": "reference-sources/rapfi-trainer/.reference-provenance.json",
+        "license_files": []
+      }
+    },
+    {
+      "id": "rapfi-trainer-engine-pinned",
+      "source_url": "https://github.com/dotb1ue/pytorch-nnue-trainer",
+      "local_path": "reference-sources/rapfi-trainer-engine-pinned",
+      "status": "imported",
+      "commit": "3641196344856432c599d1c59e314e345dc7d1dd",
+      "downloaded_commit": "3641196344856432c599d1c59e314e345dc7d1dd",
+      "ref": null,
+      "enabled": false,
+      "purpose": "Fixed offline training-method reference; retain existing reference versions",
+      "validated_for_project": false,
+      "license_status": "no_root_license_file_in_supplied_snapshot",
+      "source_review": {
+        "status": "targeted_static_review",
+        "reviewed_on": "2026-12-01",
+        "notes_path": "docs/references/2026-12-01-nnue-training-supplement-review.md",
+        "runtime_validated": false
+      },
+      "snapshot": {
+        "commit": "3641196344856432c599d1c59e314e345dc7d1dd",
+        "files": 56,
+        "bytes": 735513,
+        "sha256": "2865d2067ff124ec7a5ceb313149f70109556a382a270b0482e6a3652626d583",
+        "provenance_path": "reference-sources/rapfi-trainer-engine-pinned/.reference-provenance.json",
+        "license_files": []
+      }
+    },
+    {
+      "id": "stockfish-datagen",
+      "source_url": "https://github.com/official-stockfish/Stockfish",
+      "local_path": "reference-sources/stockfish-datagen",
+      "status": "imported",
+      "commit": "9a4c7cf4e311f8d9526b79295b80c4d0464c07cf",
+      "downloaded_commit": "9a4c7cf4e311f8d9526b79295b80c4d0464c07cf",
+      "ref": "tools",
+      "enabled": false,
+      "purpose": "Fixed offline training-method reference; retain existing reference versions",
+      "validated_for_project": false,
+      "license_status": "license_files_identified",
+      "source_review": {
+        "status": "targeted_static_review",
+        "reviewed_on": "2026-12-01",
+        "notes_path": "docs/references/2026-12-01-nnue-training-supplement-review.md",
+        "runtime_validated": false
+      },
+      "snapshot": {
+        "commit": "9a4c7cf4e311f8d9526b79295b80c4d0464c07cf",
+        "files": 99,
+        "bytes": 1266130,
+        "sha256": "b40de6a61d8f1ab9718356b33d968248f9bc31c7b350043a63bd2ba21db6f8d4",
+        "provenance_path": "reference-sources/stockfish-datagen/.reference-provenance.json",
+        "license_files": [
+          "Copying.txt"
+        ]
+      }
+    },
+    {
+      "id": "stockfish-nnue-pytorch-2026-12-01",
+      "source_url": "https://github.com/official-stockfish/nnue-pytorch",
+      "local_path": "reference-sources/stockfish-nnue-pytorch-2026-12-01",
+      "status": "imported",
+      "commit": "4582ecc6542b10e603db24b5c930abc2018e6271",
+      "downloaded_commit": "4582ecc6542b10e603db24b5c930abc2018e6271",
+      "ref": null,
+      "enabled": false,
+      "purpose": "Fixed offline training-method reference; retain existing reference versions",
+      "validated_for_project": false,
+      "license_status": "license_files_identified",
+      "source_review": {
+        "status": "targeted_static_review",
+        "reviewed_on": "2026-12-01",
+        "notes_path": "docs/references/2026-12-01-nnue-training-supplement-review.md",
+        "runtime_validated": false
+      },
+      "snapshot": {
+        "commit": "4582ecc6542b10e603db24b5c930abc2018e6271",
+        "files": 228,
+        "bytes": 14276038,
+        "sha256": "6dc8e3bc363d66124ac3884da5b4ba5b91894d1b80c91f79b4ba4777b47bd358",
+        "provenance_path": "reference-sources/stockfish-nnue-pytorch-2026-12-01/.reference-provenance.json",
+        "license_files": [
+          "LICENSE"
+        ]
+      }
     }
   ],
   "reference_sync": {
@@ -598,5 +1076,9 @@
       "checkpoints/**",
       "runs/**"
     ]
+  },
+  "nnue_training_supplement": {
+    "inventory_path": "docs/references/nnue-training-supplement/import-report.json",
+    "review_path": "docs/references/2026-12-01-nnue-training-supplement-review.md"
   }
 }

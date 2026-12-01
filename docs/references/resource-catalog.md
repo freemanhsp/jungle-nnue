@@ -209,7 +209,7 @@ A01 不是 P04 的简化游戏五子库，也不是 Bagheera 27 个文件的完�
 | 候选 | 为什么可能需要 | 当前取舍 |
 |---|---|---|
 | vondele/nettest | 追溯 nnue-pytorch 完整数据生成、重评分和生产配方 | 需要复现上游完整配方时补；不影响自建小型训练闭环 |
-| variant-nnue-pytorch、variant-nnue-tools、Fairy-Stockfish | 研究跨棋类规则、稀疏特征与生成接口 | 只有具体接口问题需要时再补，不是现有资料 |
+| variant-nnue-pytorch、variant-nnue-tools、Fairy-Stockfish | 研究跨棋类规则、稀疏特征与生成接口 | 2026-12-01已取得前两项及Wiki，入口见第14节；没有据此确认斗兽棋支持或完成外部训练 |
 | OpenML 两棋子残局数据 | 小残局真值及格式对照 | 尚未取得；须核对与我们规则、历史状态和标签是否一致 |
 | Pikafish Networks、Pika Xiangqi Zero 的完整数据/配方 | 追溯中国象棋发布网络的训练来源 | 当前只有源码中的来源声明；中国象棋权重不能直接用于斗兽棋 |
 | official-pikafish/pikafish-nnue-pytorch、Tynab/animal-chess、ynasu87/nnue | 上游训练、其他深度学习路线或理论脉络 | 未取得；私有/公开情况不能默认，当前主线无需先下载全部 |
@@ -243,3 +243,18 @@ rg --no-ignore -n 'globalTargets|NUM_FEATURES' reference-sources/katago-animalch
 ```
 
 索引维护时先更新来源、版本与查验记录，再更新对应表行；新增文件与更新缓存不自动改变适用性结论。未经运行验证的项目保持该标记，只有保存了实际复现记录后才能升级。
+
+## 14. 2026-12-01 NNUE训练方法补充包
+
+[导入与方法审查](2026-12-01-nnue-training-supplement-review.md)提供全部正式入口、版本、许可边界与方法到本地的对照矩阵。[导入证据](nnue-training-supplement/import-report.json)记录999项原始校验、9份Git tree重建、外层缓存与内层映射。
+
+| 资源 | 正式位置/用途 | 状态 |
+| --- | --- | --- |
+| Rapfi、当前训练器、引擎固定训练器 | `reference-sources/rapfi/`、`rapfi-trainer/`、`rapfi-trainer-engine-pinned/`；共享模式、蒸馏与快速评价 | 3份源码已导入，关键论文/数据/损失定向阅读；未构建或训练，论文/两训练器版本分开 |
+| Fairy数据生成与训练 | `reference-sources/fairy-stockfish-datagen/`、`fairy-stockfish-trainer/`；受限随机自弈、筛选与无王特征 | 2份源码已导入，核心方法已读；不默认支持斗兽棋 |
+| Stockfish新训练器与历史tools | `reference-sources/stockfish-nnue-pytorch-2026-12-01/`、`stockfish-datagen/` | 2份源码已导入，新训练器与旧33f19756及外层3f95157同时保留；tools是2023历史分支 |
+| 两份训练Wiki | `docs/references/wiki/` | 已导入17个Markdown原文件，文档经验/default与源码分开 |
+| Rapfi论文 | [PDF](papers/Rapfi_2503.13178v1.pdf)、[文本](text/Rapfi_2503.13178v1.txt) | 15页，重点§3–5、A.2；原论文结果不等于本地实验 |
+| Pikafish官方3网页 | [评价](web-text/pikafish-evaluation.txt)、[NNUE](web-text/pikafish-nnue.txt)、[训练说明](web-text/pikafish-self-learning.txt)；原HTML在web-html | 已导入并提取正文；未取得专用训练器/完整发布配方 |
+
+此包11.94MB，内层原文件约27.68MB，不含新斗兽棋大数据或强模型。上游1MB的small.binpack按现有规则仅留外层；其余来源文件及源码provenance随主仓库传递，外层无需作为日常阅读前提。

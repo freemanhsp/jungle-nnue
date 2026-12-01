@@ -1,0 +1,156 @@
+{
+  "snapshot_date": "2026-12-01",
+  "purpose": "Offline research reference supplement for jungle NNUE thesis. No training data or executables intentionally downloaded.",
+  "repositories": [
+    {
+      "path": "repos/fairy-stockfish-datagen",
+      "source": "https://github.com/fairy-stockfish/variant-nnue-tools.git",
+      "branch_or_ref": "tools",
+      "commit": "1809b9debe20a560b17ce819a9685ff131c8f488",
+      "commit_date": "2026-11-21T14:42:45+01:00",
+      "tree": "e573704b68d8fdd6cffcb635ed6adb9a64a5b41c",
+      "files": 145,
+      "git_submodules": []
+    },
+    {
+      "path": "repos/fairy-stockfish-trainer",
+      "source": "https://github.com/fairy-stockfish/variant-nnue-pytorch.git",
+      "branch_or_ref": "master",
+      "commit": "8f3167a5ecc7311b74a79ac7ea7af33ed339e32f",
+      "commit_date": "2026-11-26T22:58:02+01:00",
+      "tree": "47231eedb28019fff95247457eb568eecafbeccf",
+      "files": 78,
+      "git_submodules": []
+    },
+    {
+      "path": "repos/fairy-stockfish-trainer-wiki",
+      "source": "https://github.com/fairy-stockfish/variant-nnue-pytorch.wiki.git",
+      "branch_or_ref": "master",
+      "commit": "668804196697bb157ae3f066382e60a8c46f0215",
+      "commit_date": "2026-02-19T15:00:11+01:00",
+      "tree": "d67702c8433c4f39da15ba1d9d1ad797792ad461",
+      "files": 9,
+      "git_submodules": []
+    },
+    {
+      "path": "repos/rapfi",
+      "source": "https://github.com/dotb1ue/rapfi.git",
+      "branch_or_ref": "master",
+      "commit": "1387d11312190ec66665d361ff07a7c70221b78a",
+      "commit_date": "2026-10-23T19:24:02+08:00",
+      "tree": "3be7dcee9a5fad9236e72b24299a5c3c56615207",
+      "files": 237,
+      "git_submodules": [
+        {
+          "path": "Gomocalc",
+          "commit": "7710eddd34a8761fb183fb77b1bc685cdda1619c",
+          "included_here": false
+        },
+        {
+          "path": "Networks",
+          "commit": "7eeb19b55219a48138756293f92211a1539bab4d",
+          "included_here": false
+        },
+        {
+          "path": "Trainer",
+          "commit": "3641196344856432c599d1c59e314e345dc7d1dd",
+          "included_here": false
+        }
+      ]
+    },
+    {
+      "path": "repos/rapfi-trainer",
+      "source": "https://github.com/dotb1ue/pytorch-nnue-trainer.git",
+      "branch_or_ref": "master",
+      "commit": "3aaf991663bd415fae10618588acf6eead7e35de",
+      "commit_date": "2026-10-30T05:21:23+08:00",
+      "tree": "3e4da6f65d5d9106c96f0779ce008fee667f8584",
+      "files": 131,
+      "git_submodules": []
+    },
+    {
+      "path": "repos/rapfi-trainer-engine-pinned",
+      "source": "https://github.com/dotb1ue/pytorch-nnue-trainer.git",
+      "branch_or_ref": "fixed Git submodule commit (of packaged Rapfi)",
+      "commit": "3641196344856432c599d1c59e314e345dc7d1dd",
+      "commit_date": "2025-07-10T13:31:34+08:00",
+      "tree": "7d3e28183883899f4fbec1ae246e464051bad204",
+      "files": 56,
+      "git_submodules": []
+    },
+    {
+      "path": "repos/stockfish-datagen",
+      "source": "https://github.com/official-stockfish/Stockfish.git",
+      "branch_or_ref": "tools",
+      "commit": "9a4c7cf4e311f8d9526b79295b80c4d0464c07cf",
+      "commit_date": "2023-04-25T19:21:29+02:00",
+      "tree": "874bab48f52123bfdf97f4e85dc986f70758c1e6",
+      "files": 99,
+      "git_submodules": []
+    },
+    {
+      "path": "repos/stockfish-nnue-pytorch",
+      "source": "https://github.com/official-stockfish/nnue-pytorch.git",
+      "branch_or_ref": "master",
+      "commit": "4582ecc6542b10e603db24b5c930abc2018e6271",
+      "commit_date": "2026-11-30T08:49:24+01:00",
+      "tree": "e775afad323d188f2c729c2ffbc8850f20ecbf73",
+      "files": 229,
+      "git_submodules": []
+    },
+    {
+      "path": "repos/stockfish-nnue-pytorch-wiki",
+      "source": "https://github.com/official-stockfish/nnue-pytorch.wiki.git",
+      "branch_or_ref": "master",
+      "commit": "011efa7d60cd437f72e404f1419d01ff8d137080",
+      "commit_date": "2026-11-21T15:27:23+01:00",
+      "tree": "fe759628325ad5e7d619a64a9979f22914919b00",
+      "files": 8,
+      "git_submodules": []
+    }
+  ],
+  "documents": [
+    {
+      "path": "papers/Rapfi_2503.13178v1.pdf",
+      "source": "https://arxiv.org/pdf/2503.13178v1",
+      "note": "Original PDF, 15 pages, arXiv:2503.13178v1",
+      "sha256": "aa6dc41915384691421571796a47124578ae83015598de27a34b7fc86dace659",
+      "bytes": 1287205
+    },
+    {
+      "path": "papers/Rapfi_2503.13178v1.txt",
+      "source": "https://arxiv.org/pdf/2503.13178v1",
+      "note": "Local pdftotext extraction; consult PDF for figures/equations",
+      "sha256": "1da6533fd7c50bcfff923c9aaa9cc31c81507d9390540a8215c3734f0135c598",
+      "bytes": 64559
+    },
+    {
+      "path": "docs/pikafish-self-learning.html",
+      "source": "https://www.pikafish.com/wiki/en/faq/self-learning.html",
+      "note": "HTML snapshot",
+      "sha256": "b41f58845a168c5e15b4ac0592a1f23e5d67979f06536c84500f97ac3b839dd7",
+      "bytes": 49357
+    },
+    {
+      "path": "docs/pikafish-evaluation.html",
+      "source": "https://www.pikafish.com/wiki/en/reference/evaluation.html",
+      "note": "HTML snapshot",
+      "sha256": "6b08ff7dc47b87dbfae8146dcf188b05aee75a33f9d2eaa6a4a7e87322366caf",
+      "bytes": 58982
+    },
+    {
+      "path": "docs/pikafish-nnue.html",
+      "source": "https://www.pikafish.com/wiki/en/faq/nnue.html",
+      "note": "HTML snapshot",
+      "sha256": "f1aa6990cfc7a51804e616e5dbf44d16010d9a91a09405e782a674a5ccc17811",
+      "bytes": 54112
+    }
+  ],
+  "unavailable": [
+    {
+      "source": "https://github.com/official-pikafish/pikafish-nnue-pytorch",
+      "status": "Git access requested authentication; public source could not be verified/downloaded."
+    }
+  ],
+  "historical_inventory": "Earlier reports confirm local Pikafish, nnue-pytorch, KataGomo/AnimalChess2025 and Misty reference code; original 59-item resource-inventory.json not available here; earlier Rapfi/Fairy status unverified."
+}

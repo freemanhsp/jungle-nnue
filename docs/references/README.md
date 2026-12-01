@@ -2,6 +2,8 @@
 
 更新日期：2026-12-01。
 
+新增[NNUE训练方法补充包审查](2026-12-01-nnue-training-supplement-review.md)：已导入Rapfi及两版训练器、Fairy训练器/生成器、Stockfish训练器/历史生成器、两份Wiki、Rapfi论文和Pikafish网页。999原始校验项与9份本地重建Git tree通过，已有快照保留；包用于方法研究，没有新增斗兽棋训练大数据或强模型权重。
+
 最新[0018原生教师验证](../experiments/teacher-interface/results.md)已使用固定KataGomo快照与Dandelion 3.1主V201权重分析14个新完整状态，Mac OpenCL、计步/历史、WLD与两阶段MCTS通过。其他发布程序与模型的未运行边界保持，具体来源见下方资源表。
 
 [其他仓库的纯模型评价核对](2026-11-30-model-only-evaluation.md) 检查 KataGo-AnimalChess 的作者损失图、指标权重与来源绑定缺口，区分 NNUE 误差检查和 Misty 对战报告，并记录原始网络值与搜索值的后续对照入口。没有运行外部网络或取得同口径模型排名。
