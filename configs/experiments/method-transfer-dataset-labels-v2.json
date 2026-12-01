@@ -1,0 +1,98 @@
+{
+  "schema": "jungle-transfer-dataset-protocol-v1",
+  "inputs": {
+    "historical_graph": {
+      "path": "artifacts/data/paired-supervision-v1/prepared/graph-anchors.json.gz",
+      "sha256": "c4253203da189ed719bdf351cb4f1c33709469c8871c0cceb9b3dcb6de832c0b"
+    },
+    "pilot_package": {
+      "path": "artifacts/runs/standard-teacher/v1/package.json",
+      "sha256": "6b9a5383183354877c54270d88f66c73072291a54949fe7eaf15c65946f4134c"
+    },
+    "frozen_f1": {
+      "path": "artifacts/runs/rules-search-baseline/exports-v1/f1-h64-soft.json",
+      "sha256": "53c0920cdfb0defc190076485e28d54a5adcb851b28c8bd843fc8c00aac787cd"
+    },
+    "teacher_protocol": {
+      "path": "configs/experiments/teacher-v2-v1.json",
+      "sha256": "c2b2761d50e4bfa3f47fe7086c87739b0968ed792b6e8658f37c0c6cfe007329"
+    },
+    "cost_pilot": {
+      "path": "artifacts/runs/teacher-v2/v1/pilot-audit.json",
+      "sha256": "a7800edbb17f985107c30864fb3ca630a1984664f26135273f2613484c6d049e"
+    },
+    "old_standard_package": {
+      "path": "artifacts/runs/standard-dataset/v1/expanded-package.json",
+      "sha256": "ed96a4da47954e6518a50c65f2279f472ccc6e7cb862ed7fea29375f9aece1b3"
+    },
+    "generated_package": {
+      "path": "artifacts/runs/method-transfer/v2/dataset/package.json",
+      "sha256": "a7b2aaf7935312d72ba88613a999ca2d6c268acddb3c55f3c86547145190bc16"
+    }
+  },
+  "output": "artifacts/runs/method-transfer/v2/dataset",
+  "generation": {
+    "seed": 53100400,
+    "profiles": [
+      [
+        "random",
+        "random"
+      ],
+      [
+        "hand",
+        "hand"
+      ],
+      [
+        "f1",
+        "hand"
+      ],
+      [
+        "hand",
+        "f1"
+      ],
+      [
+        "random",
+        "random"
+      ],
+      [
+        "hand",
+        "hand"
+      ],
+      [
+        "f1",
+        "hand"
+      ],
+      [
+        "hand",
+        "f1"
+      ]
+    ],
+    "epsilon": 0.2,
+    "public_prefix_plies": 16,
+    "anchors_per_game": 6,
+    "search_nodes": 100000,
+    "id_prefix": "mt2-"
+  },
+  "gates": {
+    "min_components": {
+      "train": 28,
+      "dev": 6,
+      "confirmation": 6
+    },
+    "min_rows": 300,
+    "min_decisions": 40,
+    "min_informative_decisions": 10
+  },
+  "limits": {
+    "generation_seconds": 900,
+    "anchor_seconds": 1600,
+    "child_seconds": 3100,
+    "stability_seconds": 60,
+    "artifact_bytes": 700000000,
+    "verification_seconds": 600
+  },
+  "teacher_batch_name": "method-transfer-v2",
+  "scope": "48 complete new games; protected historical and all observed standard trajectories; train/dev labels only, confirmation structure frozen",
+  "record_date": "2026-12-01",
+  "revision_reason": "v1 seed offset4 reused eight old generation seeds; retained quarantine evidence, replace before labels with disjoint seed range"
+}
