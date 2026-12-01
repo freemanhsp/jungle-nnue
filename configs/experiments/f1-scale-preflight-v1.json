@@ -1,0 +1,14 @@
+{
+  "schema": "jungle-scale-preflight-protocol-v1",
+  "record_date": "2026-12-02",
+  "output": "artifacts/runs/f1-data-scale/v1/preflight",
+  "archive": "../references/research/datasets/katago-animalchess-2025/selfplay.zip",
+  "archive_bytes": 12633119439,
+  "teacher_protocol": "configs/experiments/teacher-v2-v1.json",
+  "teacher_seconds": 5400,
+  "opponent_depths": [2, 4],
+  "openings_per_depth": 2,
+  "opening_seed": 64120500,
+  "gates": "complete 8 paired matches; no avoidable one-complete-move mate; no resignation at teacher loss probability below .99; depth2 hand score at least .5",
+  "scope": "source audit globals only; no old held-out targets; actual original V201 teacher; no model optimization"
+}
