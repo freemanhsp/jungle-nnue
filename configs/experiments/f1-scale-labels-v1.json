@@ -1,0 +1,101 @@
+{
+  "schema": "jungle-scale-dataset-protocol-v1",
+  "record_date": "2026-12-02",
+  "inputs": {
+    "quality": {
+      "path": "artifacts/runs/f1-data-scale/v1/preflight/teacher-quality.json",
+      "sha256": "1d6a067a75a7821b68dd4dc00fed39efa91925fb846c995112101ccbb4c2baf7"
+    },
+    "source_audit": {
+      "path": "artifacts/runs/f1-data-scale/v1/preflight/source-audit.json",
+      "sha256": "715462b96cfb6a04010f58de6ca040137102adec0b3c186fe9475551808a362b"
+    },
+    "historical_graph": {
+      "path": "artifacts/data/paired-supervision-v1/prepared/graph-anchors.json.gz",
+      "sha256": "c4253203da189ed719bdf351cb4f1c33709469c8871c0cceb9b3dcb6de832c0b"
+    },
+    "pilot_package": {
+      "path": "artifacts/runs/standard-teacher/v1/package.json",
+      "sha256": "6b9a5383183354877c54270d88f66c73072291a54949fe7eaf15c65946f4134c"
+    },
+    "frozen_f1": {
+      "path": "artifacts/runs/rules-search-baseline/exports-v1/f1-h64-soft.json",
+      "sha256": "53c0920cdfb0defc190076485e28d54a5adcb851b28c8bd843fc8c00aac787cd"
+    },
+    "teacher_protocol": {
+      "path": "configs/experiments/teacher-v2-v1.json",
+      "sha256": "c2b2761d50e4bfa3f47fe7086c87739b0968ed792b6e8658f37c0c6cfe007329"
+    },
+    "old_standard": {
+      "path": "artifacts/runs/standard-dataset/v1/expanded-package.json",
+      "sha256": "ed96a4da47954e6518a50c65f2279f472ccc6e7cb862ed7fea29375f9aece1b3"
+    },
+    "old_transfer": {
+      "path": "artifacts/runs/method-transfer/v2/dataset/expanded-package.json",
+      "sha256": "c77506c157c45fd1e58a28e8016db6a50f04935de8a9021973846eff0a2b4163"
+    },
+    "old_quarantine": {
+      "path": "artifacts/runs/method-transfer/v1/dataset/package.json",
+      "sha256": "cf209c5d58d1537ca12f1196077549bde5bbb4da092865f9b9e8536ee0703c8f"
+    },
+    "old_manifest": {
+      "path": "artifacts/runs/method-transfer/v2/dataset/prepared/manifest.json",
+      "sha256": "e6dba6ee5ee16b111f6c97c07fefce2a84551455cf1257f5e7481791aacfc4bb"
+    },
+    "older_manifest": {
+      "path": "artifacts/runs/standard-dataset/v1/prepared/manifest.json",
+      "sha256": "10e89e2b3499f3e18a358fef54e79704662b86701955b5ef6e39df0b3ecb10c0"
+    },
+    "generated_package": {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/package.json",
+      "sha256": "38423e2f6c90f358fed875a0294886144f187c9ca7c9a2bfdf8fb38f089fa066"
+    }
+  },
+  "output": "artifacts/runs/f1-data-scale/v1/dataset",
+  "protected_packages": [
+    "old_standard",
+    "old_transfer",
+    "old_quarantine"
+  ],
+  "generation": {
+    "seed": 73120500,
+    "profiles": [
+      [
+        "random",
+        "random"
+      ],
+      [
+        "hand",
+        "hand"
+      ],
+      [
+        "f1",
+        "hand"
+      ],
+      [
+        "hand",
+        "f1"
+      ]
+    ],
+    "games_per_profile": {
+      "train": 72,
+      "dev": 8,
+      "confirmation": 8
+    },
+    "epsilon": 0.2,
+    "anchors_per_game": 6,
+    "public_prefix_plies": 16,
+    "search_nodes": 100000
+  },
+  "min_components": {
+    "train": 250,
+    "dev": 24,
+    "confirmation": 24
+  },
+  "limits": {
+    "generation_seconds": 900,
+    "label_seconds": 18000,
+    "artifact_bytes": 2000000000
+  },
+  "scope": "same old F1/hand/random policies and fixed 64-visit V201 labels; old TRAIN548 reused in A/B/C and older TRAIN399 in B/C, old dev/confirmation labels prohibited; fresh dev and confirmation"
+}
