@@ -1,0 +1,10 @@
+{
+  "games": 8,
+  "checks": {
+    "turns": 968,
+    "pv_moves": 3821
+  },
+  "maximum_score_error": 0.0,
+  "result_sha256": "f639e61a71ae07cba7d02c648c06d77a6edaf437a202415dcca448a9be465fbd",
+  "search_repeated": false
+}

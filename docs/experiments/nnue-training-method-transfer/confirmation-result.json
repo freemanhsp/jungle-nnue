@@ -1,0 +1,4343 @@
+{
+  "schema": "jungle-method-transfer-confirmation-v1",
+  "git_head": "39bb94c1b9580587063616a5ca38229ae37b6369",
+  "git_dirty": false,
+  "protocol_sha256": "fd6009364ab45280bb7505d0a265b9083ce79db53cd7b3ede50c4ece7b42d862",
+  "code_sha256": {
+    "src/jungle_nnue/__init__.py": "d3c6a303b6da74b382e238047948a376d3de592e9eb961bcdc7bdc6148b47b02",
+    "src/jungle_nnue/accumulators.py": "d16255c3e8e8634a3ffdb1467a8964ef2d46277696c64ae0190e273ab937aa86",
+    "src/jungle_nnue/capture_validation.py": "58bdfa18c811f3fe85c934ac1622e834fe5d27bb779f600f09b5e5935f93bb92",
+    "src/jungle_nnue/captures.py": "04b9effaa37cabd04f7405c12352a3c69a3dc1d5205ff0faa94fd4bb6f29c2c4",
+    "src/jungle_nnue/comparison.py": "8ca584cc47f310c9b811f0bc324ffd413b2fde315fc102ab3b908bcf74422805",
+    "src/jungle_nnue/convergence_evaluation.py": "34802c9e0c84310f12c87d351c7563616b0187065de6297de5c161b87317361f",
+    "src/jungle_nnue/convergence_training.py": "f31dc5ae3d59678a035f431559140aa5d6ea1bbd6df011d344ca5a2024aba654",
+    "src/jungle_nnue/features.py": "275e2e97a961d0ec1183c4af641ef06850a2970ddec4e33ee2a1874fba5cf633",
+    "src/jungle_nnue/holdout.py": "c6ac9a2e18cc623b2c58344f94c25b7f490eb01de68d2428adfa12db0c8f6ad2",
+    "src/jungle_nnue/incremental_comparison.py": "0f675ea90bbb21d5f6706c765def3340401c3d75d287d2860d42fa971f0b3cf5",
+    "src/jungle_nnue/inference.py": "85519c6c8e205601640dad5e07cf6865a52a3affd046c5971632e925adedf04f",
+    "src/jungle_nnue/method_transfer.py": "ae93f64cc856b59450c22941b742a4cf907de981ec1430ef6698755acce5e4dd",
+    "src/jungle_nnue/model.py": "fbc1c574a484d75eba9269104e7f3b3747feafa495a910d007c6ec7ac3e44c26",
+    "src/jungle_nnue/paired_evaluation.py": "65655b1c937f35e1a31583c6d49c97a1f6087cb2b4fc9ba9251a940400a35f34",
+    "src/jungle_nnue/paired_metrics.py": "57cc9fdb536084c0aa949723a6232c0cc3ec529d3845b7881add1a344b86afdc",
+    "src/jungle_nnue/paired_training.py": "3d89b2316cec7918b9a7e51c8c1235af7125e941d108e0a052f55954aa48abfc",
+    "src/jungle_nnue/piece_sharing.py": "399a38d46b2eaa21fd79b0c062886a6f7d6260ea80f221333732c08da39c5130",
+    "src/jungle_nnue/piece_sharing_study.py": "ed4859f230587f4ab70b22ea3eda0a46ce4f6cfecefe499f2ee93add1ab210f5",
+    "src/jungle_nnue/pikafish_features.py": "f655ea324e84c2203b677e54947fbd7a08bb855629cbeab5cfe90a0bf95b99b6",
+    "src/jungle_nnue/pikafish_holdout.py": "317c101844c12416981f8e9cdc6d05b9b6777a020708ffb8b2a6a9f86e7fce47",
+    "src/jungle_nnue/pikafish_inference.py": "d6ef272f53090e01023b5d327c93acaa7a498b98e8e4ff1500038991145016ef",
+    "src/jungle_nnue/pikafish_model.py": "1652caaadb244d9e4534696d85c3be1b38a4e9572325d052cb9fb2277bd1aff5",
+    "src/jungle_nnue/pikafish_training.py": "51c5437ec2db64edfb0e80ec653f77b2581cec8e66fd65638f92b082c92a486a",
+    "src/jungle_nnue/screening.py": "e6691508598217e6f91b95cf98c2c191cb5d90c2a3bc3b838061c8c800ce824c",
+    "src/jungle_nnue/signal_diagnostics.py": "e813fa1edc005d29d051c8eee5a7df3d9b6b3b3d5d993bf3066f7e0efa3779ff",
+    "src/jungle_nnue/signal_training.py": "c0aed868b9065ee9d35f83b97105a9520834ff9e429d13e9feefe3a1493775c4",
+    "src/jungle_nnue/stability_diagnostics.py": "bd70fb41b7fed81b9978922adf6a346dcd3f4e4e0a9394ce2b469230693aeac6",
+    "src/jungle_nnue/stability_inference.py": "24390795db1577e6c76ed437907f13dfaa8085b0e44eb7366d0f1d5b2da126a1",
+    "src/jungle_nnue/stability_model.py": "a26154fd89a70781f5431ceae9017b51c3a7f14557b041eadf62aea3880653cd",
+    "src/jungle_nnue/stability_spec.py": "4ef721f1dcdc33a0114032f9d563074db770fbfefa359453630fe7019347ee7e",
+    "src/jungle_nnue/stability_training.py": "1c93db28a34b2553c7157b3dc3a7abcd4008c4f4c9d7fef23219116a6677ed76",
+    "src/jungle_nnue/standard_confirmation.py": "e14213499e0fa085d270641732af6996af0658528026732074f4668480f496a1",
+    "src/jungle_nnue/standard_confirmation_recovery.py": "b0faac9e3347c879667554b23ebf08649249dd2d62a65fa9f8dd30c90abe3f31",
+    "src/jungle_nnue/standard_evaluation.py": "5d9be2cf37bd47b7b75a23f479eb41471698ff5ec413b3bb9f41ef5e6c7c50d9",
+    "src/jungle_nnue/standard_matches.py": "06041aefb4badf29bae4d72bd8cd2b79b4570e40448910f5d0ab6a8ffeb2f6d9",
+    "src/jungle_nnue/standard_training.py": "c066e71566dc5c7d8622449b15395f34ae69017551cb412ba80a0431048ff176",
+    "src/jungle_nnue/standard_training_verification.py": "9b561bc891ea197e511e7f24868527b161a01e7588df5cb76ae5cbb10aab11fe",
+    "src/jungle_nnue/supervision_training.py": "8c1e555df370eefb6ab21165301e852284483847d93092172ecb3f7bab34d481",
+    "src/jungle_nnue/training.py": "fdfb6c1135f5360c010c27969a38ab1ecbf04ae4976f1c5951c3a18159effaf6",
+    "src/jungle_nnue/transfer_analysis.py": "a1f9ac377946462beecb2ac26319b58f32e82a4908d7a09c0f4aa27ebc5f53a9",
+    "src/jungle_nnue/transfer_depth_plan.py": "0f8ab08c48fcc2ab31c20bf5cc8e28607855e1612854c1213f490fc88086507f",
+    "src/jungle_nnue/transfer_domains.py": "3d8a1c807d5623846345ad1c8447eeb0fa93263499a4fb941b3fed4fd8b1ae26",
+    "src/jungle_nnue/transfer_evaluation.py": "6f825731577a0836984eee8862c6182899daa63dd511f584adb62e3d12af4eb9",
+    "src/jungle_nnue/transfer_plan.py": "59cd06d92e6084a5655c718e1246fc8ca20aa572badf4a70537e8cb2de2ed060",
+    "src/jungle_nnue/data/__init__.py": "b7de7b6772c175f79021c668a99b2f596986ca466e0db24d018337ed2c8ecccb",
+    "src/jungle_nnue/data/audit.py": "b58fe084fc9d7c59fadc324bdd936f37ce757f712de2f4d3162eea7bfc9e763c",
+    "src/jungle_nnue/data/development.py": "7b12f47f5ef882870c62bbf28abfb20b48bb2cc8aa2cdb51549506e384c136d6",
+    "src/jungle_nnue/data/grouping.py": "a908af5a1b37c8ac7e76586598414f287c0a642e01760e80721a9d9822c50391",
+    "src/jungle_nnue/data/katago_v201.py": "e2dbad6d0760d16d55b57d62e62109f954bf9a64da46cf4961a0c43a5b9f30ee",
+    "src/jungle_nnue/data/paired_diagnostics.py": "7e11263efe2ce42c0047544d13cc7e6e428601a738d90b0ff24c3a3f1a6367c2",
+    "src/jungle_nnue/data/paired_supervision.py": "ae3cff21641aeaa4b5f85cd9d1a295083cf76b29890f519c4d5ecbd96fae4f92",
+    "src/jungle_nnue/data/pikafish_reserve.py": "0140943a13017477078cbed8271f14a2a2fb990220ec35cbd6a007a91c9b6dc9",
+    "src/jungle_nnue/data/research.py": "70f0a219f29afdc363bd850963712d59c86d9e28b48c23c3744fecf3ccd4bec8",
+    "src/jungle_nnue/data/sampling.py": "087170a6644880cb7448e370ee8b3c24ea33c409542bca454ddcd778c96de235",
+    "src/jungle_nnue/data/source_values.py": "6fe7dd6d1452fa226c02d45a0d288963e72a3ad9a41a4da52ed38340080ffe59",
+    "src/jungle_nnue/data/standard_dataset.py": "309378e8235f73a80dbd4bd4f7d406b71aa4ebb00c9d5362563f1384fdf5a118",
+    "src/jungle_nnue/data/standard_dataset_audit.py": "8abdaf85acbe5b5846ad1f15389c376b130d4097dbf98cddc00dbda2df2dc4e9",
+    "src/jungle_nnue/data/standard_readiness_verification.py": "aad6701cb113b43150b36d35a4e99083fe6acd852165f05f7317b7a7f79b5bfc",
+    "src/jungle_nnue/data/standard_teacher.py": "fa299e494b82ff6e3491cd9a4b69f92946427a6aa63cbddab1773b2b120df237",
+    "src/jungle_nnue/data/standard_teacher_stability.py": "5d9b4e6462ae210cb1b91b53c6f13dcba7bd28341e7ca882a3f6400bebee6234",
+    "src/jungle_nnue/data/standard_teacher_subset.py": "40ecb03ab3a9edf45268da9648b960cc1ee89d66c2baa360b750095f6c15a785",
+    "src/jungle_nnue/data/standard_teacher_verification.py": "aa0843e301784697911446e79a9a1ca1ab934451e1106f6b17b5005db57742fd",
+    "src/jungle_nnue/data/standard_training_inputs.py": "ce5270d9373c4f0c58d6ad84f0ecf73e16fe09bb63c40051a1f8184ccf23093d",
+    "src/jungle_nnue/data/supervision_study.py": "afebf4cc9bc267d37a1cf221974d13a71ce458a013f43eb25a990d6f22bbbc37",
+    "src/jungle_nnue/data/teacher_v2_pilot.py": "c606a22b89a83581304e4283de0b06f8bcb7b3d9e9a8de449452f675ad0321e5",
+    "src/jungle_nnue/data/transfer_dataset.py": "bda04928af7a782b5e8ffb71b45a70c5103bf31d4b753f735fe4a9047ae8e3f5",
+    "src/jungle_nnue/data/transitions.py": "62e8e94103cfc0da6b6915f708aff9b9602a681d3064951dee821d4f7ccae998"
+  },
+  "trials": [
+    {
+      "condition": "full-source",
+      "seed": 1729,
+      "metrics": {
+        "teacher_cross_entropy": 1.3478123460072022,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 1.2060676440149638,
+        "utility_mse": 0.5704146563680771,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.7226266778545287,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.48045246215262827,
+            "utility_mse": 0.1627938694152333
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 3.7959381368830836,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 3.7499465965478636,
+            "utility_mse": 1.567923279656494
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 0.9950823227596794,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 0.7276441681488045,
+            "utility_mse": 0.5359982482514338
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 1.2444625794091033,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 1.0848579719139442,
+            "utility_mse": 0.6676717281567748
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.7749379806881023,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.7442090525142342,
+            "utility_mse": 0.2859515387458435
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 1.5059099956943764,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 1.3360723779347181,
+            "utility_mse": 0.6444686425108829
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.4381785244318613,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.40325774675442616,
+            "utility_mse": 0.1360322805257468
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 1.3053625503368826,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 1.122100776153092,
+            "utility_mse": 0.5624776636822079
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.59626530492586,
+        "top_choice_accuracy": 0.19444444444444442,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.35218158091093377,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.664189087041962,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.19625489757183112,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.3595071016888066,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.700585345034631,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.304873817306996,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.6289744545211653,
+        "top_choice_accuracy": 0.1111111111111111,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.35218158091093377,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.664189087041962,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.39250979514366224,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.3595071016888066,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.700585345034631,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.304873817306996,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/full-source-seed1729.json.gz",
+      "prediction_sha256": "a7688d3184f96151426acd990a2c0545126189b2298f41eaab4f2e2044a82f22"
+    },
+    {
+      "condition": "full-scratch-f1",
+      "seed": 1729,
+      "metrics": {
+        "teacher_cross_entropy": 0.6243169839738215,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 0.48257228198158314,
+        "utility_mse": 0.26532255934526894,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.7226235184048415,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.48044930270294106,
+            "utility_mse": 0.13615747480012963
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 0.8240396025787071,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 0.7780480622434872,
+            "utility_mse": 0.7507848682690251
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 0.6953860829022951,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 0.42794792829142025,
+            "utility_mse": 0.26196793910755695
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 0.38754357223820235,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.22793896474304307,
+            "utility_mse": 0.061831687175852856
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.5162958494624773,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.48556692128860934,
+            "utility_mse": 0.1605243746492631
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 1.0039654336811497,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 0.8341278159214914,
+            "utility_mse": 0.5623952137288484
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.5089166334366303,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.4739958557591952,
+            "utility_mse": 0.13663788428764825
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 0.33576517908626863,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.15250340490247777,
+            "utility_mse": 0.052281032743826984
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.4967058307259568,
+        "top_choice_accuracy": 0.5555555555555556,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.03809609070848613,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9836088772666823,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.002697960871083538,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.700585345034631,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2552467104748576,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.49715549087113736,
+        "top_choice_accuracy": 0.5555555555555556,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.03809609070848613,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9836088772666823,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.005395921742167076,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.700585345034631,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2552467104748576,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/full-scratch-f1-seed1729.json.gz",
+      "prediction_sha256": "b5faf19857b2905044c1590bfd4b814399629225628286d00a00a260553462a3"
+    },
+    {
+      "condition": "full-transfer",
+      "seed": 1729,
+      "metrics": {
+        "teacher_cross_entropy": 1.1287851920858547,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 0.9870404900936164,
+        "utility_mse": 0.5309685375634133,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.5516039188269131,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.30942970312501256,
+            "utility_mse": 0.05533355250051651
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 3.2864918672668146,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 3.2405003269315946,
+            "utility_mse": 1.718581831001376
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 1.452214107732175,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 1.1847759531213002,
+            "utility_mse": 0.8197606937153978
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 0.6248948511802789,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.4652902436851196,
+            "utility_mse": 0.3818791891484606
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.7090121424160157,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.6782832142421478,
+            "utility_mse": 0.29006892531960476
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 1.3692213899798846,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 1.1993837722202263,
+            "utility_mse": 0.6982349898674655
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.2606340973130597,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.2257133196356246,
+            "utility_mse": 0.06612935395913877
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 0.7762091619716966,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.5929473877879057,
+            "utility_mse": 0.2177597649953466
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.6945705204435852,
+        "top_choice_accuracy": 0.13888888888888887,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.35218158091093377,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9842956222158684,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.19625489757183112,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.3595071016888066,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.700585345034631,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.5745985752394402,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.7272796700388904,
+        "top_choice_accuracy": 0.05555555555555555,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.35218158091093377,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9842956222158684,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.39250979514366224,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.3595071016888066,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.700585345034631,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.5745985752394402,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/full-transfer-seed1729.json.gz",
+      "prediction_sha256": "95f1bb3474f7af4b478cc90a224dbe5f8c2cec9cf3812ad144614a73bafbe469"
+    },
+    {
+      "condition": "full-scratch-presence",
+      "seed": 1729,
+      "metrics": {
+        "teacher_cross_entropy": 0.6008659077843697,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 0.4591212057921312,
+        "utility_mse": 0.2829379077851205,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.5708730229059873,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.3286988072040868,
+            "utility_mse": 0.11915976248151233
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 1.306748373400529,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 1.260756833065309,
+            "utility_mse": 1.2558753183197262
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 0.6447720151229687,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 0.37733386051209383,
+            "utility_mse": 0.2074437313983358
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 0.40670237664817804,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.24709776915301876,
+            "utility_mse": 0.16814870952377658
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.46772331517483745,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.4369943870009695,
+            "utility_mse": 0.092622044051997
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 0.7147508266778163,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 0.5449132089181581,
+            "utility_mse": 0.3610617626500008
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.2855477754453068,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.2506269977678717,
+            "utility_mse": 0.01705060899069177
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 0.40980955689933335,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.22654778271554246,
+            "utility_mse": 0.04214132486492359
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.4833447610968362,
+        "top_choice_accuracy": 0.4351851851851851,
+        "prediction_tie_fraction": 0.9166666666666666,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.27871233243261706,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9903190601905667,
+            "top_choice_accuracy": 0.4444444444444444,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.06631761948097156,
+            "top_choice_accuracy": 0.8333333333333333,
+            "prediction_tie_fraction": 0.5
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.1883909145490154,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.0901456925735382,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2861829473543085,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.49439769767699815,
+        "top_choice_accuracy": 0.4074074074074074,
+        "prediction_tie_fraction": 1.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.27871233243261706,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9903190601905667,
+            "top_choice_accuracy": 0.4444444444444444,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.13263523896194312,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.1883909145490154,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.0901456925735382,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2861829473543085,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/full-scratch-presence-seed1729.json.gz",
+      "prediction_sha256": "24a3c07ec4cc097462704e1f0b1b4375eb6c1da0550d3d1a421c45ae6dfc64d8"
+    },
+    {
+      "condition": "full-transfer-trunk",
+      "seed": 1729,
+      "metrics": {
+        "teacher_cross_entropy": 1.1872541182347651,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 1.0455094162425267,
+        "utility_mse": 0.5602387163467724,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.7874734585027696,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.545299242800869,
+            "utility_mse": 0.10792826134725396
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 2.7216339181887035,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 2.6756423778534835,
+            "utility_mse": 1.6118348671613705
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 1.0732347045641626,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 0.8057965499532878,
+            "utility_mse": 0.5855159396840164
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 0.9045219659658745,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.7449173584707152,
+            "utility_mse": 0.6097966877240326
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.7942739679836318,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.7635450398097638,
+            "utility_mse": 0.36552982498076064
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 1.6212916392323806,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 1.451454021472722,
+            "utility_mse": 0.7704138623947775
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.4640820712726506,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.4291612935952155,
+            "utility_mse": 0.15317640247866254
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 1.131521220167947,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.9482594459841561,
+            "utility_mse": 0.2777138850033046
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.6406175743488006,
+        "top_choice_accuracy": 0.19444444444444442,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.35218158091093377,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.6605779456471609,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.19625489757183112,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.3595071016888066,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.700585345034631,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.5745985752394402,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.6733267239441059,
+        "top_choice_accuracy": 0.1111111111111111,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.35218158091093377,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.6605779456471609,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.39250979514366224,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.3595071016888066,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.700585345034631,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.5745985752394402,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/full-transfer-trunk-seed1729.json.gz",
+      "prediction_sha256": "d29ba25a7ce26a691abca518a3333d6ab0359a5a4253fa451756ba2a38befb28"
+    },
+    {
+      "condition": "full-scratch-trunk",
+      "seed": 1729,
+      "metrics": {
+        "teacher_cross_entropy": 0.8498106396247537,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 0.7080659376325152,
+        "utility_mse": 0.3059336011174439,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.7930195515066053,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.5508453358047047,
+            "utility_mse": 0.17444000676706783
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 1.2374233743485221,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 1.191431834013302,
+            "utility_mse": 0.6973716437308038
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 0.8981731815856463,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 0.6307350269747714,
+            "utility_mse": 0.26577718251661125
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 0.6773950303163139,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.5177904228211546,
+            "utility_mse": 0.34078059589567744
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.7293046590217179,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.69857573084785,
+            "utility_mse": 0.1639438440954651
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 0.8569204421744027,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 0.6870828244147443,
+            "utility_mse": 0.2892121348109099
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.8867644643987553,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.8518436867213203,
+            "utility_mse": 0.3176430865105378
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 0.7194844136460656,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.5362226394622748,
+            "utility_mse": 0.19830031461247805
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.4833447610968362,
+        "top_choice_accuracy": 0.4351851851851851,
+        "prediction_tie_fraction": 0.9166666666666666,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.27871233243261706,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9903190601905667,
+            "top_choice_accuracy": 0.4444444444444444,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.06631761948097156,
+            "top_choice_accuracy": 0.8333333333333333,
+            "prediction_tie_fraction": 0.5
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.1883909145490154,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.0901456925735382,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2861829473543085,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.49439769767699815,
+        "top_choice_accuracy": 0.4074074074074074,
+        "prediction_tie_fraction": 1.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.27871233243261706,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9903190601905667,
+            "top_choice_accuracy": 0.4444444444444444,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.13263523896194312,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.1883909145490154,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.0901456925735382,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2861829473543085,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/full-scratch-trunk-seed1729.json.gz",
+      "prediction_sha256": "11cabe0d14fa0a35b01cc8ffb924bbabaf80c4f28c7c3b3007bd25892bb164d8"
+    },
+    {
+      "condition": "full-source",
+      "seed": 1730,
+      "metrics": {
+        "teacher_cross_entropy": 1.1797358623236376,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 1.0379911603313992,
+        "utility_mse": 0.46474287148117316,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.8113765945860912,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.5692023788841907,
+            "utility_mse": 0.18055085517166974
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 3.466140774043524,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 3.420149233708304,
+            "utility_mse": 1.6330922808274215
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 1.0059706249285842,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 0.7385324703177093,
+            "utility_mse": 0.3828291639527387
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 0.7482536431755793,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.58864903568042,
+            "utility_mse": 0.3110980384902458
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.9182887212958092,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.8875597931219412,
+            "utility_mse": 0.3375511310744823
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 1.193761442583419,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 1.023923824823761,
+            "utility_mse": 0.5207418145242926
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.4694725253676299,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.4345517476901948,
+            "utility_mse": 0.13334013345729112
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 0.8246225726084635,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.6413607984246725,
+            "utility_mse": 0.2187395543512433
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.5146936591549952,
+        "top_choice_accuracy": 0.4444444444444444,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.31408549020244764,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.6643569111719478,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.3595071016888066,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.700585345034631,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.04962710683213839,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.5146936591549952,
+        "top_choice_accuracy": 0.4444444444444444,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.31408549020244764,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.6643569111719478,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.3595071016888066,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.700585345034631,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.04962710683213839,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/full-source-seed1730.json.gz",
+      "prediction_sha256": "04a6016f04911daaa9257c166a820a4ddabcb0e8ba1fdc77df62ae746920bc09"
+    },
+    {
+      "condition": "full-scratch-f1",
+      "seed": 1730,
+      "metrics": {
+        "teacher_cross_entropy": 0.6108419807972191,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 0.46909727880498076,
+        "utility_mse": 0.26160188450592303,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.7140286540923996,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.4718544383904991,
+            "utility_mse": 0.13120027438322227
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 0.7612764654193872,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 0.7152849250841672,
+            "utility_mse": 0.6902984377034133
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 0.6957901511129899,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 0.4283519965021151,
+            "utility_mse": 0.29784205841897066
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 0.393144101933088,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.23353949443792874,
+            "utility_mse": 0.061154273804920584
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.45349972253605964,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.42277079436219167,
+            "utility_mse": 0.13200177860394097
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 1.0089812945171635,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 0.8391436767575052,
+            "utility_mse": 0.546860659657846
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.5148357774850738,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.4799149998076387,
+            "utility_mse": 0.17204698909464566
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 0.3451796792815911,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.16191790509780024,
+            "utility_mse": 0.061410604380424956
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.3797727585924131,
+        "top_choice_accuracy": 0.6944444444444445,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.32010653517390636,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.002697960871083538,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.700585345034631,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2552467104748576,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.3802224187375937,
+        "top_choice_accuracy": 0.6944444444444445,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.32010653517390636,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.005395921742167076,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.700585345034631,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2552467104748576,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/full-scratch-f1-seed1730.json.gz",
+      "prediction_sha256": "162629e8b8fd60b4c24be86397d6e05b9439e9c54ea12b20249c5d07939412e6"
+    },
+    {
+      "condition": "full-transfer",
+      "seed": 1730,
+      "metrics": {
+        "teacher_cross_entropy": 0.9627880556141128,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 0.8210433536218745,
+        "utility_mse": 0.4689320116185917,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.5881184573902999,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.3459442416883994,
+            "utility_mse": 0.07132297440359657
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 2.552940605061427,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 2.506949064726207,
+            "utility_mse": 1.6467092944337443
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 1.6704716001902347,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 1.4030334455793596,
+            "utility_mse": 0.8801261432026948
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 0.32160821169012155,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.1620036041949623,
+            "utility_mse": 0.08454483375286498
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.8437150653927081,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.8129861372188402,
+            "utility_mse": 0.36089570431992907
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 0.9421940044431649,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 0.7723563866835067,
+            "utility_mse": 0.5740053167725492
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.42645015024744987,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.39152937257001474,
+            "utility_mse": 0.09774153533830096
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 0.35680635049749687,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.173544576313706,
+            "utility_mse": 0.03611029072505386
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.4659482871406804,
+        "top_choice_accuracy": 0.4444444444444444,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.31408549020244764,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.32010653517390636,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.20566564195823966,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.700585345034631,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2552467104748576,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.4659482871406804,
+        "top_choice_accuracy": 0.4444444444444444,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.31408549020244764,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.32010653517390636,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.20566564195823966,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.700585345034631,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2552467104748576,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/full-transfer-seed1730.json.gz",
+      "prediction_sha256": "92f3418371247602d5ddd4d13063a8291a5ab1a16f1b2d23bead1cdae57f89ad"
+    },
+    {
+      "condition": "full-scratch-presence",
+      "seed": 1730,
+      "metrics": {
+        "teacher_cross_entropy": 0.5887334616296678,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 0.44698875963742934,
+        "utility_mse": 0.27808588392568484,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.5728670046942991,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.33069278899239857,
+            "utility_mse": 0.11271586313861491
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 1.2635088267694465,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 1.2175172864342265,
+            "utility_mse": 1.2305468523929477
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 0.6338705695759372,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 0.36643241496506235,
+            "utility_mse": 0.21989074370505138
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 0.3903776883557095,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.23077308086055023,
+            "utility_mse": 0.14925409863679615
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.4586148582423785,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.4278859300685105,
+            "utility_mse": 0.0905190462090006
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 0.7052819477413904,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 0.5354443299817322,
+            "utility_mse": 0.3554907613383349
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.2863806038499667,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.2514598261725316,
+            "utility_mse": 0.024717186319011118
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 0.3989661938082139,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.21570441962442302,
+            "utility_mse": 0.041552519665721946
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.4833447610968362,
+        "top_choice_accuracy": 0.4351851851851851,
+        "prediction_tie_fraction": 0.9166666666666666,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.27871233243261706,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9903190601905667,
+            "top_choice_accuracy": 0.4444444444444444,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.06631761948097156,
+            "top_choice_accuracy": 0.8333333333333333,
+            "prediction_tie_fraction": 0.5
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.1883909145490154,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.0901456925735382,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2861829473543085,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.49439769767699815,
+        "top_choice_accuracy": 0.4074074074074074,
+        "prediction_tie_fraction": 1.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.27871233243261706,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9903190601905667,
+            "top_choice_accuracy": 0.4444444444444444,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.13263523896194312,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.1883909145490154,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.0901456925735382,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2861829473543085,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/full-scratch-presence-seed1730.json.gz",
+      "prediction_sha256": "3a5d2de70e809fad2ce9f2120c603068906b22db3fff1fc3a4ca968b803db84a"
+    },
+    {
+      "condition": "full-transfer-trunk",
+      "seed": 1730,
+      "metrics": {
+        "teacher_cross_entropy": 0.9155412115429233,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 0.7737965095506849,
+        "utility_mse": 0.4365608648592362,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.5137338753701401,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.27155965966823964,
+            "utility_mse": 0.07817042585560588
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 2.3280943957834324,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 2.2821028554482123,
+            "utility_mse": 1.5959891234768915
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 1.2202509471120035,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 0.9528127925011287,
+            "utility_mse": 0.6313032099057493
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 0.3867049522926906,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.2271003447975313,
+            "utility_mse": 0.10248685199352463
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.6698883900423845,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.6391594618685166,
+            "utility_mse": 0.2710301832122575
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 1.174875098421243,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 1.0050374806615847,
+            "utility_mse": 0.5938610785338639
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.4874222542575949,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.45250147658015977,
+            "utility_mse": 0.1391564206565201
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 0.5433597790638973,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.3600980048801064,
+            "utility_mse": 0.08048962523947642
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.4110643842882123,
+        "top_choice_accuracy": 0.4166666666666667,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.31408549020244764,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.00016782412998583968,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.19625489757183112,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.20566564195823966,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.700585345034631,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.04962710683213839,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.44377353388351753,
+        "top_choice_accuracy": 0.3333333333333333,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.31408549020244764,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.00016782412998583968,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.39250979514366224,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.20566564195823966,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.700585345034631,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.04962710683213839,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/full-transfer-trunk-seed1730.json.gz",
+      "prediction_sha256": "8ba0a7e5215eb668f2fcecde0ce0153d94fc15ea53f1b2270cff4554e31817c7"
+    },
+    {
+      "condition": "full-scratch-trunk",
+      "seed": 1730,
+      "metrics": {
+        "teacher_cross_entropy": 0.8341931493426468,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 0.6924484473504083,
+        "utility_mse": 0.3040001362284557,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.8012046319589441,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.5590304162570435,
+            "utility_mse": 0.16959410996241103
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 1.2087633501585744,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 1.1627718098233544,
+            "utility_mse": 0.6982912221430119
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 0.8740558460295936,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 0.6066176914187187,
+            "utility_mse": 0.26265172923842073
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 0.6572551596481143,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.49765055215295506,
+            "utility_mse": 0.31655982579312264
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.6993733946516871,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.6686444664778192,
+            "utility_mse": 0.15938344526417172
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 0.8291971332592141,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 0.6593595154995557,
+            "utility_mse": 0.27982731593349774
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.9069855477265911,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.8720647700491561,
+            "utility_mse": 0.35040642678032585
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 0.696710131308455,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.5134483571246642,
+            "utility_mse": 0.19528701471268364
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.4833447610968362,
+        "top_choice_accuracy": 0.4351851851851851,
+        "prediction_tie_fraction": 0.9166666666666666,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.27871233243261706,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9903190601905667,
+            "top_choice_accuracy": 0.4444444444444444,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.06631761948097156,
+            "top_choice_accuracy": 0.8333333333333333,
+            "prediction_tie_fraction": 0.5
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.1883909145490154,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.0901456925735382,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2861829473543085,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.49439769767699815,
+        "top_choice_accuracy": 0.4074074074074074,
+        "prediction_tie_fraction": 1.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.27871233243261706,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9903190601905667,
+            "top_choice_accuracy": 0.4444444444444444,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.13263523896194312,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.1883909145490154,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.0901456925735382,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2861829473543085,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/full-scratch-trunk-seed1730.json.gz",
+      "prediction_sha256": "80684439cc4b5c23ee848ee11055623c3c2b2272cd557ea1005a0e2e8b238f9c"
+    },
+    {
+      "condition": "full-source",
+      "seed": 1731,
+      "metrics": {
+        "teacher_cross_entropy": 1.3177984565260419,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 1.1760537545338037,
+        "utility_mse": 0.5483991698824592,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.9020760590083594,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.6599018433064588,
+            "utility_mse": 0.18796980464114954
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 3.093157406602275,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 3.047165866267055,
+            "utility_mse": 1.5335837970133925
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 1.0129740114062655,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 0.7455358567953906,
+            "utility_mse": 0.5596572750648449
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 1.514651843377797,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 1.3550472358826375,
+            "utility_mse": 0.5838003108139965
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.888342830985513,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.8576139028116451,
+            "utility_mse": 0.327450861338783
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 1.4330620513318926,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 1.2632244335722345,
+            "utility_mse": 0.6145751336829242
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.4077040557360853,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.37278327805865014,
+            "utility_mse": 0.1457525348853804
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 1.290419393760148,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 1.1071576195763573,
+            "utility_mse": 0.4344036416192028
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.4159318424429976,
+        "top_choice_accuracy": 0.47222222222222227,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.3620894418023657,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 1.327691429134738,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.48645831895629893,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.31935186476458266,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.4002737551408914,
+        "top_choice_accuracy": 0.47222222222222227,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.3620894418023657,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 1.327691429134738,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.39250979514366224,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.31935186476458266,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/full-source-seed1731.json.gz",
+      "prediction_sha256": "b0d258d658cb7a5099a07552f2a2256f7cd8dc8a4dad903b31473a36449354cd"
+    },
+    {
+      "condition": "full-scratch-f1",
+      "seed": 1731,
+      "metrics": {
+        "teacher_cross_entropy": 0.6115070668772338,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 0.46976236488499545,
+        "utility_mse": 0.2518612441037619,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.6913670675088713,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.4491928518069709,
+            "utility_mse": 0.11658878254481099
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 0.7456149188886207,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 0.6996233785534008,
+            "utility_mse": 0.6462464192610133
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 0.7179407426035396,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 0.45050258799266474,
+            "utility_mse": 0.30813428937580606
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 0.3633364908276078,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.2037318833324486,
+            "utility_mse": 0.0425296408472303
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.524577059952716,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.493848131778848,
+            "utility_mse": 0.1628798480497241
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 1.0092108976696392,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 0.839373279909981,
+            "utility_mse": 0.5611228243378245
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.5031645440211866,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.4682437663437515,
+            "utility_mse": 0.12804873111381473
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 0.33684481354568885,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.153583039361898,
+            "utility_mse": 0.04933941729987156
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.4967058307259568,
+        "top_choice_accuracy": 0.5555555555555556,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.03809609070848613,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9836088772666823,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.002697960871083538,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.700585345034631,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2552467104748576,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.49715549087113736,
+        "top_choice_accuracy": 0.5555555555555556,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.03809609070848613,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9836088772666823,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.005395921742167076,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.700585345034631,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2552467104748576,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/full-scratch-f1-seed1731.json.gz",
+      "prediction_sha256": "ec3f63f7e5127b8cbf516ea2e30ec1a55fcfba0407afe2727f1c0a052b9b930b"
+    },
+    {
+      "condition": "full-transfer",
+      "seed": 1731,
+      "metrics": {
+        "teacher_cross_entropy": 1.0045579342503432,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 0.8628132322581049,
+        "utility_mse": 0.5072532858327239,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.6202603164247864,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.37808610072288595,
+            "utility_mse": 0.0725063134153165
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 2.4284357261716067,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 2.3824441858363867,
+            "utility_mse": 1.6845816767046216
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 1.4577738262154925,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 1.1903356716046176,
+            "utility_mse": 0.8516499471399596
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 0.45445617767701163,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.2948515701818523,
+            "utility_mse": 0.21247638275579214
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.6903317398345058,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.6596028116606378,
+            "utility_mse": 0.27784711302019566
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 1.5434960015238006,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 1.3736583837641423,
+            "utility_mse": 0.7739324820327922
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.2926882491417394,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.2577674714643043,
+            "utility_mse": 0.06892469744952417
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 0.5490214370138028,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.3657596628300119,
+            "utility_mse": 0.11610767414358951
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.7162274300362425,
+        "top_choice_accuracy": 0.2222222222222222,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.3620894418023657,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 1.327691429134738,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.33239978900627953,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.700585345034631,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.5745985752394402,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.7262457643924729,
+        "top_choice_accuracy": 0.2222222222222222,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.3620894418023657,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 1.327691429134738,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.39250979514366224,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.700585345034631,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.5745985752394402,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/full-transfer-seed1731.json.gz",
+      "prediction_sha256": "4f4a00423f20a2b2396594f26981f16342d25511bb6fa1ae2264f49cd8c2710f"
+    },
+    {
+      "condition": "full-scratch-presence",
+      "seed": 1731,
+      "metrics": {
+        "teacher_cross_entropy": 0.600299359907038,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 0.45855465791479966,
+        "utility_mse": 0.2859118389712905,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.562263665852866,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.3200894501509655,
+            "utility_mse": 0.10968093672895245
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 1.2305123920209562,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 1.1845208516857362,
+            "utility_mse": 1.2122598636231738
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 0.6582696670703574,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 0.39083151245948256,
+            "utility_mse": 0.26353025040102285
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 0.4044551261544539,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.2448505186592946,
+            "utility_mse": 0.17074089678464127
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.5044138686677275,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.47368494049385956,
+            "utility_mse": 0.09049371909873061
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 0.7231992603101491,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 0.5533616425504909,
+            "utility_mse": 0.3666969654994509
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.2988509688925846,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.2639301912151495,
+            "utility_mse": 0.023038820677118384
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 0.4204299302872094,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.2371681561034185,
+            "utility_mse": 0.050853258957233666
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.4833447610968362,
+        "top_choice_accuracy": 0.4351851851851851,
+        "prediction_tie_fraction": 0.9166666666666666,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.27871233243261706,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9903190601905667,
+            "top_choice_accuracy": 0.4444444444444444,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.06631761948097156,
+            "top_choice_accuracy": 0.8333333333333333,
+            "prediction_tie_fraction": 0.5
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.1883909145490154,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.0901456925735382,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2861829473543085,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.49439769767699815,
+        "top_choice_accuracy": 0.4074074074074074,
+        "prediction_tie_fraction": 1.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.27871233243261706,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9903190601905667,
+            "top_choice_accuracy": 0.4444444444444444,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.13263523896194312,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.1883909145490154,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.0901456925735382,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2861829473543085,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/full-scratch-presence-seed1731.json.gz",
+      "prediction_sha256": "b07d44c24f96d3156612ac7b838c544f43b2a90a7c72e39cad912d5bddce4106"
+    },
+    {
+      "condition": "full-transfer-trunk",
+      "seed": 1731,
+      "metrics": {
+        "teacher_cross_entropy": 1.0063406701016404,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 0.8645959681094022,
+        "utility_mse": 0.49423534477572845,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.6961309242668127,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.4539567085649122,
+            "utility_mse": 0.10401084483194942
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 2.3990775370379613,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 2.3530859967027413,
+            "utility_mse": 1.59452181285101
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 1.0315258035250472,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 0.7640876489141724,
+            "utility_mse": 0.637584898363934
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 0.6389778837451722,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.4793732762500129,
+            "utility_mse": 0.3063443205681235
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.8444598758955105,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.8137309477216426,
+            "utility_mse": 0.33524159749333016
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 1.1899688970956246,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 1.0201312793359663,
+            "utility_mse": 0.6046308533411118
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.513960334359498,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.47903955668206283,
+            "utility_mse": 0.1314531534004387
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 0.7366241048874976,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.5533623307037068,
+            "utility_mse": 0.24009527735592998
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.2995220002759332,
+        "top_choice_accuracy": 0.5277777777777778,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.3620894418023657,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.664189087041962,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.19625489757183112,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.5745985752394402,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.33223114987123836,
+        "top_choice_accuracy": 0.4444444444444444,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.3620894418023657,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.664189087041962,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.39250979514366224,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.5745985752394402,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/full-transfer-trunk-seed1731.json.gz",
+      "prediction_sha256": "c056b0b321384a59b53e50147e5a94aa5f6000d1a9a29df189ba09c9a595385b"
+    },
+    {
+      "condition": "full-scratch-trunk",
+      "seed": 1731,
+      "metrics": {
+        "teacher_cross_entropy": 0.8196842707715815,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 0.677939568779343,
+        "utility_mse": 0.29415153610915795,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.7537650070976676,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.511590791395767,
+            "utility_mse": 0.1520202066006694
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 1.1826377961727519,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 1.1366462558375319,
+            "utility_mse": 0.6796073819057133
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 0.8735618284154333,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 0.6061236738045583,
+            "utility_mse": 0.26431584004752956
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 0.6710320038479848,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.5114273963528255,
+            "utility_mse": 0.3402093132900819
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.7254327790880001,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.6947038509141321,
+            "utility_mse": 0.16522693437779562
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 0.8284085353924233,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 0.658570917632765,
+            "utility_mse": 0.28247573945883786
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.8346570222908305,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.7997362446133954,
+            "utility_mse": 0.2891778174670212
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 0.6879791938675599,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.504717419683769,
+            "utility_mse": 0.18017905572561452
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.4833447610968362,
+        "top_choice_accuracy": 0.4351851851851851,
+        "prediction_tie_fraction": 0.9166666666666666,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.27871233243261706,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9903190601905667,
+            "top_choice_accuracy": 0.4444444444444444,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.06631761948097156,
+            "top_choice_accuracy": 0.8333333333333333,
+            "prediction_tie_fraction": 0.5
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.1883909145490154,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.0901456925735382,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2861829473543085,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.49439769767699815,
+        "top_choice_accuracy": 0.4074074074074074,
+        "prediction_tie_fraction": 1.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.27871233243261706,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9903190601905667,
+            "top_choice_accuracy": 0.4444444444444444,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.13263523896194312,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.1883909145490154,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.0901456925735382,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2861829473543085,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/full-scratch-trunk-seed1731.json.gz",
+      "prediction_sha256": "77e70b0fc4aff4246ac41b70a7521e215625ff6d7f24d3233f66e9d7ddde206f"
+    },
+    {
+      "condition": "half-scratch-f1",
+      "seed": 1729,
+      "metrics": {
+        "teacher_cross_entropy": 0.5696621805432625,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 0.42791747855102413,
+        "utility_mse": 0.2467430217462381,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.7049478553088675,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.46277363960696705,
+            "utility_mse": 0.11189075100875759
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 0.7467050494759069,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 0.700713509140687,
+            "utility_mse": 0.7615656254701197
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 0.6645671461202018,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 0.397128991509327,
+            "utility_mse": 0.21042057007328832
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 0.34469330097264494,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.1850886934774857,
+            "utility_mse": 0.0665370453355665
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.4629739052735602,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.43224497709969223,
+            "utility_mse": 0.14429048790017698
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 0.6434512502138436,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 0.4736136324541854,
+            "utility_mse": 0.44736434333381775
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.6191752785875375,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.5842545009101024,
+            "utility_mse": 0.14642109327085695
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 0.37078365839353705,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.18752188420974622,
+            "utility_mse": 0.0854542575773211
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.35214675935998213,
+        "top_choice_accuracy": 0.47222222222222227,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.982519981659815,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.19625489757183112,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.3595071016888066,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.5745985752394402,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.3848559089552874,
+        "top_choice_accuracy": 0.3888888888888889,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.982519981659815,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.39250979514366224,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.3595071016888066,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.5745985752394402,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/half-scratch-f1-seed1729.json.gz",
+      "prediction_sha256": "cb6b2bf5ab5c4c7e1e13808466e6c4e804d2b700b269a893149213674bf49966"
+    },
+    {
+      "condition": "half-transfer",
+      "seed": 1729,
+      "metrics": {
+        "teacher_cross_entropy": 1.2547280876198628,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 1.1129833856276243,
+        "utility_mse": 0.6077740615478795,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.6380640353497838,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.3958898196478834,
+            "utility_mse": 0.09083475532704881
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 3.2825862916564286,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 3.2365947513212086,
+            "utility_mse": 1.7563784647982683
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 1.8216868212376773,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 1.5542486666268025,
+            "utility_mse": 0.9129028080877564
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 0.9180102164368484,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.7584056089416892,
+            "utility_mse": 0.5885511551128778
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.7987767408503752,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.7680478126765072,
+            "utility_mse": 0.33207554793515465
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 1.175825045178836,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 1.0059874274191778,
+            "utility_mse": 0.5233234044622694
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.2670173031754356,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.2320965254980005,
+            "utility_mse": 0.07427308865874546
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 1.1358582470735168,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.9525964728897259,
+            "utility_mse": 0.5838532680009147
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.3528730894715843,
+        "top_choice_accuracy": 0.47222222222222227,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.3620894418023657,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9842956222158684,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.19625489757183112,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.5745985752394402,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.38558223906688943,
+        "top_choice_accuracy": 0.3888888888888889,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.3620894418023657,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9842956222158684,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.39250979514366224,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.5745985752394402,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/half-transfer-seed1729.json.gz",
+      "prediction_sha256": "4f3e450a489fb73138c26ebe8720949b3d76a10a6644245b1b5713e070b23209"
+    },
+    {
+      "condition": "half-scratch-presence",
+      "seed": 1729,
+      "metrics": {
+        "teacher_cross_entropy": 0.6173152287734707,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 0.4755705267812323,
+        "utility_mse": 0.2946289063343622,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.6599757440122079,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.4178015283103075,
+            "utility_mse": 0.17309687562677367
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 1.4943890350611944,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 1.4483974947259743,
+            "utility_mse": 1.4177456074426196
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 0.4991218688476396,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 0.2316837142367647,
+            "utility_mse": 0.07992924845510584
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 0.34115719773344344,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.18155259023828418,
+            "utility_mse": 0.1130957188363724
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.47670508177083176,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.44597615359696374,
+            "utility_mse": 0.11517386110006858
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 0.7017783251106352,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 0.531940707350977,
+            "utility_mse": 0.3559226944966445
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.3697042629051728,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.33478348522773765,
+            "utility_mse": 0.05686103456582367
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 0.39569031474664,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.21242854056284913,
+            "utility_mse": 0.04520621015148936
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.4833447610968362,
+        "top_choice_accuracy": 0.4351851851851851,
+        "prediction_tie_fraction": 0.9166666666666666,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.27871233243261706,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9903190601905667,
+            "top_choice_accuracy": 0.4444444444444444,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.06631761948097156,
+            "top_choice_accuracy": 0.8333333333333333,
+            "prediction_tie_fraction": 0.5
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.1883909145490154,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.0901456925735382,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2861829473543085,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.49439769767699815,
+        "top_choice_accuracy": 0.4074074074074074,
+        "prediction_tie_fraction": 1.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.27871233243261706,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9903190601905667,
+            "top_choice_accuracy": 0.4444444444444444,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.13263523896194312,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.1883909145490154,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.0901456925735382,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2861829473543085,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/half-scratch-presence-seed1729.json.gz",
+      "prediction_sha256": "9b8b0dac50e38719c99eb95a4b5bb93c113128a0e9ebcc579a88310a0e78bdb3"
+    },
+    {
+      "condition": "half-scratch-f1",
+      "seed": 1730,
+      "metrics": {
+        "teacher_cross_entropy": 0.5721816626409015,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 0.43043696064866316,
+        "utility_mse": 0.25708626616198477,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.761960757753934,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.5197865420520335,
+            "utility_mse": 0.07896781142729131
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 0.6295829456246151,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 0.5835914052893952,
+            "utility_mse": 0.6590672812072103
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 0.7315614526729468,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 0.464123298062072,
+            "utility_mse": 0.2984442830207831
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 0.25372517069406053,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.09412056319890127,
+            "utility_mse": 0.018942790273019768
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.4222490756562775,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.3915201474824095,
+            "utility_mse": 0.16036152494337164
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 0.7693407673335063,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 0.599503149573848,
+            "utility_mse": 0.5270968684873685
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.6524561478461303,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.6175353701686952,
+            "utility_mse": 0.2585903686121546
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 0.35657698354574136,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.1733152093619505,
+            "utility_mse": 0.055219201324679126
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.20616867028755817,
+        "top_choice_accuracy": 0.7777777777777778,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.6624134464859087,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.5745985752394402,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.20616867028755817,
+        "top_choice_accuracy": 0.7777777777777778,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.6624134464859087,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.5745985752394402,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/half-scratch-f1-seed1730.json.gz",
+      "prediction_sha256": "9f16d90f8a815c883466adc1f9dedaaae20c8ee7ff263f3037d3c31cc152c00b"
+    },
+    {
+      "condition": "half-transfer",
+      "seed": 1730,
+      "metrics": {
+        "teacher_cross_entropy": 1.0121265600656928,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 0.8703818580734545,
+        "utility_mse": 0.47631641621033705,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.6019538683452881,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.35977965264338757,
+            "utility_mse": 0.09633866493577042
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 2.485071760161315,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 2.439080219826095,
+            "utility_mse": 1.6439595451378397
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 1.9928861705893062,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 1.7254480159784313,
+            "utility_mse": 0.8530318877015554
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 0.39500044885035995,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.23539584135520067,
+            "utility_mse": 0.15250358162886085
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.8421477256237838,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.8114187974499159,
+            "utility_mse": 0.34488246129640654
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 0.7347245770040534,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 0.5648869592443951,
+            "utility_mse": 0.5016856042242056
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.5553804944904576,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.5204597168130225,
+            "utility_mse": 0.13904827925760405
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 0.4898474354609792,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.3065856612771883,
+            "utility_mse": 0.07908130550045364
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.13586903418021246,
+        "top_choice_accuracy": 0.6666666666666666,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.31408549020244764,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.19625489757183112,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.304873817306996,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.16857818377551767,
+        "top_choice_accuracy": 0.5833333333333334,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.31408549020244764,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.39250979514366224,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.304873817306996,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/half-transfer-seed1730.json.gz",
+      "prediction_sha256": "624d37315c1946210534600963071f683988312e512091f0190c4e5960a2d420"
+    },
+    {
+      "condition": "half-scratch-presence",
+      "seed": 1730,
+      "metrics": {
+        "teacher_cross_entropy": 0.6121799369280638,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 0.47043523493582545,
+        "utility_mse": 0.28878927592511633,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.5836154156598284,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.34144119995792793,
+            "utility_mse": 0.12252086647293003
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 1.4800983836675001,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 1.4341068433322801,
+            "utility_mse": 1.4143834378995161
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 0.46959432952674196,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 0.20215617491586707,
+            "utility_mse": 0.05490143030372774
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 0.3514520104649202,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.19184740296976097,
+            "utility_mse": 0.11514207514854696
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.4758839233920451,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.44515499521817714,
+            "utility_mse": 0.10785153337711557
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 0.7537269886131873,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 0.583889370853529,
+            "utility_mse": 0.3888097365531667
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.3760152984156247,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.3410945207381895,
+            "utility_mse": 0.05764595244489945
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 0.40705314568466267,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.22379137150087178,
+            "utility_mse": 0.04905917520102824
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.4833447610968362,
+        "top_choice_accuracy": 0.4351851851851851,
+        "prediction_tie_fraction": 0.9166666666666666,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.27871233243261706,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9903190601905667,
+            "top_choice_accuracy": 0.4444444444444444,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.06631761948097156,
+            "top_choice_accuracy": 0.8333333333333333,
+            "prediction_tie_fraction": 0.5
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.1883909145490154,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.0901456925735382,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2861829473543085,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.49439769767699815,
+        "top_choice_accuracy": 0.4074074074074074,
+        "prediction_tie_fraction": 1.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.27871233243261706,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9903190601905667,
+            "top_choice_accuracy": 0.4444444444444444,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.13263523896194312,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.1883909145490154,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.0901456925735382,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2861829473543085,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/half-scratch-presence-seed1730.json.gz",
+      "prediction_sha256": "81cfbe028cf7bb492b7fbe7d8480a2cefffda3072321b9b7566c978c7b81668b"
+    },
+    {
+      "condition": "half-scratch-f1",
+      "seed": 1731,
+      "metrics": {
+        "teacher_cross_entropy": 0.5593619661720228,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 0.4176172641797845,
+        "utility_mse": 0.2359673717163561,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.7175915545459378,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.47541733884403736,
+            "utility_mse": 0.07164252477151724
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 0.5652788520933253,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 0.5192873117581054,
+            "utility_mse": 0.5508492094637208
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 0.7176835304185929,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 0.45024537580771806,
+            "utility_mse": 0.2849019431378624
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 0.24296137957241914,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.08335677207725987,
+            "utility_mse": 0.011387843419201842
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.45203086326297304,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.4213019350891051,
+            "utility_mse": 0.18333031057363977
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 0.8369188787742656,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 0.6670812610146073,
+            "utility_mse": 0.5410128473727481
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.6036764580257762,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.5687556803483411,
+            "utility_mse": 0.19593362801343678
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 0.3387542126828928,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.15549243849910194,
+            "utility_mse": 0.0486806669787217
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.20616867028755817,
+        "top_choice_accuracy": 0.7777777777777778,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.6624134464859087,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.5745985752394402,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.20616867028755817,
+        "top_choice_accuracy": 0.7777777777777778,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.6624134464859087,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.5745985752394402,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/half-scratch-f1-seed1731.json.gz",
+      "prediction_sha256": "413c57420b9f6553c1a62db1569d10e6a59ccb5772149688a6ec1cea2bed7252"
+    },
+    {
+      "condition": "half-transfer",
+      "seed": 1731,
+      "metrics": {
+        "teacher_cross_entropy": 1.076840814409239,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 0.9350961124170006,
+        "utility_mse": 0.5439844240235947,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.621212016748525,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.37903780104662455,
+            "utility_mse": 0.085798927867129
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 2.388284674708683,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 2.342293134373463,
+            "utility_mse": 1.608909381516262
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 1.6768786473245987,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 1.4094404927137236,
+            "utility_mse": 0.8941236667486414
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 0.6724585596730658,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.5128539521779065,
+            "utility_mse": 0.3845695012108441
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.6949153279656618,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.6641863997917938,
+            "utility_mse": 0.29954952376834304
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 1.452686571621068,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 1.2828489538614096,
+            "utility_mse": 0.6572960452870792
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.3729050751346573,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.3379842974572222,
+            "utility_mse": 0.09096515541602372
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 0.7353856420976526,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.5521238679138617,
+            "utility_mse": 0.330663190374435
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.42479588059715084,
+        "top_choice_accuracy": 0.47222222222222227,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.31408549020244764,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 1.327691429134738,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.33239978900627953,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.5745985752394402,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.43481421495338135,
+        "top_choice_accuracy": 0.47222222222222227,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.31408549020244764,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 1.327691429134738,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.39250979514366224,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.5745985752394402,
+            "top_choice_accuracy": 0.0,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/half-transfer-seed1731.json.gz",
+      "prediction_sha256": "3550888812d35bb593db2e15e88cff6af4a9432072c5b7ad0d6f5e1cd62d3382"
+    },
+    {
+      "condition": "half-scratch-presence",
+      "seed": 1731,
+      "metrics": {
+        "teacher_cross_entropy": 0.6287138999744938,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 0.48696919798225535,
+        "utility_mse": 0.29206480760448666,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.6192796985126185,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.3771054828107181,
+            "utility_mse": 0.1493487525085175
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 1.5463627147821206,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 1.5003711744469006,
+            "utility_mse": 1.435726920954739
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 0.4759351659146143,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 0.20849701130373943,
+            "utility_mse": 0.05699084402973464
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 0.35029999928598876,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.19069539179082953,
+            "utility_mse": 0.11517234975608504
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.4836012971617244,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.45287236898785643,
+            "utility_mse": 0.09602008890530864
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 0.7675525569674077,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 0.5977149392077493,
+            "utility_mse": 0.38601727560653853
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.3734249882877422,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.33850421061030705,
+            "utility_mse": 0.048645391455933946
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 0.4132547788837334,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.22999300469994252,
+            "utility_mse": 0.0485968376190361
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.4833447610968362,
+        "top_choice_accuracy": 0.4351851851851851,
+        "prediction_tie_fraction": 0.9166666666666666,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.27871233243261706,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9903190601905667,
+            "top_choice_accuracy": 0.4444444444444444,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.06631761948097156,
+            "top_choice_accuracy": 0.8333333333333333,
+            "prediction_tie_fraction": 0.5
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.1883909145490154,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.0901456925735382,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2861829473543085,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.49439769767699815,
+        "top_choice_accuracy": 0.4074074074074074,
+        "prediction_tie_fraction": 1.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.27871233243261706,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9903190601905667,
+            "top_choice_accuracy": 0.4444444444444444,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.13263523896194312,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.1883909145490154,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.0901456925735382,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2861829473543085,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          }
+        }
+      },
+      "prediction_path": "artifacts/runs/method-transfer/v2/confirmation/half-scratch-presence-seed1731.json.gz",
+      "prediction_sha256": "cff70d17c1799752184fc217525296710dcede087480d823032c8847cb5f8a4c"
+    }
+  ],
+  "baselines": {
+    "external_raw_cnn": {
+      "metrics": {
+        "teacher_cross_entropy": 0.1806769770095267,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 0.038932275017288326,
+        "utility_mse": 0.021158264846164843,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 0.2735034581994148,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.031329242497514266,
+            "utility_mse": 0.012376513081530831
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 0.052317710223802834,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 0.006326169888582882,
+            "utility_mse": 0.0006324509347528506
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 0.29541499555451867,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 0.027976840943643784,
+            "utility_mse": 0.01063471783925782
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 0.17076603144276012,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.011161423947600864,
+            "utility_mse": 0.0039387137934984665
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.03195715039032708,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.001228222216459081,
+            "utility_mse": 0.00021961287666217452
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 0.394759990307806,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 0.22492237254814773,
+            "utility_mse": 0.1391467602168628
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 0.035424942130698994,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 0.0005041644532638863,
+            "utility_mse": 6.3946654701623155e-06
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 0.19127153782688502,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.008009763643094138,
+            "utility_mse": 0.002310955361283631
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.00044966014518058966,
+        "top_choice_accuracy": 1.0,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.002697960871083538,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.0008993202903611793,
+        "top_choice_accuracy": 1.0,
+        "prediction_tie_fraction": 0.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.005395921742167076,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.0,
+            "top_choice_accuracy": 1.0,
+            "prediction_tie_fraction": 0.0
+          }
+        }
+      }
+    },
+    "uniform": {
+      "metrics": {
+        "teacher_cross_entropy": 1.0986122886681104,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 0.956867586675872,
+        "utility_mse": 0.46236227571128086,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 1.09861228866811,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.8564380729662096,
+            "utility_mse": 0.3944418814565078
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 1.0986122886681102,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 1.0526207483328902,
+            "utility_mse": 0.6085131727326646
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 1.0986122886681104,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 0.8311741340572356,
+            "utility_mse": 0.4107494517542537
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 1.0986122886681104,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.9390076811729512,
+            "utility_mse": 0.651120401313763
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 1.0986122886681104,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 1.0678833604942424,
+            "utility_mse": 0.31420341930437645
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 1.0986122886681104,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 0.9287746709084522,
+            "utility_mse": 0.28944642319179
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 1.0986122886681102,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 1.063691510990675,
+            "utility_mse": 0.5831701618355155
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 1.0986122886681104,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.9153505144843196,
+            "utility_mse": 0.44725329410137576
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.5070307784756649,
+        "top_choice_accuracy": 0.3796296296296296,
+        "prediction_tie_fraction": 1.0,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.27871233243261706,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9903190601905667,
+            "top_choice_accuracy": 0.4444444444444444,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.20843372375394367,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.1883909145490154,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.0901456925735382,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2861829473543085,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.49439769767699815,
+        "top_choice_accuracy": 0.4074074074074074,
+        "prediction_tie_fraction": 1.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.27871233243261706,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9903190601905667,
+            "top_choice_accuracy": 0.4444444444444444,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.13263523896194312,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.1883909145490154,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.0901456925735382,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2861829473543085,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          }
+        }
+      }
+    },
+    "train_prior": {
+      "metrics": {
+        "teacher_cross_entropy": 1.0499772520938482,
+        "teacher_entropy": 0.14174470199223835,
+        "teacher_kl": 0.9082325501016099,
+        "utility_mse": 0.43258650946760785,
+        "rows": 150,
+        "components": 8,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_cross_entropy": 1.0583978366168905,
+            "teacher_entropy": 0.24217421570190054,
+            "teacher_kl": 0.81622362091499,
+            "utility_mse": 0.3835126408231916
+          },
+          "mt2-p1-g5": {
+            "teacher_cross_entropy": 1.0207637437972326,
+            "teacher_entropy": 0.045991540335219946,
+            "teacher_kl": 0.9747722034620127,
+            "utility_mse": 0.516716850835156
+          },
+          "mt2-p2-g5": {
+            "teacher_cross_entropy": 1.068809277012145,
+            "teacher_entropy": 0.2674381546108749,
+            "teacher_kl": 0.8013711224012701,
+            "utility_mse": 0.40543147280339303
+          },
+          "mt2-p3-g5": {
+            "teacher_cross_entropy": 1.09186330435973,
+            "teacher_entropy": 0.15960460749515926,
+            "teacher_kl": 0.9322586968645706,
+            "utility_mse": 0.6274868196600312
+          },
+          "mt2-p4-g5": {
+            "teacher_cross_entropy": 0.9850614501740786,
+            "teacher_entropy": 0.030728928173868,
+            "teacher_kl": 0.9543325220002107,
+            "utility_mse": 0.24650821053360777
+          },
+          "mt2-p5-g5": {
+            "teacher_cross_entropy": 1.0175344448635215,
+            "teacher_entropy": 0.16983761775965825,
+            "teacher_kl": 0.8476968271038633,
+            "utility_mse": 0.2562546283461338
+          },
+          "mt2-p6-g5": {
+            "teacher_cross_entropy": 1.0941177894834575,
+            "teacher_entropy": 0.03492077767743511,
+            "teacher_kl": 1.0591970118060223,
+            "utility_mse": 0.5902535242484942
+          },
+          "mt2-p7-g5": {
+            "teacher_cross_entropy": 1.06327017044373,
+            "teacher_entropy": 0.18326177418379086,
+            "teacher_kl": 0.8800083962599391,
+            "utility_mse": 0.43452792849085514
+          }
+        }
+      },
+      "decisions": {
+        "teacher_utility_regret": 0.5070307784756649,
+        "top_choice_accuracy": 0.3796296296296296,
+        "prediction_tie_fraction": 1.0,
+        "decision_groups": 11,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.27871233243261706,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9903190601905667,
+            "top_choice_accuracy": 0.4444444444444444,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.20843372375394367,
+            "top_choice_accuracy": 0.5,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.1883909145490154,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.0901456925735382,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2861829473543085,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          }
+        }
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.49439769767699815,
+        "top_choice_accuracy": 0.4074074074074074,
+        "prediction_tie_fraction": 1.0,
+        "decision_groups": 10,
+        "components": 6,
+        "per_component": {
+          "mt2-p0-g5": {
+            "teacher_utility_regret": 0.27871233243261706,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p1-g5": {
+            "teacher_utility_regret": 0.9903190601905667,
+            "top_choice_accuracy": 0.4444444444444444,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p2-g5": {
+            "teacher_utility_regret": 0.13263523896194312,
+            "top_choice_accuracy": 0.6666666666666666,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p3-g5": {
+            "teacher_utility_regret": 0.1883909145490154,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p5-g5": {
+            "teacher_utility_regret": 1.0901456925735382,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          },
+          "mt2-p7-g5": {
+            "teacher_utility_regret": 0.2861829473543085,
+            "top_choice_accuracy": 0.3333333333333333,
+            "prediction_tie_fraction": 1.0
+          }
+        }
+      }
+    }
+  },
+  "rows": 150,
+  "components": 8,
+  "informative_decisions": 11,
+  "same_inventory_informative_decisions": 10,
+  "teacher_seconds": 339.24061012500897,
+  "teacher_batch_path": "artifacts/runs/teacher-v2/v1/method-transfer-v2-confirmation",
+  "independent_audit": {
+    "responses": 168,
+    "replayed_moves": 18205,
+    "pv_halfmoves": 2565
+  },
+  "rows_sha256": "143af7332aed0fc6de1f644c790d1a275c24619c3df87737feffcbf0dc782f10",
+  "decisions_sha256": "0ca05078bc513ae949c818f23edd67da31580cac0fc503b5888febdc50f0328e",
+  "elapsed_seconds": 344.3953932499862,
+  "selection_performed": false,
+  "training_performed": false
+}

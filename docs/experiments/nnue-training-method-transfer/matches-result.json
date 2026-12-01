@@ -1,0 +1,832 @@
+{
+  "protocol_sha256": "db8dd75923a8b9b3e7a7a605616135014d68689aa7739810f05edfc85a426869",
+  "cost_sha256": "9568198455128b001ec8960cb10546485fe9c780087f7c0b576f5c6c0eb439ed",
+  "settings": {
+    "max_depth": 2,
+    "max_nodes": 250000,
+    "time_limit": 10.0
+  },
+  "games": [
+    {
+      "id": "pair0-opening0-swap0",
+      "pair": [
+        "candidate",
+        "scratch"
+      ],
+      "opening_index": 0,
+      "swap": 0,
+      "black": "scratch",
+      "white": "candidate",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair0-opening0-swap0.json",
+      "sha256": "411c5c66e83b6dd05cc6fae4569accea57a3dbb84523e659b85dc1a0a5a3a9a9",
+      "nodes": 77011,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      }
+    },
+    {
+      "id": "pair0-opening0-swap1",
+      "pair": [
+        "candidate",
+        "scratch"
+      ],
+      "opening_index": 0,
+      "swap": 1,
+      "black": "candidate",
+      "white": "scratch",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair0-opening0-swap1.json",
+      "sha256": "b6e3e44a697714ab52e74e6aeda4b01a53a9fa82a08a250b237e0a824d7be73b",
+      "nodes": 32977,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      }
+    },
+    {
+      "id": "pair0-opening1-swap0",
+      "pair": [
+        "candidate",
+        "scratch"
+      ],
+      "opening_index": 1,
+      "swap": 0,
+      "black": "scratch",
+      "white": "candidate",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair0-opening1-swap0.json",
+      "sha256": "f1b97edd61205ea56904ef6e46a00c390a8b9a6564eb1888e7bcc61c87d9c623",
+      "nodes": 33296,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      }
+    },
+    {
+      "id": "pair0-opening1-swap1",
+      "pair": [
+        "candidate",
+        "scratch"
+      ],
+      "opening_index": 1,
+      "swap": 1,
+      "black": "candidate",
+      "white": "scratch",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair0-opening1-swap1.json",
+      "sha256": "00b3aa04f292afc19f2dc8767408b63502426069cb29c0d69dc408ca446ca064",
+      "nodes": 27737,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      }
+    },
+    {
+      "id": "pair0-opening2-swap0",
+      "pair": [
+        "candidate",
+        "scratch"
+      ],
+      "opening_index": 2,
+      "swap": 0,
+      "black": "scratch",
+      "white": "candidate",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair0-opening2-swap0.json",
+      "sha256": "11c715b583ca4b76f86ff64c98f7c472519af67e57bfec4377fa3b6ce701b40a",
+      "nodes": 74345,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      }
+    },
+    {
+      "id": "pair0-opening2-swap1",
+      "pair": [
+        "candidate",
+        "scratch"
+      ],
+      "opening_index": 2,
+      "swap": 1,
+      "black": "candidate",
+      "white": "scratch",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair0-opening2-swap1.json",
+      "sha256": "9c7bd734182f08731a61b332efeb83e00cf8cc9ddb17a8eba148170b453a9477",
+      "nodes": 37909,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      }
+    },
+    {
+      "id": "pair0-opening3-swap0",
+      "pair": [
+        "candidate",
+        "scratch"
+      ],
+      "opening_index": 3,
+      "swap": 0,
+      "black": "scratch",
+      "white": "candidate",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair0-opening3-swap0.json",
+      "sha256": "fc3443ff7c1520696e99382709ca9745760e01a4838d8e383a6e9f0600d7de40",
+      "nodes": 62975,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      }
+    },
+    {
+      "id": "pair0-opening3-swap1",
+      "pair": [
+        "candidate",
+        "scratch"
+      ],
+      "opening_index": 3,
+      "swap": 1,
+      "black": "candidate",
+      "white": "scratch",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair0-opening3-swap1.json",
+      "sha256": "c684ab1b1833f365fc77c1800e88795cf138f13b5c8e8b1ba0dc71950c3cfbd8",
+      "nodes": 50998,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      }
+    },
+    {
+      "id": "pair1-opening0-swap0",
+      "pair": [
+        "candidate",
+        "handcrafted"
+      ],
+      "opening_index": 0,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "candidate",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair1-opening0-swap0.json",
+      "sha256": "d16e97cfb2d60ca70a3a3da6ae7305ee98f8f61f4222809dc3e6b1c2d35a2b60",
+      "nodes": 6629,
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      }
+    },
+    {
+      "id": "pair1-opening0-swap1",
+      "pair": [
+        "candidate",
+        "handcrafted"
+      ],
+      "opening_index": 0,
+      "swap": 1,
+      "black": "candidate",
+      "white": "handcrafted",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair1-opening0-swap1.json",
+      "sha256": "f524bee769f7595d33c1db72d4d685ce61e601bc02c0ce34f35a8f6d43c5f261",
+      "nodes": 24943,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      }
+    },
+    {
+      "id": "pair1-opening1-swap0",
+      "pair": [
+        "candidate",
+        "handcrafted"
+      ],
+      "opening_index": 1,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "candidate",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair1-opening1-swap0.json",
+      "sha256": "9f3508dd0a76f4a57e9e40b9dc3c9f8cc8a3f7893d97212b499a277a2e896a09",
+      "nodes": 7847,
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      }
+    },
+    {
+      "id": "pair1-opening1-swap1",
+      "pair": [
+        "candidate",
+        "handcrafted"
+      ],
+      "opening_index": 1,
+      "swap": 1,
+      "black": "candidate",
+      "white": "handcrafted",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair1-opening1-swap1.json",
+      "sha256": "9293d1a6831ff58184d2bca36e367122a807a463e5720da7bcc21a731573f9bc",
+      "nodes": 37167,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      }
+    },
+    {
+      "id": "pair1-opening2-swap0",
+      "pair": [
+        "candidate",
+        "handcrafted"
+      ],
+      "opening_index": 2,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "candidate",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair1-opening2-swap0.json",
+      "sha256": "0eca08ac19982f061e48588fef50efe2eab3bfa80eabcd61c4319318869f7f45",
+      "nodes": 29941,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      }
+    },
+    {
+      "id": "pair1-opening2-swap1",
+      "pair": [
+        "candidate",
+        "handcrafted"
+      ],
+      "opening_index": 2,
+      "swap": 1,
+      "black": "candidate",
+      "white": "handcrafted",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair1-opening2-swap1.json",
+      "sha256": "e7584ea9a9838cc79f747293ce7df88223309d391b2d3755291d18543f7c646b",
+      "nodes": 4204,
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      }
+    },
+    {
+      "id": "pair1-opening3-swap0",
+      "pair": [
+        "candidate",
+        "handcrafted"
+      ],
+      "opening_index": 3,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "candidate",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair1-opening3-swap0.json",
+      "sha256": "23609a6b3fd1cc5ea85824cdab7060c14cc0ee288fa06e1ef50d7c008e5cea2a",
+      "nodes": 21317,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      }
+    },
+    {
+      "id": "pair1-opening3-swap1",
+      "pair": [
+        "candidate",
+        "handcrafted"
+      ],
+      "opening_index": 3,
+      "swap": 1,
+      "black": "candidate",
+      "white": "handcrafted",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair1-opening3-swap1.json",
+      "sha256": "d7e3de9e2935be1ea81511f160c5456d8c2b8dff4769a228b8a48888632bfe83",
+      "nodes": 29194,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      }
+    },
+    {
+      "id": "pair2-opening0-swap0",
+      "pair": [
+        "scratch",
+        "handcrafted"
+      ],
+      "opening_index": 0,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "scratch",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair2-opening0-swap0.json",
+      "sha256": "6c24e1c477af8cd5053ab2d5d2ed43d5dca849c716b98493a51d40e3bb9762ad",
+      "nodes": 33536,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      }
+    },
+    {
+      "id": "pair2-opening0-swap1",
+      "pair": [
+        "scratch",
+        "handcrafted"
+      ],
+      "opening_index": 0,
+      "swap": 1,
+      "black": "scratch",
+      "white": "handcrafted",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair2-opening0-swap1.json",
+      "sha256": "9b0357637378c61b6210aaed3501f34ce350bd72eadcad8b5afa22fbcc5c7bd3",
+      "nodes": 31231,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      }
+    },
+    {
+      "id": "pair2-opening1-swap0",
+      "pair": [
+        "scratch",
+        "handcrafted"
+      ],
+      "opening_index": 1,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "scratch",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair2-opening1-swap0.json",
+      "sha256": "3ef6d52c9612536afbd09756317c3070d24465b83bd60f9c15467a19709d5283",
+      "nodes": 21219,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      }
+    },
+    {
+      "id": "pair2-opening1-swap1",
+      "pair": [
+        "scratch",
+        "handcrafted"
+      ],
+      "opening_index": 1,
+      "swap": 1,
+      "black": "scratch",
+      "white": "handcrafted",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair2-opening1-swap1.json",
+      "sha256": "e761e7c6ebeed696e0f2c6f3d97377e81df22356e6f9eb9c8ec7becfd45e1831",
+      "nodes": 40208,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      }
+    },
+    {
+      "id": "pair2-opening2-swap0",
+      "pair": [
+        "scratch",
+        "handcrafted"
+      ],
+      "opening_index": 2,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "scratch",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair2-opening2-swap0.json",
+      "sha256": "e71b1702cf1cd2812cb294a56701373f3bf3f0e5f2ffe6e6873da394fa041c47",
+      "nodes": 22149,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      }
+    },
+    {
+      "id": "pair2-opening2-swap1",
+      "pair": [
+        "scratch",
+        "handcrafted"
+      ],
+      "opening_index": 2,
+      "swap": 1,
+      "black": "scratch",
+      "white": "handcrafted",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair2-opening2-swap1.json",
+      "sha256": "dd04d859b29e22087aa288643389b08f10510498cac6a634ada738a5d4fab33c",
+      "nodes": 23215,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      }
+    },
+    {
+      "id": "pair2-opening3-swap0",
+      "pair": [
+        "scratch",
+        "handcrafted"
+      ],
+      "opening_index": 3,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "scratch",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair2-opening3-swap0.json",
+      "sha256": "d523de949139063851d3171082fafd27a76f64c4c89e31385ba7041511918cdb",
+      "nodes": 15177,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      }
+    },
+    {
+      "id": "pair2-opening3-swap1",
+      "pair": [
+        "scratch",
+        "handcrafted"
+      ],
+      "opening_index": 3,
+      "swap": 1,
+      "black": "scratch",
+      "white": "handcrafted",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair2-opening3-swap1.json",
+      "sha256": "3bd607e0130bd9a54a45e71ef98570145d9ba064d62d0ff9124dc6d66bf22015",
+      "nodes": 24393,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      }
+    },
+    {
+      "id": "pair3-opening0-swap0",
+      "pair": [
+        "trunk",
+        "candidate"
+      ],
+      "opening_index": 0,
+      "swap": 0,
+      "black": "candidate",
+      "white": "trunk",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair3-opening0-swap0.json",
+      "sha256": "0bc93214e93c4956170aa52a4b4d85c32da5d4ba55f58b4d1b40967c5128c93e",
+      "nodes": 54349,
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      }
+    },
+    {
+      "id": "pair3-opening0-swap1",
+      "pair": [
+        "trunk",
+        "candidate"
+      ],
+      "opening_index": 0,
+      "swap": 1,
+      "black": "trunk",
+      "white": "candidate",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair3-opening0-swap1.json",
+      "sha256": "13a59a68e0a989a238793e8edb8929da6247977c78395cdc98912c819fbf931c",
+      "nodes": 47450,
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      }
+    },
+    {
+      "id": "pair3-opening1-swap0",
+      "pair": [
+        "trunk",
+        "candidate"
+      ],
+      "opening_index": 1,
+      "swap": 0,
+      "black": "candidate",
+      "white": "trunk",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair3-opening1-swap0.json",
+      "sha256": "1dba80ea77414eaccdc8c9600f591cf604881225233a5cdcd4f93d9070916e14",
+      "nodes": 76500,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      }
+    },
+    {
+      "id": "pair3-opening1-swap1",
+      "pair": [
+        "trunk",
+        "candidate"
+      ],
+      "opening_index": 1,
+      "swap": 1,
+      "black": "trunk",
+      "white": "candidate",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair3-opening1-swap1.json",
+      "sha256": "5e666d89b913d6a4e0042b9e223dde3a361603eb31a6157f813ce29412c458d3",
+      "nodes": 27291,
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      }
+    },
+    {
+      "id": "pair3-opening2-swap0",
+      "pair": [
+        "trunk",
+        "candidate"
+      ],
+      "opening_index": 2,
+      "swap": 0,
+      "black": "candidate",
+      "white": "trunk",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair3-opening2-swap0.json",
+      "sha256": "f3c6ce040cf2ab0b67f6174b5eb21fcdfb9528b80bad380bcf3ee487d2e1c27f",
+      "nodes": 15412,
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      }
+    },
+    {
+      "id": "pair3-opening2-swap1",
+      "pair": [
+        "trunk",
+        "candidate"
+      ],
+      "opening_index": 2,
+      "swap": 1,
+      "black": "trunk",
+      "white": "candidate",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair3-opening2-swap1.json",
+      "sha256": "d20ea2f24fc709b743f2963e22706f6f231e62292b40b70f16bbb42bacece0f8",
+      "nodes": 38115,
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      }
+    },
+    {
+      "id": "pair3-opening3-swap0",
+      "pair": [
+        "trunk",
+        "candidate"
+      ],
+      "opening_index": 3,
+      "swap": 0,
+      "black": "candidate",
+      "white": "trunk",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair3-opening3-swap0.json",
+      "sha256": "c36e77118bb93f4608f5589b8a06ccc77e8e4f3f4b8eaff9ceba6ede8cbfd753",
+      "nodes": 28571,
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      }
+    },
+    {
+      "id": "pair3-opening3-swap1",
+      "pair": [
+        "trunk",
+        "candidate"
+      ],
+      "opening_index": 3,
+      "swap": 1,
+      "black": "trunk",
+      "white": "candidate",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair3-opening3-swap1.json",
+      "sha256": "c2f80d2e00fb08b30170342c1edd44ef83e13800a801f7eceee3aa442fd7991c",
+      "nodes": 34655,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      }
+    },
+    {
+      "id": "pair4-opening0-swap0",
+      "pair": [
+        "trunk",
+        "handcrafted"
+      ],
+      "opening_index": 0,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "trunk",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair4-opening0-swap0.json",
+      "sha256": "c7c4b27e64ca1bd333a5ca77ada717d0929254cbe2702ad46c4ec6ef145a84d7",
+      "nodes": 21533,
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      }
+    },
+    {
+      "id": "pair4-opening0-swap1",
+      "pair": [
+        "trunk",
+        "handcrafted"
+      ],
+      "opening_index": 0,
+      "swap": 1,
+      "black": "trunk",
+      "white": "handcrafted",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair4-opening0-swap1.json",
+      "sha256": "4b5131c8a6a2143bcdc640e9d91a558d3eecb7ded51e30b7a18d3cd2267907e9",
+      "nodes": 24927,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      }
+    },
+    {
+      "id": "pair4-opening1-swap0",
+      "pair": [
+        "trunk",
+        "handcrafted"
+      ],
+      "opening_index": 1,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "trunk",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair4-opening1-swap0.json",
+      "sha256": "a627c66b7d31fc24efd766c315a4cf5425dbc3b2944714192d373d997fdea413",
+      "nodes": 24198,
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      }
+    },
+    {
+      "id": "pair4-opening1-swap1",
+      "pair": [
+        "trunk",
+        "handcrafted"
+      ],
+      "opening_index": 1,
+      "swap": 1,
+      "black": "trunk",
+      "white": "handcrafted",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair4-opening1-swap1.json",
+      "sha256": "70742a5e17d9eafaa20f0465803654a711d0c3a0a95637cc9b5908c53fd8e64e",
+      "nodes": 31629,
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      }
+    },
+    {
+      "id": "pair4-opening2-swap0",
+      "pair": [
+        "trunk",
+        "handcrafted"
+      ],
+      "opening_index": 2,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "trunk",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair4-opening2-swap0.json",
+      "sha256": "ac651c288306947d8461c7c4f6d91319c3ddae23caf4b9e6b9a831ff28b67d2a",
+      "nodes": 28929,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      }
+    },
+    {
+      "id": "pair4-opening2-swap1",
+      "pair": [
+        "trunk",
+        "handcrafted"
+      ],
+      "opening_index": 2,
+      "swap": 1,
+      "black": "trunk",
+      "white": "handcrafted",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair4-opening2-swap1.json",
+      "sha256": "246ba702152360fc4b562319c02959ce242f6f2c0d49698b76b31b60f8b095ab",
+      "nodes": 27087,
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      }
+    },
+    {
+      "id": "pair4-opening3-swap0",
+      "pair": [
+        "trunk",
+        "handcrafted"
+      ],
+      "opening_index": 3,
+      "swap": 0,
+      "black": "handcrafted",
+      "white": "trunk",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair4-opening3-swap0.json",
+      "sha256": "f4dd92cf0f15db0e72a0ec04334631b3c595efbbbd72ee07eb0e64bc2ec72579",
+      "nodes": 4777,
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      }
+    },
+    {
+      "id": "pair4-opening3-swap1",
+      "pair": [
+        "trunk",
+        "handcrafted"
+      ],
+      "opening_index": 3,
+      "swap": 1,
+      "black": "trunk",
+      "white": "handcrafted",
+      "path": "artifacts/runs/method-transfer/v2/matches/games/pair4-opening3-swap1.json",
+      "sha256": "1e517a7131ea13ab3c8f59666b6f41f87fc1fbb8098d517959a2b52900f46b36",
+      "nodes": 27491,
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      }
+    }
+  ],
+  "pairs": [
+    [
+      "candidate",
+      "scratch"
+    ],
+    [
+      "candidate",
+      "handcrafted"
+    ],
+    [
+      "scratch",
+      "handcrafted"
+    ],
+    [
+      "trunk",
+      "candidate"
+    ],
+    [
+      "trunk",
+      "handcrafted"
+    ]
+  ],
+  "summary": {
+    "candidate / scratch": {
+      "games": 8,
+      "wins": 0,
+      "draws": 8,
+      "losses": 0,
+      "score_fraction": 0.5
+    },
+    "candidate / handcrafted": {
+      "games": 8,
+      "wins": 1,
+      "draws": 5,
+      "losses": 2,
+      "score_fraction": 0.4375
+    },
+    "scratch / handcrafted": {
+      "games": 8,
+      "wins": 0,
+      "draws": 8,
+      "losses": 0,
+      "score_fraction": 0.5
+    },
+    "trunk / candidate": {
+      "games": 8,
+      "wins": 4,
+      "draws": 2,
+      "losses": 2,
+      "score_fraction": 0.625
+    },
+    "trunk / handcrafted": {
+      "games": 8,
+      "wins": 3,
+      "draws": 3,
+      "losses": 2,
+      "score_fraction": 0.5625
+    }
+  },
+  "nodes": 1282532,
+  "elapsed_seconds": 106.07726325001568
+}

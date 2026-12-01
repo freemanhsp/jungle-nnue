@@ -1,0 +1,132 @@
+{
+  "schema": "jungle-transfer-run-cost-v1",
+  "record_date": "2026-12-02",
+  "start_time_utc": "2026-12-01 15:05:28 UTC",
+  "start_time_shanghai": "2026-12-01 23:05:28",
+  "archived_evidence": [
+    {
+      "path": "artifacts/runs/method-transfer/v2/confirmation/result.json",
+      "archive": "docs/experiments/nnue-training-method-transfer/confirmation-result.json",
+      "sha256": "0150f98901ca19153d40dbd3d5cfc5a318211970b3d5b2dc9102339a136ee91c",
+      "bytes": 164929
+    },
+    {
+      "path": "artifacts/runs/method-transfer/v2/confirmation/verification.json",
+      "archive": "docs/experiments/nnue-training-method-transfer/confirmation-verification.json",
+      "sha256": "a53c928602ca7ad89d1ed9639e3f38ab90f2500ab87a717ff256e239e96c5d78",
+      "bytes": 192
+    },
+    {
+      "path": "artifacts/runs/method-transfer/v2/confirmation/diagnostic.json",
+      "archive": "docs/experiments/nnue-training-method-transfer/confirmation-diagnostic.json",
+      "sha256": "6606a55d6b1df2ec739fbfc7c6d524e55c1ed91bf2ef33065f72cc384039269a",
+      "bytes": 100684
+    },
+    {
+      "path": "artifacts/runs/method-transfer/v2/matches/result.json",
+      "archive": "docs/experiments/nnue-training-method-transfer/matches-result.json",
+      "sha256": "cf6199a43c30d7e8f78cb7d41f6c59b2be8194360d82617d2fb2ef09b65f0c55",
+      "bytes": 21636
+    },
+    {
+      "path": "artifacts/runs/method-transfer/v2/matches/verification.json",
+      "archive": "docs/experiments/nnue-training-method-transfer/matches-verification.json",
+      "sha256": "b378d24de98a6ff6cd56cbd9628afc8da345e71590de8c84ec1ee1853c99a4f9",
+      "bytes": 224
+    },
+    {
+      "path": "artifacts/runs/method-transfer/v2/deep-matches/result.json",
+      "archive": "docs/experiments/nnue-training-method-transfer/deep-matches-result.json",
+      "sha256": "f639e61a71ae07cba7d02c648c06d77a6edaf437a202415dcca448a9be465fbd",
+      "bytes": 4866
+    },
+    {
+      "path": "artifacts/runs/method-transfer/v2/deep-matches/verification.json",
+      "archive": "docs/experiments/nnue-training-method-transfer/deep-matches-verification.json",
+      "sha256": "07fb5ac0acd326f7e5134ed48c8f0d03668f06c0241615ec617150e023ff99de",
+      "bytes": 220
+    },
+    {
+      "path": "artifacts/runs/method-transfer/v2/opening-values/result.json",
+      "archive": "docs/experiments/nnue-training-method-transfer/opening-values-result.json",
+      "sha256": "459b7482187a16dcc4e4c567b2b0868bc08abb40aefd2fca00ddf3bd3b185ae4",
+      "bytes": 121372
+    },
+    {
+      "path": "artifacts/runs/method-transfer/v2/tactical/result.json",
+      "archive": "docs/experiments/nnue-training-method-transfer/tactical-summary.json",
+      "sha256": "fba41203d74ba65543bdae5574da2b4d2a5242260102f591831df20061af8768",
+      "bytes": 595870,
+      "summary_only": true
+    }
+  ],
+  "storage_bytes_by_owned_directory": {
+    "artifacts/runs/method-transfer": 134260393,
+    "artifacts/runs/teacher-v2/v1/method-transfer-v2-anchors": 17236930,
+    "artifacts/runs/teacher-v2/v1/method-transfer-v2-children": 34522056,
+    "artifacts/runs/teacher-v2/v1/method-transfer-v2-confirmation": 11323193,
+    "artifacts/runs/teacher-v2/v1/method-transfer-v2-opening-values": 206475
+  },
+  "storage_bytes": 197549047,
+  "storage_mib": 188.39745235443115,
+  "training_runs": [
+    {
+      "result_path": "artifacts/runs/method-transfer/v1/old-target-v2/result.json",
+      "result_sha256": "692c8b8bc913b128bfd1c851bc1e901a55ed47df079b31957598d819d96155d6",
+      "fresh_training_trials": 3,
+      "optimization_steps": 1536,
+      "optimization_sample_exposures": 87573,
+      "samples_reconstructed_when_field_absent": true,
+      "training_pipeline_seconds": 3.1450088749988936
+    },
+    {
+      "result_path": "artifacts/runs/method-transfer/v1/old-target-trunk/result.json",
+      "result_sha256": "cf880ed16e362cbe8885760a992902ace18bba76a1e6b8d4cfd078304fe57bde",
+      "fresh_training_trials": 6,
+      "optimization_steps": 3072,
+      "optimization_sample_exposures": 175146,
+      "samples_reconstructed_when_field_absent": true,
+      "training_pipeline_seconds": 3.5464829999837093
+    },
+    {
+      "result_path": "artifacts/runs/method-transfer/v2/full-target/result.json",
+      "result_sha256": "af4c0e3e5ac0e5fa8b0558f6129a60f7c2e8917cca600378810868d638280e8e",
+      "fresh_training_trials": 15,
+      "optimization_steps": 7680,
+      "optimization_sample_exposures": 468000,
+      "samples_reconstructed_when_field_absent": true,
+      "training_pipeline_seconds": 8.254169666965026
+    },
+    {
+      "result_path": "artifacts/runs/method-transfer/v2/half-target/result.json",
+      "result_sha256": "08ea1ff8b9214fad43eb6f846f35e16e5b43494bd61a024e3c000785d2055abb",
+      "fresh_training_trials": 9,
+      "optimization_steps": 4608,
+      "optimization_sample_exposures": 254520,
+      "samples_reconstructed_when_field_absent": true,
+      "training_pipeline_seconds": 6.086380957975052
+    }
+  ],
+  "fresh_training_trials": 33,
+  "optimization_steps": 16896,
+  "optimization_sample_exposures": 985239,
+  "training_pipeline_seconds": 21.03204249992268,
+  "source_pretraining_cost_included": false,
+  "historical_scratch_retrained": false,
+  "network_used": false,
+  "pushed": false,
+  "evidence_finalized_time_utc": "2026-12-01 16:27:20 UTC",
+  "evidence_finalized_time_shanghai": "2026-12-02 00:27:20",
+  "continuous_work_at_least_seconds": 4912.0,
+  "continuous_work_at_least_minutes": 81.86666666666666,
+  "validation": {
+    "dated_documents": 7,
+    "local_document_links": 234,
+    "json_evidence_files": 29,
+    "python_files_parsed": 15,
+    "archive_bytes_match": true,
+    "additive_global_contributions_match": true,
+    "large_outputs_git_ignored": true,
+    "author": "freeman <3345393465@qq.com>"
+  }
+}

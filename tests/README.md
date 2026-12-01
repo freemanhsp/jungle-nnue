@@ -1,6 +1,10 @@
 # 测试约定与入口
 
-更新日期：2026-12-01。
+更新日期：2026-12-02。
+
+方法迁移：test_method_transfer.py的4项风险检查旧断点严格身份／形状、便携模型条件、NumPy指标可JSON保存及同子力分组；test_transfer_dataset.py的3项风险检查旧标准确认结构保护整盘、新采集命名空间保留种子身份／拒绝重复应用，以及同子力判断忽略位置。虚拟环境unittest按文件pattern运行，已通过，相关17项standard快速回归已通过。真实33次训练及教师／对局不是日常单测。
+
+保存证据入口：verify_method_transfer.py复算train/dev及选点；evaluate_method_transfer.py的verify_confirmation／verify_matches核对首次确认及完整棋谱，不重训／重跑搜索；analyze_transfer_confirmation.py仅从已核验保存预测分解误差，使用原全局权重的贡献可相加，切片重新归一指标不可相加。完整入口和结果见[0025验收](../docs/experiments/nnue-training-method-transfer/results.md)。
 
 新教师训练／确认／比赛新增5项独立风险用例：test_standard_evaluation.py检查独立分量／行权重及模型元信息拒绝；test_standard_confirmation.py检查确认角色边界和终局排除后的质量；test_standard_matches.py检查共享对手参与32盘的成本计算。虚拟环境unittest按上述pattern运行，均已通过。真实12断点／115教师评分／32棋谱核验单独执行，见[本轮验收](../docs/experiments/standard-training/round-summary.md)，不进入默认重实验。
 

@@ -1,0 +1,74 @@
+{
+  "protocol_sha256": "db8dd75923a8b9b3e7a7a605616135014d68689aa7739810f05edfc85a426869",
+  "summary": {
+    "candidate/depth2": {
+      "complete_searches": 40,
+      "avoidable_four_ply_loss_choices": 7
+    },
+    "candidate/depth4": {
+      "complete_searches": 40,
+      "avoidable_four_ply_loss_choices": 0
+    },
+    "scratch/depth2": {
+      "complete_searches": 40,
+      "avoidable_four_ply_loss_choices": 8
+    },
+    "scratch/depth4": {
+      "complete_searches": 40,
+      "avoidable_four_ply_loss_choices": 0
+    },
+    "trunk/depth2": {
+      "complete_searches": 40,
+      "avoidable_four_ply_loss_choices": 8
+    },
+    "trunk/depth4": {
+      "complete_searches": 40,
+      "avoidable_four_ply_loss_choices": 0
+    },
+    "handcrafted/depth2": {
+      "complete_searches": 40,
+      "avoidable_four_ply_loss_choices": 8
+    },
+    "handcrafted/depth4": {
+      "complete_searches": 40,
+      "avoidable_four_ply_loss_choices": 0
+    }
+  },
+  "mirrors": {
+    "candidate": {
+      "pairs": 20,
+      "mean_absolute_static_value_difference": 0.3164449377462047,
+      "depth2_chosen_mirror_agreement": 3,
+      "interpretation": "chosen move disagreement can include tied optima; it does not prove disjoint best sets"
+    },
+    "scratch": {
+      "pairs": 20,
+      "mean_absolute_static_value_difference": 0.1931471199510256,
+      "depth2_chosen_mirror_agreement": 8,
+      "interpretation": "chosen move disagreement can include tied optima; it does not prove disjoint best sets"
+    },
+    "trunk": {
+      "pairs": 20,
+      "mean_absolute_static_value_difference": 0.32200275190565353,
+      "depth2_chosen_mirror_agreement": 1,
+      "interpretation": "chosen move disagreement can include tied optima; it does not prove disjoint best sets"
+    },
+    "handcrafted": {
+      "pairs": 20,
+      "mean_absolute_static_value_difference": 0.0,
+      "depth2_chosen_mirror_agreement": 13,
+      "interpretation": "chosen move disagreement can include tied optima; it does not prove disjoint best sets"
+    }
+  },
+  "complete": true,
+  "independent_audit": {
+    "verified_searches": 320,
+    "pv_moves": 952
+  },
+  "maximum_score_error": 0.0,
+  "elapsed_seconds": 79.44350225001108,
+  "scope": "previously observed failure and artificial cases; diagnostic only, no model selection or fresh-strength claim",
+  "source_path": "artifacts/runs/method-transfer/v2/tactical/result.json",
+  "source_sha256": "fba41203d74ba65543bdae5574da2b4d2a5242260102f591831df20061af8768",
+  "summary_only": true
+}
