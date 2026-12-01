@@ -1,0 +1,25 @@
+{
+  "schema": "jungle-source-context-audit-v1",
+  "record_date": "2026-12-02",
+  "scope": "Only historical prepared TRAIN was scanned; no new NPZ, historical dev/E, training or teacher inference.",
+  "source_train_path": "artifacts/data/paired-supervision-v1/prepared/train.jsonl",
+  "source_train_sha256": "36049eaaa2a54092891ef6887e3bb436a5271dbfee88830ae10937df6a0848b0",
+  "manifest_path": "artifacts/data/paired-supervision-v1/prepared/manifest.json",
+  "rows": 31630,
+  "components": 968,
+  "saved_search_label_rows": 31630,
+  "exact_neutral_context_rows": 0,
+  "exact_neutral_context_components": 0,
+  "both_counter_limits_enabled_rows": 1803,
+  "both_counter_limits_enabled_components": 62,
+  "exact_neutral_and_both_limits_rows": 0,
+  "near_neutral_and_both_limits_rows": 64,
+  "near_neutral_and_both_limits_components": 3,
+  "definitions": {
+    "exact_neutral": "common_globals[14:17] == [0,0,0]",
+    "both_limits": "common_globals[0] == 1 and common_globals[7] == 1",
+    "near_neutral": "common_globals[14] == 0 and common_globals[15] == 0 and abs(common_globals[16]) <= 0.05",
+    "counting": "Unweighted row counts and unique group_id sets; input bytes checked against existing manifest."
+  },
+  "interpretation": "Necessary context checks only. This sample does not establish the compatible fraction of the entire archive, exact 400/200 state recovery, standard reachability, teacher quality, or that near-neutral labels are interchangeable."
+}

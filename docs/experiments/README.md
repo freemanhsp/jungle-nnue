@@ -2,7 +2,9 @@
 
 更新日期：2026-12-02。
 
-[连续探索整体验收](nnue-training-method-transfer/results.md)：旧预训练／从零／冻结位置表、16／32独立训练盘、27模型新确认、共同两层／四层与误差分解完成。开发迁移收益反转，没有稳定默认成功路线；逐轮说明问题、答复、证据与限制，附[下一批位置共享提案](nnue-training-method-transfer/next-batch-proposal.md)。
+[下一阶段固定F1的数据规模提案](nnue-training-method-transfer/next-batch-proposal.md)：用户要求暂缓特征设计，优先实际教师和原包标签复用，固定F1比较548／约2,000／约5,000～8,000行。附[已有源TRAIN上下文核对](nnue-training-method-transfer/source-context-check.json)；具体协议／预算未冻结，没有新训练或评分。
+
+[连续探索整体验收](nnue-training-method-transfer/results.md)：旧预训练／从零／冻结位置表、16／32独立训练盘、27模型新确认、共同两层／四层与误差分解完成。开发迁移收益反转，没有稳定默认成功路线，逐轮说明问题、答复、证据与限制。当时位置共享建议已由用户修订为先固定F1的数据规模对照。
 
 [长期指导方案本地评审](2026-12-01-long-term-guidance-assessment.md)：新参考包已导入并核对成熟训练方法，建议将当前优先级从直接补数据改为固定一个方法迁移问题；提出旧软F1／同结构从零／旧权重补充三路、推进条件和子Agent条款草案。属于待定下一阶段建议，没有新训练或冻结协议。
 
