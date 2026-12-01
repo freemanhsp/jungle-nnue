@@ -1,7 +1,12 @@
 {
   "schema": "jungle-standard-teacher-training-proposal-v1",
   "record_date": "2026-12-01",
-  "status": "pending-user-review",
+  "status": "approved-for-exploratory-training",
+  "approval": {
+    "date": "2026-12-01",
+    "user_message": "可以继续",
+    "decision": "docs/decisions/0022-standard-teacher-training.md"
+  },
   "inputs": {
     "manifest": {
       "path": "artifacts/runs/standard-dataset/v1/prepared/manifest.json",
