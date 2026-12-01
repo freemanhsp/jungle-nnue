@@ -1,0 +1,65 @@
+{
+  "schema": "jungle-method-transfer-protocol-v1",
+  "record_date": "2026-12-01",
+  "inputs": {
+    "manifest": {
+      "path": "artifacts/runs/standard-dataset/v1/prepared/manifest.json",
+      "sha256": "10e89e2b3499f3e18a358fef54e79704662b86701955b5ef6e39df0b3ecb10c0"
+    },
+    "decisions": {
+      "path": "artifacts/runs/standard-dataset/v1/prepared/decisions.json",
+      "sha256": "12e4c88ea0823a52040b3d0135fea8f4bc8847cfd25fc8071132ecb51f6d6da1"
+    },
+    "source1729": {
+      "path": "artifacts/runs/paired-supervision/v2/f1-h64-soft-seed1729/selected.pt",
+      "sha256": "7d6d489de060314a5c51b14805d96af1f4a6865412e416978cfdbf180f2dfc1f",
+      "selected_step": 2048
+    },
+    "source1730": {
+      "path": "artifacts/runs/paired-supervision/v2/f1-h64-soft-seed1730/selected.pt",
+      "sha256": "325aa793ae360596d1439a12e406b768df815696856fe10f97f153e7a3fae64f",
+      "selected_step": 4096
+    },
+    "source1731": {
+      "path": "artifacts/runs/paired-supervision/v2/f1-h64-soft-seed1731/selected.pt",
+      "sha256": "31a7c9c9f2972d664a34047febe451252e7b24a6086c11fd920c7835a6bd8691",
+      "selected_step": 768
+    },
+    "old_train": {
+      "path": "artifacts/data/paired-supervision-v1/prepared/train.jsonl",
+      "sha256": "36049eaaa2a54092891ef6887e3bb436a5271dbfee88830ae10937df6a0848b0"
+    }
+  },
+  "seeds": [
+    1729,
+    1730,
+    1731
+  ],
+  "conditions": [
+    "source",
+    "transfer-trunk",
+    "scratch-trunk"
+  ],
+  "training": {
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "checkpoints": [
+      0,
+      16,
+      32,
+      64,
+      128,
+      256,
+      512
+    ]
+  },
+  "low_learning_rate": 0.0001,
+  "limits": {
+    "seconds": 300,
+    "artifact_bytes": 100000000
+  },
+  "output": "artifacts/runs/method-transfer/v1/domain-audit.json",
+  "selection": "earliest strict dev equal-component teacher KL minimum; source weights frozen; no confirmation data",
+  "diagnostic": "old-target full transfer improved mean KL but worsened same-inventory regret; freeze piece table, adapt trunk; scratch frozen piece table control",
+  "max_activation_rows": 4096
+}
