@@ -80,9 +80,9 @@ def freeze(root):
     openings=[e['id'] for e in package['games'] if e['role']=='confirmation'][:4]
     match_inputs={**common['inputs'],'tactical_cases':bound(root,'artifacts/runs/fixed-depth-decisions/v1/cases.json'),
                   'tactical_tables':bound(root,'artifacts/runs/fixed-depth-decisions/v1/tables.jsonl')}
-    match={**common,'inputs':match_inputs,'evaluators':{'candidate':'full-'+candidate,'scratch':'full-scratch-f1'},
-           'opening_episode_ids':openings,'pairs':[['candidate','scratch'],['candidate','handcrafted'],['scratch','handcrafted']],
-           'match_seconds':1200,'match_nodes':15000000,'verification_seconds':600,'safety_factor':2.,
+    match={**common,'inputs':match_inputs,'evaluators':{'candidate':'full-'+candidate,'scratch':'full-scratch-f1','trunk':'full-transfer-trunk'},
+           'opening_episode_ids':openings,'pairs':[['candidate','scratch'],['candidate','handcrafted'],['scratch','handcrafted'],['trunk','candidate'],['trunk','handcrafted']],
+           'match_seconds':1800,'match_nodes':20000000,'verification_seconds':600,'safety_factor':2.,
            'output':'artifacts/runs/method-transfer/v2/matches','cost_archive':'docs/experiments/nnue-training-method-transfer/match-cost.json',
            'tactical_output':'artifacts/runs/method-transfer/v2/tactical','tactical_seconds':600,
            'opening_values_output':'artifacts/runs/method-transfer/v2/opening-values',
