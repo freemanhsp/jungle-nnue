@@ -179,6 +179,9 @@ def run(root, protocol):
             result['parameters']=sum(p.numel() for p in model.parameters())
             result['trainable_parameters']=sum(p.numel() for p in model.parameters() if p.requires_grad)
             result['protocol_sha256']=sha256_file(protocol)
+            steps=result['optimization_steps_this_run'];n=len(rows['train']);batch_size=settings['batch_size']
+            batches=(n+batch_size-1)//batch_size
+            result['optimization_samples_this_run']=(steps//batches)*n+sum(min(batch_size,n-i*batch_size) for i in range(steps%batches))
             write_json(folder/'result.json',result); trials.append(result)
             print(condition,seed,'step',best['step'],'devKL',round(result['dev']['metrics']['teacher_kl'],6),flush=True)
     for seed in cfg['seeds']:
