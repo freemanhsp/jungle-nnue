@@ -1,0 +1,55 @@
+{
+  "schema": "jungle-standard-confirmation-protocol-v2",
+  "record_date": "2026-12-01",
+  "inputs": {
+    "freeze": {
+      "path": "docs/experiments/standard-training/frozen-models.json",
+      "sha256": "581231c9a86166dae9c447493fe50794053f71d134570a8d744c1649d6c17e37"
+    },
+    "manifest": {
+      "path": "artifacts/runs/standard-dataset/v1/prepared/manifest.json",
+      "sha256": "10e89e2b3499f3e18a358fef54e79704662b86701955b5ef6e39df0b3ecb10c0"
+    },
+    "package": {
+      "path": "artifacts/runs/standard-dataset/v1/expanded-package.json",
+      "sha256": "ed96a4da47954e6518a50c65f2279f472ccc6e7cb862ed7fea29375f9aece1b3"
+    },
+    "structure": {
+      "path": "artifacts/runs/standard-dataset/v1/prepared/confirmation-structure.json",
+      "sha256": "88c20b7873433071b0144cf9a919b971738ebb223f3644b7c2447113e657ea47"
+    },
+    "teacher_protocol": {
+      "path": "configs/experiments/teacher-v2-v1.json",
+      "sha256": "c2b2761d50e4bfa3f47fe7086c87739b0968ed792b6e8658f37c0c6cfe007329"
+    },
+    "cost_pilot": {
+      "path": "docs/experiments/training-readiness/teacher-pilot.json",
+      "sha256": "a7800edbb17f985107c30864fb3ca630a1984664f26135273f2613484c6d049e"
+    },
+    "teacher_build": {
+      "path": "artifacts/runs/teacher-v2/v1/build.json",
+      "sha256": "35e882466db887322cf2ae49b287d1ac72345ffa3a7df16ebc28d39f5d1c2946"
+    },
+    "evaluation_code": {
+      "path": "src/jungle_nnue/standard_evaluation.py",
+      "sha256": "5d9be2cf37bd47b7b75a23f479eb41471698ff5ec413b3bb9f41ef5e6c7c50d9"
+    },
+    "confirmation_code": {
+      "path": "src/jungle_nnue/standard_confirmation.py",
+      "sha256": "e14213499e0fa085d270641732af6996af0658528026732074f4668480f496a1"
+    }
+  },
+  "candidate_count": 115,
+  "visits": 64,
+  "teacher_seconds": 600,
+  "artifact_bytes": 100000000,
+  "teacher_batch_name": "standard-confirmation-v2-root",
+  "output": "artifacts/runs/standard-confirmation/v2",
+  "selection": "all frozen models; no parameter/seed/step selection; descriptive four-component comparisons only",
+  "recovery": {
+    "prior_protocol": "configs/experiments/standard-confirmation-v1.json",
+    "reason": "sandbox OpenCL device discovery failed before first response; same samples, targets, model freeze and budget",
+    "prior_responses": 0,
+    "gpu_device_access_required": true
+  }
+}

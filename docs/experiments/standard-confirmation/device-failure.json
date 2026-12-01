@@ -1,0 +1,19 @@
+{
+  "schema": "jungle-teacher-v2-batch",
+  "requested": 115,
+  "returned": 0,
+  "status_counts": {
+    "not_returned": 115
+  },
+  "error": null,
+  "exit_code": 1,
+  "elapsed_seconds": 0.18161224998766556,
+  "audit": [],
+  "build_sha256": "35e882466db887322cf2ae49b287d1ac72345ffa3a7df16ebc28d39f5d1c2946",
+  "transport_sha256": {
+    "requests.jsonl": "606ff58057cc8506d4e804c7a55e1ba49ec30c3802e0929e41def0ee4bd8adf9",
+    "responses.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr.log": "8756a019bbeceea28735c01993d399fabe24207aa27165552d72040f3df375e6"
+  },
+  "complete": false
+}
