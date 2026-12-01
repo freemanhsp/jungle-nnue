@@ -1,0 +1,42 @@
+{
+  "record_date": "2026-12-02",
+  "entries": [
+    {
+      "source_path": "artifacts/runs/f1-data-scale/v1/matches/result.json",
+      "archive_path": "docs/experiments/f1-data-scale/matches-result.json",
+      "bytes": 32583,
+      "sha256": "fdc60776adc6467735da7ff0bd45792f908ba78c0d2fa25836bc9c3a5d61f48a"
+    },
+    {
+      "source_path": "artifacts/runs/f1-data-scale/v1/matches/verification.json",
+      "archive_path": "docs/experiments/f1-data-scale/matches-verification.json",
+      "bytes": 224,
+      "sha256": "00f9cab36c184225b8227c12e07f1f7d899e690d24238685096e43322c8d6c4d"
+    },
+    {
+      "source_path": "artifacts/runs/f1-data-scale/v1/analysis/result.json",
+      "archive_path": "docs/experiments/f1-data-scale/analysis-results.json",
+      "bytes": 10478,
+      "sha256": "fbdadc958717f14d938239b509d30964c5a2a7358375775cda7fca45004297ce"
+    },
+    {
+      "source_path": "artifacts/runs/f1-data-scale/v1/analysis/learning-curves.csv",
+      "archive_path": "docs/experiments/f1-data-scale/learning-curves.csv",
+      "bytes": 6528,
+      "sha256": "68b92aceb37a1359a8b7612ad508981ab878342503c7104d2b19dd2e7059b167"
+    },
+    {
+      "source_path": "artifacts/runs/f1-data-scale/v1/analysis/learning-curves.html",
+      "archive_path": "docs/experiments/f1-data-scale/learning-curves.html",
+      "bytes": 19334,
+      "sha256": "a717815f86536c95d13da43291d36e36c7c485f005b388193f1ebf6f0d5b292c"
+    },
+    {
+      "source_path": "artifacts/runs/f1-data-scale/v1/analysis/natural-dev-ranking.json",
+      "archive_path": "docs/experiments/f1-data-scale/natural-dev-ranking.json",
+      "bytes": 88256,
+      "sha256": "8101991a8e2575993a5cac6303daeb6ff9cb3b2f6a1dbe00baf3015451d532b7"
+    }
+  ],
+  "copied_without_modification": true
+}

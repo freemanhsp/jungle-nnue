@@ -1,6 +1,10 @@
 # 维护与复现脚本
 
-更新日期：2026-12-01。
+更新日期：2026-12-02。
+
+正式F1规模入口：`run_scale_preflight.py`完成原包有界审查与原教师实战；`run_f1_scale.py`按阶段协议依次采集、评分、准备、训练、复核、冻结、确认及比赛，`prepare_scale_protocols.py`绑定实际资产并生成后续协议。现有v1输出保持冻结，不能直接重跑覆盖；操作边界见[施工协议](../docs/experiments/f1-data-scale/plan.md)。
+
+`analyze_f1_scale.py`读取保存结果完成六项事前配对统计并导出曲线CSV，`render_f1_scale_curves.py`生成无CDN的离线交互HTML。`diagnose_f1_scale_candidates.py`仅复用九模型的新dev保存预测，移除教师推荐候选后重建完整自然/均匀候选族，保留终局成员以重新判断资格；核对输入及预测哈希，不训练、不推理、不读取确认。该[诊断](../docs/experiments/f1-data-scale/natural-dev-ranking.json)属于事后描述，不改变选点或预定统计检验；重复生成时用`--output`指定新文件。
 
 [download_nnue_references.py](research_download/download_nnue_references.py)为用户提供的2026-12-01固定资料下载器，正文原样保留，仅供允许联网的设备复取补充包，不在本地离线任务执行下载。本轮只核对语法和内置manifest与实际包一致；导入布局、版本与验证边界见[资料审查](../docs/references/2026-12-01-nnue-training-supplement-review.md)，脚本不自动导入主项目或安装依赖。
 

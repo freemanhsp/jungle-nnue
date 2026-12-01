@@ -1,0 +1,42 @@
+{
+  "record_date": "2026-12-02",
+  "unit": "file bytes; metadata only, not disk allocation",
+  "new_artifacts": [
+    {
+      "path": "artifacts/runs/f1-data-scale/v1",
+      "bytes": 574382647
+    },
+    {
+      "path": "artifacts/runs/teacher-v2/v1/f1-scale-v1-confirmation",
+      "bytes": 44882723
+    }
+  ],
+  "new_artifact_bytes": 619265370,
+  "phase_seconds": {
+    "source_audit": 0.4719703750452027,
+    "teacher_quality": 896.1108277919702,
+    "generation": 137.92532737500733,
+    "train_dev_labels": 14021.000319665996,
+    "dataset_verification": 120.89978291699663,
+    "nine_model_training": 18.209554000000935,
+    "confirmation_including_teacher": 1342.4094343339675,
+    "match_cost": 4.917779833020177,
+    "matches": 136.57166916603455
+  },
+  "recorded_phase_seconds_sum": 16678.51666545804,
+  "timing_limitations": "sum of recorded stages, excludes review/waiting and unrecorded small checks",
+  "cumulative": {
+    "artifacts/data": 2236090700,
+    "artifacts/runs": 9274909856
+  },
+  "raw_archive": {
+    "path": "../references/research/datasets/katago-animalchess-2025/selfplay.zip",
+    "bytes": 12633119439,
+    "newly_generated": false
+  },
+  "budget": {
+    "new_artifact_bytes": 2000000000,
+    "conservative_total_seconds": 36000
+  },
+  "new_models_git_tracked": false
+}
