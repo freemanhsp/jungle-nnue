@@ -1,0 +1,62 @@
+{
+  "schema": "jungle-scale-training-protocol-v1",
+  "record_date": "2026-12-02",
+  "inputs": {
+    "manifest": {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/prepared/manifest.json",
+      "sha256": "a1597b8b8c461d1c1481f8dbfe3c279ad969dd2613ef3d5038874df229ffa639"
+    },
+    "audit": {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/audit.json",
+      "sha256": "924f2acb9ced31c674af8ea92474e62207c9a21bc4d44f68ae468ac188e75a44"
+    },
+    "levels": {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/prepared/levels.json",
+      "sha256": "df6f463f9e309e4c5c70448dd1f9b5d9e940f02cab499ebf0d87bb7254280eff"
+    },
+    "decisions": {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/prepared/decisions.json",
+      "sha256": "aee5ae63411d1029e5f2f3b3caae422e562fa0378a4456fb5a094f7d62316a1b"
+    }
+  },
+  "levels": [
+    "A",
+    "B",
+    "C"
+  ],
+  "spec": {
+    "input": "full",
+    "hidden": 64,
+    "schema": "jungle-f1-piece-square-context-v1"
+  },
+  "seeds": [
+    1729,
+    1730,
+    1731
+  ],
+  "training": {
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "threads": 2,
+    "epochs": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      12,
+      16,
+      24,
+      32,
+      48,
+      64
+    ]
+  },
+  "sampling": "full epoch shuffle without replacement; ceil(N/64) balanced batches; nominal gradient denominator64; equal component weights normalized from all train rows",
+  "selection": "earliest strict minimum common new-dev equal-component teacher KL, including epoch0; no adaptive extension",
+  "output": "artifacts/runs/f1-data-scale/v1/training",
+  "limits": {
+    "seconds": 600,
+    "artifact_bytes": 200000000
+  }
+}
