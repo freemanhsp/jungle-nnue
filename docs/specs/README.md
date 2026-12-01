@@ -1,6 +1,8 @@
 # 规范入口
 
-更新日期：2026-12-01。
+更新日期：2026-12-02。
+
+[正式F1规模协议](../experiments/f1-data-scale/plan.md)沿用标准行/导出契约，固定F1-H64与根WLD，规定六锚点采样、旧TRAIN复用、完整epoch预算、共同新开发集与九模型冻结后的首次新确认。
 
 [标准教师冻结与评价契约](standard-teacher-evaluation.md)记录12模型断点／便携权重、确认权重与KL／走法换方、恢复报告及共同完整深度。0022～0024已执行，见[验收总结](../experiments/standard-training/round-summary.md)。
 

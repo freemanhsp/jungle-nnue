@@ -8,7 +8,7 @@ from jungle_nnue.transfer_plan import bound,create
 from jungle_nnue.data.standard_training_inputs import load
 from jungle_nnue.features import FEATURE_SCHEMA
 
-p=argparse.ArgumentParser();p.add_argument('action',choices=['dataset','labels','training','freeze'])
+p=argparse.ArgumentParser();p.add_argument('action',choices=['dataset','labels','prepare','training','freeze'])
 a=p.parse_args();root=Path(__file__).resolve().parents[1];base=root/'artifacts/runs/f1-data-scale/v1'
 
 if a.action=='dataset':
@@ -37,6 +37,14 @@ elif a.action=='labels':
  cfg=json.loads((root/'configs/experiments/f1-scale-dataset-v1.json').read_text())
  cfg['inputs']['generated_package']=bound(root,base/'dataset/package.json')
  create(root/'configs/experiments/f1-scale-labels-v1.json',cfg)
+elif a.action=='prepare':
+ cfg=json.loads((root/'configs/experiments/f1-scale-labels-v1.json').read_text())
+ cfg['inputs']['labels_report']=bound(root,base/'dataset/labels.json')
+ cfg['inputs']['expanded_package']=bound(root,base/'dataset/expanded-package.json')
+ cfg['inputs']['compact_responses']=bound(root,base/'dataset/compact-responses.json')
+ cfg['reuse']={'anchors_per_game':6,'A_effective_rows':548,'older_compatible_effective_rows':399,'older_included_effective_rows':276}
+ cfg['scope']='fixed F1-H64 and fixed 64-visit teacher; A548 reused unchanged; older399 compatible labels filtered by metadata to276 at six anchors per game; total824 reused; old dev/confirmation labels prohibited'
+ create(root/'configs/experiments/f1-scale-prepare-v2.json',cfg)
 elif a.action=='training':
  audit=json.loads((base/'dataset/audit.json').read_text())
  if not audit['ready_for_training']:raise ValueError('data gate failed')

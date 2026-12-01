@@ -37,13 +37,16 @@ class ScaleTests(unittest.TestCase):
   self.assertEqual(set(levels['B']),{'old','joined','p3'})
 
  def test_training_decisions_keep_terminal_child_membership(self):
-  from jungle_nnue.data.scale_dataset import decisions_from_training_rows
+  from jungle_nnue.data.scale_dataset import decisions_from_training_rows,retain_anchor_families
   from jungle_nnue.engine.rules import Position,initial_position
   board=[0]*63;board[3]=1;board[0]=-1
   terminal=Position(tuple(board),-1,20,0).to_dict()
   rs=[{'id':str(i),'parent_id':'parent','episode_id':'game','group_id':'group',
     'position':p,'target_wld':[1.,0.,0.]} for i,p in enumerate([initial_position().to_dict(),terminal])]
-  result=decisions_from_training_rows(rs)[0]
+  rejected={**rs[0],'id':'other','parent_id':'unselected'}
+  retained=retain_anchor_families(rs+[rejected],{'parent'})
+  self.assertEqual(retained,rs)
+  result=decisions_from_training_rows(retained)[0]
   self.assertEqual(result['children'],['0','1']);self.assertFalse(result['all_children_nonterminal'])
 
  def test_partial_batch_has_nominal_per_row_gradient_weight(self):

@@ -172,6 +172,11 @@ def decisions_from_training_rows(rows):
     return result
 
 
+def retain_anchor_families(rows,anchor_ids):
+    """Keep complete anchor/child families chosen from game metadata, including terminals."""
+    return [r for r in rows if (r['parent_id'] or r['id']) in anchor_ids]
+
+
 def prepare(root,protocol):
     cfg=committed_config(root,protocol);check_inputs(root,cfg);output=root/cfg['output'];prepared=output/'prepared'
     prepared.mkdir(exist_ok=False);tick=time.perf_counter()
@@ -188,18 +193,28 @@ def prepare(root,protocol):
     dev_path.write_text(''.join(json.dumps(r,separators=(',',':'))+'\n' for r in new_dev))
     dev_item={'path':dev_path.relative_to(root).as_posix(),'sha256':sha256_file(dev_path),
         'bytes':dev_path.stat().st_size,'rows':len(new_dev)}
-    def old_train(manifest):
+    def old_train(manifest,anchor_ids=None):
         view={'schema':'jungle-standard-teacher-manifest-v1','splits':{'train':manifest['splits']['train'],'dev':dev_item}}
         selected=load(root,view)['train']
         raw=[json.loads(line) for line in (root/manifest['splits']['train']['path']).read_text().splitlines()]
-        return selected,decisions_from_training_rows(raw)
+        compatible=len(selected)
+        if anchor_ids is not None:
+            selected=retain_anchor_families(selected,anchor_ids)
+            raw=retain_anchor_families(raw,anchor_ids)
+        return selected,decisions_from_training_rows(raw),compatible
     old_manifest=json.loads((root/cfg['inputs']['old_manifest']['path']).read_text())
-    old,old_decisions=old_train(old_manifest)
+    old,old_decisions,_=old_train(old_manifest)
     if len(old)!=548:raise ValueError('A must preserve exactly 548 old effective rows')
     old_ids={r['episode_id'] for r in old}
     older_manifest=json.loads((root/cfg['inputs']['older_manifest']['path']).read_text())
-    older,older_decisions=old_train(older_manifest);older_ids={r['episode_id'] for r in older}
-    if len(older)!=399 or old_ids&older_ids:raise ValueError('older reusable TRAIN399 inventory differs')
+    prior=json.loads((root/cfg['inputs']['old_standard']['path']).read_text())
+    anchor_ids={e['id']+'-t'+str(slot) for e in prior['games']
+        for slot in standard.anchor_slots(Game.replay(e['log']),cfg['reuse']['anchors_per_game'])}
+    older,older_decisions,older_compatible=old_train(older_manifest,anchor_ids)
+    older_ids={r['episode_id'] for r in older}
+    if (older_compatible!=cfg['reuse']['older_compatible_effective_rows']
+        or len(older)!=cfg['reuse']['older_included_effective_rows'] or old_ids&older_ids):
+        raise ValueError('six-anchor older reusable TRAIN inventory differs')
     decisions=[d for d in old_decisions if d['episode_id'] in old_ids]+[d for d in older_decisions if d['episode_id'] in older_ids]+new_decisions
     rows=old+older+new_rows
     manifest={'schema':'jungle-standard-teacher-manifest-v1','splits':{},
@@ -260,7 +275,10 @@ def prepare(root,protocol):
     result={**provenance(root,protocol),'schema':'jungle-scale-dataset-verification-v1','ready_for_training':True,
         'scales':summaries,'dev_rows':len(effective['dev']),'dev_components':len({r['group_id'] for r in effective['dev']}),
         'confirmation_structural_rows':len(confirmation),'confirmation_components':plan['roles']['confirmation']['components'],
-        'native_responses_independently_audited':native_count,'reused_standard_labels':947,
+        'native_responses_independently_audited':native_count,'reused_standard_labels':len(old)+len(older),
+        'older_compatible_labels_available':older_compatible,'older_labels_included':len(older),
+        'older_labels_excluded_for_sampling_consistency':older_compatible-len(older),
+        'reused_anchors_per_game':cfg['reuse']['anchors_per_game'],
         'old_source_labels_reused':0,'confirmation_scored':False,'manifest_sha256':sha256_file(prepared/'manifest.json'),
         'levels_sha256':sha256_file(prepared/'levels.json'),'elapsed_seconds':time.perf_counter()-tick}
     write_json(output/'audit.json',result);return result
