@@ -277,3 +277,32 @@ def tactical(root,protocol):
             'independent_audit':dict(counts),'maximum_score_error':maximum,'elapsed_seconds':time.perf_counter()-start,
             'scope':'previously observed failure and artificial cases; diagnostic only, no model selection or fresh-strength claim'}
     write_json(output/'result.json',result);return result
+
+
+def opening_values(root,protocol):
+    cfg=committed_config(root,protocol);freeze=frozen(root,cfg)
+    package=json.loads((root/cfg['inputs']['package']['path']).read_text())
+    episodes={e['id']:e for e in package['games']};candidates=[]
+    for episode in episodes.values():
+        if package['split_plan']['assignments'].get(episode['id'],{}).get('role')!='confirmation':continue
+        game=Game(Position.from_dict(episode['log']['initial']))
+        for m in episode['log']['moves'][:16]:game.push(Move(*m['move']))
+        candidates.append({'id':episode['id']+'-opening16','episode_id':episode['id'],'slot':16,'kind':'anchor',
+                           'parent_id':None,'move':None,'position':game.position.to_dict()})
+    output=root/cfg['opening_values_output'];output.mkdir(parents=True,exist_ok=False)
+    requests=[request(c,episodes[c['episode_id']],'root') for c in candidates];native=native_config(root,cfg)
+    result,responses=batch(root,native,cfg['opening_values_batch'],requests,cfg['opening_values_seconds'])
+    if not result['complete']:raise ValueError('opening teacher batch incomplete')
+    for req,res in zip(requests,responses):audit(req,res,independent=True)
+    by_id={r['id']:r for r in responses};_,rows,decisions=confirmed_rows(package,candidates,by_id)
+    trials=[]
+    for item in freeze['models']:
+        model=Evaluator(root,item);p=[model.model.predict(r) for r in rows]
+        trials.append({'condition':item['condition'],'seed':item['seed'],**scores(rows,p,decisions),
+                       'probabilities':p})
+    raw=[by_id[r['id']]['neural_system']['side_wld'] for r in rows]
+    report={'protocol_sha256':sha256_file(protocol),'rows':rows,'trials':trials,
+            'raw_cnn':scores(rows,raw,decisions),'raw_probabilities':raw,'teacher_seconds':result['elapsed_seconds'],
+            'scope':'eight predetermined public-prefix positions; extrapolation diagnostic, not independent confirmation or tuning',
+            'selection_performed':False}
+    write_json(output/'result.json',report);return report

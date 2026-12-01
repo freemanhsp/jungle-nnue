@@ -84,6 +84,8 @@ def freeze(root):
            'opening_episode_ids':openings,'pairs':[['candidate','scratch'],['candidate','handcrafted'],['scratch','handcrafted']],
            'match_seconds':1200,'match_nodes':15000000,'verification_seconds':600,'safety_factor':2.,
            'output':'artifacts/runs/method-transfer/v2/matches','cost_archive':'docs/experiments/nnue-training-method-transfer/match-cost.json',
-           'tactical_output':'artifacts/runs/method-transfer/v2/tactical','tactical_seconds':600}
+           'tactical_output':'artifacts/runs/method-transfer/v2/tactical','tactical_seconds':600,
+           'opening_values_output':'artifacts/runs/method-transfer/v2/opening-values',
+           'opening_values_batch':'method-transfer-v2-opening-values','opening_values_seconds':180}
     create(root/'configs/experiments/method-transfer-matches-v2.json',match)
     return {'models':len(models),'match_candidate':'full-'+candidate,'confirmation_started':False}
