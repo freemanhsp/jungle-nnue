@@ -29,6 +29,8 @@ def verify(root,protocol):
     slices={}; checked=[]; vectors=0;selected=[]
     for trial in report['trials']:
         trial_folder=root/trial['path'];trial_folder=trial_folder.parent
+        for name,expected_hash in trial.get('files_sha256',{}).items():
+            if sha256_file(trial_folder/name)!=expected_hash:raise ValueError('saved training evidence changed')
         for field,hash_field in [('path','sha256'),('checkpoint_path','checkpoint_sha256')]:
             if sha256_file(root/trial[field])!=trial[hash_field]:raise ValueError('transfer model changed')
         curve=json.loads((trial_folder/'curve.json').read_text())
