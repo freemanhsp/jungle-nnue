@@ -43,7 +43,10 @@ def source_audit(root, protocol):
         for name in selected:
             payload = outer.read(name)
             with zipfile.ZipFile(io.BytesIO(payload)) as inner:
-                globals_ = np.load(io.BytesIO(inner.read('globalInputNC.npy')), allow_pickle=False)
+                names=[n for n in inner.namelist() if n in ('globalInputNC','globalInputNC.npy')]
+                if len(names)!=1:
+                    raise ValueError('missing or ambiguous global input member')
+                globals_ = np.load(io.BytesIO(inner.read(names[0])), allow_pickle=False)
             g = globals_
             if g.ndim != 2 or g.shape[1] != 64 or not np.isfinite(g).all():
                 raise ValueError('unsupported source globals')
