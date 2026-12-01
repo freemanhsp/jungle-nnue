@@ -1,0 +1,94 @@
+{
+  "schema": "jungle-method-transfer-evaluation-protocol-v1",
+  "record_date": "2026-12-01",
+  "inputs": {
+    "manifest": {
+      "path": "artifacts/runs/method-transfer/v2/dataset/prepared/manifest.json",
+      "sha256": "e6dba6ee5ee16b111f6c97c07fefce2a84551455cf1257f5e7481791aacfc4bb"
+    },
+    "structure": {
+      "path": "artifacts/runs/method-transfer/v2/dataset/prepared/confirmation-structure.json",
+      "sha256": "e815f41e5c79b5b2cd69e3b2f4f52b0d9a2b7f59a87726f036a1323c22aad5b7"
+    },
+    "package": {
+      "path": "artifacts/runs/method-transfer/v2/dataset/expanded-package.json",
+      "sha256": "c77506c157c45fd1e58a28e8016db6a50f04935de8a9021973846eff0a2b4163"
+    },
+    "freeze": {
+      "path": "docs/experiments/nnue-training-method-transfer/frozen-models.json",
+      "sha256": "daac90e3ab12b7393e6c3582c3ac42f9e63401d04a1c1b839c456fd224ea2508"
+    },
+    "teacher_protocol": {
+      "path": "configs/experiments/teacher-v2-v1.json",
+      "sha256": "c2b2761d50e4bfa3f47fe7086c87739b0968ed792b6e8658f37c0c6cfe007329"
+    },
+    "tactical_cases": {
+      "path": "artifacts/runs/fixed-depth-decisions/v1/cases.json",
+      "sha256": "7756a4adce64fa20ee29ccf20228f13da138013515b5bab70c4083383ad99cc4"
+    },
+    "tactical_tables": {
+      "path": "artifacts/runs/fixed-depth-decisions/v1/tables.jsonl",
+      "sha256": "baf12946e531afa9a1dea07fd8dfcdbfae4db34da2c9aeb06184a24cd90b4f96"
+    }
+  },
+  "conditions": [
+    "full-source",
+    "full-scratch-f1",
+    "full-transfer",
+    "full-scratch-presence",
+    "full-transfer-trunk",
+    "full-scratch-trunk",
+    "half-scratch-f1",
+    "half-transfer",
+    "half-scratch-presence"
+  ],
+  "seeds": [
+    1729,
+    1730,
+    1731
+  ],
+  "evaluators": {
+    "candidate": "full-transfer",
+    "scratch": "full-scratch-f1",
+    "trunk": "full-transfer-trunk"
+  },
+  "opening_episode_ids": [
+    "mt2-p0-g5",
+    "mt2-p1-g5",
+    "mt2-p2-g5",
+    "mt2-p3-g5"
+  ],
+  "pairs": [
+    [
+      "candidate",
+      "scratch"
+    ],
+    [
+      "candidate",
+      "handcrafted"
+    ],
+    [
+      "scratch",
+      "handcrafted"
+    ],
+    [
+      "trunk",
+      "candidate"
+    ],
+    [
+      "trunk",
+      "handcrafted"
+    ]
+  ],
+  "match_seconds": 1800,
+  "match_nodes": 20000000,
+  "verification_seconds": 600,
+  "safety_factor": 2.0,
+  "output": "artifacts/runs/method-transfer/v2/matches",
+  "cost_archive": "docs/experiments/nnue-training-method-transfer/match-cost.json",
+  "tactical_output": "artifacts/runs/method-transfer/v2/tactical",
+  "tactical_seconds": 600,
+  "opening_values_output": "artifacts/runs/method-transfer/v2/opening-values",
+  "opening_values_batch": "method-transfer-v2-opening-values",
+  "opening_values_seconds": 180
+}
