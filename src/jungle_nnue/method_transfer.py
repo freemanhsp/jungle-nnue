@@ -65,6 +65,7 @@ def decision_sets(rows, decisions):
 
 
 def scores(rows, p, decisions):
+    p = np.asarray(p,dtype=np.float64).tolist()
     return {'metrics':teacher_scores(rows, p),
             'decisions':decision_scores(rows, p, decisions),
             'same_inventory_decisions':decision_scores(rows, p, [d for d in decisions if d['same_inventory']])}
@@ -121,7 +122,7 @@ def run(root, protocol):
                     model.eval()
                     for split in ('train','dev'):
                         p=model(*data[split][0]).softmax(1).numpy()
-                        entry['metrics'][split]=teacher_scores(rows[split],p)
+                        entry['metrics'][split]=teacher_scores(rows[split],p.astype(np.float64).tolist())
                 curve.append(entry)
                 value=entry['metrics']['dev']['teacher_kl']
                 if best is None or value<best['metric']:

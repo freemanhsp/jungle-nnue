@@ -3,13 +3,20 @@ import tempfile
 import unittest
 from pathlib import Path
 import torch
+import json
+import numpy as np
 from jungle_nnue.data.development import sha256_file
-from jungle_nnue.method_transfer import source_model, decision_sets
+from jungle_nnue.method_transfer import source_model, decision_sets, scores
 from jungle_nnue.standard_training import SPECS
 from jungle_nnue.supervision_training import StudyNetwork, digest_state
 
 
 class TransferContract(unittest.TestCase):
+    def test_numpy_predictions_produce_serializable_metrics(self):
+        rows=[{'id':'x','target_wld':[.2,.3,.5],'weight':1.,'group_id':'g'}]
+        result=scores(rows,np.asarray([[.3,.3,.4]],dtype=np.float32),[])
+        self.assertGreater(json.loads(json.dumps(result))['metrics']['teacher_kl'],0)
+
     def test_old_checkpoint_identity_and_strict_translation(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp); path=root/'old.pt'; original=StudyNetwork(SPECS['f1-h64'])

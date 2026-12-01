@@ -78,6 +78,7 @@
     "seconds": 300,
     "artifact_bytes": 100000000
   },
-  "output": "artifacts/runs/method-transfer/v1/old-target",
-  "selection": "earliest strict dev equal-component teacher KL minimum; source weights frozen; no confirmation data"
+  "output": "artifacts/runs/method-transfer/v1/old-target-v2",
+  "selection": "earliest strict dev equal-component teacher KL minimum; source weights frozen; no confirmation data",
+  "execution_revision": "original attempt failed before update: numpy float32 serialization; preserved old-target"
 }
