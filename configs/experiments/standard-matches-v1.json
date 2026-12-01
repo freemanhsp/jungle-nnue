@@ -1,0 +1,49 @@
+{
+  "schema": "jungle-standard-feature-matches-protocol-v1",
+  "record_date": "2026-12-01",
+  "inputs": {
+    "freeze": {
+      "path": "docs/experiments/standard-training/frozen-models.json",
+      "sha256": "581231c9a86166dae9c447493fe50794053f71d134570a8d744c1649d6c17e37"
+    },
+    "manifest": {
+      "path": "artifacts/runs/standard-dataset/v1/prepared/manifest.json",
+      "sha256": "10e89e2b3499f3e18a358fef54e79704662b86701955b5ef6e39df0b3ecb10c0"
+    },
+    "package": {
+      "path": "artifacts/runs/standard-dataset/v1/expanded-package.json",
+      "sha256": "ed96a4da47954e6518a50c65f2279f472ccc6e7cb862ed7fea29375f9aece1b3"
+    },
+    "match_code": {
+      "path": "src/jungle_nnue/standard_matches.py",
+      "sha256": "06041aefb4badf29bae4d72bd8cd2b79b4570e40448910f5d0ab6a8ffeb2f6d9"
+    },
+    "evaluation_code": {
+      "path": "src/jungle_nnue/standard_evaluation.py",
+      "sha256": "5d9be2cf37bd47b7b75a23f479eb41471698ff5ec413b3bb9f41ef5e6c7c50d9"
+    },
+    "search_code": {
+      "path": "src/jungle_nnue/engine/search.py",
+      "sha256": "6253f5c55a403a03333a2d365eef0af39dae7160aba17dcd845184ae8b08ec7b"
+    },
+    "rule_code": {
+      "path": "src/jungle_nnue/engine/rules.py",
+      "sha256": "b179ee76f99bd20749524ec0c9b9381ebdc22391505c7d2060804ded26ac27f3"
+    },
+    "old_game_driver": {
+      "path": "src/jungle_nnue/engine/cnn_match.py",
+      "sha256": "4a05c20818eb363138202a8a0e3a212dd198ab3cf6d19ed0ec10be6dd017215d"
+    }
+  },
+  "output": "artifacts/runs/standard-matches/v1",
+  "cost_archive": "docs/experiments/standard-matches/cost.json",
+  "probe_seconds": 60,
+  "match_seconds": 600,
+  "match_nodes": 5000000,
+  "artifact_bytes": 100000000,
+  "verification_seconds": 120,
+  "safety_factor": 2,
+  "max_player_turns": 200,
+  "seed": 1729,
+  "openings": "four preassigned confirmation episode prefixes of 16 complete turns; no target-based selection"
+}
