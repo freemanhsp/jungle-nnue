@@ -2,9 +2,9 @@
 
 更新日期：2026-12-02。
 
-最新：[正式F1数据规模对照](f1-data-scale/plan.md)，原教师和6,187响应核验通过，实际548/2,057/5,750行，固定网络/监督、新开发与一次新确认，九模型训练与独立核验通过，首次新确认及保存指标复算完成，待共同搜索比赛，用户授权连续执行。
+最新：[正式F1数据规模整体验收](f1-data-scale/results.md)，实际548/2,057/5,750行，九模型、一次新确认及64盘共同两层比赛完成并核验。确认平均KL下降，但六项预定校正区间全部含零；排序与棋力未显示可靠收益。附[交互学习曲线](f1-data-scale/learning-curves.html)、[统计](f1-data-scale/analysis-results.json)和[候选范围事后诊断](f1-data-scale/natural-dev-ranking.json)。下一建议固定F1/C数据，统一新候选评价后单独比较选点标准，尚未追加训练。
 
-[下一阶段固定F1的数据规模提案](nnue-training-method-transfer/next-batch-proposal.md)：用户要求暂缓特征设计，优先实际教师和原包标签复用，固定F1比较548／约2,000／约5,000～8,000行。附[已有源TRAIN上下文核对](nnue-training-method-transfer/source-context-check.json)；具体协议／预算未冻结，没有新训练或评分。
+[固定F1的数据规模原提案](nnue-training-method-transfer/next-batch-proposal.md)：用户要求暂缓特征设计，优先实际教师和原包标签复用，固定F1比较548／约2,000／约5,000～8,000行。附[已有源TRAIN上下文核对](nnue-training-method-transfer/source-context-check.json)；其当时未冻结状态保留，后续实际执行见上方0026。
 
 [连续探索整体验收](nnue-training-method-transfer/results.md)：旧预训练／从零／冻结位置表、16／32独立训练盘、27模型新确认、共同两层／四层与误差分解完成。开发迁移收益反转，没有稳定默认成功路线，逐轮说明问题、答复、证据与限制。当时位置共享建议已由用户修订为先固定F1的数据规模对照。
 
