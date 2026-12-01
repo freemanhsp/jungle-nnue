@@ -92,6 +92,8 @@ def summarize(trials):
 
 def run(root, protocol):
     cfg = committed_config(root, protocol); bindings(root,cfg)
+    if not set(cfg['conditions']) <= {'source','reuse-scratch','scratch-f1','scratch-presence','transfer','transfer-low','transfer-trunk','scratch-trunk'}:
+        raise ValueError('unknown transfer condition')
     if 'audit' in cfg['inputs'] and not json.loads((root/cfg['inputs']['audit']['path']).read_text())['ready_for_training']:
         raise ValueError('independent dataset support gate failed')
     manifest = json.loads((root/cfg['inputs']['manifest']['path']).read_text())
