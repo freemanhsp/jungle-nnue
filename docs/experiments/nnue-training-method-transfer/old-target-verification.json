@@ -1,0 +1,1872 @@
+{
+  "result_sha256": "692c8b8bc913b128bfd1c851bc1e901a55ed47df079b31957598d819d96155d6",
+  "probability_vectors": 4509,
+  "trials": 9,
+  "selected_and_last": [
+    {
+      "condition": "source",
+      "seed": 1729,
+      "step": 0,
+      "last_step": 0,
+      "last_train_kl": 1.156805795360766,
+      "last_dev_kl": 1.1483986496725866
+    },
+    {
+      "condition": "reuse-scratch",
+      "seed": 1729,
+      "step": 128,
+      "last_step": 128,
+      "last_train_kl": 0.15508070560093803,
+      "last_dev_kl": 0.8565959928864115
+    },
+    {
+      "condition": "transfer",
+      "seed": 1729,
+      "step": 64,
+      "last_step": 512,
+      "last_train_kl": 0.006954364278322663,
+      "last_dev_kl": 0.8973337569190551
+    },
+    {
+      "condition": "source",
+      "seed": 1730,
+      "step": 0,
+      "last_step": 0,
+      "last_train_kl": 1.041112328482805,
+      "last_dev_kl": 0.8831586810552036
+    },
+    {
+      "condition": "reuse-scratch",
+      "seed": 1730,
+      "step": 128,
+      "last_step": 128,
+      "last_train_kl": 0.1519382921271617,
+      "last_dev_kl": 0.8710339196041308
+    },
+    {
+      "condition": "transfer",
+      "seed": 1730,
+      "step": 64,
+      "last_step": 512,
+      "last_train_kl": 0.007005495781735829,
+      "last_dev_kl": 0.8849272553242589
+    },
+    {
+      "condition": "source",
+      "seed": 1731,
+      "step": 0,
+      "last_step": 0,
+      "last_train_kl": 1.104450044427555,
+      "last_dev_kl": 1.0998141815273677
+    },
+    {
+      "condition": "reuse-scratch",
+      "seed": 1731,
+      "step": 128,
+      "last_step": 128,
+      "last_train_kl": 0.153393707322733,
+      "last_dev_kl": 0.8476440122953727
+    },
+    {
+      "condition": "transfer",
+      "seed": 1731,
+      "step": 64,
+      "last_step": 512,
+      "last_train_kl": 0.008627023310221488,
+      "last_dev_kl": 0.7536697986236591
+    }
+  ],
+  "dev_slices": {
+    "source-seed1729": {
+      "pieces-01-08": {
+        "teacher_cross_entropy": 1.0906615680626577,
+        "teacher_entropy": 0.06911535196948777,
+        "teacher_kl": 1.0215462160931699,
+        "utility_mse": 0.574981710019535,
+        "rows": 24,
+        "components": 3,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.9658535085478469,
+            "teacher_entropy": 0.2001849364992107,
+            "teacher_kl": 0.7656685720486363,
+            "utility_mse": 0.3295317744528307
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 1.6384486674161918,
+            "teacher_entropy": 0.0037006565338186096,
+            "teacher_kl": 1.634748010882373,
+            "utility_mse": 0.8435566101047457
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.6676825282239343,
+            "teacher_entropy": 0.00346046287543402,
+            "teacher_kl": 0.6642220653485003,
+            "utility_mse": 0.5518567455010285
+          }
+        }
+      },
+      "pieces-09-12": {
+        "teacher_cross_entropy": 1.1606900736660508,
+        "teacher_entropy": 0.08151329877546969,
+        "teacher_kl": 1.0791767748905812,
+        "utility_mse": 0.5987618295648476,
+        "rows": 22,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.945224997297478,
+            "teacher_entropy": 0.14578746317356894,
+            "teacher_kl": 0.7994375341239089,
+            "utility_mse": 0.45719696567914425
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 1.2963858195291198,
+            "teacher_entropy": 0.022307966564611398,
+            "teacher_kl": 1.2740778529645083,
+            "utility_mse": 1.1082519125749755
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 2.282077256418578,
+            "teacher_entropy": 0.1544275619952637,
+            "teacher_kl": 2.1276496944233143,
+            "utility_mse": 0.8101001946120765
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.11907222141902758,
+            "teacher_entropy": 0.0035302033684347007,
+            "teacher_kl": 0.11554201805059289,
+            "utility_mse": 0.019498245393194134
+          }
+        }
+      },
+      "pieces-13-16": {
+        "teacher_cross_entropy": 1.276992086999353,
+        "teacher_entropy": 0.10619119947583439,
+        "teacher_kl": 1.1708008875235185,
+        "utility_mse": 0.38004308134619846,
+        "rows": 56,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.6688186517780755,
+            "teacher_entropy": 0.12246137439163612,
+            "teacher_kl": 0.5463572773864394,
+            "utility_mse": 0.16698739735417648
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 1.8659145785408981,
+            "teacher_entropy": 0.21403053440386866,
+            "teacher_kl": 1.6518840441370295,
+            "utility_mse": 0.5660228690155843
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 2.030006998796594,
+            "teacher_entropy": 0.040612064642328714,
+            "teacher_kl": 1.9893949341542656,
+            "utility_mse": 0.6394044464714693
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.5432281188818437,
+            "teacher_entropy": 0.04766082446550407,
+            "teacher_kl": 0.4955672944163397,
+            "utility_mse": 0.14775761254356376
+          }
+        }
+      },
+      "turn-17-63": {
+        "teacher_cross_entropy": 1.2201800510644796,
+        "teacher_entropy": 0.07399297081092837,
+        "teacher_kl": 1.1461870802535512,
+        "utility_mse": 0.4315780390472385,
+        "rows": 44,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.8228567018370367,
+            "teacher_entropy": 0.009445482792624369,
+            "teacher_kl": 0.8134112190444123,
+            "utility_mse": 0.23599170597744704
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 1.9833689209068395,
+            "teacher_entropy": 0.18201784114995406,
+            "teacher_kl": 1.8013510797568855,
+            "utility_mse": 0.8573604485500195
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 1.5856666582111705,
+            "teacher_entropy": 0.03704808087806376,
+            "teacher_kl": 1.5486185773331067,
+            "utility_mse": 0.53591354687755
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.48882792330287134,
+            "teacher_entropy": 0.06746047842307129,
+            "teacher_kl": 0.4213674448798,
+            "utility_mse": 0.09704645478393759
+          }
+        }
+      },
+      "turn-64-127": {
+        "teacher_cross_entropy": 1.2112332744904049,
+        "teacher_entropy": 0.05956477622609479,
+        "teacher_kl": 1.15166849826431,
+        "utility_mse": 0.4328979341679556,
+        "rows": 30,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.591799626748595,
+            "teacher_entropy": 0.178969320191142,
+            "teacher_kl": 0.41283030655745295,
+            "utility_mse": 0.13248524304254125
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 0.5952946250797343,
+            "teacher_entropy": 0.003120632279954357,
+            "teacher_kl": 0.5921739927997799,
+            "utility_mse": 0.5540344252338946
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 3.363028020552865,
+            "teacher_entropy": 0.051304015935123536,
+            "teacher_kl": 3.3117240046177416,
+            "utility_mse": 0.9498771452532272
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.294810825580425,
+            "teacher_entropy": 0.004865136498159242,
+            "teacher_kl": 0.2899456890822657,
+            "utility_mse": 0.09519492314215926
+          }
+        }
+      },
+      "turn-128plus": {
+        "teacher_cross_entropy": 1.35602069893278,
+        "teacher_entropy": 0.08285355730630295,
+        "teacher_kl": 1.2731671416264772,
+        "utility_mse": 0.7706491849914315,
+        "rows": 28,
+        "components": 3,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.9598941608532957,
+            "teacher_entropy": 0.1844701108718031,
+            "teacher_kl": 0.7754240499814926,
+            "utility_mse": 0.3664128296959878
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 1.8813273802472814,
+            "teacher_entropy": 0.06057873406643942,
+            "teacher_kl": 1.8207486461808418,
+            "utility_mse": 0.8309315476546819
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 1.2268405556977635,
+            "teacher_entropy": 0.003511826980666337,
+            "teacher_kl": 1.223328728717097,
+            "utility_mse": 1.114603177623625
+          }
+        }
+      }
+    },
+    "reuse-scratch-seed1729": {
+      "pieces-01-08": {
+        "teacher_cross_entropy": 0.9486369787425782,
+        "teacher_entropy": 0.06911535196948777,
+        "teacher_kl": 0.8795216267730904,
+        "utility_mse": 0.6915580214055294,
+        "rows": 24,
+        "components": 3,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.7554723305515533,
+            "teacher_entropy": 0.2001849364992107,
+            "teacher_kl": 0.5552873940523426,
+            "utility_mse": 0.2403403965880011
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 0.44348819798388506,
+            "teacher_entropy": 0.0037006565338186096,
+            "teacher_kl": 0.43978754145006643,
+            "utility_mse": 0.306076658874085
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 1.6469504076922965,
+            "teacher_entropy": 0.00346046287543402,
+            "teacher_kl": 1.6434899448168625,
+            "utility_mse": 1.528257008754502
+          }
+        }
+      },
+      "pieces-09-12": {
+        "teacher_cross_entropy": 1.0806112969984947,
+        "teacher_entropy": 0.08151329877546969,
+        "teacher_kl": 0.9990979982230249,
+        "utility_mse": 0.7896900322749014,
+        "rows": 22,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 1.4376732243785109,
+            "teacher_entropy": 0.14578746317356894,
+            "teacher_kl": 1.291885761204942,
+            "utility_mse": 0.7534448357207119
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 0.36196035389595743,
+            "teacher_entropy": 0.022307966564611398,
+            "teacher_kl": 0.33965238733134606,
+            "utility_mse": 0.15849514360619962
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 0.9398386066988305,
+            "teacher_entropy": 0.1544275619952637,
+            "teacher_kl": 0.7854110447035667,
+            "utility_mse": 0.9506571242667616
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 1.5829730030206797,
+            "teacher_entropy": 0.0035302033684347007,
+            "teacher_kl": 1.579442799652245,
+            "utility_mse": 1.2961630255059327
+          }
+        }
+      },
+      "pieces-13-16": {
+        "teacher_cross_entropy": 0.9055155528880049,
+        "teacher_entropy": 0.10619119947583439,
+        "teacher_kl": 0.7993243534121706,
+        "utility_mse": 0.41048432243551514,
+        "rows": 56,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.43812840078892934,
+            "teacher_entropy": 0.12246137439163612,
+            "teacher_kl": 0.31566702639729327,
+            "utility_mse": 0.07452541791796369
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 1.4453260110381405,
+            "teacher_entropy": 0.21403053440386866,
+            "teacher_kl": 1.2312954766342719,
+            "utility_mse": 0.4908821420305041
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 0.9762717775132025,
+            "teacher_entropy": 0.040612064642328714,
+            "teacher_kl": 0.9356597128708739,
+            "utility_mse": 0.5937126398161796
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.7623360222117471,
+            "teacher_entropy": 0.04766082446550407,
+            "teacher_kl": 0.714675197746243,
+            "utility_mse": 0.4828170899774132
+          }
+        }
+      },
+      "turn-17-63": {
+        "teacher_cross_entropy": 0.7080177843607114,
+        "teacher_entropy": 0.07399297081092837,
+        "teacher_kl": 0.634024813549783,
+        "utility_mse": 0.28589737206256677,
+        "rows": 44,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.05970377810258537,
+            "teacher_entropy": 0.009445482792624369,
+            "teacher_kl": 0.050258295309961,
+            "utility_mse": 0.00042455228997432366
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 1.2395787860709893,
+            "teacher_entropy": 0.18201784114995406,
+            "teacher_kl": 1.057560944921035,
+            "utility_mse": 0.4293047124669831
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 1.1385265089798475,
+            "teacher_entropy": 0.03704808087806376,
+            "teacher_kl": 1.101478428101784,
+            "utility_mse": 0.6966146717341191
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.39426206428942334,
+            "teacher_entropy": 0.06746047842307129,
+            "teacher_kl": 0.32680158586635205,
+            "utility_mse": 0.017245551759190684
+          }
+        }
+      },
+      "turn-64-127": {
+        "teacher_cross_entropy": 0.7989211164528215,
+        "teacher_entropy": 0.05956477622609479,
+        "teacher_kl": 0.7393563402267267,
+        "utility_mse": 0.5254133273580656,
+        "rows": 30,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.6273407121321013,
+            "teacher_entropy": 0.178969320191142,
+            "teacher_kl": 0.4483713919409593,
+            "utility_mse": 0.11157585073195836
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 0.3288515464375179,
+            "teacher_entropy": 0.003120632279954357,
+            "teacher_kl": 0.32573091415756356,
+            "utility_mse": 0.143646749299109
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 0.48950758311326564,
+            "teacher_entropy": 0.051304015935123536,
+            "teacher_kl": 0.43820356717814213,
+            "utility_mse": 0.2850065440623613
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 1.7499846241284012,
+            "teacher_entropy": 0.004865136498159242,
+            "teacher_kl": 1.7451194876302418,
+            "utility_mse": 1.5614241653388334
+          }
+        }
+      },
+      "turn-128plus": {
+        "teacher_cross_entropy": 0.92115795673736,
+        "teacher_entropy": 0.08285355730630295,
+        "teacher_kl": 0.8383043994310571,
+        "utility_mse": 0.6933905834839896,
+        "rows": 28,
+        "components": 3,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.95255258876823,
+            "teacher_entropy": 0.1844701108718031,
+            "teacher_kl": 0.7680824778964269,
+            "utility_mse": 0.3885705678930064
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 0.6307902390083927,
+            "teacher_entropy": 0.06057873406643942,
+            "teacher_kl": 0.5702115049419533,
+            "utility_mse": 0.5493145703430197
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 1.1801310424354572,
+            "teacher_entropy": 0.003511826980666337,
+            "teacher_kl": 1.176619215454791,
+            "utility_mse": 1.142286612215943
+          }
+        }
+      }
+    },
+    "transfer-seed1729": {
+      "pieces-01-08": {
+        "teacher_cross_entropy": 0.5735999770826735,
+        "teacher_entropy": 0.06911535196948777,
+        "teacher_kl": 0.5044846251131858,
+        "utility_mse": 0.37249448740047786,
+        "rows": 24,
+        "components": 3,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.7209479130688926,
+            "teacher_entropy": 0.2001849364992107,
+            "teacher_kl": 0.520762976569682,
+            "utility_mse": 0.26476561192025183
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 0.6398869835499454,
+            "teacher_entropy": 0.0037006565338186096,
+            "teacher_kl": 0.6361863270161269,
+            "utility_mse": 0.5335743355255361
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.3599650346291826,
+            "teacher_entropy": 0.00346046287543402,
+            "teacher_kl": 0.35650457175374856,
+            "utility_mse": 0.31914351475564573
+          }
+        }
+      },
+      "pieces-09-12": {
+        "teacher_cross_entropy": 0.7921751699627033,
+        "teacher_entropy": 0.08151329877546969,
+        "teacher_kl": 0.7106618711872337,
+        "utility_mse": 0.4555646879846997,
+        "rows": 22,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.8860018975814253,
+            "teacher_entropy": 0.14578746317356894,
+            "teacher_kl": 0.7402144344078564,
+            "utility_mse": 0.5172225749546758
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 0.514939153752029,
+            "teacher_entropy": 0.022307966564611398,
+            "teacher_kl": 0.49263118718741766,
+            "utility_mse": 0.5034904945921591
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 1.6831655216473496,
+            "teacher_entropy": 0.1544275619952637,
+            "teacher_kl": 1.5287379596520858,
+            "utility_mse": 0.792032588880295
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.08459410687000946,
+            "teacher_entropy": 0.0035302033684347007,
+            "teacher_kl": 0.08106390350157476,
+            "utility_mse": 0.009513093511668791
+          }
+        }
+      },
+      "pieces-13-16": {
+        "teacher_cross_entropy": 1.1759465508556328,
+        "teacher_entropy": 0.10619119947583439,
+        "teacher_kl": 1.0697553513797984,
+        "utility_mse": 0.3402236910583205,
+        "rows": 56,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.6144184375607292,
+            "teacher_entropy": 0.12246137439163612,
+            "teacher_kl": 0.4919570631690931,
+            "utility_mse": 0.11955819182381536
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 1.8728749604380146,
+            "teacher_entropy": 0.21403053440386866,
+            "teacher_kl": 1.658844426034146,
+            "utility_mse": 0.480408851623219
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 1.3370340262652214,
+            "teacher_entropy": 0.040612064642328714,
+            "teacher_kl": 1.2964219616228927,
+            "utility_mse": 0.555848237921552
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.8794587791585661,
+            "teacher_entropy": 0.04766082446550407,
+            "teacher_kl": 0.831797954693062,
+            "utility_mse": 0.20507948286469574
+          }
+        }
+      },
+      "turn-17-63": {
+        "teacher_cross_entropy": 1.0788111799578635,
+        "teacher_entropy": 0.07399297081092837,
+        "teacher_kl": 1.004818209146935,
+        "utility_mse": 0.34831793919695697,
+        "rows": 44,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.36979010933895934,
+            "teacher_entropy": 0.009445482792624369,
+            "teacher_kl": 0.360344626546335,
+            "utility_mse": 0.06935217485436618
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 1.707493527326152,
+            "teacher_entropy": 0.18201784114995406,
+            "teacher_kl": 1.525475686176198,
+            "utility_mse": 0.6181819268549931
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 1.1540414110440227,
+            "teacher_entropy": 0.03704808087806376,
+            "teacher_kl": 1.1169933301659587,
+            "utility_mse": 0.4900155006219612
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 1.0839196721223199,
+            "teacher_entropy": 0.06746047842307129,
+            "teacher_kl": 1.0164591936992486,
+            "utility_mse": 0.21572215445650747
+          }
+        }
+      },
+      "turn-64-127": {
+        "teacher_cross_entropy": 0.7531158580031627,
+        "teacher_entropy": 0.05956477622609479,
+        "teacher_kl": 0.6935510817770679,
+        "utility_mse": 0.26524452978210555,
+        "rows": 30,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.7367326016716144,
+            "teacher_entropy": 0.178969320191142,
+            "teacher_kl": 0.5577632814804724,
+            "utility_mse": 0.14466120030853996
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 0.19310361367525714,
+            "teacher_entropy": 0.003120632279954357,
+            "teacher_kl": 0.18998298139530279,
+            "utility_mse": 0.09998520174977764
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 1.8860118719288168,
+            "teacher_entropy": 0.051304015935123536,
+            "teacher_kl": 1.8347078559936933,
+            "utility_mse": 0.7533464498203241
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.19661534473696243,
+            "teacher_entropy": 0.004865136498159242,
+            "teacher_kl": 0.1917502082388032,
+            "utility_mse": 0.06298526724978054
+          }
+        }
+      },
+      "turn-128plus": {
+        "teacher_cross_entropy": 0.8256632033959955,
+        "teacher_entropy": 0.08285355730630295,
+        "teacher_kl": 0.7428096460896926,
+        "utility_mse": 0.541156525863458,
+        "rows": 28,
+        "components": 3,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.7686301752614019,
+            "teacher_entropy": 0.1844701108718031,
+            "teacher_kl": 0.5841600643895988,
+            "utility_mse": 0.33769762346352994
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 1.0335769979263243,
+            "teacher_entropy": 0.06057873406643942,
+            "teacher_kl": 0.9729982638598849,
+            "utility_mse": 0.6311057518858225
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.6747824370002604,
+            "teacher_entropy": 0.003511826980666337,
+            "teacher_kl": 0.671270610019594,
+            "utility_mse": 0.6546662022410212
+          }
+        }
+      }
+    },
+    "source-seed1730": {
+      "pieces-01-08": {
+        "teacher_cross_entropy": 0.872159103648904,
+        "teacher_entropy": 0.06911535196948777,
+        "teacher_kl": 0.8030437516794163,
+        "utility_mse": 0.49676203219371384,
+        "rows": 24,
+        "components": 3,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.7775319372673828,
+            "teacher_entropy": 0.2001849364992107,
+            "teacher_kl": 0.5773470007681721,
+            "utility_mse": 0.24302841452150906
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 1.318386938099124,
+            "teacher_entropy": 0.0037006565338186096,
+            "teacher_kl": 1.3146862815653055,
+            "utility_mse": 0.7278005614044413
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.5205584355802054,
+            "teacher_entropy": 0.00346046287543402,
+            "teacher_kl": 0.5170979727047714,
+            "utility_mse": 0.5194571206551911
+          }
+        }
+      },
+      "pieces-09-12": {
+        "teacher_cross_entropy": 1.0813310708518435,
+        "teacher_entropy": 0.08151329877546969,
+        "teacher_kl": 0.9998177720763739,
+        "utility_mse": 0.4657669077251753,
+        "rows": 22,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.9677014786463602,
+            "teacher_entropy": 0.14578746317356894,
+            "teacher_kl": 0.8219140154727913,
+            "utility_mse": 0.39473427904842623
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 0.6630260714674476,
+            "teacher_entropy": 0.022307966564611398,
+            "teacher_kl": 0.6407181049028362,
+            "utility_mse": 0.5228202389123479
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 2.413802898357597,
+            "teacher_entropy": 0.1544275619952637,
+            "teacher_kl": 2.2593753363623335,
+            "utility_mse": 0.870394552812736
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.2807938349359695,
+            "teacher_entropy": 0.0035302033684347007,
+            "teacher_kl": 0.27726363156753475,
+            "utility_mse": 0.07511856012719116
+          }
+        }
+      },
+      "pieces-13-16": {
+        "teacher_cross_entropy": 1.0137798614279672,
+        "teacher_entropy": 0.10619119947583439,
+        "teacher_kl": 0.9075886619521328,
+        "utility_mse": 0.3440834437938678,
+        "rows": 56,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.5841149926448439,
+            "teacher_entropy": 0.12246137439163612,
+            "teacher_kl": 0.4616536182532078,
+            "utility_mse": 0.1954350651702882
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 1.370789777860674,
+            "teacher_entropy": 0.21403053440386866,
+            "teacher_kl": 1.1567592434568053,
+            "utility_mse": 0.4523476787110896
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 1.3528498369318651,
+            "teacher_entropy": 0.040612064642328714,
+            "teacher_kl": 1.3122377722895364,
+            "utility_mse": 0.4953942676703359
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.747364838274486,
+            "teacher_entropy": 0.04766082446550407,
+            "teacher_kl": 0.6997040138089818,
+            "utility_mse": 0.23315676362375745
+          }
+        }
+      },
+      "turn-17-63": {
+        "teacher_cross_entropy": 0.7565405019132926,
+        "teacher_entropy": 0.07399297081092837,
+        "teacher_kl": 0.6825475311023642,
+        "utility_mse": 0.2546732891128835,
+        "rows": 44,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.30379293891355713,
+            "teacher_entropy": 0.009445482792624369,
+            "teacher_kl": 0.29434745612093277,
+            "utility_mse": 0.03240305199077838
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 1.3665081605170624,
+            "teacher_entropy": 0.18201784114995406,
+            "teacher_kl": 1.1844903193671084,
+            "utility_mse": 0.5866988639847363
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 1.000688971810258,
+            "teacher_entropy": 0.03704808087806376,
+            "teacher_kl": 0.9636408909321943,
+            "utility_mse": 0.37912741214536994
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.3551719364122929,
+            "teacher_entropy": 0.06746047842307129,
+            "teacher_kl": 0.2877114579892216,
+            "utility_mse": 0.020463828330649483
+          }
+        }
+      },
+      "turn-64-127": {
+        "teacher_cross_entropy": 0.9930710403005982,
+        "teacher_entropy": 0.05956477622609479,
+        "teacher_kl": 0.9335062640745035,
+        "utility_mse": 0.37738346413253543,
+        "rows": 30,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.7242760195104873,
+            "teacher_entropy": 0.178969320191142,
+            "teacher_kl": 0.5453066993193453,
+            "utility_mse": 0.27695107176004313
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 0.24705296863401355,
+            "teacher_entropy": 0.003120632279954357,
+            "teacher_kl": 0.2439323363540592,
+            "utility_mse": 0.1584060775990295
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 2.4093324322966843,
+            "teacher_entropy": 0.051304015935123536,
+            "teacher_kl": 2.358028416361561,
+            "utility_mse": 0.8441948342452341
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.591622740761208,
+            "teacher_entropy": 0.004865136498159242,
+            "teacher_kl": 0.5867576042630488,
+            "utility_mse": 0.22998187292583497
+          }
+        }
+      },
+      "turn-128plus": {
+        "teacher_cross_entropy": 1.180357328862705,
+        "teacher_entropy": 0.08285355730630295,
+        "teacher_kl": 1.0975037715564018,
+        "utility_mse": 0.7115387112482622,
+        "rows": 28,
+        "components": 3,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.8324698047768652,
+            "teacher_entropy": 0.1844701108718031,
+            "teacher_kl": 0.6479996939050621,
+            "utility_mse": 0.28685455316261843
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 1.7317514514042085,
+            "teacher_entropy": 0.06057873406643942,
+            "teacher_kl": 1.6711727173377688,
+            "utility_mse": 0.7816096147660619
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.9768507304070412,
+            "teacher_entropy": 0.003511826980666337,
+            "teacher_kl": 0.9733389034263749,
+            "utility_mse": 1.0661519658161063
+          }
+        }
+      }
+    },
+    "reuse-scratch-seed1730": {
+      "pieces-01-08": {
+        "teacher_cross_entropy": 0.9193282728694115,
+        "teacher_entropy": 0.06911535196948777,
+        "teacher_kl": 0.8502129208999237,
+        "utility_mse": 0.6510275968523588,
+        "rows": 24,
+        "components": 3,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.8236668360557517,
+            "teacher_entropy": 0.2001849364992107,
+            "teacher_kl": 0.6234818995565411,
+            "utility_mse": 0.2905895152546663
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 0.3895228190895506,
+            "teacher_entropy": 0.0037006565338186096,
+            "teacher_kl": 0.385822162555732,
+            "utility_mse": 0.28246679833561245
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 1.5447951634629322,
+            "teacher_entropy": 0.00346046287543402,
+            "teacher_kl": 1.5413347005874982,
+            "utility_mse": 1.3800264769667976
+          }
+        }
+      },
+      "pieces-09-12": {
+        "teacher_cross_entropy": 1.0514053849528833,
+        "teacher_entropy": 0.08151329877546969,
+        "teacher_kl": 0.9698920861774135,
+        "utility_mse": 0.7495187536114358,
+        "rows": 22,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 1.3299685205511576,
+            "teacher_entropy": 0.14578746317356894,
+            "teacher_kl": 1.1841810573775886,
+            "utility_mse": 0.6843993136453793
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 0.4120967801386146,
+            "teacher_entropy": 0.022307966564611398,
+            "teacher_kl": 0.38978881357400325,
+            "utility_mse": 0.193698970082883
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 0.9272306757823299,
+            "teacher_entropy": 0.1544275619952637,
+            "teacher_kl": 0.7728031137870661,
+            "utility_mse": 0.9351958747690444
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 1.536325563339431,
+            "teacher_entropy": 0.0035302033684347007,
+            "teacher_kl": 1.5327953599709963,
+            "utility_mse": 1.1847808559484367
+          }
+        }
+      },
+      "pieces-13-16": {
+        "teacher_cross_entropy": 0.9456576905677868,
+        "teacher_entropy": 0.10619119947583439,
+        "teacher_kl": 0.8394664910919524,
+        "utility_mse": 0.43256319744377714,
+        "rows": 56,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.47610967830340234,
+            "teacher_entropy": 0.12246137439163612,
+            "teacher_kl": 0.35364830391176616,
+            "utility_mse": 0.08292379118505078
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 1.5509147167252328,
+            "teacher_entropy": 0.21403053440386866,
+            "teacher_kl": 1.3368841823213642,
+            "utility_mse": 0.5342551108765566
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 0.9824318155817423,
+            "teacher_entropy": 0.040612064642328714,
+            "teacher_kl": 0.9418197509394136,
+            "utility_mse": 0.6247697970783793
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.7731745516607696,
+            "teacher_entropy": 0.04766082446550407,
+            "teacher_kl": 0.7255137271952655,
+            "utility_mse": 0.4883040906351217
+          }
+        }
+      },
+      "turn-17-63": {
+        "teacher_cross_entropy": 0.7338310868304546,
+        "teacher_entropy": 0.07399297081092837,
+        "teacher_kl": 0.6598381160195262,
+        "utility_mse": 0.3079204833163702,
+        "rows": 44,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.06080517628856919,
+            "teacher_entropy": 0.009445482792624369,
+            "teacher_kl": 0.051359693495944825,
+            "utility_mse": 0.0006607695989277767
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 1.3328853068733364,
+            "teacher_entropy": 0.18201784114995406,
+            "teacher_kl": 1.1508674657233824,
+            "utility_mse": 0.47058129883247635
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 1.1630989531465104,
+            "teacher_entropy": 0.03704808087806376,
+            "teacher_kl": 1.1260508722684466,
+            "utility_mse": 0.7421401829681226
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.3785349110134026,
+            "teacher_entropy": 0.06746047842307129,
+            "teacher_kl": 0.31107443259033124,
+            "utility_mse": 0.01829968186595391
+          }
+        }
+      },
+      "turn-64-127": {
+        "teacher_cross_entropy": 0.7962269961510688,
+        "teacher_entropy": 0.05956477622609479,
+        "teacher_kl": 0.736662219924974,
+        "utility_mse": 0.5015798574046358,
+        "rows": 30,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.6837619293108189,
+            "teacher_entropy": 0.178969320191142,
+            "teacher_kl": 0.5047926091196768,
+            "utility_mse": 0.1240553019781123
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 0.38259927266762284,
+            "teacher_entropy": 0.003120632279954357,
+            "teacher_kl": 0.3794786403876685,
+            "utility_mse": 0.18025225458393007
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 0.4404304028874368,
+            "teacher_entropy": 0.051304015935123536,
+            "teacher_kl": 0.3891263869523133,
+            "utility_mse": 0.2726586394091488
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 1.678116379738397,
+            "teacher_entropy": 0.004865136498159242,
+            "teacher_kl": 1.6732512432402376,
+            "utility_mse": 1.4293532336473522
+          }
+        }
+      },
+      "turn-128plus": {
+        "teacher_cross_entropy": 0.9146561106182302,
+        "teacher_entropy": 0.08285355730630295,
+        "teacher_kl": 0.8318025533119272,
+        "utility_mse": 0.6837700092570754,
+        "rows": 28,
+        "components": 3,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.9699317671322023,
+            "teacher_entropy": 0.1844701108718031,
+            "teacher_kl": 0.7854616562603991,
+            "utility_mse": 0.40435679034531674
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 0.5924314442566372,
+            "teacher_entropy": 0.06057873406643942,
+            "teacher_kl": 0.5318527101901978,
+            "utility_mse": 0.5287796573670963
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 1.181605120465851,
+            "teacher_entropy": 0.003511826980666337,
+            "teacher_kl": 1.1780932934851847,
+            "utility_mse": 1.118173580058813
+          }
+        }
+      }
+    },
+    "transfer-seed1730": {
+      "pieces-01-08": {
+        "teacher_cross_entropy": 0.6163997342455502,
+        "teacher_entropy": 0.06911535196948777,
+        "teacher_kl": 0.5472843822760625,
+        "utility_mse": 0.3838744977749664,
+        "rows": 24,
+        "components": 3,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.6361476870117975,
+            "teacher_entropy": 0.2001849364992107,
+            "teacher_kl": 0.43596275051258676,
+            "utility_mse": 0.21199776208010046
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 0.7489747589758654,
+            "teacher_entropy": 0.0037006565338186096,
+            "teacher_kl": 0.7452741024420468,
+            "utility_mse": 0.5351300101100324
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.46407675674898774,
+            "teacher_entropy": 0.00346046287543402,
+            "teacher_kl": 0.46061629387355374,
+            "utility_mse": 0.4044957211347664
+          }
+        }
+      },
+      "pieces-09-12": {
+        "teacher_cross_entropy": 0.7989281915523139,
+        "teacher_entropy": 0.08151329877546969,
+        "teacher_kl": 0.7174148927768441,
+        "utility_mse": 0.3559797077189609,
+        "rows": 22,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.9525347592371817,
+            "teacher_entropy": 0.14578746317356894,
+            "teacher_kl": 0.8067472960636127,
+            "utility_mse": 0.39133328974193254
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 0.46053989171849286,
+            "teacher_entropy": 0.022307966564611398,
+            "teacher_kl": 0.4382319251538815,
+            "utility_mse": 0.28881469293916273
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 1.5878146598981722,
+            "teacher_entropy": 0.1544275619952637,
+            "teacher_kl": 1.4333870979029084,
+            "utility_mse": 0.710626443455917
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.19482345535540874,
+            "teacher_entropy": 0.0035302033684347007,
+            "teacher_kl": 0.19129325198697403,
+            "utility_mse": 0.03314440473883136
+          }
+        }
+      },
+      "pieces-13-16": {
+        "teacher_cross_entropy": 0.9444025146946081,
+        "teacher_entropy": 0.10619119947583439,
+        "teacher_kl": 0.8382113152187737,
+        "utility_mse": 0.34338436950651285,
+        "rows": 56,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.5793883179845569,
+            "teacher_entropy": 0.12246137439163612,
+            "teacher_kl": 0.4569269435929208,
+            "utility_mse": 0.2115664514093903
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 1.3586801127505244,
+            "teacher_entropy": 0.21403053440386866,
+            "teacher_kl": 1.1446495783466557,
+            "utility_mse": 0.415578097655096
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 0.9955610957776929,
+            "teacher_entropy": 0.040612064642328714,
+            "teacher_kl": 0.9549490311353643,
+            "utility_mse": 0.4341760046909543
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.8439805322656582,
+            "teacher_entropy": 0.04766082446550407,
+            "teacher_kl": 0.796319707800154,
+            "utility_mse": 0.3122169242706107
+          }
+        }
+      },
+      "turn-17-63": {
+        "teacher_cross_entropy": 0.7073665766568878,
+        "teacher_entropy": 0.07399297081092837,
+        "teacher_kl": 0.6333736058459595,
+        "utility_mse": 0.22855925295426666,
+        "rows": 44,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.12423379850328753,
+            "teacher_entropy": 0.009445482792624369,
+            "teacher_kl": 0.11478831571066314,
+            "utility_mse": 0.002690345175664673
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 1.2780524356916738,
+            "teacher_entropy": 0.18201784114995406,
+            "teacher_kl": 1.0960345945417198,
+            "utility_mse": 0.45366992596938666
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 0.8010885845325205,
+            "teacher_entropy": 0.03704808087806376,
+            "teacher_kl": 0.7640405036544567,
+            "utility_mse": 0.36443162483277347
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.6260914879000695,
+            "teacher_entropy": 0.06746047842307129,
+            "teacher_kl": 0.5586310094769983,
+            "utility_mse": 0.09344511583924187
+          }
+        }
+      },
+      "turn-64-127": {
+        "teacher_cross_entropy": 0.7588350186127785,
+        "teacher_entropy": 0.05956477622609479,
+        "teacher_kl": 0.6992702423866837,
+        "utility_mse": 0.3260235914572193,
+        "rows": 30,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.8069655777251914,
+            "teacher_entropy": 0.178969320191142,
+            "teacher_kl": 0.6279962575340494,
+            "utility_mse": 0.31600450452625306
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 0.16053877915014292,
+            "teacher_entropy": 0.003120632279954357,
+            "teacher_kl": 0.15741814687018857,
+            "utility_mse": 0.0965586042801407
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 1.5789786295132093,
+            "teacher_entropy": 0.051304015935123536,
+            "teacher_kl": 1.5276746135780856,
+            "utility_mse": 0.6434091442654961
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.4888570880625704,
+            "teacher_entropy": 0.004865136498159242,
+            "teacher_kl": 0.4839919515644111,
+            "utility_mse": 0.24812211275698748
+          }
+        }
+      },
+      "turn-128plus": {
+        "teacher_cross_entropy": 0.8838218987269834,
+        "teacher_entropy": 0.08285355730630295,
+        "teacher_kl": 0.8009683414206806,
+        "utility_mse": 0.5608887847053655,
+        "rows": 28,
+        "components": 3,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.7275483967657975,
+            "teacher_entropy": 0.1844701108718031,
+            "teacher_kl": 0.5430782858939944,
+            "utility_mse": 0.26380580340462967
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 1.065518117814472,
+            "teacher_entropy": 0.06057873406643942,
+            "teacher_kl": 1.0049393837480325,
+            "utility_mse": 0.6013550792971587
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.858399181600681,
+            "teacher_entropy": 0.003511826980666337,
+            "teacher_kl": 0.8548873546200146,
+            "utility_mse": 0.8175054714143081
+          }
+        }
+      }
+    },
+    "source-seed1731": {
+      "pieces-01-08": {
+        "teacher_cross_entropy": 1.0514322457576057,
+        "teacher_entropy": 0.06911535196948777,
+        "teacher_kl": 0.9823168937881182,
+        "utility_mse": 0.5192779551036749,
+        "rows": 24,
+        "components": 3,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 1.1054456431261463,
+            "teacher_entropy": 0.2001849364992107,
+            "teacher_kl": 0.9052607066269356,
+            "utility_mse": 0.4385365694763843
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 1.3765253100132329,
+            "teacher_entropy": 0.0037006565338186096,
+            "teacher_kl": 1.3728246534794142,
+            "utility_mse": 0.7093913776613241
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.6723257841334385,
+            "teacher_entropy": 0.00346046287543402,
+            "teacher_kl": 0.6688653212580045,
+            "utility_mse": 0.4099059181733165
+          }
+        }
+      },
+      "pieces-09-12": {
+        "teacher_cross_entropy": 1.669240250623171,
+        "teacher_entropy": 0.08151329877546969,
+        "teacher_kl": 1.587726951847701,
+        "utility_mse": 0.712851109742159,
+        "rows": 22,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 2.1758340731106394,
+            "teacher_entropy": 0.14578746317356894,
+            "teacher_kl": 2.0300466099370706,
+            "utility_mse": 0.7119025181245306
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 1.40769018891715,
+            "teacher_entropy": 0.022307966564611398,
+            "teacher_kl": 1.3853822223525385,
+            "utility_mse": 1.169132092396286
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 2.7739088059098918,
+            "teacher_entropy": 0.1544275619952637,
+            "teacher_kl": 2.619481243914628,
+            "utility_mse": 0.8885025563219756
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.3195279345550023,
+            "teacher_entropy": 0.0035302033684347007,
+            "teacher_kl": 0.31599773118656754,
+            "utility_mse": 0.08186727212584367
+          }
+        }
+      },
+      "pieces-13-16": {
+        "teacher_cross_entropy": 1.0583584551674212,
+        "teacher_entropy": 0.10619119947583439,
+        "teacher_kl": 0.9521672556915869,
+        "utility_mse": 0.34218503141215595,
+        "rows": 56,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.5031043045062822,
+            "teacher_entropy": 0.12246137439163612,
+            "teacher_kl": 0.38064293011464606,
+            "utility_mse": 0.0769600635778407
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 1.5277233346833021,
+            "teacher_entropy": 0.21403053440386866,
+            "teacher_kl": 1.3136928002794335,
+            "utility_mse": 0.5829694469746773
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 1.5078839455079631,
+            "teacher_entropy": 0.040612064642328714,
+            "teacher_kl": 1.4672718808656344,
+            "utility_mse": 0.5399698683473532
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.6947222359721376,
+            "teacher_entropy": 0.04766082446550407,
+            "teacher_kl": 0.6470614115066334,
+            "utility_mse": 0.16884074674875257
+          }
+        }
+      },
+      "turn-17-63": {
+        "teacher_cross_entropy": 0.9554853835569166,
+        "teacher_entropy": 0.07399297081092837,
+        "teacher_kl": 0.8814924127459882,
+        "utility_mse": 0.32522403291303914,
+        "rows": 44,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.539019129301949,
+            "teacher_entropy": 0.009445482792624369,
+            "teacher_kl": 0.5295736465093246,
+            "utility_mse": 0.10177321334444875
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 1.598604298265362,
+            "teacher_entropy": 0.18201784114995406,
+            "teacher_kl": 1.416586457115408,
+            "utility_mse": 0.7331062353919388
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 1.1312390437864235,
+            "teacher_entropy": 0.03704808087806376,
+            "teacher_kl": 1.0941909629083597,
+            "utility_mse": 0.4178944854645225
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.5530790628739318,
+            "teacher_entropy": 0.06746047842307129,
+            "teacher_kl": 0.4856185844508606,
+            "utility_mse": 0.04812219745124665
+          }
+        }
+      },
+      "turn-64-127": {
+        "teacher_cross_entropy": 1.1843436187028418,
+        "teacher_entropy": 0.05956477622609479,
+        "teacher_kl": 1.124778842476747,
+        "utility_mse": 0.5547604727097717,
+        "rows": 30,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.48514689210844875,
+            "teacher_entropy": 0.178969320191142,
+            "teacher_kl": 0.30617757191730677,
+            "utility_mse": 0.06455348869453668
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 1.1201520291132412,
+            "teacher_entropy": 0.003120632279954357,
+            "teacher_kl": 1.1170313968332866,
+            "utility_mse": 1.069422215629802
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 2.637818650672581,
+            "teacher_entropy": 0.051304015935123536,
+            "teacher_kl": 2.5865146347374575,
+            "utility_mse": 0.9061960169958447
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.49425690291709645,
+            "teacher_entropy": 0.004865136498159242,
+            "teacher_kl": 0.4893917664189372,
+            "utility_mse": 0.17887016951890336
+          }
+        }
+      },
+      "turn-128plus": {
+        "teacher_cross_entropy": 1.4821284119183105,
+        "teacher_entropy": 0.08285355730630295,
+        "teacher_kl": 1.3992748546120073,
+        "utility_mse": 0.6898243552066073,
+        "rows": 28,
+        "components": 3,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 1.4146689673438888,
+            "teacher_entropy": 0.1844701108718031,
+            "teacher_kl": 1.2301988564720858,
+            "utility_mse": 0.5175089546414043
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 1.9038398367666893,
+            "teacher_entropy": 0.06057873406643942,
+            "teacher_kl": 1.84326110270025,
+            "utility_mse": 0.7769805016842117
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 1.127876431644353,
+            "teacher_entropy": 0.003511826980666337,
+            "teacher_kl": 1.1243646046636866,
+            "utility_mse": 0.7749836092942058
+          }
+        }
+      }
+    },
+    "reuse-scratch-seed1731": {
+      "pieces-01-08": {
+        "teacher_cross_entropy": 0.9394100044836113,
+        "teacher_entropy": 0.06911535196948777,
+        "teacher_kl": 0.8702946525141235,
+        "utility_mse": 0.6751733835633078,
+        "rows": 24,
+        "components": 3,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.8156017389739935,
+            "teacher_entropy": 0.2001849364992107,
+            "teacher_kl": 0.6154168024747827,
+            "utility_mse": 0.24759701769989773
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 0.3900392269069699,
+            "teacher_entropy": 0.0037006565338186096,
+            "teacher_kl": 0.38633857037315134,
+            "utility_mse": 0.27927543603508687
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 1.6125890475698705,
+            "teacher_entropy": 0.00346046287543402,
+            "teacher_kl": 1.6091285846944365,
+            "utility_mse": 1.4986476969549387
+          }
+        }
+      },
+      "pieces-09-12": {
+        "teacher_cross_entropy": 1.0156169285760785,
+        "teacher_entropy": 0.08151329877546969,
+        "teacher_kl": 0.9341036298006088,
+        "utility_mse": 0.7538398368342623,
+        "rows": 22,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 1.3165467992455289,
+            "teacher_entropy": 0.14578746317356894,
+            "teacher_kl": 1.17075933607196,
+            "utility_mse": 0.6841746301709414
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 0.34526678587930315,
+            "teacher_entropy": 0.022307966564611398,
+            "teacher_kl": 0.3229588193146918,
+            "utility_mse": 0.14008676357116626
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 1.0042730497788772,
+            "teacher_entropy": 0.1544275619952637,
+            "teacher_kl": 0.8498454877836136,
+            "utility_mse": 1.0133145442756915
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 1.3963810794006046,
+            "teacher_entropy": 0.0035302033684347007,
+            "teacher_kl": 1.39285087603217,
+            "utility_mse": 1.1777834093192499
+          }
+        }
+      },
+      "pieces-13-16": {
+        "teacher_cross_entropy": 0.9138528550850177,
+        "teacher_entropy": 0.10619119947583439,
+        "teacher_kl": 0.8076616556091833,
+        "utility_mse": 0.4190406931779386,
+        "rows": 56,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.48448657873444806,
+            "teacher_entropy": 0.12246137439163612,
+            "teacher_kl": 0.36202520434281193,
+            "utility_mse": 0.08122684092969965
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 1.4577494908842887,
+            "teacher_entropy": 0.21403053440386866,
+            "teacher_kl": 1.24371895648042,
+            "utility_mse": 0.5144262952363955
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 0.9400897359025191,
+            "teacher_entropy": 0.040612064642328714,
+            "teacher_kl": 0.8994776712601904,
+            "utility_mse": 0.600474564099674
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.7730856148188149,
+            "teacher_entropy": 0.04766082446550407,
+            "teacher_kl": 0.7254247903533108,
+            "utility_mse": 0.48003507244598503
+          }
+        }
+      },
+      "turn-17-63": {
+        "teacher_cross_entropy": 0.7164876968612924,
+        "teacher_entropy": 0.07399297081092837,
+        "teacher_kl": 0.6424947260503641,
+        "utility_mse": 0.29713004254517694,
+        "rows": 44,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.07115831905504555,
+            "teacher_entropy": 0.009445482792624369,
+            "teacher_kl": 0.06171283626242119,
+            "utility_mse": 0.0006757690854478046
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 1.2442860285053463,
+            "teacher_entropy": 0.18201784114995406,
+            "teacher_kl": 1.0622681873553923,
+            "utility_mse": 0.4435331180759864
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 1.1123592189897462,
+            "teacher_entropy": 0.03704808087806376,
+            "teacher_kl": 1.0753111381116824,
+            "utility_mse": 0.7200087242183087
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.43814722089503155,
+            "teacher_entropy": 0.06746047842307129,
+            "teacher_kl": 0.37068674247196026,
+            "utility_mse": 0.02430255880096473
+          }
+        }
+      },
+      "turn-64-127": {
+        "teacher_cross_entropy": 0.7708557582293438,
+        "teacher_entropy": 0.05956477622609479,
+        "teacher_kl": 0.7112909820032489,
+        "utility_mse": 0.49690739428443853,
+        "rows": 30,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.6911507085741494,
+            "teacher_entropy": 0.178969320191142,
+            "teacher_kl": 0.5121813883830074,
+            "utility_mse": 0.12150237685182555
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 0.3178938203579254,
+            "teacher_entropy": 0.003120632279954357,
+            "teacher_kl": 0.31477318807797106,
+            "utility_mse": 0.12804212971469137
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 0.4232812866408369,
+            "teacher_entropy": 0.051304015935123536,
+            "teacher_kl": 0.37197727070571335,
+            "utility_mse": 0.24187208374376928
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 1.6510972173444634,
+            "teacher_entropy": 0.004865136498159242,
+            "teacher_kl": 1.646232080846304,
+            "utility_mse": 1.4962129868274678
+          }
+        }
+      },
+      "turn-128plus": {
+        "teacher_cross_entropy": 0.9201533350927718,
+        "teacher_entropy": 0.08285355730630295,
+        "teacher_kl": 0.8372997777864688,
+        "utility_mse": 0.6908445553458309,
+        "rows": 28,
+        "components": 3,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.9603192008302149,
+            "teacher_entropy": 0.1844701108718031,
+            "teacher_kl": 0.7758490899584118,
+            "utility_mse": 0.3737194390804215
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 0.62182557516052,
+            "teacher_entropy": 0.06057873406643942,
+            "teacher_kl": 0.5612468410940805,
+            "utility_mse": 0.5562713259372019
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 1.1783152292875803,
+            "teacher_entropy": 0.003511826980666337,
+            "teacher_kl": 1.1748034023069138,
+            "utility_mse": 1.1425429010198693
+          }
+        }
+      }
+    },
+    "transfer-seed1731": {
+      "pieces-01-08": {
+        "teacher_cross_entropy": 0.5518666434955605,
+        "teacher_entropy": 0.06911535196948777,
+        "teacher_kl": 0.4827512915260727,
+        "utility_mse": 0.326297138283408,
+        "rows": 24,
+        "components": 3,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.7187574740054684,
+            "teacher_entropy": 0.2001849364992107,
+            "teacher_kl": 0.5185725375062578,
+            "utility_mse": 0.3077048801137403
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 0.47243793869853173,
+            "teacher_entropy": 0.0037006565338186096,
+            "teacher_kl": 0.46873728216471316,
+            "utility_mse": 0.320784731013934
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.4644045177826811,
+            "teacher_entropy": 0.00346046287543402,
+            "teacher_kl": 0.4609440549072471,
+            "utility_mse": 0.3504018037225497
+          }
+        }
+      },
+      "pieces-09-12": {
+        "teacher_cross_entropy": 1.001637486824516,
+        "teacher_entropy": 0.08151329877546969,
+        "teacher_kl": 0.9201241880490462,
+        "utility_mse": 0.472703399173682,
+        "rows": 22,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 1.523975692429879,
+            "teacher_entropy": 0.14578746317356894,
+            "teacher_kl": 1.3781882292563101,
+            "utility_mse": 0.6067318382336347
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 0.546808721824415,
+            "teacher_entropy": 0.022307966564611398,
+            "teacher_kl": 0.5245007552598036,
+            "utility_mse": 0.4706551846320025
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 1.6960551219159903,
+            "teacher_entropy": 0.1544275619952637,
+            "teacher_kl": 1.5416275599207265,
+            "utility_mse": 0.7559155987019477
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.2397104111277792,
+            "teacher_entropy": 0.0035302033684347007,
+            "teacher_kl": 0.23618020775934448,
+            "utility_mse": 0.05751097512714299
+          }
+        }
+      },
+      "pieces-13-16": {
+        "teacher_cross_entropy": 0.8648979080839216,
+        "teacher_entropy": 0.10619119947583439,
+        "teacher_kl": 0.7587067086080873,
+        "utility_mse": 0.25430427180240595,
+        "rows": 56,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.5646408107969729,
+            "teacher_entropy": 0.12246137439163612,
+            "teacher_kl": 0.44217943640533686,
+            "utility_mse": 0.08788666296086514
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 1.3913240041811579,
+            "teacher_entropy": 0.21403053440386866,
+            "teacher_kl": 1.1772934697772892,
+            "utility_mse": 0.4327188138011055
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 0.7087602328336958,
+            "teacher_entropy": 0.040612064642328714,
+            "teacher_kl": 0.668148168191367,
+            "utility_mse": 0.30885584611693384
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.7948665845238602,
+            "teacher_entropy": 0.04766082446550407,
+            "teacher_kl": 0.747205760058356,
+            "utility_mse": 0.18775576433071922
+          }
+        }
+      },
+      "turn-17-63": {
+        "teacher_cross_entropy": 0.7553400487614826,
+        "teacher_entropy": 0.07399297081092837,
+        "teacher_kl": 0.6813470779505543,
+        "utility_mse": 0.22388843110912857,
+        "rows": 44,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.2702095203333161,
+            "teacher_entropy": 0.009445482792624369,
+            "teacher_kl": 0.2607640375406917,
+            "utility_mse": 0.02556185171229515
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 1.2978029414973644,
+            "teacher_entropy": 0.18201784114995406,
+            "teacher_kl": 1.1157851003474104,
+            "utility_mse": 0.5252661806698834
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 0.6673980670786454,
+            "teacher_entropy": 0.03704808087806376,
+            "teacher_kl": 0.6303499862005817,
+            "utility_mse": 0.2860265839991906
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.7859496661366048,
+            "teacher_entropy": 0.06746047842307129,
+            "teacher_kl": 0.7184891877135334,
+            "utility_mse": 0.05869910805514512
+          }
+        }
+      },
+      "turn-64-127": {
+        "teacher_cross_entropy": 0.558918192358681,
+        "teacher_entropy": 0.05956477622609479,
+        "teacher_kl": 0.49935341613258616,
+        "utility_mse": 0.21963804075910606,
+        "rows": 30,
+        "components": 4,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.7118564560288013,
+            "teacher_entropy": 0.178969320191142,
+            "teacher_kl": 0.5328871358376593,
+            "utility_mse": 0.11904906858515012
+          },
+          "p1-g4": {
+            "teacher_cross_entropy": 0.3183784376197027,
+            "teacher_entropy": 0.003120632279954357,
+            "teacher_kl": 0.31525780533974834,
+            "utility_mse": 0.21320035826049213
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 0.8328467300988466,
+            "teacher_entropy": 0.051304015935123536,
+            "teacher_kl": 0.781542714163723,
+            "utility_mse": 0.3773436324701632
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.3725911456873732,
+            "teacher_entropy": 0.004865136498159242,
+            "teacher_kl": 0.367726009189214,
+            "utility_mse": 0.1689591037206188
+          }
+        }
+      },
+      "turn-128plus": {
+        "teacher_cross_entropy": 0.9034114585176122,
+        "teacher_entropy": 0.08285355730630295,
+        "teacher_kl": 0.8205579012113092,
+        "utility_mse": 0.5223268340894341,
+        "rows": 28,
+        "components": 3,
+        "per_component": {
+          "p0-g4": {
+            "teacher_cross_entropy": 0.9513760704391873,
+            "teacher_entropy": 0.1844701108718031,
+            "teacher_kl": 0.7669059595673842,
+            "utility_mse": 0.39409044579282093
+          },
+          "p2-g4": {
+            "teacher_cross_entropy": 0.9341802719881388,
+            "teacher_entropy": 0.06057873406643942,
+            "teacher_kl": 0.8736015379216994,
+            "utility_mse": 0.48498505844337325
+          },
+          "p3-g4": {
+            "teacher_cross_entropy": 0.8246780331255106,
+            "teacher_entropy": 0.003511826980666337,
+            "teacher_kl": 0.8211662061448443,
+            "utility_mse": 0.6879049980321081
+          }
+        }
+      }
+    }
+  },
+  "paired_dev": {
+    "source minus transfer": {
+      "mean_difference": 0.27747143598685853,
+      "component_differences": {
+        "p0-g4": 0.13524820632434764,
+        "p1-g4": 0.27343119715791875,
+        "p2-g4": 0.7007115989606891,
+        "p3-g4": 0.0004947415044785908
+      },
+      "first_lower_components": 0,
+      "components": 4
+    },
+    "reuse-scratch minus source": {
+      "mean_difference": -0.1853658771773349,
+      "component_differences": {
+        "p0-g4": -0.11319658842836344,
+        "p1-g4": -0.36082015106508414,
+        "p2-g4": -0.8871302779667323,
+        "p3-g4": 0.6196835087508402
+      },
+      "first_lower_components": 3,
+      "components": 4
+    },
+    "reuse-scratch minus transfer": {
+      "mean_difference": 0.09210555880952362,
+      "component_differences": {
+        "p0-g4": 0.0220516178959842,
+        "p1-g4": -0.08738895390716539,
+        "p2-g4": -0.18641867900604314,
+        "p3-g4": 0.6201782502553188
+      },
+      "first_lower_components": 2,
+      "components": 4
+    }
+  },
+  "feature_coverage": {
+    "train_active_positions": 543,
+    "dev_active_positions": 292,
+    "dev_rows_any_unseen": 37,
+    "train_position_support_le2": 285
+  },
+  "metrics_recomputed": true,
+  "training_repeated": false,
+  "inference_repeated": false,
+  "confirmation_opened": false
+}
