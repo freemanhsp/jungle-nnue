@@ -2,6 +2,8 @@
 
 更新日期：2026-12-02。
 
+正式F1规模：test_scale_training.py的六项风险检查完整epoch无漏行/重复、平衡尾批、epoch0/最早并列选点、整分量嵌套、缺策略及跨策略关联的种子轮次、终局子节点保持成员和名义分母梯度。运行 `.venv/bin/python -B -m unittest discover -s tests -p test_scale_training.py -v`；真实教师与正式训练另行执行，不进入日常默认集。
+
 方法迁移：test_method_transfer.py的4项风险检查旧断点严格身份／形状、便携模型条件、NumPy指标可JSON保存及同子力分组；test_transfer_dataset.py的3项风险检查旧标准确认结构保护整盘、新采集命名空间保留种子身份／拒绝重复应用，以及同子力判断忽略位置。虚拟环境unittest按文件pattern运行，已通过，相关17项standard快速回归已通过。真实33次训练及教师／对局不是日常单测。
 
 保存证据入口：verify_method_transfer.py复算train/dev及选点；evaluate_method_transfer.py的verify_confirmation／verify_matches核对首次确认及完整棋谱，不重训／重跑搜索；analyze_transfer_confirmation.py仅从已核验保存预测分解误差，使用原全局权重的贡献可相加，切片重新归一指标不可相加。完整入口和结果见[0025验收](../docs/experiments/nnue-training-method-transfer/results.md)。

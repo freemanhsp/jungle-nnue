@@ -1,0 +1,349 @@
+{
+  "git_head": "72dcad1e2a9208a3b5e57f81445a2e11da3164f8",
+  "git_dirty": false,
+  "protocol_sha256": "4017602baab5bd200ff845794af444f7659941158b247d4dc0d6c5f5c9467690",
+  "code_sha256": {
+    "src/jungle_nnue/__init__.py": "d3c6a303b6da74b382e238047948a376d3de592e9eb961bcdc7bdc6148b47b02",
+    "src/jungle_nnue/accumulators.py": "d16255c3e8e8634a3ffdb1467a8964ef2d46277696c64ae0190e273ab937aa86",
+    "src/jungle_nnue/capture_validation.py": "58bdfa18c811f3fe85c934ac1622e834fe5d27bb779f600f09b5e5935f93bb92",
+    "src/jungle_nnue/captures.py": "04b9effaa37cabd04f7405c12352a3c69a3dc1d5205ff0faa94fd4bb6f29c2c4",
+    "src/jungle_nnue/comparison.py": "8ca584cc47f310c9b811f0bc324ffd413b2fde315fc102ab3b908bcf74422805",
+    "src/jungle_nnue/convergence_evaluation.py": "34802c9e0c84310f12c87d351c7563616b0187065de6297de5c161b87317361f",
+    "src/jungle_nnue/convergence_training.py": "f31dc5ae3d59678a035f431559140aa5d6ea1bbd6df011d344ca5a2024aba654",
+    "src/jungle_nnue/features.py": "275e2e97a961d0ec1183c4af641ef06850a2970ddec4e33ee2a1874fba5cf633",
+    "src/jungle_nnue/holdout.py": "c6ac9a2e18cc623b2c58344f94c25b7f490eb01de68d2428adfa12db0c8f6ad2",
+    "src/jungle_nnue/incremental_comparison.py": "0f675ea90bbb21d5f6706c765def3340401c3d75d287d2860d42fa971f0b3cf5",
+    "src/jungle_nnue/inference.py": "85519c6c8e205601640dad5e07cf6865a52a3affd046c5971632e925adedf04f",
+    "src/jungle_nnue/method_transfer.py": "ae93f64cc856b59450c22941b742a4cf907de981ec1430ef6698755acce5e4dd",
+    "src/jungle_nnue/model.py": "fbc1c574a484d75eba9269104e7f3b3747feafa495a910d007c6ec7ac3e44c26",
+    "src/jungle_nnue/paired_evaluation.py": "65655b1c937f35e1a31583c6d49c97a1f6087cb2b4fc9ba9251a940400a35f34",
+    "src/jungle_nnue/paired_metrics.py": "57cc9fdb536084c0aa949723a6232c0cc3ec529d3845b7881add1a344b86afdc",
+    "src/jungle_nnue/paired_training.py": "3d89b2316cec7918b9a7e51c8c1235af7125e941d108e0a052f55954aa48abfc",
+    "src/jungle_nnue/piece_sharing.py": "399a38d46b2eaa21fd79b0c062886a6f7d6260ea80f221333732c08da39c5130",
+    "src/jungle_nnue/piece_sharing_study.py": "ed4859f230587f4ab70b22ea3eda0a46ce4f6cfecefe499f2ee93add1ab210f5",
+    "src/jungle_nnue/pikafish_features.py": "f655ea324e84c2203b677e54947fbd7a08bb855629cbeab5cfe90a0bf95b99b6",
+    "src/jungle_nnue/pikafish_holdout.py": "317c101844c12416981f8e9cdc6d05b9b6777a020708ffb8b2a6a9f86e7fce47",
+    "src/jungle_nnue/pikafish_inference.py": "d6ef272f53090e01023b5d327c93acaa7a498b98e8e4ff1500038991145016ef",
+    "src/jungle_nnue/pikafish_model.py": "1652caaadb244d9e4534696d85c3be1b38a4e9572325d052cb9fb2277bd1aff5",
+    "src/jungle_nnue/pikafish_training.py": "51c5437ec2db64edfb0e80ec653f77b2581cec8e66fd65638f92b082c92a486a",
+    "src/jungle_nnue/scale_preflight.py": "2d00c3c1fd291eb50d81d10f05c4d3e6fa365e8600361f5fb0352402bb59cd0e",
+    "src/jungle_nnue/screening.py": "e6691508598217e6f91b95cf98c2c191cb5d90c2a3bc3b838061c8c800ce824c",
+    "src/jungle_nnue/signal_diagnostics.py": "e813fa1edc005d29d051c8eee5a7df3d9b6b3b3d5d993bf3066f7e0efa3779ff",
+    "src/jungle_nnue/signal_training.py": "c0aed868b9065ee9d35f83b97105a9520834ff9e429d13e9feefe3a1493775c4",
+    "src/jungle_nnue/stability_diagnostics.py": "bd70fb41b7fed81b9978922adf6a346dcd3f4e4e0a9394ce2b469230693aeac6",
+    "src/jungle_nnue/stability_inference.py": "24390795db1577e6c76ed437907f13dfaa8085b0e44eb7366d0f1d5b2da126a1",
+    "src/jungle_nnue/stability_model.py": "a26154fd89a70781f5431ceae9017b51c3a7f14557b041eadf62aea3880653cd",
+    "src/jungle_nnue/stability_spec.py": "4ef721f1dcdc33a0114032f9d563074db770fbfefa359453630fe7019347ee7e",
+    "src/jungle_nnue/stability_training.py": "1c93db28a34b2553c7157b3dc3a7abcd4008c4f4c9d7fef23219116a6677ed76",
+    "src/jungle_nnue/standard_confirmation.py": "e14213499e0fa085d270641732af6996af0658528026732074f4668480f496a1",
+    "src/jungle_nnue/standard_confirmation_recovery.py": "b0faac9e3347c879667554b23ebf08649249dd2d62a65fa9f8dd30c90abe3f31",
+    "src/jungle_nnue/standard_evaluation.py": "5d9be2cf37bd47b7b75a23f479eb41471698ff5ec413b3bb9f41ef5e6c7c50d9",
+    "src/jungle_nnue/standard_matches.py": "06041aefb4badf29bae4d72bd8cd2b79b4570e40448910f5d0ab6a8ffeb2f6d9",
+    "src/jungle_nnue/standard_training.py": "c066e71566dc5c7d8622449b15395f34ae69017551cb412ba80a0431048ff176",
+    "src/jungle_nnue/standard_training_verification.py": "9b561bc891ea197e511e7f24868527b161a01e7588df5cb76ae5cbb10aab11fe",
+    "src/jungle_nnue/supervision_training.py": "8c1e555df370eefb6ab21165301e852284483847d93092172ecb3f7bab34d481",
+    "src/jungle_nnue/training.py": "fdfb6c1135f5360c010c27969a38ab1ecbf04ae4976f1c5951c3a18159effaf6",
+    "src/jungle_nnue/transfer_analysis.py": "b53e65e9cfce7bfcaab563c4d9c5ff000eaaaef1c5a6aad5e77283a60c2221a0",
+    "src/jungle_nnue/transfer_depth_plan.py": "0f8ab08c48fcc2ab31c20bf5cc8e28607855e1612854c1213f490fc88086507f",
+    "src/jungle_nnue/transfer_domains.py": "3d8a1c807d5623846345ad1c8447eeb0fa93263499a4fb941b3fed4fd8b1ae26",
+    "src/jungle_nnue/transfer_evaluation.py": "6f825731577a0836984eee8862c6182899daa63dd511f584adb62e3d12af4eb9",
+    "src/jungle_nnue/transfer_plan.py": "59cd06d92e6084a5655c718e1246fc8ca20aa572badf4a70537e8cb2de2ed060",
+    "src/jungle_nnue/data/__init__.py": "b7de7b6772c175f79021c668a99b2f596986ca466e0db24d018337ed2c8ecccb",
+    "src/jungle_nnue/data/audit.py": "b58fe084fc9d7c59fadc324bdd936f37ce757f712de2f4d3162eea7bfc9e763c",
+    "src/jungle_nnue/data/development.py": "7b12f47f5ef882870c62bbf28abfb20b48bb2cc8aa2cdb51549506e384c136d6",
+    "src/jungle_nnue/data/grouping.py": "a908af5a1b37c8ac7e76586598414f287c0a642e01760e80721a9d9822c50391",
+    "src/jungle_nnue/data/katago_v201.py": "e2dbad6d0760d16d55b57d62e62109f954bf9a64da46cf4961a0c43a5b9f30ee",
+    "src/jungle_nnue/data/paired_diagnostics.py": "7e11263efe2ce42c0047544d13cc7e6e428601a738d90b0ff24c3a3f1a6367c2",
+    "src/jungle_nnue/data/paired_supervision.py": "ae3cff21641aeaa4b5f85cd9d1a295083cf76b29890f519c4d5ecbd96fae4f92",
+    "src/jungle_nnue/data/pikafish_reserve.py": "0140943a13017477078cbed8271f14a2a2fb990220ec35cbd6a007a91c9b6dc9",
+    "src/jungle_nnue/data/research.py": "70f0a219f29afdc363bd850963712d59c86d9e28b48c23c3744fecf3ccd4bec8",
+    "src/jungle_nnue/data/sampling.py": "087170a6644880cb7448e370ee8b3c24ea33c409542bca454ddcd778c96de235",
+    "src/jungle_nnue/data/source_values.py": "6fe7dd6d1452fa226c02d45a0d288963e72a3ad9a41a4da52ed38340080ffe59",
+    "src/jungle_nnue/data/standard_dataset.py": "309378e8235f73a80dbd4bd4f7d406b71aa4ebb00c9d5362563f1384fdf5a118",
+    "src/jungle_nnue/data/standard_dataset_audit.py": "8abdaf85acbe5b5846ad1f15389c376b130d4097dbf98cddc00dbda2df2dc4e9",
+    "src/jungle_nnue/data/standard_readiness_verification.py": "aad6701cb113b43150b36d35a4e99083fe6acd852165f05f7317b7a7f79b5bfc",
+    "src/jungle_nnue/data/standard_teacher.py": "fa299e494b82ff6e3491cd9a4b69f92946427a6aa63cbddab1773b2b120df237",
+    "src/jungle_nnue/data/standard_teacher_stability.py": "5d9b4e6462ae210cb1b91b53c6f13dcba7bd28341e7ca882a3f6400bebee6234",
+    "src/jungle_nnue/data/standard_teacher_subset.py": "40ecb03ab3a9edf45268da9648b960cc1ee89d66c2baa360b750095f6c15a785",
+    "src/jungle_nnue/data/standard_teacher_verification.py": "aa0843e301784697911446e79a9a1ca1ab934451e1106f6b17b5005db57742fd",
+    "src/jungle_nnue/data/standard_training_inputs.py": "ce5270d9373c4f0c58d6ad84f0ecf73e16fe09bb63c40051a1f8184ccf23093d",
+    "src/jungle_nnue/data/supervision_study.py": "afebf4cc9bc267d37a1cf221974d13a71ce458a013f43eb25a990d6f22bbbc37",
+    "src/jungle_nnue/data/teacher_session.py": "407f58430ba0533770cfb1e60fbd797a5622b0e8de27f45191b2247a11a7fdb8",
+    "src/jungle_nnue/data/teacher_v2_pilot.py": "c606a22b89a83581304e4283de0b06f8bcb7b3d9e9a8de449452f675ad0321e5",
+    "src/jungle_nnue/data/transfer_dataset.py": "bda04928af7a782b5e8ffb71b45a70c5103bf31d4b753f735fe4a9047ae8e3f5",
+    "src/jungle_nnue/data/transitions.py": "62e8e94103cfc0da6b6915f708aff9b9602a681d3064951dee821d4f7ccae998"
+  },
+  "schema": "jungle-scale-source-audit-v1",
+  "archive_bytes": 12633119439,
+  "archive_identity": "previously verified fixed archive; size rechecked",
+  "selection": "first three sorted NPZ in six equally spaced training directories, globals only",
+  "members": [
+    {
+      "member": "b10c384n_sgd-s120443904-d152723728/tdata/03FB68C6F5EC64F9.npz",
+      "member_sha256": "914237c2bdee4181c1105cb4290843971579d6b9d4c477b3599e6cbe19ef4987",
+      "rows": 50000,
+      "neutral_context_rows": 0,
+      "funnel": [
+        50000,
+        27318,
+        6735,
+        174,
+        0,
+        0
+      ]
+    },
+    {
+      "member": "b10c384n_sgd-s120443904-d152723728/tdata/1F4A349056982E75.npz",
+      "member_sha256": "b3b113f64d36c845af451620afe1f21da70426f5c06d271b215b3a05289794ae",
+      "rows": 50000,
+      "neutral_context_rows": 0,
+      "funnel": [
+        50000,
+        27651,
+        6446,
+        203,
+        0,
+        0
+      ]
+    },
+    {
+      "member": "b10c384n_sgd-s120443904-d152723728/tdata/3C185F82904EDA97.npz",
+      "member_sha256": "754e0920a54028977e86c86e87c3da7388a3fa08eb9ff5406fe417690c73f7b8",
+      "rows": 50000,
+      "neutral_context_rows": 0,
+      "funnel": [
+        50000,
+        27413,
+        6429,
+        355,
+        0,
+        0
+      ]
+    },
+    {
+      "member": "b10c384n_sgd-s143208448-d174140804/tdata/0C9502F828F7F74A.npz",
+      "member_sha256": "b005244dbcb76fa3614efdf7ad37d19b772e3ec6bd71957fa2c5dd08d9497317",
+      "rows": 50000,
+      "neutral_context_rows": 0,
+      "funnel": [
+        50000,
+        27671,
+        7106,
+        491,
+        0,
+        0
+      ]
+    },
+    {
+      "member": "b10c384n_sgd-s143208448-d174140804/tdata/11BDBE08A724C3D4.npz",
+      "member_sha256": "8ccea99167726b88895b418cdab7b59a69d2b699f114475e828e7be877ae1eab",
+      "rows": 50000,
+      "neutral_context_rows": 0,
+      "funnel": [
+        50000,
+        27580,
+        6944,
+        132,
+        0,
+        0
+      ]
+    },
+    {
+      "member": "b10c384n_sgd-s143208448-d174140804/tdata/2DD90F820C326EC7.npz",
+      "member_sha256": "881e309cc4a94568c828256e8a8ed17271ffb9dead556e831b53704108ba42c0",
+      "rows": 50000,
+      "neutral_context_rows": 0,
+      "funnel": [
+        50000,
+        27407,
+        6707,
+        201,
+        0,
+        0
+      ]
+    },
+    {
+      "member": "b10c384n_sgd-s166000640-d196441227/tdata/02FF850C85110263.npz",
+      "member_sha256": "895efea195ac44a9a397fddabb0bfbd95b2290061e5397fe4754fab93eeffb5f",
+      "rows": 50000,
+      "neutral_context_rows": 0,
+      "funnel": [
+        50000,
+        27619,
+        7129,
+        466,
+        42,
+        0
+      ]
+    },
+    {
+      "member": "b10c384n_sgd-s166000640-d196441227/tdata/0F53A3D4A0DA4086.npz",
+      "member_sha256": "0e0b785eb93763d27d82269f6a6d945fac3253841a2c5266b5b1028a2a6edd74",
+      "rows": 50000,
+      "neutral_context_rows": 0,
+      "funnel": [
+        50000,
+        27625,
+        6709,
+        232,
+        0,
+        0
+      ]
+    },
+    {
+      "member": "b10c384n_sgd-s166000640-d196441227/tdata/11A9BA0CD9E8F455.npz",
+      "member_sha256": "7f19e1602d25139ec96bb669e13b154c3f24972cc7ad4f1745575a67b72cded4",
+      "rows": 50000,
+      "neutral_context_rows": 0,
+      "funnel": [
+        50000,
+        27207,
+        6952,
+        291,
+        56,
+        0
+      ]
+    },
+    {
+      "member": "b10c384n_sgd-s187654144-d218068063/tdata/00E530B5EE7ABA44.npz",
+      "member_sha256": "6c7fb410883ebacd4930e94ce9957ef668ad0ca3effdba056915d2bf8e792450",
+      "rows": 50000,
+      "neutral_context_rows": 0,
+      "funnel": [
+        50000,
+        27349,
+        6886,
+        367,
+        0,
+        0
+      ]
+    },
+    {
+      "member": "b10c384n_sgd-s187654144-d218068063/tdata/14E7F47E5958CAA0.npz",
+      "member_sha256": "b02ec76096373bcb2afb85e411edda61ebc489e90958540bc9cf93ddf3fa377d",
+      "rows": 50000,
+      "neutral_context_rows": 0,
+      "funnel": [
+        50000,
+        27273,
+        6537,
+        292,
+        0,
+        0
+      ]
+    },
+    {
+      "member": "b10c384n_sgd-s187654144-d218068063/tdata/1A8BFFB797E2B7D5.npz",
+      "member_sha256": "bdb8aeef44f07b61cf2746018828ab2d6fd762b44a83a795b19fc1913d75d69f",
+      "rows": 50000,
+      "neutral_context_rows": 0,
+      "funnel": [
+        50000,
+        27526,
+        6607,
+        204,
+        0,
+        0
+      ]
+    },
+    {
+      "member": "b10c384n_sgd-s210372608-d240498738/tdata/012E0D4B94DAD5A1.npz",
+      "member_sha256": "3d8eb5b964f9ce7cf444d6029e8feb7c2633274db9634d9a56ce131ef8d07b9a",
+      "rows": 50000,
+      "neutral_context_rows": 0,
+      "funnel": [
+        50000,
+        27333,
+        6617,
+        105,
+        0,
+        0
+      ]
+    },
+    {
+      "member": "b10c384n_sgd-s210372608-d240498738/tdata/075A28E880C48119.npz",
+      "member_sha256": "d6580d27e824026c5766fdc2ec77bc95faf4886498fda51ed980417e981e5880",
+      "rows": 50000,
+      "neutral_context_rows": 0,
+      "funnel": [
+        50000,
+        27473,
+        7669,
+        358,
+        0,
+        0
+      ]
+    },
+    {
+      "member": "b10c384n_sgd-s210372608-d240498738/tdata/0816A9A5EBB82CDF.npz",
+      "member_sha256": "d6093576264eadfbf59d6b183c47ad8702ae886f7f6f6c6f470e39b5d3004cba",
+      "rows": 4113,
+      "neutral_context_rows": 0,
+      "funnel": [
+        4113,
+        2233,
+        441,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "member": "b10c384n_sgd-s233204736-d263512651/tdata/16FC53CA12D0514F.npz",
+      "member_sha256": "7504ff78df9b65657589c7df1adf62ff830bdd699c4e120422f179253634f2dc",
+      "rows": 50000,
+      "neutral_context_rows": 0,
+      "funnel": [
+        50000,
+        27655,
+        6526,
+        246,
+        0,
+        0
+      ]
+    },
+    {
+      "member": "b10c384n_sgd-s233204736-d263512651/tdata/83AE006CA8ADA1AB.npz",
+      "member_sha256": "5407c097b4e72693a2e63cedde127b3dee07fe165d609ea9919678d57a01676d",
+      "rows": 50000,
+      "neutral_context_rows": 0,
+      "funnel": [
+        50000,
+        27861,
+        6592,
+        148,
+        0,
+        0
+      ]
+    },
+    {
+      "member": "b10c384n_sgd-s233204736-d263512651/tdata/9BCC92E15EC51014.npz",
+      "member_sha256": "b6da696fee610d596a95107d4485718a532e67f56a685e1556a32f2191181a6f",
+      "rows": 17444,
+      "neutral_context_rows": 0,
+      "funnel": [
+        17444,
+        9850,
+        2183,
+        83,
+        32,
+        0
+      ]
+    }
+  ],
+  "checked_rows": 821557,
+  "funnel_names": [
+    "all",
+    "stage0",
+    "scoring0",
+    "draw/NONE",
+    "400/200 limits enabled",
+    "exact neutral advantage/draw utility"
+  ],
+  "necessary_compatible_rows": 0,
+  "directly_usable_labels": 0,
+  "direct_reuse_verified": false,
+  "limits": "necessary conditions only; teacher revision/visits, counters, inventory and standard reachability not certified; do not extrapolate to whole archive",
+  "decision": "use already verified standard labels; newly generated legal histories require fresh fixed-teacher labels",
+  "elapsed_seconds": 0.4719703750452027
+}

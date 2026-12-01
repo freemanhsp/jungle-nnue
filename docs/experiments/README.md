@@ -2,6 +2,8 @@
 
 更新日期：2026-12-02。
 
+最新：[正式F1数据规模对照](f1-data-scale/plan.md)，前置教师检查通过，固定网络/监督、新开发与一次新确认，用户授权连续执行。
+
 [下一阶段固定F1的数据规模提案](nnue-training-method-transfer/next-batch-proposal.md)：用户要求暂缓特征设计，优先实际教师和原包标签复用，固定F1比较548／约2,000／约5,000～8,000行。附[已有源TRAIN上下文核对](nnue-training-method-transfer/source-context-check.json)；具体协议／预算未冻结，没有新训练或评分。
 
 [连续探索整体验收](nnue-training-method-transfer/results.md)：旧预训练／从零／冻结位置表、16／32独立训练盘、27模型新确认、共同两层／四层与误差分解完成。开发迁移收益反转，没有稳定默认成功路线，逐轮说明问题、答复、证据与限制。当时位置共享建议已由用户修订为先固定F1的数据规模对照。
