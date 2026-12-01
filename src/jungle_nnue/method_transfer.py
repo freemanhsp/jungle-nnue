@@ -46,7 +46,11 @@ class Evaluator:
     def __init__(self, root, item):
         if sha256_file(root/item['path']) != item['sha256']:
             raise ValueError('portable transfer model changed')
-        self.model = CPUModel(json.loads((root/item['path']).read_text()))
+        document=json.loads((root/item['path']).read_text())
+        expected={'condition':item.get('model_condition',item['condition']),'seed':item['seed'],
+                  'step':item['selected_step'],'protocol_sha256':item['protocol_sha256']}
+        if document['provenance']!=expected: raise ValueError('portable identity differs')
+        self.model = CPUModel(document)
 
     def __call__(self, position):
         w, l, _ = self.model.predict(observation(position, check_terminal=False))
@@ -104,10 +108,11 @@ def run(root, protocol):
     for seed in cfg['seeds']:
         for condition in cfg['conditions']:
             folder=output/(condition+f'-seed{seed}'); folder.mkdir()
-            if condition in ('source','transfer','transfer-low'):
+            if condition in ('source','transfer','transfer-low','transfer-trunk'):
                 model=source_model(root,cfg['inputs']['source'+str(seed)])
             else:
                 model=initialize('presence-h64' if condition=='scratch-presence' else 'f1-h64',seed)
+            if condition in ('transfer-trunk','scratch-trunk'): model.core.pieces.weight.requires_grad_(False)
             initial=digest_state(model); spec=model.spec
             data={s:tensors(rs,spec['schema']) for s,rs in rows.items()}
             curve=[]; best=None; settings=dict(cfg['training'])
@@ -129,10 +134,14 @@ def run(root, protocol):
                     best={'step':step,'metric':value,'state':copy.deepcopy(model.state_dict())}
                 write_json(folder/'curve.json',curve)
             if reused:
+                if cfg.get('training_episode_ids'): raise ValueError('historical baseline cannot be reused on a subset')
+                recipe=json.loads((root/cfg['inputs']['baseline_protocol']['path']).read_text())
+                if recipe['training']!=settings: raise ValueError('historical training recipe differs')
                 cp=torch.load(root/cfg['inputs']['baseline'+str(seed)]['path'],map_location='cpu',weights_only=True)
                 if cp['schema']!='jungle-standard-teacher-checkpoint-v1' or cp['spec']!=spec or cp['seed']!=seed or cp['manifest_sha256']!=cfg['inputs']['manifest']['sha256']:
                     raise ValueError('reused baseline differs')
                 baseline=json.loads((root/cfg['inputs']['baseline_result'+str(seed)]['path']).read_text())
+                if baseline['selected_step']!=cp['step']: raise ValueError('historical selected step differs')
                 if initial!=baseline['initial_sha256']: raise ValueError('baseline initialization differs')
                 model.load_state_dict(cp['model'],strict=True); observe(cp['step'])
                 order=baseline['order_sha256']
@@ -165,11 +174,15 @@ def run(root, protocol):
                     'reused_historical_training':reused,'path':(folder/'model.json').relative_to(root).as_posix(),
                     'sha256':sha256_file(folder/'model.json'),'checkpoint_path':(folder/'selected.pt').relative_to(root).as_posix(),
                     'checkpoint_sha256':sha256_file(folder/'selected.pt')}
+            result['parameters']=sum(p.numel() for p in model.parameters())
+            result['trainable_parameters']=sum(p.numel() for p in model.parameters() if p.requires_grad)
+            result['protocol_sha256']=sha256_file(protocol)
             write_json(folder/'result.json',result); trials.append(result)
             print(condition,seed,'step',best['step'],'devKL',round(result['dev']['metrics']['teacher_kl'],6),flush=True)
     for seed in cfg['seeds']:
         fresh=[r for r in trials if r['seed']==seed and r['optimization_steps_this_run']>0]
-        if len({r['order_sha256'] for r in fresh})>1: raise ValueError('paired batches differ')
+        paired=[r for r in trials if r['seed']==seed and r['condition']!='source']
+        if len({r['order_sha256'] for r in paired})>1: raise ValueError('paired batches differ')
         a=[r for r in trials if r['seed']==seed and r['condition']=='source']
         if a and any(r['initial_sha256']!=a[0]['selected_sha256'] for r in fresh if r['condition'].startswith('transfer')):
             raise ValueError('pretrained initial state differs')

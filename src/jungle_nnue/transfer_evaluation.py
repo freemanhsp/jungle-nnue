@@ -30,9 +30,16 @@ def frozen(root,cfg):
         raise ValueError('invalid transfer freeze')
     if len({(r['condition'],r['seed']) for r in freeze['models']})!=len(freeze['models']):
         raise ValueError('duplicate frozen candidate')
+    if {(r['condition'],r['seed']) for r in freeze['models']}!={(c,s) for c in cfg['conditions'] for s in cfg['seeds']}:
+        raise ValueError('frozen candidate inventory differs')
+    for key in ('manifest','structure','package'):
+        if freeze['target_inputs'][key]!=cfg['inputs'][key]: raise ValueError('freeze target association differs')
     for r in freeze['models']:
         for path,key in [('path','sha256'),('checkpoint_path','checkpoint_sha256')]:
             if sha256_file(root/r[path])!=r[key]: raise ValueError('frozen transfer weight changed')
+        Evaluator(root,r)
+    for item in freeze['training_inputs']:
+        if sha256_file(root/item['path'])!=item['sha256']: raise ValueError('frozen training input changed')
     return freeze
 
 
@@ -81,7 +88,8 @@ def confirmation(root,protocol):
 
 
 def verify_confirmation(root,protocol):
-    cfg=committed_config(root,protocol);frozen(root,cfg); output=root/cfg['output']
+    cfg=committed_config(root,protocol);freeze=frozen(root,cfg); output=root/cfg['output']
+    if (output/'verification.json').exists(): raise ValueError('preserve confirmation verification')
     report=json.loads((output/'result.json').read_text())
     if report['protocol_sha256']!=sha256_file(protocol): raise ValueError('confirmation protocol changed')
     for name in ('rows','decisions'):
@@ -92,6 +100,8 @@ def verify_confirmation(root,protocol):
     for name,value in transport['transport_sha256'].items():
         if sha256_file(native/name)!=value: raise ValueError('teacher transport changed')
     responses={r['id']:r for r in map(json.loads,(native/'responses.jsonl').read_text().splitlines())}
+    if [(r['condition'],r['seed']) for r in report['trials']]!=[(r['condition'],r['seed']) for r in freeze['models']]:
+        raise ValueError('saved candidate inventory differs')
     for r in rows:
         w=responses[r['id']]['search_stages'][0]['values']['white_wld']
         expected=w if r['position']['side']==-1 else [w[1],w[0],w[2]]
@@ -105,6 +115,10 @@ def verify_confirmation(root,protocol):
         actual=scores(rows,saved['probabilities'],decisions)
         if any(trial[k]!=v for k,v in actual.items()): raise ValueError('saved metrics differ')
         vectors+=len(rows)
+    expected_baselines={'external_raw_cnn':scores(rows,[responses[r['id']]['neural_system']['side_wld'] for r in rows],decisions),
+                       'uniform':scores(rows,[[1/3]*3]*len(rows),decisions),
+                       'train_prior':scores(rows,[freeze['train_prior']]*len(rows),decisions)}
+    if report['baselines']!=expected_baselines: raise ValueError('saved baselines differ')
     result={'trials':len(report['trials']),'vectors':vectors,'result_sha256':sha256_file(output/'result.json'),
             'saved_metrics_recomputed':True,'inference_repeated':False}
     write_json(output/'verification.json',result);return result
@@ -185,6 +199,10 @@ def matches(root,protocol):
 def verify_matches(root,protocol):
     cfg=committed_config(root,protocol);models=evaluators(root,cfg);output=root/cfg['output']
     report=json.loads((output/'result.json').read_text());selected=openings(root,cfg)
+    if (output/'verification.json').exists(): raise ValueError('preserve match verification')
+    inventory=[f'pair{k}-opening{i}-swap{s}' for k in range(len(cfg['pairs'])) for i in range(len(selected)) for s in (0,1)]
+    if [r['id'] for r in report['games']]!=inventory or report['pairs']!=cfg['pairs']:
+        raise ValueError('match inventory differs')
     if report['protocol_sha256']!=sha256_file(protocol) or report['cost_sha256']!=sha256_file(output/'cost.json'):
         raise ValueError('match protocol/cost changed')
     counts=Counter();proof=TerminalProof(time.perf_counter()+cfg['verification_seconds']); maximum=0.
@@ -192,6 +210,10 @@ def verify_matches(root,protocol):
         path=root/item['path']
         if sha256_file(path)!=item['sha256']: raise ValueError('match record changed')
         record=json.loads(path.read_text()); states=replay(record['log']);opening=selected[item['opening_index']]
+        pair=cfg['pairs'][int(item['id'].split('-')[0][4:])]
+        black,white=pair if item['swap'] else pair[::-1]
+        if item['pair']!=pair or (item['black'],item['white'])!=(black,white) or (record['black'],record['white'])!=(black,white):
+            raise ValueError('paired colors/evaluator identity differs')
         if record['log']['moves'][:16]!=opening['moves'] or states[16]!=opening['final']:
             raise ValueError('paired opening differs')
         if len(record['turns'])!=len(states)-17 or not record['complete']: raise ValueError('incomplete match record')
@@ -199,11 +221,15 @@ def verify_matches(root,protocol):
             p=states[16+i];name=item['black'] if p['side']==1 else item['white']
             if t['position_sha256']!=digest(p) or not deep_accepted(t['search'],report['settings']['max_depth']):
                 raise ValueError('incomplete common search')
+            limits=t['limits']
+            if limits['max_depth']!=report['settings']['max_depth'] or limits['max_nodes']>report['settings']['max_nodes'] or limits['time_limit']>report['settings']['time_limit']:
+                raise ValueError('common actual limits differ')
             a=audit_turn(p,t,name,'common',report['settings'],models[name],proof,record['log']['moves'][16+i]['move'])
             counts['turns']+=1;counts['pv_moves']+=a['pv_moves'];maximum=max(maximum,a['score_error'])
         if item['result']!=record['log']['result'] or item['nodes']!=sum(t['search']['nodes'] for t in record['turns']):
             raise ValueError('game totals differ')
     if report['summary']!=match_summary(report['games'],cfg['pairs']): raise ValueError('match aggregate differs')
+    if report['nodes']!=sum(r['nodes'] for r in report['games']): raise ValueError('match node total differs')
     result={'games':len(report['games']),'checks':dict(counts),'maximum_score_error':maximum,
             'result_sha256':sha256_file(output/'result.json'),'search_repeated':False}
     write_json(output/'verification.json',result);return result
