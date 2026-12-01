@@ -1,0 +1,83 @@
+{
+  "schema": "jungle-method-transfer-protocol-v1",
+  "record_date": "2026-12-01",
+  "inputs": {
+    "manifest": {
+      "path": "artifacts/runs/standard-dataset/v1/prepared/manifest.json",
+      "sha256": "10e89e2b3499f3e18a358fef54e79704662b86701955b5ef6e39df0b3ecb10c0"
+    },
+    "decisions": {
+      "path": "artifacts/runs/standard-dataset/v1/prepared/decisions.json",
+      "sha256": "12e4c88ea0823a52040b3d0135fea8f4bc8847cfd25fc8071132ecb51f6d6da1"
+    },
+    "source1729": {
+      "path": "artifacts/runs/paired-supervision/v2/f1-h64-soft-seed1729/selected.pt",
+      "sha256": "7d6d489de060314a5c51b14805d96af1f4a6865412e416978cfdbf180f2dfc1f",
+      "selected_step": 2048
+    },
+    "baseline1729": {
+      "path": "artifacts/runs/standard-training/v1/f1-h64-seed1729/selected.pt",
+      "sha256": "d05e58af069eaef3caebc9bfcef42f31e98f0798c9a3b371668838bd93ba9a30"
+    },
+    "baseline_result1729": {
+      "path": "artifacts/runs/standard-training/v1/f1-h64-seed1729/result.json",
+      "sha256": "a44d29e426f14bf730f4ab838b2e1995ab219fdd72d90a417f270cd9122e2818"
+    },
+    "source1730": {
+      "path": "artifacts/runs/paired-supervision/v2/f1-h64-soft-seed1730/selected.pt",
+      "sha256": "325aa793ae360596d1439a12e406b768df815696856fe10f97f153e7a3fae64f",
+      "selected_step": 4096
+    },
+    "baseline1730": {
+      "path": "artifacts/runs/standard-training/v1/f1-h64-seed1730/selected.pt",
+      "sha256": "e1c079f766bbce0bb9a2f54462c6d7ec2e80611cf4437f0ac8e187f7b0dfd670"
+    },
+    "baseline_result1730": {
+      "path": "artifacts/runs/standard-training/v1/f1-h64-seed1730/result.json",
+      "sha256": "d31a58e3aa0d83915c4420403f145a0ab3b87d1f018a0fe05bb81466c6e67afd"
+    },
+    "source1731": {
+      "path": "artifacts/runs/paired-supervision/v2/f1-h64-soft-seed1731/selected.pt",
+      "sha256": "31a7c9c9f2972d664a34047febe451252e7b24a6086c11fd920c7835a6bd8691",
+      "selected_step": 768
+    },
+    "baseline1731": {
+      "path": "artifacts/runs/standard-training/v1/f1-h64-seed1731/selected.pt",
+      "sha256": "f0e3db9288ddf3b3f00c5d08953093a45a855395edd84aa2698b5f21a90ad835"
+    },
+    "baseline_result1731": {
+      "path": "artifacts/runs/standard-training/v1/f1-h64-seed1731/result.json",
+      "sha256": "59a01cc5f424b65729bf9aaad0d910ad32402822f084877ce535f9eb7f27b3c4"
+    }
+  },
+  "seeds": [
+    1729,
+    1730,
+    1731
+  ],
+  "conditions": [
+    "source",
+    "reuse-scratch",
+    "transfer"
+  ],
+  "training": {
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "checkpoints": [
+      0,
+      16,
+      32,
+      64,
+      128,
+      256,
+      512
+    ]
+  },
+  "low_learning_rate": 0.0001,
+  "limits": {
+    "seconds": 300,
+    "artifact_bytes": 100000000
+  },
+  "output": "artifacts/runs/method-transfer/v1/old-target",
+  "selection": "earliest strict dev equal-component teacher KL minimum; source weights frozen; no confirmation data"
+}
