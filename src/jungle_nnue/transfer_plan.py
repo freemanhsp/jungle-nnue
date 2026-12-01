@@ -55,7 +55,9 @@ def freeze(root):
         if json.loads(verification.read_text())['result_sha256']!=sha256_file(path):raise ValueError('training result not independently verified')
         training_inputs.extend([bound(root,protocol),bound(root,path),bound(root,verification)])
         for trial in r['trials']:
-            models.append({**trial,'model_condition':trial['condition'],'condition':level+'-'+trial['condition'],
+            asset={k:trial[k] for k in ('seed','selected_step','path','sha256','checkpoint_path','checkpoint_sha256',
+                                      'initial_sha256','selected_sha256','parameters','trainable_parameters','optimization_steps_this_run')}
+            models.append({**asset,'model_condition':trial['condition'],'condition':level+'-'+trial['condition'],
                            'protocol_sha256':sha256_file(protocol)})
     base=root/'artifacts/runs/method-transfer/v2/dataset';target={key:bound(root,path) for key,path in
         [('manifest',base/'prepared/manifest.json'),('structure',base/'prepared/confirmation-structure.json'),('package',base/'expanded-package.json')]}
