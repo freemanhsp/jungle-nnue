@@ -1,0 +1,65 @@
+{
+  "schema": "jungle-leaf-transfer-training-protocol-v1",
+  "record_date": "2026-12-03",
+  "inputs": {
+    "manifest": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/dataset/labels/prepared/manifest.json",
+      "sha256": "263d7c7c011e315668120a0f6bc9d54e879e7fb5cbf73d70116b35b083e8b923"
+    },
+    "decisions": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/dataset/labels/prepared/decisions.json",
+      "sha256": "cf600a38ee795d819a958e90a1011b50b828f2068f530021cd67b4b918692867"
+    },
+    "audit": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/dataset/labels/audit.json",
+      "sha256": "88379954fb0c05ed24949d766a1b259e132baa14980af365e2fccce13ec1cc50"
+    }
+  },
+  "conditions": [
+    {
+      "name": "sampling-O",
+      "train_split": "O",
+      "spec": {
+        "kind": "f1"
+      }
+    },
+    {
+      "name": "sampling-L",
+      "train_split": "L",
+      "spec": {
+        "kind": "f1"
+      }
+    }
+  ],
+  "seeds": [
+    1729,
+    1730,
+    1731
+  ],
+  "training": {
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "threads": 2,
+    "epochs": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      12,
+      16,
+      24,
+      32,
+      48,
+      64
+    ]
+  },
+  "evaluation_batch_size": 128,
+  "portable_validation_rows": 32,
+  "output": "artifacts/runs/search-leaf-transfer/v1/sampling",
+  "limits": {
+    "seconds": 900,
+    "verification_seconds": 300,
+    "artifact_bytes": 150000000
+  }
+}
