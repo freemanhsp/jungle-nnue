@@ -2,7 +2,7 @@
 
 更新日期：2026-12-03。
 
-新增[研究状态账本与下一步决策](2026-12-03-ai-review-research-state-ledger.md)，用户提供，27,292字节原文保持不变。汇总截至0027的证据，建议先做一次普通／搜索叶子采样对照，再进行同架构P-only／P+T；原文是外部建议，不是已冻结训练协议，后续核对另行记录。
+新增[研究状态账本与下一步决策](2026-12-03-ai-review-research-state-ledger.md)，用户提供，27,292字节原文保持不变。汇总截至0027的证据，建议先做一次普通／搜索叶子采样对照，再进行同架构P-only／P+T；[本地审查](../experiments/2026-12-03-research-ledger-assessment.md)赞同重点，补清新叶子标签质量、分量权重和确认衔接。原文是外部建议，不是已冻结训练协议。
 
 新增[Pikafish 特征迁移源码核验设计稿](2026-12-02-ai-review-pikafish-feature-transfer.md)，用户提供，37,392 字节原文保持不变。[本地审查](../experiments/2026-12-02-pikafish-feature-transfer-assessment.md)核验固定上游 `1c66b9b` 及正式快照差异，赞同迁移方向，补充旧实现、保护语义和工程次序；尚未执行其中的编码、训练或性能验收。
 

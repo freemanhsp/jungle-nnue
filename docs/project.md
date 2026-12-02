@@ -1,6 +1,8 @@
 # 当前项目目标与范围
 
-更新日期：2026-12-02。
+更新日期：2026-12-03。
+
+2026-12-03完成[外部研究账本本地审查](experiments/2026-12-03-research-ledger-assessment.md)并建立[简短研究状态入口](research-state.md)。旧任务已迁移多种Pikafish机制，当前仍未区分分布／表达原因；建议复用已完成门，只做新叶子目标抽查及一轮固定F1采样对照，随后以同完整架构P／PT和容量条件研究显式关系。原24轨迹菜单降为背景，采样正负均收束后回到主线；本轮无新数据读取、训练或对局，新协议未冻结。
 
 2026-12-02用户要求先全面确认Pikafish特征系统再阅读改造方案，已完成[固定版本完整审计](references/2026-12-02-pikafish-feature-system-audit.md)与[逐项迁移计划](experiments/pikafish-feature-redesign/plan.md)。覆盖18项机制、全部静态筛选表、精确数值、版本差异和缓存契约；候选先验证标准监督下完整位置／同异方关系、双视角、镜像、乘积与后层，再单独研究材料和原生部署。当前只有文档及静态源码证据，未启动新特征实现／数据审查／训练，下一步按用户阅读后的范围冻结语义与施工协议。
 
@@ -76,7 +78,7 @@
 
 ## 接下来需要讨论
 
-阅读[Pikafish完整源码审计](references/2026-12-02-pikafish-feature-system-audit.md)和[特征改造计划](experiments/pikafish-feature-redesign/plan.md)，确定主关系语义、第一轮核心组合、材料条件化的阶段与工程边界。下一实施步骤为版本化语义规范／词表和独立正确性核验，再做TRAIN/dev支持与成本审计，之后才冻结新训练；历史阶段可结合[完整实验复盘](experiments/2026-11-30-experiment-retrospective.md)阅读，不预设新特征必须胜出，也不将概率改善等同于完整毕业交付。
+结合[最新账本审查](experiments/2026-12-03-research-ledger-assessment.md)、[研究状态](research-state.md)与[修订特征计划](experiments/pikafish-feature-redesign/plan.md)，确定有界采样、新分布标签抽查和同完整架构P／PT主比较的具体范围。采样协议与特征语义／词表准备可同步，正式数据、预算与评价衔接先冻结，材料和原生部署仍单独后置；不把采样显著性作为继续论文主线的门，也不将概率改善等同于棋力。
 
 [已执行的数据适配](experiments/data-adaptation/README.md) 表明 100,000 行可还原为观察，完整附件历史不能恢复。用户现已认可先做外部规则下的离线特征比较，开发口径固定为 scoring=0、DRAW、NONE，见 [0003 决策](decisions/0003-offline-development-task.md)。跨时期补抽、分组开发集及 [F1 小闭环](experiments/f1-development/results.md) 已验收；特殊历史规则后续需扩展状态与对应数据，不保证只加开关即可。
 
