@@ -1,0 +1,38 @@
+{
+  "schema": "jungle-search-leaf-label-protocol-v1",
+  "record_date": "2026-12-03",
+  "inputs": {
+    "package": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/dataset/package.json",
+      "sha256": "6580056146eee9f2e8968405a8d148921a67018bf1a4decec94f0859fb82dc29"
+    },
+    "teacher_check": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/teacher-check-device/result.json",
+      "sha256": "4ffc7d70312c4f13a531fb4846d5999886baf160ff7610ac847f6e82a0d23e5a"
+    },
+    "teacher_protocol": {
+      "path": "configs/experiments/teacher-v2-v1.json",
+      "sha256": "c2b2761d50e4bfa3f47fe7086c87739b0968ed792b6e8658f37c0c6cfe007329"
+    },
+    "old_manifest": {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/prepared/manifest.json",
+      "sha256": "a1597b8b8c461d1c1481f8dbfe3c279ad969dd2613ef3d5038874df229ffa639"
+    },
+    "old_levels": {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/prepared/levels.json",
+      "sha256": "df6f463f9e309e4c5c70448dd1f9b5d9e940f02cab499ebf0d87bb7254280eff"
+    }
+  },
+  "output": "artifacts/runs/search-leaf-transfer/v1/dataset/labels",
+  "min_components": {
+    "dev": 24,
+    "confirmation": 24
+  },
+  "limits": {
+    "seconds": 7200,
+    "max_responses": 2000,
+    "artifact_bytes": 1000000000
+  },
+  "new_domain_pilot": "first two selected paired anchors per each of four source profiles; independent two-ply proof and primary64 modal-class check before further labels",
+  "scope": "TRAIN768 paired rows and common dev only; full teacher inputs deduplicated across rows; old C TRAIN5750 labels retained, old dev/confirmation untouched; new confirmation unscored"
+}
