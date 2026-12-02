@@ -2,6 +2,8 @@
 
 更新日期：2026-12-02。
 
+2026-12-02用户要求先全面确认Pikafish特征系统再阅读改造方案，已完成[固定版本完整审计](references/2026-12-02-pikafish-feature-system-audit.md)与[逐项迁移计划](experiments/pikafish-feature-redesign/plan.md)。覆盖18项机制、全部静态筛选表、精确数值、版本差异和缓存契约；候选先验证标准监督下完整位置／同异方关系、双视角、镜像、乘积与后层，再单独研究材料和原生部署。当前只有文档及静态源码证据，未启动新特征实现／数据审查／训练，下一步按用户阅读后的范围冻结语义与施工协议。
+
 2026-12-02用户提出重新讨论尽可能完整的Pikafish迁移，新增[本地设计审查](experiments/2026-12-02-pikafish-feature-transfer-assessment.md)。原文固定版本主要源码事实成立；旧任务已做空间关系、双视角、乘积与材料后层，当前标准教师任务尚未验证完整迁移。建议先核验关系语义、覆盖与单变量对照，再完成原生量化/增量；本轮未改特征、训练或读取新确认，后续协议待讨论。此前冻结F1是已完成0026/0027的范围，不禁止本次新方向评审。
 
 2026-12-02[走法选点与排序辅助0027已收束](experiments/decision-selection/results.md)：固定F1/C5750，三种子P/R都epoch8、权重相同；32个稳定候选对的单一排序原型未通过开发门，平均regret退化0.008497。35旧父状态发现7处四层可避败着，21实际非终局叶子全部位置特征已见，仍有5个再两步必败叶子、其中一处正效用误估。没有新确认/比赛或棋力提升证据；下一建议固定F1研究普通/搜索叶子采样分布，不立即增加特征，具体后续协议待冻结。下方0026的选点建议已经由本轮执行。
@@ -74,7 +76,7 @@
 
 ## 接下来需要讨论
 
-结合已收束的[固定F1规模](experiments/f1-data-scale/results.md)与[选点/排序实验](experiments/decision-selection/results.md)，讨论[Pikafish迁移审查](experiments/2026-12-02-pikafish-feature-transfer-assessment.md)中的关系语义、旧实现复用、当前标准教师对照及完整组合边界。历史阶段可结合[完整实验复盘](experiments/2026-11-30-experiment-retrospective.md)阅读；不预设新特征必须胜出，也不将概率改善等同于完整毕业交付。
+阅读[Pikafish完整源码审计](references/2026-12-02-pikafish-feature-system-audit.md)和[特征改造计划](experiments/pikafish-feature-redesign/plan.md)，确定主关系语义、第一轮核心组合、材料条件化的阶段与工程边界。下一实施步骤为版本化语义规范／词表和独立正确性核验，再做TRAIN/dev支持与成本审计，之后才冻结新训练；历史阶段可结合[完整实验复盘](experiments/2026-11-30-experiment-retrospective.md)阅读，不预设新特征必须胜出，也不将概率改善等同于完整毕业交付。
 
 [已执行的数据适配](experiments/data-adaptation/README.md) 表明 100,000 行可还原为观察，完整附件历史不能恢复。用户现已认可先做外部规则下的离线特征比较，开发口径固定为 scoring=0、DRAW、NONE，见 [0003 决策](decisions/0003-offline-development-task.md)。跨时期补抽、分组开发集及 [F1 小闭环](experiments/f1-development/results.md) 已验收；特殊历史规则后续需扩展状态与对应数据，不保证只加开关即可。
 

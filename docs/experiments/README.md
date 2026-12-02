@@ -2,6 +2,8 @@
 
 更新日期：2026-12-02。
 
+新增[Pikafish 完整特征改造计划](pikafish-feature-redesign/plan.md)，配套[上游完整审计](../references/2026-12-02-pikafish-feature-system-audit.md)。18 项机制逐一对照，明确已有旧实现、当前标准任务缺口、关系语义、模型／工程文件、有限对照与材料／原生部署阶段；是候选方案，没有启动新训练、数据扫描、新确认或比赛。
+
 新增[Pikafish特征迁移本地审查](2026-12-02-pikafish-feature-transfer-assessment.md)：用户希望重新讨论尽可能完整的皮卡鱼迁移，核对新原文固定提交及正式快照、真实F1与旧39次迁移，复算35,496候选词表并检验保护定义反例。建议保留完整目标，先语义/覆盖和当前标准任务对照，随后原生增量/量化；只有资料审查，没有新训练/教师/比赛或新确认读取。下方固定F1采样建议是0027收束时的建议，当前后续方案待讨论冻结。
 
 最新：[0027走法诊断、选点与排序辅助验收](decision-selection/results.md)。35旧状态/175根表、原C三轨迹与33检查点、三次单一排序原型、144有效教师响应及保存叶子证明完成；P/R权重相同，排序原型开发门未过，未进入新确认/比赛。附[协议](decision-selection/protocol.md)、[证据](decision-selection/analysis-results.json)和[交互曲线](decision-selection/learning-curves.html)；下一建议为固定F1的普通/搜索叶子等规模采样对照，下列0026选点建议已执行。
