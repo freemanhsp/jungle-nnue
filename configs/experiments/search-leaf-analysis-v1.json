@@ -1,0 +1,47 @@
+{
+  "schema": "jungle-search-leaf-analysis-protocol-v1",
+  "record_date": "2026-12-03",
+  "inputs": {
+    "sampling": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/sampling/result.json",
+      "sha256": "abec1993e0912aeaf0ae8ef7106aa9385a53f5f4b57c994e833f11c635e715f4"
+    },
+    "sampling_verification": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/sampling/verification.json",
+      "sha256": "7b8eff02d743e61c6e11eb878386c15237fa45c7f1ba0999e458091fa963c223"
+    },
+    "features": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/features/result.json",
+      "sha256": "b64b9d4eb5744ce3363dda47cc0b99a7ddd60aaec18a3f3a911b363b431ccf20"
+    },
+    "features_verification": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/features/verification.json",
+      "sha256": "62ea7d665a55e619f7d9626870f7b9a24aee7c07a94a8f9b653c2b06bde4a57a"
+    },
+    "confirmation": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation/result.json",
+      "sha256": "889f9522f350c57341ba21e48bbe968e8e6e5fa36383d9b154b81370d5fd40a7"
+    },
+    "confirmation_verification": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation/verification.json",
+      "sha256": "04475de0e51e12c1b7e27fbc9c35b894ae7b10ad01392735dfc82c68ab847986"
+    },
+    "matches": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/matches/result.json",
+      "sha256": "ae7f9f60d7e37f630857a23bb45b48cb76015be1a5eea19bc0a4c890100add6f"
+    },
+    "matches_verification": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/matches/verification.json",
+      "sha256": "a48a82f5af0ebba1ef86ef0870413e1e5656faccbe36f4287eb12f18b522cf2b"
+    },
+    "manifest": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/dataset/labels/prepared/manifest.json",
+      "sha256": "263d7c7c011e315668120a0f6bc9d54e879e7fb5cbf73d70116b35b083e8b923"
+    }
+  },
+  "train_split": "O",
+  "output": "artifacts/runs/search-leaf-transfer/v1/analysis",
+  "limits": {
+    "seconds": 600
+  }
+}
