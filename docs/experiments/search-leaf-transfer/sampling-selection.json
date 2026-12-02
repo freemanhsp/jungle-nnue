@@ -1,0 +1,23 @@
+{
+  "schema": "jungle-search-leaf-sampling-selection-v1",
+  "record_date": "2026-12-03",
+  "inputs": {
+    "result": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/sampling/result.json",
+      "sha256": "abec1993e0912aeaf0ae8ef7106aa9385a53f5f4b57c994e833f11c635e715f4"
+    },
+    "verification": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/sampling/verification.json",
+      "sha256": "7b8eff02d743e61c6e11eb878386c15237fa45c7f1ba0999e458091fa963c223"
+    }
+  },
+  "leaf_dev_KL_L_minus_O": 0.00939300052887826,
+  "ordinary_dev_KL_L_minus_O": -0.0027096082768834906,
+  "thresholds": {
+    "leaf_maximum_difference": -0.02,
+    "ordinary_maximum_degradation": 0.03
+  },
+  "selected_train_split": "O",
+  "confirmation_opened": false,
+  "additional_sampling_conditions": 0
+}
