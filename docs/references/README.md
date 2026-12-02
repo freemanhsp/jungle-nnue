@@ -1,6 +1,8 @@
 # 本地参考资料索引
 
-更新日期：2026-12-01。
+更新日期：2026-12-02。
+
+新增[Pikafish 特征系统完整源码核对](2026-12-02-pikafish-feature-system-audit.md)：覆盖位置／关系静态表、中心镜像、双视角乘积、平方与 skip、32 原始专家及 fallback、整数导出、关系事件和 Finny。689／45,547 与专家映射已离线复算，33 源文件 hash 核验；新旧版本差异和未公开训练范围单列，没有运行引擎或新训练。
 
 新增[NNUE训练方法补充包审查](2026-12-01-nnue-training-supplement-review.md)：已导入Rapfi及两版训练器、Fairy训练器/生成器、Stockfish训练器/历史生成器、两份Wiki、Rapfi论文和Pikafish网页。999原始校验项与9份本地重建Git tree通过，已有快照保留；包用于方法研究，没有新增斗兽棋训练大数据或强模型权重。
 
