@@ -1,0 +1,22 @@
+{
+  "schema": "jungle-search-leaf-match-verification-v1",
+  "passed": true,
+  "result_sha256": "ae7f9f60d7e37f630857a23bb45b48cb76015be1a5eea19bc0a4c890100add6f",
+  "games": 128,
+  "complete": true,
+  "checks": {
+    "forward_vectors": 80,
+    "probe_searches": 48,
+    "probe_pv_moves": 96,
+    "turns": 30597,
+    "pv_moves": 61066,
+    "terminal_proofs": 40,
+    "proof_states": 197
+  },
+  "maximum_score_error": 0.0,
+  "elapsed_seconds": 14.002185666991863,
+  "cumulative_seconds": 465.09780999994837,
+  "training_performed": false,
+  "confirmation_opened": false,
+  "scope": "independent all-target replay, every PV and terminal AND/OR claim; no exhaustive full-game minimax"
+}
