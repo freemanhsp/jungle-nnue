@@ -6,9 +6,10 @@ import time
 import numpy as np
 
 from .data.development import sha256_file
-from .data.supervision_study import committed_config, provenance
+from .data.supervision_study import committed_config, provenance, group_mass
 from .engine.decision_verification import TerminalProof
 from .engine.teacher import write_json
+from .leaf_transfer_confirmation import score
 
 
 def tactical_errors(rows, p, proofs):
@@ -70,6 +71,20 @@ def run(root,protocol):
         raise ValueError('independently verified confirmation row binding changed')
     rows=[json.loads(line) for line in row_path.read_text().splitlines()]
     if len(rows)!=row_binding['rows']:raise ValueError('confirmation row count changed')
+    manifest=read('manifest');train_split=cfg['train_split']
+    if train_split not in ('O','L'):raise ValueError('descriptive prior must use the frozen feature TRAIN arm')
+    train_binding=manifest['splits'][train_split];train_path=root/train_binding['path']
+    if sha256_file(train_path)!=train_binding['sha256'] or train_path.stat().st_size!=train_binding['bytes']:
+        raise ValueError('TRAIN prior input binding changed')
+    training=[json.loads(line) for line in train_path.read_text().splitlines()]
+    if len(training)!=train_binding['rows']:raise ValueError('TRAIN prior row count changed')
+    mass=group_mass(training)
+    prior=[sum(w*r['target_wld'][k] for w,r in zip(mass,training)) for k in range(3)]
+    decisions=json.loads((row_path.parent/'decisions.json').read_text())
+    baselines={}
+    for name,values in (('uniform',[1/3]*3),('frozen_TRAIN_component_prior',prior)):
+        p=np.asarray([r['target_wld'] if r['terminal'] else values for r in rows])
+        baselines[name]={'probabilities':values,**score(rows,p,decisions)}
     proof=TerminalProof(deadline);proved=[]
     for row in rows:
         if row['terminal']:proved.append({'id':row['id'],'winner':None,'terminal':True});continue
@@ -119,6 +134,7 @@ def run(root,protocol):
                 'teacher_weighted_geometric_probability_multiplier':math.exp(-delta),
                 'scope':'log-score interpretation; not probability of same prediction or win-rate gain'}
     result={**provenance(root,protocol),'schema':'jungle-search-leaf-analysis-v1','confirmation_mean':summary,
+        'descriptive_constant_baselines':baselines,'baseline_train_split':train_split,
         'primary_comparisons':confirmation['comparisons']['primary'],'capacity_descriptive':confirmation['comparisons']['capacity_descriptive'],
         'KL_interpretation':effects,'match_summary':matches['summary'],
         'matches_complete':matches['complete'],'matches_recorded':len(matches['games']),
