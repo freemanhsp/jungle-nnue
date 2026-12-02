@@ -172,3 +172,41 @@ def run(root, protocol):
     if report['artifact_bytes']>cfg['limits']['artifact_bytes']:
         raise ValueError('diagnosis storage budget exceeded')
     write_json(output/'result.json',report);return report
+
+
+def stability(root,protocol):
+    """Teacher-only gap eligibility; no new model scoring or train-label changes."""
+    cfg=committed_config(root,protocol);bindings(root,cfg);output=root/cfg['output'];output.mkdir(parents=True,exist_ok=False)
+    original=json.loads((root/cfg['inputs']['diagnosis']['path']).read_text());selected=cases(root,cfg)
+    by_case={c['id']:c for c in selected};start=time.perf_counter();deadline=start+cfg['teacher_seconds'];checked=[]
+    with TeacherSession(root,native_config(root,cfg),output/'teacher',deadline) as native:
+        for row in original['teacher_comparisons']:
+            if max(row['utilities64'].values())-min(row['utilities64'].values())<.05:continue
+            case=by_case[row['case']];episode={'log':json.loads((root/case['source']['path']).read_text())['log']}
+            moves=[]
+            for value in row['choices'].values():
+                if value['move'] not in moves:moves.append(value['move'])
+            lower={}
+            for i,move in enumerate(moves):
+                candidate={**case,'kind':'diagnostic','move':move,'id':'stable32-'+case['id']+'-'+str(i)}
+                req=request(candidate,episode,'root',32)
+                try:res=native.ask(req,independent=True)
+                except ValueError as error:
+                    if str(error)!='immobile source requires immediate surrender':raise
+                    res,_,_=audited_copy(req,json.loads((native.folder/'responses.jsonl').read_text().splitlines()[-1]))
+                w=label(res);lower[str(move)]=w[1]-w[0]
+            pairs=[]
+            for i,a in enumerate(moves):
+                for b in moves[i+1:]:
+                    delta=row['utilities64'][str(a)]-row['utilities64'][str(b)]
+                    if abs(delta)<.05:continue
+                    d32=lower[str(a)]-lower[str(b)]
+                    pairs.append({'moves':[a,b],'difference64':delta,'difference32':d32,
+                                  'stable':delta*d32>0 and abs(d32)>=.05})
+            checked.append({'case':case['id'],'pairs':pairs,'utilities32':lower});write_json(output/'checked.json',checked)
+            print('high-gap teacher stability',len(checked),flush=True)
+    pairs=[p for row in checked for p in row['pairs']];fraction=sum(p['stable'] for p in pairs)/len(pairs) if pairs else 0.
+    report={**provenance(root,protocol),'checked_parent_groups':len(checked),'checked_pairs':len(pairs),'stable_pairs':sum(p['stable'] for p in pairs),
+            'stable_fraction':fraction,'passed':len(checked)>=2 and fraction>=.8,'checks':checked,'teacher_calls':len(native.ids),
+            'elapsed_seconds':time.perf_counter()-start,'scope':'post-diagnosis teacher-gap stability supplement; not independent strength confirmation'}
+    write_json(output/'result.json',report);return report
