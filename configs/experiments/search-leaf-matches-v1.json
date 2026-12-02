@@ -1,0 +1,28 @@
+{
+  "schema": "jungle-search-leaf-match-protocol-v1",
+  "record_date": "2026-12-03",
+  "inputs": {
+    "freeze": {
+      "path": "docs/experiments/search-leaf-transfer/frozen-models.json",
+      "sha256": "c4b16b954c43f16b8806473543f5147e13f95d0950e04429a22afce67f9fe62e"
+    }
+  },
+  "openings": {
+    "seed": 73130400,
+    "count": 8,
+    "plies": 16
+  },
+  "search": {
+    "max_depth": 2,
+    "max_nodes": 250000,
+    "time_limit": 10
+  },
+  "output": "artifacts/runs/search-leaf-transfer/v1/matches",
+  "limits": {
+    "seconds": 2400,
+    "probe_seconds": 120,
+    "verification_seconds": 600,
+    "nodes": 200000000,
+    "artifact_bytes": 150000000
+  }
+}

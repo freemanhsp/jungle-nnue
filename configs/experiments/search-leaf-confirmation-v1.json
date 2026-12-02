@@ -1,0 +1,73 @@
+{
+  "schema": "jungle-search-leaf-confirmation-protocol-v1",
+  "record_date": "2026-12-03",
+  "inputs": {
+    "freeze": {
+      "path": "docs/experiments/search-leaf-transfer/frozen-models.json",
+      "sha256": "c4b16b954c43f16b8806473543f5147e13f95d0950e04429a22afce67f9fe62e"
+    },
+    "package": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/dataset/package.json",
+      "sha256": "6580056146eee9f2e8968405a8d148921a67018bf1a4decec94f0859fb82dc29"
+    },
+    "structure": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/dataset/labels/prepared/confirmation-structure.json",
+      "sha256": "5a66b2117c985cd3af0d1685077c4e7b856960819b07d5dcfda415ca172ae5d7"
+    },
+    "teacher_protocol": {
+      "path": "configs/experiments/teacher-v2-v1.json",
+      "sha256": "c2b2761d50e4bfa3f47fe7086c87739b0968ed792b6e8658f37c0c6cfe007329"
+    },
+    "teacher_build": {
+      "path": "artifacts/runs/teacher-v2/v1/build.json",
+      "sha256": "35e882466db887322cf2ae49b287d1ac72345ffa3a7df16ebc28d39f5d1c2946"
+    },
+    "cache_responses": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/dataset/labels/compact-responses.json",
+      "sha256": "22e3f9f17788e872a7eaeea31094217f4db9c5f2c7c055540bc3a025ac6ee0a9"
+    },
+    "cache_identities": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/dataset/labels/request-identities.json",
+      "sha256": "d3adcc245c36c49545686ed009bfd47ff9d4c80e7fe8c644bcd6c87146ba67d2"
+    },
+    "cache_requests": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/dataset/labels/transport/requests.jsonl",
+      "sha256": "8b78bf04db3cf96c0d34dd02f03e05d0dda0057409dfe8332ab18986e276d6dd"
+    },
+    "cache_raw_responses": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/dataset/labels/transport/responses.jsonl",
+      "sha256": "0794c4424deb235d620b7003f63c431e7335a739315bd19ce17983aba5d18b69"
+    },
+    "cache_audit": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/dataset/labels/audit.json",
+      "sha256": "88379954fb0c05ed24949d766a1b259e132baa14980af365e2fccce13ec1cc50"
+    }
+  },
+  "conditions": {
+    "O": "sampling-O",
+    "L": "sampling-L",
+    "P": "P-complete",
+    "PT": "PT-complete",
+    "CAP": "CAP-H3592"
+  },
+  "seeds": [
+    1729,
+    1730,
+    1731
+  ],
+  "visits": 64,
+  "min_components": 24,
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": 1729
+  },
+  "evaluation_batch_size": 64,
+  "output": "artifacts/runs/search-leaf-transfer/v1/confirmation",
+  "limits": {
+    "seconds": 3600,
+    "teacher_seconds": 3000,
+    "verification_seconds": 1200,
+    "max_responses": 1000,
+    "artifact_bytes": 500000000
+  }
+}
