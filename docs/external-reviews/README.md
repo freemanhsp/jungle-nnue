@@ -2,7 +2,7 @@
 
 更新日期：2026-12-02。
 
-新增[Pikafish 特征迁移源码核验设计稿](2026-12-02-ai-review-pikafish-feature-transfer.md)，用户提供，37,392 字节原文保持不变。固定上游 `1c66b9b`，提出双视角位置、完整坐标交互、镜像与增量验证；属于外部设计建议，尚未执行其中的编码、训练或性能验收。
+新增[Pikafish 特征迁移源码核验设计稿](2026-12-02-ai-review-pikafish-feature-transfer.md)，用户提供，37,392 字节原文保持不变。[本地审查](../experiments/2026-12-02-pikafish-feature-transfer-assessment.md)核验固定上游 `1c66b9b` 及正式快照差异，赞同迁移方向，补充旧实现、保护语义和工程次序；尚未执行其中的编码、训练或性能验收。
 
 新增[走法决策与训练目标任务书](2026-12-02-ai-review-decision-training-taskbook.md)，用户提供，25,907字节原文保持不变。基于0026规模结果，建议先败局复盘、统一候选，再比较同轨迹概率/排序选点，排序辅助损失仅作条件分支。[本地审查](../experiments/2026-12-02-decision-training-taskbook-assessment.md)总体赞同，补充开发选点的乐观偏差、候选对可靠性和专项确认边界；尚未启动新训练。
 
@@ -38,6 +38,7 @@
 - [外部原文](2026-12-02-ai-review-pikafish-feature-transfer.md)：文内及收录日期 2026-12-02，具体 AI/作者未注明。原路径 `docs/experiments/斗兽棋NNUE特征迁移设计_Pikafish源码核验版.md`；移入本目录并改英文日期名，原文字节保留。
 - 大小 37,392 字节，SHA-256：`06af8d22ecae187554f3957dacc02436821d9d3cb552a280a2b9e0e5d4aa4330`。
 - 该文没有读取本地仓库，关于当前 F1、规则、量化、数据覆盖的描述须由本地核对；与旧迁移实验的关系也不能仅凭标题判断。文内实施清单与示例规模不自动构成执行授权。
+- [本地核对](../experiments/2026-12-02-pikafish-feature-transfer-assessment.md)：主要源码数字与35,496候选词表复算通过；新PROTECT是独立适配假设，旧空间关系/双视角/乘积实验已存在，当前标准教师任务尚未验证完整迁移。
 
 ### 走法决策与训练目标诊断任务书
 

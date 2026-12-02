@@ -2,6 +2,8 @@
 
 更新日期：2026-12-02。
 
+2026-12-02用户提出重新讨论尽可能完整的Pikafish迁移，新增[本地设计审查](experiments/2026-12-02-pikafish-feature-transfer-assessment.md)。原文固定版本主要源码事实成立；旧任务已做空间关系、双视角、乘积与材料后层，当前标准教师任务尚未验证完整迁移。建议先核验关系语义、覆盖与单变量对照，再完成原生量化/增量；本轮未改特征、训练或读取新确认，后续协议待讨论。此前冻结F1是已完成0026/0027的范围，不禁止本次新方向评审。
+
 2026-12-02[走法选点与排序辅助0027已收束](experiments/decision-selection/results.md)：固定F1/C5750，三种子P/R都epoch8、权重相同；32个稳定候选对的单一排序原型未通过开发门，平均regret退化0.008497。35旧父状态发现7处四层可避败着，21实际非终局叶子全部位置特征已见，仍有5个再两步必败叶子、其中一处正效用误估。没有新确认/比赛或棋力提升证据；下一建议固定F1研究普通/搜索叶子采样分布，不立即增加特征，具体后续协议待冻结。下方0026的选点建议已经由本轮执行。
 
 2026-12-02[正式F1规模对照已收束](experiments/f1-data-scale/results.md)：原教师有界质量门通过，复用824条兼容旧TRAIN；实际548/2,057/5,750行、32/120/336盘，九模型训练及一次新确认通过核验。确认平均KL0.669647/0.619937/0.543624，六项预定校正区间全部含零；64盘共同完整两层没有棋力收益。学习曲线显示过拟合，统一候选范围后dev排序优势缩小。全部权重冻结，不再用本批确认调参；下一建议继续固定F1和C数据，先统一新dev/确认候选，再单独比较概率与排序选点标准，尚未启动新实验。
@@ -72,7 +74,7 @@
 
 ## 接下来需要讨论
 
-先验收[固定F1规模实验](experiments/f1-data-scale/results.md)的概率趋势、统计门槛、候选范围及棋力结果，再讨论一个选点标准对照。历史阶段可结合[完整实验复盘](experiments/2026-11-30-experiment-retrospective.md)阅读；不预设新特征必须胜出，也不将本批概率改善等同于完整毕业交付。
+结合已收束的[固定F1规模](experiments/f1-data-scale/results.md)与[选点/排序实验](experiments/decision-selection/results.md)，讨论[Pikafish迁移审查](experiments/2026-12-02-pikafish-feature-transfer-assessment.md)中的关系语义、旧实现复用、当前标准教师对照及完整组合边界。历史阶段可结合[完整实验复盘](experiments/2026-11-30-experiment-retrospective.md)阅读；不预设新特征必须胜出，也不将概率改善等同于完整毕业交付。
 
 [已执行的数据适配](experiments/data-adaptation/README.md) 表明 100,000 行可还原为观察，完整附件历史不能恢复。用户现已认可先做外部规则下的离线特征比较，开发口径固定为 scoring=0、DRAW、NONE，见 [0003 决策](decisions/0003-offline-development-task.md)。跨时期补抽、分组开发集及 [F1 小闭环](experiments/f1-development/results.md) 已验收；特殊历史规则后续需扩展状态与对应数据，不保证只加开关即可。
 
