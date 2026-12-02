@@ -19,7 +19,7 @@ def tactical_errors(rows, p, proofs):
         classes=[0 if proofs[i]['winner']==rows[i]['position']['side'] else 1 for i in ids]
         wrong=[i for i,k in zip(ids,classes) if p[i,k]<=p[i,1-k]]
         result[name]={'proved_nonterminal_rows':len(ids),'components':len({rows[i]['group_id'] for i in ids}),
-            'wrong_or_tied_utility':len(wrong),'wrong_opposite_probability_at_least_0_9':sum(max(p[i,:2])>=.9 for i in wrong),
+            'wrong_or_tied_utility':len(wrong),'wrong_opposite_probability_at_least_0_9':int(sum(max(p[i,:2])>=.9 for i in wrong)),
             'mean_probability_on_proved_class':float(np.mean([p[i,k] for i,k in zip(ids,classes)])) if ids else None}
     return result
 

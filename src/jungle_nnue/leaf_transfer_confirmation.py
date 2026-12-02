@@ -256,7 +256,7 @@ def score(rows, p, decisions):
     wrong = [i for i in modal if (p[i, 0] - p[i, 1]) *
              (rows[i]["target_wld"][0] - rows[i]["target_wld"][1]) <= 0]
     result["teacher_modal_direction"] = {"rows": len(modal), "wrong_or_tied": len(wrong),
-        "wrong_and_model_opposite_probability_at_least_0_9": sum(max(p[i, :2]) >= .9 for i in wrong),
+        "wrong_and_model_opposite_probability_at_least_0_9": int(sum(max(p[i, :2]) >= .9 for i in wrong)),
         "scope": "teacher modal W/L; this is not an independently proved forced outcome"}
     return result
 

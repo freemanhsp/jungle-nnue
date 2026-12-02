@@ -1,3 +1,4 @@
+import json
 import unittest
 import numpy as np
 from jungle_nnue.leaf_transfer_analysis import tactical_errors
@@ -15,3 +16,5 @@ class ProvedOutcomeDirection(unittest.TestCase):
         self.assertEqual(result['L']['wrong_opposite_probability_at_least_0_9'],1)
         self.assertEqual(result['O']['wrong_or_tied_utility'],0)
         self.assertAlmostEqual(result['all']['mean_probability_on_proved_class'],.44)
+        self.assertIs(type(result['L']['wrong_opposite_probability_at_least_0_9']), int)
+        self.assertEqual(json.loads(json.dumps(result)), result)

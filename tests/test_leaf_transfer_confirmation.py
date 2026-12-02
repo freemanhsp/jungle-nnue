@@ -14,6 +14,12 @@ from jungle_nnue.leaf_transfer_confirmation import (FREEZE_SCHEMA, INPUTS, SEEDS
 
 
 class LeafConfirmationTests(unittest.TestCase):
+    def test_confident_wrong_counts_are_native_json_integers(self):
+        measured = score([self.row("a")], [[.02, .95, .03]], [])
+        counts = measured["teacher_modal_direction"]
+        self.assertIs(type(counts["wrong_and_model_opposite_probability_at_least_0_9"]), int)
+        self.assertEqual(json.loads(json.dumps(measured))["teacher_modal_direction"]["wrong_and_model_opposite_probability_at_least_0_9"], 1)
+
     def row(self, identifier, group="g", arm="O", weight=1., target=None, terminal=False):
         return {"id": identifier, "group_id": group, "arm": arm, "weight": weight,
             "target_wld": [1., 0., 0.] if target is None else target, "terminal": terminal}
