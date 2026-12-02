@@ -120,7 +120,9 @@ def run(root,protocol):
                 'scope':'log-score interpretation; not probability of same prediction or win-rate gain'}
     result={**provenance(root,protocol),'schema':'jungle-search-leaf-analysis-v1','confirmation_mean':summary,
         'primary_comparisons':confirmation['comparisons']['primary'],'capacity_descriptive':confirmation['comparisons']['capacity_descriptive'],
-        'KL_interpretation':effects,'match_summary':matches['summary'],'mean_learning_curves':mean_curves,
+        'KL_interpretation':effects,'match_summary':matches['summary'],
+        'matches_complete':matches['complete'],'matches_recorded':len(matches['games']),
+        'matches_expected':matches['expected_games'],'mean_learning_curves':mean_curves,
         'two_ply_proof':{'rows':proved,'states':proof.states,'horizon_plies':2,'teacher_modal_mismatches':modal_errors,
             'teacher':tactical_errors(rows,teacher,proved),'models':tactical,
             'scope':'complete independent AND/OR rules proof at two plies; absence of proof is not proof of draw'},
