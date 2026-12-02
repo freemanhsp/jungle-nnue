@@ -2,6 +2,8 @@
 
 更新日期：2026-12-02。
 
+最新：[0027走法诊断、选点与排序辅助验收](decision-selection/results.md)。35旧状态/175根表、原C三轨迹与33检查点、三次单一排序原型、144有效教师响应及保存叶子证明完成；P/R权重相同，排序原型开发门未过，未进入新确认/比赛。附[协议](decision-selection/protocol.md)、[证据](decision-selection/analysis-results.json)和[交互曲线](decision-selection/learning-curves.html)；下一建议为固定F1的普通/搜索叶子等规模采样对照，下列0026选点建议已执行。
+
 新增[走法决策任务书本地审查](2026-12-02-decision-training-taskbook-assessment.md)：核对最新外部方案与0026结果、C检查点及候选支持，总体赞同先败局复盘、统一候选和选点标准对照；补充开发乐观偏差、候选对稳定性及专项确认边界。仅阅读与归档，尚未启动新实验。
 
 最新：[正式F1数据规模整体验收](f1-data-scale/results.md)，实际548/2,057/5,750行，九模型、一次新确认及64盘共同两层比赛完成并核验。确认平均KL下降，但六项预定校正区间全部含零；排序与棋力未显示可靠收益。附[交互学习曲线](f1-data-scale/learning-curves.html)、[统计](f1-data-scale/analysis-results.json)和[候选范围事后诊断](f1-data-scale/natural-dev-ranking.json)。下一建议固定F1/C数据，统一新候选评价后单独比较选点标准，尚未追加训练。

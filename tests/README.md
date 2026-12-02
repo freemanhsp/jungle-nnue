@@ -2,6 +2,8 @@
 
 更新日期：2026-12-02。
 
+0027选点与排序辅助新增7项风险：test_decision_selection.py核对KL护栏/最早并列、子方L−W与逐对间隔、终局成员不被删除后升级；test_teacher_pv_prefix.py检查独立规则允许的上游无法移动选子截断、错所属方不改写和实际非法目的格拒绝；test_decision_rank_training.py检查概率排序梯度方向。按文件pattern在虚拟环境unittest运行，关联6项scale/2项standard评价回归通过。33＋33检查点与415,404保存概率向量、原C复现、175根表及原生教师核验另行执行，见[0027验收](../docs/experiments/decision-selection/results.md)，不加入默认单测。
+
 正式F1规模：test_scale_training.py的六项风险检查完整epoch无漏行/重复、平衡尾批、epoch0/最早并列选点、整分量嵌套、缺策略及跨策略关联的种子轮次、终局子节点保持成员和名义分母梯度。运行 `.venv/bin/python -B -m unittest discover -s tests -p test_scale_training.py -v`；真实教师与正式训练另行执行，不进入日常默认集。
 
 方法迁移：test_method_transfer.py的4项风险检查旧断点严格身份／形状、便携模型条件、NumPy指标可JSON保存及同子力分组；test_transfer_dataset.py的3项风险检查旧标准确认结构保护整盘、新采集命名空间保留种子身份／拒绝重复应用，以及同子力判断忽略位置。虚拟环境unittest按文件pattern运行，已通过，相关17项standard快速回归已通过。真实33次训练及教师／对局不是日常单测。
