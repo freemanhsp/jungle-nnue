@@ -1,6 +1,8 @@
 # 基于 NNUE 的斗兽棋局面评估方法研究与实现
 
-更新日期：2026-12-01。
+更新日期：2026-12-03。
+
+最新[0028完整核心迁移与搜索叶子验收](docs/experiments/search-leaf-transfer/results.md)已收束：15条真实训练、725行独立确认和128盘共同搜索全部核验。叶子采样没有可靠收益，完整T使整体教师KL退化；模型学到信息但没有稳定棋力收益。新87个两步证明状态的教师主类全部正确，学生仍有少量高置信度错向。下一建议固定模型诊断新实战失误，见[当前研究状态](docs/research-state.md)。以下分轮记录保留历史截点，当前事实以最新报告和status为准。
 
 最新[新教师训练／确认／共同搜索验收](docs/experiments/standard-training/round-summary.md)已收束：12次训练、105非终局确认行及32盘对局核验完成，全部模型冻结。确认位置／共享平均KL较低，走法优势未稳定保持；F1对手工0胜4和4负，共享0胜7和1负，未确认可靠冠军或普通人棋力。新增约40.64MB产物被Git忽略。
 
@@ -22,7 +24,8 @@
 
 ## 从这里开始
 
-- [本轮验收：12次新训练、独立确认、32盘对局与下一步](docs/experiments/standard-training/round-summary.md)
+- [0028本轮验收：完整特征、采样、确认、128盘与下一步](docs/experiments/search-leaf-transfer/results.md)
+- [0022～0024历史验收：12次训练、独立确认、32盘](docs/experiments/standard-training/round-summary.md)
 - [新一轮训练前清单：已做什么、检查结果、限制和待评审提案](docs/experiments/training-readiness/review-checklist.md)
 - [冻结CNN实战对照：结果、教师参照与下一步](docs/experiments/cnn-common-search/results.md)
 - [外部教师新完整状态：原生接口、计步/历史和成本](docs/experiments/teacher-interface/results.md)

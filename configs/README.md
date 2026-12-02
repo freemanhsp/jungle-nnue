@@ -2,9 +2,9 @@
 
 更新日期：2026-12-03。
 
-0028固定顺序与共同预算见[连续协议](../docs/experiments/search-leaf-transfer/protocol.md)：[教师检查](experiments/search-leaf-teacher-check-device-v1.json)、[完整生成](experiments/search-leaf-generation-v1.json)、[TRAIN/dev标签](experiments/search-leaf-labels-v1.json)、[完整关系与容量预检](experiments/search-leaf-preflight-v1.json)。实际数据哈希已绑定，训练／确认／比赛配置在各冻结节点提交。
+0028已执行并收束，固定顺序与共同预算见[连续协议](../docs/experiments/search-leaf-transfer/protocol.md)：[教师检查](experiments/search-leaf-teacher-check-device-v1.json)、[完整生成](experiments/search-leaf-generation-v1.json)、[TRAIN/dev标签](experiments/search-leaf-labels-v1.json)、[完整关系与容量预检](experiments/search-leaf-preflight-v1.json)、[F1采样训练](experiments/search-leaf-sampling-v1.json)、[同架构特征与容量训练](experiments/search-leaf-features-v1.json)、[唯一新确认](experiments/search-leaf-confirmation-v1.json)、[128盘共同搜索](experiments/search-leaf-matches-v1.json)、[有界汇总恢复](experiments/search-leaf-confirmation-recovery-v1.json)、[统一保存结果分析](experiments/search-leaf-analysis-v1.json)。配置均在对应实际运行前冻结并绑定资产哈希，结果见[最终报告](../docs/experiments/search-leaf-transfer/results.md)；保持历史配置和输出，不直接覆盖重跑。
 
-0021已执行[教师v2](experiments/teacher-v2-v1.json)、[24盘完整采集](experiments/standard-dataset-v1.json)、[实际包/成本绑定v2](experiments/standard-dataset-labels-v2.json)，实际[训练前清单](../docs/experiments/training-readiness/review-checklist.md)已就绪。[四模型训练提案](experiments/standard-training-proposal-v1.json)绑定501非终局行/审计/输入及代码哈希，4×3种子、512更新、10分钟/1GB；当前待用户评审，未执行。
+0021已执行[教师v2](experiments/teacher-v2-v1.json)、[24盘完整采集](experiments/standard-dataset-v1.json)、[实际包/成本绑定v2](experiments/standard-dataset-labels-v2.json)，实际[训练前清单](../docs/experiments/training-readiness/review-checklist.md)已就绪。[四模型训练提案](experiments/standard-training-proposal-v1.json)绑定501非终局行/审计/输入及代码哈希，4×3种子、512更新、10分钟/1GB；此提案及后续确认／比赛已由[0022～0024](../docs/experiments/standard-training/round-summary.md)完成，下方旧配置说明保留各轮历史范围。
 
 [标准分支教师小包](experiments/standard-teacher-v1.json)固定6轨迹、取样/备选走法、教师32/64预算、成本门槛与50MB上限；无新训练，见[施工方案](../docs/experiments/standard-teacher/plan.md)。
 

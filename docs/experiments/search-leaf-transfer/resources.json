@@ -1,0 +1,71 @@
+{
+  "schema": "jungle-search-leaf-resource-evidence-v1",
+  "record_date": "2026-12-03",
+  "environment": {
+    "python": "3.12.10",
+    "platform": "macOS-26.7.3-arm64-arm-64bit",
+    "torch": "2.15.0",
+    "numpy": "2.5.5",
+    "training_threads": 2,
+    "matches_evaluator": "float64 numpy einsum"
+  },
+  "artifact_directory": "artifacts/runs/search-leaf-transfer/v1",
+  "artifact_bytes": 912776288,
+  "phase_seconds": {
+    "teacher_check": 26.70123429200612,
+    "generation": 188.93944683403242,
+    "preflight": 6.074853624973912,
+    "labels": 3592.682809082966,
+    "sampling": 28.85463133396115,
+    "sampling_verification": 4.957922958012205,
+    "features": 377.67096025001956,
+    "features_verification": 22.766735750017688,
+    "matches": 465.09780999994837,
+    "confirmation_verification": 26.631372625008225,
+    "analysis": 5.8428449999773875,
+    "confirmation_original_observed_wall": 1784.157797091,
+    "confirmation_recovery": 1.8431640829658136
+  },
+  "recorded_compute_seconds_conservative_sum": 6532.221582924889,
+  "teacher_seconds_conservative_sum": 5393.712707070972,
+  "training_and_recovery_seconds": 434.2502502920106,
+  "matches_seconds": 465.09780999994837,
+  "analysis_and_confirmation_verification_and_summary_recovery_seconds": 34.31738170795143,
+  "limits": {
+    "compute_seconds": 21600,
+    "artifact_bytes": 3000000000,
+    "teacher_seconds": 10800,
+    "training_and_recovery_seconds": 3600,
+    "matches_seconds": 2400,
+    "analysis_verification_seconds": 2400
+  },
+  "timing_notes": [
+    "successful recorded phases; excludes code/document authoring, waits and unrecorded checks",
+    "parallel matches and confirmation summed conservatively",
+    "original confirmation monotonic summary lost; original file wall timestamps and teacher upper bound retained in recovery record"
+  ],
+  "quick_regression": {
+    "before_run": {
+      "tests": 44,
+      "passed": true,
+      "test_loop_seconds": 0.8169223750010133
+    },
+    "serialization_repair": {
+      "tests": 13,
+      "passed": true,
+      "test_loop_seconds": 0.121
+    },
+    "new_unique_regression_cases": 3
+  },
+  "execution_commits": {
+    "teacher_check": "edceb0d",
+    "generation": "20833ee",
+    "labels": "54ecbd3",
+    "preflight": "30652e4",
+    "sampling": "4638131",
+    "features": "b322606",
+    "matches_and_original_confirmation": "e2955f7",
+    "confirmation_summary_recovery": "b34a765",
+    "analysis": "8ecedd6"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "protocol_sha256": "e3a0b8bf28bfc15a8b3a99e92752cc6b15fa4377d4b84723582248059f07d5a6",
+  "original_run_commit": "e2955f7a196fd8e91e7103e2ca7fcc8d545b7678",
+  "original_confirmation_source_sha256": "63b7907ffde95a74eb8a610e7e499e4b766838ab68fc1fde2c8dac5a62ba4dc9",
+  "confirmation_source_change": "native integer JSON cast only; numerical values and forward code unchanged",
+  "inputs": {
+    "protocol": {
+      "path": "configs/experiments/search-leaf-confirmation-v1.json",
+      "sha256": "5fc8c36504d6dc42da629fddf52de1f314e20863bc07244c6032147314cfa858"
+    },
+    "console": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation-console.log",
+      "sha256": "8fcc11de601244adc932edaa7605ced6a4fa324982ecb9720dd5341bd1d8362d"
+    },
+    "opening": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation/opening.json",
+      "sha256": "2183f6bfd0ca2e9a50e4667d32222e460101e94645bcd7331128ceb0221f5e67"
+    },
+    "rows": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation/rows.jsonl",
+      "sha256": "d2cd45f4050b3b5ed8625e08d72ba54eb36b2b205d87a221035140b480a82e20"
+    },
+    "decisions": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation/decisions.json",
+      "sha256": "701eb72a3d8bc92ca5a892384b30392498c30beb1b149933c9dd8871e0cd6a2a"
+    },
+    "responses": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation/compact-responses.json",
+      "sha256": "0ce87b59b6a059a509ccca85fb89a020435f5b2d4479d7208ad55012829a8e07"
+    },
+    "identities": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation/request-identities.json",
+      "sha256": "9717b1bf6303f52297a6bbf1617b2fcb1b81892fc85dd998920a96ad71dac95d"
+    },
+    "reuse": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation/cache-reuse.json",
+      "sha256": "a49052eb4ca673202278003e10ee6023849a029b8e5a6c02d75685e6ae53e6e3"
+    },
+    "requests": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation/transport/requests.jsonl",
+      "sha256": "8e112e7d3d5f3abc4cfcd3e70eac5e93db18d07b93ad7ddd7fb1833efae146ac"
+    },
+    "raw_responses": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation/transport/responses.jsonl",
+      "sha256": "6878f2ae64d25de57f8d7c3861f290d23b6c1a9ab2d5dd44a6f17a1868ec5fe9"
+    },
+    "completions": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation/prefix-audit-completions.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    }
+  },
+  "prediction_bindings": [
+    {
+      "condition": "sampling-O",
+      "seed": 1729,
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation/predictions/sampling-O-seed1729.json.gz",
+      "sha256": "b6bde87d91c054531ad12700587b29451ee4ad6627b3d94afcc1d59655c12427"
+    },
+    {
+      "condition": "sampling-L",
+      "seed": 1729,
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation/predictions/sampling-L-seed1729.json.gz",
+      "sha256": "7d3a9de0b08f09d6cb66e76e8eef6be32cefe04e82bf19fb9e67c493259fcd59"
+    },
+    {
+      "condition": "sampling-O",
+      "seed": 1730,
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation/predictions/sampling-O-seed1730.json.gz",
+      "sha256": "c9ecea75fb3b5e9cdd4c42bc88eabf5bba4e66e5cc0ac34b4bc4e6e5e0b62c0e"
+    },
+    {
+      "condition": "sampling-L",
+      "seed": 1730,
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation/predictions/sampling-L-seed1730.json.gz",
+      "sha256": "c7011eeca80ea85c34a9b1554221eedda11284d3f1f91a858840c698641c3528"
+    },
+    {
+      "condition": "sampling-O",
+      "seed": 1731,
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation/predictions/sampling-O-seed1731.json.gz",
+      "sha256": "32ddaa9f2cac1e4e06222553617446952b8aa2775b93620a89dd09d039f36b66"
+    },
+    {
+      "condition": "sampling-L",
+      "seed": 1731,
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation/predictions/sampling-L-seed1731.json.gz",
+      "sha256": "8dbfff37e86ca6db62f77da0d39dc5e2030e9ab5aba740fd11e83c1681b76986"
+    },
+    {
+      "condition": "P-complete",
+      "seed": 1729,
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation/predictions/P-complete-seed1729.json.gz",
+      "sha256": "729ceec0e5fa0a0e621ce77b4c096b0470c6c2bb60581f650e4a8ff86865c1f2"
+    },
+    {
+      "condition": "PT-complete",
+      "seed": 1729,
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation/predictions/PT-complete-seed1729.json.gz",
+      "sha256": "fa80694936a23aa22175f6e2ca0e335e4a99ac359b4a96b2e5ac4edbffaed79f"
+    },
+    {
+      "condition": "CAP-H3592",
+      "seed": 1729,
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation/predictions/CAP-H3592-seed1729.json.gz",
+      "sha256": "56eb15ff32d0147ff4f4b87ab7a6dd0fa17df655bd45a5ea1319d05cc1bc3a32"
+    },
+    {
+      "condition": "P-complete",
+      "seed": 1730,
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation/predictions/P-complete-seed1730.json.gz",
+      "sha256": "9dd6a747dc5653da5a660b3e61865c5475eed4428956c06a1ade33e64848008c"
+    },
+    {
+      "condition": "PT-complete",
+      "seed": 1730,
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation/predictions/PT-complete-seed1730.json.gz",
+      "sha256": "3c1ccec50fe67be8e872d7a61e709f3760b07c64636bd8afbb750a50e93bb62f"
+    },
+    {
+      "condition": "CAP-H3592",
+      "seed": 1730,
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation/predictions/CAP-H3592-seed1730.json.gz",
+      "sha256": "69a733ffb6c17f13fc2a97e55718b7f94d900b52155009fbacb306d5dd7d1d77"
+    },
+    {
+      "condition": "P-complete",
+      "seed": 1731,
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation/predictions/P-complete-seed1731.json.gz",
+      "sha256": "a6f22be1432f0558d4121aa6131cbaf0211451d84e7e51d2f5da325b2c611e2f"
+    },
+    {
+      "condition": "PT-complete",
+      "seed": 1731,
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation/predictions/PT-complete-seed1731.json.gz",
+      "sha256": "f33e5ad398e6461a3965f96273fc292255a7ba2f5dfe4e3f397195b99dd48610"
+    },
+    {
+      "condition": "CAP-H3592",
+      "seed": 1731,
+      "path": "artifacts/runs/search-leaf-transfer/v1/confirmation/predictions/CAP-H3592-seed1731.json.gz",
+      "sha256": "b8f91758bea56baebe559ec5dc7a97beb89c16faeed57d51746ae419bfffff7a"
+    }
+  ],
+  "original_wall_seconds": 1784.157797091,
+  "teacher_wall_seconds_upper_bound": 1774.328663696,
+  "timing_scope": "original failed console and saved file mtimes; original monotonic summary was lost",
+  "teacher_calls_repeated": 0,
+  "model_forward_repeated": false,
+  "optimization_steps": 0
+}

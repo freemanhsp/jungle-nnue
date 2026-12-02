@@ -2,9 +2,9 @@
 
 更新日期：2026-12-03。
 
-0028已完成[15轨迹训练阶段验收](search-leaf-transfer/training.md)：叶子采样未达开发门，按预定规则选O；P／PT／容量全部权重冻结。一次新确认及128盘共同搜索按冻结配置继续执行，最终结果另行收束。
+0028已完成[整体验收](search-leaf-transfer/results.md)：15轨迹、725行独立确认和128盘比赛全部核验。叶子采样没有可靠收益，同架构T使KL退化；87个两步证明状态教师主类正确，学生仍有严重错向，未确认棋力优势。[训练阶段](search-leaf-transfer/training.md)、[交互曲线](search-leaf-transfer/learning-curves.html)和[资源／环境](search-leaf-transfer/resources.json)可独立查阅。
 
-新增[0028连续实验协议](search-leaf-transfer/protocol.md)与[准备门验收](search-leaf-transfer/preflight.md)：直接叶子教师、完整P/PT及独立关系oracle、160完整对局生成通过，TRAIN/dev标注进行中。按冻结顺序继续最多15轨迹、一次新确认和128盘完整两层比赛；确认尚未评分。以下旧评审的“未启动”是当时记录。
+[0028连续协议](search-leaf-transfer/protocol.md)与[准备门验收](search-leaf-transfer/preflight.md)保留当时冻结及准备证据；后续训练／确认／比赛已由上方报告收束。以下旧评审的“未启动”是当时记录。
 
 新增[研究状态账本本地审查](2026-12-03-research-ledger-assessment.md)与[简短研究状态入口](../research-state.md)：复用教师／工程门，明确0027实际叶子尚未直接教师评分；建议只做一次有界普通／叶子采样，再以同完整架构P-only／P+T隔离特征。旧24轨迹菜单不再默认执行，原件已归档；新采集、训练和确认未启动。
 

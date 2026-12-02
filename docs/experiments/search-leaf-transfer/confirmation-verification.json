@@ -1,0 +1,13 @@
+{
+  "schema": "jungle-search-leaf-confirmation-verification-v1",
+  "passed": true,
+  "result_sha256": "889f9522f350c57341ba21e48bbe968e8e6e5fa36383d9b154b81370d5fd40a7",
+  "models": 15,
+  "prediction_vectors": 10875,
+  "independently_replayed_complete_requests": 725,
+  "native_responses_audited": 721,
+  "teacher_calls_repeated": 0,
+  "model_forward_repeated": false,
+  "optimization_steps": 0,
+  "elapsed_seconds": 26.631372625008225
+}

@@ -1,8 +1,12 @@
 # 维护与复现脚本
 
-更新日期：2026-12-02。
+更新日期：2026-12-03。
 
-0028入口：`check_leaf_teacher.py`直接教师门；`generate_search_leaves.py`生成与隔离；`label_search_leaves.py`只标注TRAIN/dev并准备显式权重；`check_leaf_transfer_preflight.py`做元信息关系oracle和容量成本门；`run_leaf_transfer_training.py --protocol ...`训练，加`--verify`独立恢复并复算。全部真实运行要求干净已提交checkout，范围和预算见[协议](../docs/experiments/search-leaf-transfer/protocol.md)。
+0028已完成，入口：`check_leaf_teacher.py`直接教师门；`generate_search_leaves.py`生成与隔离；`label_search_leaves.py`只标注TRAIN/dev并准备显式权重；`check_leaf_transfer_preflight.py`做元信息关系oracle和容量成本门；`run_leaf_transfer_training.py --protocol ...`训练，加`--verify`独立恢复并复算。全部真实运行要求干净已提交checkout，范围和预算见[协议](../docs/experiments/search-leaf-transfer/protocol.md)，实际结果见[最终报告](../docs/experiments/search-leaf-transfer/results.md)。
+
+`run_leaf_transfer_confirmation.py --protocol ...`只运行冻结模型的唯一新确认，加`--verify`重放原请求并复算保存概率；`run_leaf_transfer_matches.py probe|run|verify --protocol ...`分别测共同搜索成本、运行预定对局和独立核验棋谱。`PYTHONPATH=src .venv/bin/python scripts/analyze_leaf_transfer.py configs/experiments/search-leaf-analysis-v1.json`只读取哈希绑定的保存结果，生成预定统计、两步证明和离线交互曲线，不调用教师或模型。
+
+`recover_leaf_transfer_confirmation.py --protocol configs/experiments/search-leaf-confirmation-recovery-v1.json`是本次int64汇总失败的严格有界恢复：只接受原已开启目录、原异常日志、全部15份预测及绑定源码差异，无result／verification时恢复摘要；完成后仍用原确认协议独立核验。它不是任意续跑或重新开启确认的入口。本次恢复已完成，禁止覆盖旧产物；边界见[恢复记录](../docs/experiments/search-leaf-transfer/recovery.md)。
 
 正式F1规模入口：`run_scale_preflight.py`完成原包有界审查与原教师实战；`run_f1_scale.py`按阶段协议依次采集、评分、准备、训练、复核、冻结、确认及比赛，`prepare_scale_protocols.py`绑定实际资产并生成后续协议。现有v1输出保持冻结，不能直接重跑覆盖；操作边界见[施工协议](../docs/experiments/f1-data-scale/plan.md)。
 

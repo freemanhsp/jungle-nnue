@@ -2,7 +2,9 @@
 
 更新日期：2026-12-03。
 
-0028新增独立风险：`test_leaf_teacher_check.py`核对两步胜负主类及完整PV输入；`test_search_leaf_sampling.py`覆盖实际调用路径、重叠隔离、成对选择与元信息边界；`test_search_leaf_labels.py`检查三层显式权重、完整历史缓存身份与确认不读；`test_pikafish_transfer_features.py`／`test_pikafish_transfer_model.py`核对同异方语义、静态闭包、双视角镜像、完整后层与独立导出；`test_leaf_transfer_preflight.py`检查不同友方等级仍保留关系、水岸和阻塞跳河oracle；`test_leaf_transfer_training.py`核对完整曝光、指定TRAIN/dev读取、NumPy指标、P/PT同初始函数与断点身份。真实教师、训练和比赛另行按[0028协议](../docs/experiments/search-leaf-transfer/protocol.md)执行，不纳入默认重测试。
+0028新增独立风险：`test_leaf_teacher_check.py`核对两步胜负主类及完整PV输入；`test_search_leaf_sampling.py`覆盖实际调用路径、重叠隔离、成对选择与元信息边界；`test_search_leaf_labels.py`检查三层显式权重、完整历史缓存身份与确认不读；`test_pikafish_transfer_features.py`／`test_pikafish_transfer_model.py`核对同异方语义、静态闭包、双视角镜像、完整后层与独立导出；`test_leaf_transfer_preflight.py`检查不同友方等级仍保留关系、水岸和阻塞跳河oracle；`test_leaf_transfer_training.py`核对完整曝光、指定TRAIN/dev读取、NumPy指标、P/PT同初始函数与断点身份。真实教师、训练和比赛已按[0028协议](../docs/experiments/search-leaf-transfer/protocol.md)执行并核验，不纳入默认重测试。
+
+确认／比赛／分析风险由`test_leaf_transfer_confirmation.py`、`test_leaf_transfer_matches.py`、`test_leaf_transfer_analysis.py`覆盖：显式分量权重、三种子先平均后配对、缺失种子／分量拒绝、同子力高差和终局成员边界、完整历史教师缓存、冻结文件身份、共同搜索预算及证明胜负的换方。确认汇总int64序列化失败后，增加原生JSON整数检查，并以`test_leaf_transfer_recovery.py`检查缺失／多余预测拒绝、保存行身份和精确终局值。运行前44项集成及修复后13项相关回归通过；真实15轨迹、725确认行和128棋谱的独立核验见[验收](../docs/experiments/search-leaf-transfer/results.md)。整理文档不重复已通过的测试、教师、模型前向或比赛。
 
 0027选点与排序辅助新增7项风险：test_decision_selection.py核对KL护栏/最早并列、子方L−W与逐对间隔、终局成员不被删除后升级；test_teacher_pv_prefix.py检查独立规则允许的上游无法移动选子截断、错所属方不改写和实际非法目的格拒绝；test_decision_rank_training.py检查概率排序梯度方向。按文件pattern在虚拟环境unittest运行，关联6项scale/2项standard评价回归通过。33＋33检查点与415,404保存概率向量、原C复现、175根表及原生教师核验另行执行，见[0027验收](../docs/experiments/decision-selection/results.md)，不加入默认单测。
 
