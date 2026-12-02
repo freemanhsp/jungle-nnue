@@ -1,0 +1,24 @@
+{
+  "schema": "jungle-leaf-transfer-preflight-protocol-v1",
+  "record_date": "2026-12-03",
+  "inputs": {
+    "package": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/dataset/package.json",
+      "sha256": "6580056146eee9f2e8968405a8d148921a67018bf1a4decec94f0859fb82dc29"
+    },
+    "old_manifest": {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/prepared/manifest.json",
+      "sha256": "a1597b8b8c461d1c1481f8dbfe3c279ad969dd2613ef3d5038874df229ffa639"
+    },
+    "old_levels": {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/prepared/levels.json",
+      "sha256": "df6f463f9e309e4c5c70448dd1f9b5d9e940f02cab499ebf0d87bb7254280eff"
+    }
+  },
+  "oracle_rows": 64,
+  "output": "artifacts/runs/search-leaf-transfer/v1/preflight",
+  "limits": {
+    "seconds": 600
+  },
+  "scope": "TRAIN plus new dev board features only; no dev teacher targets or model metric selection; confirmation excluded; dummy-label cold-step timing discarded"
+}
