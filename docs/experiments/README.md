@@ -2,6 +2,8 @@
 
 更新日期：2026-12-03。
 
+新增[0028连续实验协议](search-leaf-transfer/protocol.md)与[准备门验收](search-leaf-transfer/preflight.md)：直接叶子教师、完整P/PT及独立关系oracle、160完整对局生成通过，TRAIN/dev标注进行中。按冻结顺序继续最多15轨迹、一次新确认和128盘完整两层比赛；确认尚未评分。以下旧评审的“未启动”是当时记录。
+
 新增[研究状态账本本地审查](2026-12-03-research-ledger-assessment.md)与[简短研究状态入口](../research-state.md)：复用教师／工程门，明确0027实际叶子尚未直接教师评分；建议只做一次有界普通／叶子采样，再以同完整架构P-only／P+T隔离特征。旧24轨迹菜单不再默认执行，原件已归档；新采集、训练和确认未启动。
 
 新增[Pikafish 完整特征改造计划](pikafish-feature-redesign/plan.md)，配套[上游完整审计](../references/2026-12-02-pikafish-feature-system-audit.md)。18 项机制逐一对照，明确已有旧实现、当前标准任务缺口、关系语义、模型／工程文件、有限对照与材料／原生部署阶段；是候选方案，没有启动新训练、数据扫描、新确认或比赛。

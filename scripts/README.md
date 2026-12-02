@@ -2,6 +2,8 @@
 
 更新日期：2026-12-02。
 
+0028入口：`check_leaf_teacher.py`直接教师门；`generate_search_leaves.py`生成与隔离；`label_search_leaves.py`只标注TRAIN/dev并准备显式权重；`check_leaf_transfer_preflight.py`做元信息关系oracle和容量成本门；`run_leaf_transfer_training.py --protocol ...`训练，加`--verify`独立恢复并复算。全部真实运行要求干净已提交checkout，范围和预算见[协议](../docs/experiments/search-leaf-transfer/protocol.md)。
+
 正式F1规模入口：`run_scale_preflight.py`完成原包有界审查与原教师实战；`run_f1_scale.py`按阶段协议依次采集、评分、准备、训练、复核、冻结、确认及比赛，`prepare_scale_protocols.py`绑定实际资产并生成后续协议。现有v1输出保持冻结，不能直接重跑覆盖；操作边界见[施工协议](../docs/experiments/f1-data-scale/plan.md)。
 
 `analyze_f1_scale.py`读取保存结果完成六项事前配对统计并导出曲线CSV，`render_f1_scale_curves.py`生成无CDN的离线交互HTML。`diagnose_f1_scale_candidates.py`仅复用九模型的新dev保存预测，移除教师推荐候选后重建完整自然/均匀候选族，保留终局成员以重新判断资格；核对输入及预测哈希，不训练、不推理、不读取确认。该[诊断](../docs/experiments/f1-data-scale/natural-dev-ranking.json)属于事后描述，不改变选点或预定统计检验；重复生成时用`--output`指定新文件。

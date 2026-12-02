@@ -2,6 +2,8 @@
 
 更新日期：2026-12-02。
 
+新增[普通／实际搜索叶子数据规范](search-leaf-transfer.md)：完整历史缓存、联合隔离、显式分量／层权重、一次确认边界及独立oracle。完整位置与关系模型见[pikafish-transfer-v2](pikafish-transfer-v2.md)。
+
 [正式F1规模协议](../experiments/f1-data-scale/plan.md)沿用标准行/导出契约，固定F1-H64与根WLD，规定六锚点采样、旧TRAIN复用、完整epoch预算、共同新开发集与九模型冻结后的首次新确认。三档训练、一次确认及64盘比赛已完成，实际证据与候选范围边界见[整体验收](../experiments/f1-data-scale/results.md)。
 
 [标准教师冻结与评价契约](standard-teacher-evaluation.md)记录12模型断点／便携权重、确认权重与KL／走法换方、恢复报告及共同完整深度。0022～0024已执行，见[验收总结](../experiments/standard-training/round-summary.md)。

@@ -1,6 +1,8 @@
 # 实验配置
 
-更新日期：2026-12-01。
+更新日期：2026-12-03。
+
+0028固定顺序与共同预算见[连续协议](../docs/experiments/search-leaf-transfer/protocol.md)：[教师检查](experiments/search-leaf-teacher-check-device-v1.json)、[完整生成](experiments/search-leaf-generation-v1.json)、[TRAIN/dev标签](experiments/search-leaf-labels-v1.json)、[完整关系与容量预检](experiments/search-leaf-preflight-v1.json)。实际数据哈希已绑定，训练／确认／比赛配置在各冻结节点提交。
 
 0021已执行[教师v2](experiments/teacher-v2-v1.json)、[24盘完整采集](experiments/standard-dataset-v1.json)、[实际包/成本绑定v2](experiments/standard-dataset-labels-v2.json)，实际[训练前清单](../docs/experiments/training-readiness/review-checklist.md)已就绪。[四模型训练提案](experiments/standard-training-proposal-v1.json)绑定501非终局行/审计/输入及代码哈希，4×3种子、512更新、10分钟/1GB；当前待用户评审，未执行。
 

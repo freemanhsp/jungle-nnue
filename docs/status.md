@@ -2,6 +2,11 @@
 
 更新日期：2026-12-03。
 
+## 2026-12-03 搜索叶子与完整关系对照正在执行
+
+用户已批准按[0028冻结协议](experiments/search-leaf-transfer/protocol.md)连续推进。直接教师检查20响应通过；160完整对局、28,670步及90,031静态调用独立重放／路径门通过，64新TRAIN分量各6对O/L，旧5750+新384=每臂6134行，新增优化质量16%。完整P／PT及近参数P-H3592实现、64状态独立关系oracle和NumPy／Torch成本门通过，见[准备验收](experiments/search-leaf-transfer/preflight.md)。正在标注TRAIN/dev，确认尚未评分。真实执行使用干净提交隔离checkout，旧engine／教师源和权重未改；截至此处没有本轮正式训练或比赛结果。
+
+
 ## 2026-12-03 研究状态账本审查与候选重点修订
 
 用户新增外部研究账本已移入external-reviews并改英文日期名，27,292字节／SHA-256保持一致；[本地审查](experiments/2026-12-03-research-ledger-assessment.md)与[简短状态入口](research-state.md)定向核对关键历史结果、搜索及叶子审计代码。旧任务已有完整关系／双视角／乘积等机制，旧负结果不证明当前标准任务的T无效；0027的5个两步必败叶子只做规则证明／学生评分，teacher_called=False，仍需新分布目标抽查，复用既有教师总体能力门。

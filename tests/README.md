@@ -1,6 +1,8 @@
 # 测试约定与入口
 
-更新日期：2026-12-02。
+更新日期：2026-12-03。
+
+0028新增独立风险：`test_leaf_teacher_check.py`核对两步胜负主类及完整PV输入；`test_search_leaf_sampling.py`覆盖实际调用路径、重叠隔离、成对选择与元信息边界；`test_search_leaf_labels.py`检查三层显式权重、完整历史缓存身份与确认不读；`test_pikafish_transfer_features.py`／`test_pikafish_transfer_model.py`核对同异方语义、静态闭包、双视角镜像、完整后层与独立导出；`test_leaf_transfer_preflight.py`检查不同友方等级仍保留关系、水岸和阻塞跳河oracle；`test_leaf_transfer_training.py`核对完整曝光、指定TRAIN/dev读取、NumPy指标、P/PT同初始函数与断点身份。真实教师、训练和比赛另行按[0028协议](../docs/experiments/search-leaf-transfer/protocol.md)执行，不纳入默认重测试。
 
 0027选点与排序辅助新增7项风险：test_decision_selection.py核对KL护栏/最早并列、子方L−W与逐对间隔、终局成员不被删除后升级；test_teacher_pv_prefix.py检查独立规则允许的上游无法移动选子截断、错所属方不改写和实际非法目的格拒绝；test_decision_rank_training.py检查概率排序梯度方向。按文件pattern在虚拟环境unittest运行，关联6项scale/2项standard评价回归通过。33＋33检查点与415,404保存概率向量、原C复现、175根表及原生教师核验另行执行，见[0027验收](../docs/experiments/decision-selection/results.md)，不加入默认单测。
 
