@@ -6,6 +6,7 @@ import time
 from .data.development import sha256_file
 from .data.standard_dataset import request, native_config
 from .data.teacher_session import TeacherSession
+from .data.teacher_pv_prefix import audited_copy
 from .data.supervision_study import committed_config, provenance
 from .engine.decision_diagnostic import rank_moves, NodeBudget
 from .engine.decision_verification import check_table
@@ -87,12 +88,16 @@ def run(root, protocol):
         write_json(output/'tables.json',tables)
     episodes={c['episode_id']:{'log':json.loads((root/c['source']['path']).read_text())['log']} for c in selected}
     teacher_cases=[c for c in selected if c['kind']=='loss' and any(r in c['reasons'] for r in ('antepenultimate','penultimate'))]
-    labels=[]; requests=[]; responses=[]
+    labels=[]; requests=[]; responses=[];prefix_completions=[]
     cached={}
     if cfg.get('reuse_transport'):
         rr=[json.loads(line) for line in (root/cfg['inputs']['previous_requests']['path']).read_text().splitlines()]
         ss=[json.loads(line) for line in (root/cfg['inputs']['previous_responses']['path']).read_text().splitlines()]
         cached={req['id']:(req,res) for req,res in zip(rr,ss) if res.get('status')=='ok'}
+        for prefix in cfg.get('extra_cached_transports',[]):
+            rr=[json.loads(line) for line in (root/cfg['inputs'][prefix+'_requests']['path']).read_text().splitlines()]
+            ss=[json.loads(line) for line in (root/cfg['inputs'][prefix+'_responses']['path']).read_text().splitlines()]
+            cached.update({req['id']:(req,res) for req,res in zip(rr,ss) if res.get('status')=='ok'})
     lower_visits=cfg['stability_visits']
     if not 1<=lower_visits<=64:
         raise ValueError('existing native adapter supports only 1..64 visits')
@@ -102,8 +107,17 @@ def run(root, protocol):
                 previous,res=cached[req['id']]
                 if previous!=req:
                     raise ValueError('cached teacher request differs')
-                audit(req,res,independent=True); return res
-            return native.ask(req,independent=True)
+                res,changes,_=audited_copy(req,res)
+            else:
+                try:
+                    res=native.ask(req,independent=True);changes=[]
+                except ValueError as error:
+                    if str(error)!='immobile source requires immediate surrender':raise
+                    saved=json.loads((native.folder/'responses.jsonl').read_text().splitlines()[-1])
+                    res,changes,_=audited_copy(req,saved)
+            if changes:
+                prefix_completions.append({'request_id':req['id'],'changes':changes})
+            return res
         for index,case in enumerate(teacher_cases):
             anchor={**case,'kind':'anchor','parent_id':None,'move':None}
             req=request(anchor,episodes[case['episode_id']],'recommend'); res=ask(req)
@@ -148,7 +162,7 @@ def run(root, protocol):
     pairs=[p for row in labels for p in row['stable_pairs']]
     static_errors=sum(row['choices']['C1']['regret']>=.05 for row in labels)
     report={**provenance(root,protocol),'cases':summaries,'teacher_comparisons':labels,'teacher_responses':len(responses),
-            'new_teacher_calls':new_teacher_calls,'static_errors_in_teacher_subset':static_errors,'search_errors_in_teacher_subset':sum(row['choices']['C2']['regret']>=.05 for row in labels),
+            'PV_prefix_completions':prefix_completions,'new_teacher_calls':new_teacher_calls,'static_errors_in_teacher_subset':static_errors,'search_errors_in_teacher_subset':sum(row['choices']['C2']['regret']>=.05 for row in labels),
             'stable_high_gap_pairs':sum(p['direction_stable'] for p in pairs),'checked_high_gap_pairs':len(pairs),
             'teacher_sorting_gate':bool(pairs and all(p['direction_stable'] for p in pairs)),
             'independent_root_audit':dict(counts),'maximum_score_error':maximum,'elapsed_seconds':time.perf_counter()-start,
