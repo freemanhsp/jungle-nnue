@@ -74,13 +74,18 @@ def run(root,protocol):
     manifest=read('manifest');train_split=cfg['train_split']
     if train_split not in ('O','L'):raise ValueError('descriptive prior must use the frozen feature TRAIN arm')
     train_binding=manifest['splits'][train_split];train_path=root/train_binding['path']
+    if any(t['train_split']!=train_split or t['train_sha256']!=train_binding['sha256'] for t in features['trials']):
+        raise ValueError('descriptive prior differs from the frozen feature training data')
     if sha256_file(train_path)!=train_binding['sha256'] or train_path.stat().st_size!=train_binding['bytes']:
         raise ValueError('TRAIN prior input binding changed')
     training=[json.loads(line) for line in train_path.read_text().splitlines()]
     if len(training)!=train_binding['rows']:raise ValueError('TRAIN prior row count changed')
     mass=group_mass(training)
     prior=[sum(w*r['target_wld'][k] for w,r in zip(mass,training)) for k in range(3)]
-    decisions=json.loads((row_path.parent/'decisions.json').read_text())
+    decision_path=row_path.parent/'decisions.json'
+    if sha256_file(decision_path)!=confirmation['files_sha256']['decisions.json']:
+        raise ValueError('verified confirmation decision binding changed')
+    decisions=json.loads(decision_path.read_text())
     baselines={}
     for name,values in (('uniform',[1/3]*3),('frozen_TRAIN_component_prior',prior)):
         p=np.asarray([r['target_wld'] if r['terminal'] else values for r in rows])
