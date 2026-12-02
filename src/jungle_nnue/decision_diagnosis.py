@@ -88,10 +88,25 @@ def run(root, protocol):
     episodes={c['episode_id']:{'log':json.loads((root/c['source']['path']).read_text())['log']} for c in selected}
     teacher_cases=[c for c in selected if c['kind']=='loss' and any(r in c['reasons'] for r in ('antepenultimate','penultimate'))]
     labels=[]; requests=[]; responses=[]
+    cached={}
+    if cfg.get('reuse_transport'):
+        rr=[json.loads(line) for line in (root/cfg['inputs']['previous_requests']['path']).read_text().splitlines()]
+        ss=[json.loads(line) for line in (root/cfg['inputs']['previous_responses']['path']).read_text().splitlines()]
+        cached={req['id']:(req,res) for req,res in zip(rr,ss) if res.get('status')=='ok'}
+    lower_visits=cfg['stability_visits']
+    if not 1<=lower_visits<=64:
+        raise ValueError('existing native adapter supports only 1..64 visits')
     with TeacherSession(root,native_config(root,cfg),output/'teacher',deadline) as native:
+        def ask(req):
+            if req['id'] in cached:
+                previous,res=cached[req['id']]
+                if previous!=req:
+                    raise ValueError('cached teacher request differs')
+                audit(req,res,independent=True); return res
+            return native.ask(req,independent=True)
         for index,case in enumerate(teacher_cases):
             anchor={**case,'kind':'anchor','parent_id':None,'move':None}
-            req=request(anchor,episodes[case['episode_id']],'recommend'); res=native.ask(req,independent=True)
+            req=request(anchor,episodes[case['episode_id']],'recommend'); res=ask(req)
             requests.append(req);responses.append(res)
             candidates=[]
             for name,depth in [('C',1),('C',2),('handcrafted',2)]:
@@ -105,22 +120,23 @@ def run(root, protocol):
             utilities={}; repeated={}
             for j,move in enumerate(moves):
                 child={**anchor,'id':case['id']+'-child'+str(j),'kind':'diagnostic','move':move}
-                req=request(child,episodes[case['episode_id']],'root'); rr=native.ask(req,independent=True)
+                req=request(child,episodes[case['episode_id']],'root'); rr=ask(req)
                 requests.append(req);responses.append(rr); q=label(rr);utilities[str(move)]=q[1]-q[0]
                 if index<6:
-                    req={**request(child,episodes[case['episode_id']],'root',256),'id':child['id']+'-v256'}
-                    higher=native.ask(req,independent=True);requests.append(req);responses.append(higher);w=label(higher);repeated[str(move)]=w[1]-w[0]
+                    req={**request(child,episodes[case['episode_id']],'root',lower_visits),'id':child['id']+'-v'+str(lower_visits)}
+                    higher=ask(req);requests.append(req);responses.append(higher);w=label(higher);repeated[str(move)]=w[1]-w[0]
             best=max(utilities.values()); choices={name:{'move':move,'teacher_parent_utility':utilities[str(move)],'regret':best-utilities[str(move)]} for name,move in candidates}
             stable_pairs=[]
             for i,move in enumerate(moves):
                 for second in moves[i+1:]:
                     a,b=str(move),str(second);delta=utilities[a]-utilities[b]
                     if a in repeated and b in repeated and abs(delta)>=.05:
-                        stable_pairs.append({'moves':[move,second],'difference64':delta,'difference256':repeated[a]-repeated[b],
+                        stable_pairs.append({'moves':[move,second],'difference64':delta,'difference_lower':repeated[a]-repeated[b],
                                              'direction_stable':delta*(repeated[a]-repeated[b])>0})
-            labels.append({'case':case['id'],'choices':choices,'utilities64':utilities,'utilities256':repeated,'stable_pairs':stable_pairs})
+            labels.append({'case':case['id'],'choices':choices,'utilities64':utilities,'utilities_lower':repeated,'lower_visits':lower_visits,'stable_pairs':stable_pairs})
             write_json(output/'teacher-comparisons.json',labels)
             print('loss teacher',index+1,'/',len(teacher_cases),flush=True)
+        new_teacher_calls=len(native.ids)
     summaries=[]
     for case in selected:
         oracle=next(t for t in tables if t['case']==case['id'] and t['evaluator']=='terminal-only')
@@ -132,7 +148,7 @@ def run(root, protocol):
     pairs=[p for row in labels for p in row['stable_pairs']]
     static_errors=sum(row['choices']['C1']['regret']>=.05 for row in labels)
     report={**provenance(root,protocol),'cases':summaries,'teacher_comparisons':labels,'teacher_responses':len(responses),
-            'static_errors_in_teacher_subset':static_errors,'search_errors_in_teacher_subset':sum(row['choices']['C2']['regret']>=.05 for row in labels),
+            'new_teacher_calls':new_teacher_calls,'static_errors_in_teacher_subset':static_errors,'search_errors_in_teacher_subset':sum(row['choices']['C2']['regret']>=.05 for row in labels),
             'stable_high_gap_pairs':sum(p['direction_stable'] for p in pairs),'checked_high_gap_pairs':len(pairs),
             'teacher_sorting_gate':bool(pairs and all(p['direction_stable'] for p in pairs)),
             'independent_root_audit':dict(counts),'maximum_score_error':maximum,'elapsed_seconds':time.perf_counter()-start,
