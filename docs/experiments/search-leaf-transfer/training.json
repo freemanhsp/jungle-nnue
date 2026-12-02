@@ -1,0 +1,386 @@
+{
+  "schema": "jungle-search-leaf-training-evidence-v1",
+  "record_date": "2026-12-03",
+  "stages": {
+    "sampling": {
+      "git_head": "463813126570d951ce7f41d7f395baccb7dc0032",
+      "git_dirty": false,
+      "protocol_sha256": "93aa6043b195ee10189582c18c7b14b1b34a9dfff5d3884d1aa1a97ee4d79ed4",
+      "summary": {
+        "sampling-L": {
+          "seeds": [
+            1729,
+            1730,
+            1731
+          ],
+          "epochs": [
+            4,
+            4,
+            8
+          ],
+          "train": {
+            "teacher_kl": 0.2604663831920364,
+            "teacher_cross_entropy": 0.3811025092228597,
+            "teacher_entropy": 0.1206361260308233,
+            "utility_mse": 0.16375755862622493
+          },
+          "dev": {
+            "teacher_kl": 0.598345720633346,
+            "teacher_cross_entropy": 0.750273182421585,
+            "teacher_entropy": 0.15192746178823907,
+            "utility_mse": 0.3332530180557557
+          },
+          "dev_strata": {
+            "O": {
+              "teacher_kl": 0.5592395609082951,
+              "utility_mse": 0.3343117045465829
+            },
+            "L": {
+              "teacher_kl": 0.694055806009407,
+              "utility_mse": 0.42988034110566664
+            }
+          },
+          "dev_decisions": {
+            "teacher_utility_regret": 0.021485761403270603,
+            "top_choice_accuracy": 0.7745098039215687,
+            "prediction_tie_fraction": 0.0,
+            "decision_groups": 25.0,
+            "components": 17.0
+          },
+          "dev_same_inventory_decisions": {
+            "teacher_utility_regret": 0.026089853132542872,
+            "top_choice_accuracy": 0.7261904761904763,
+            "prediction_tie_fraction": 0.0,
+            "decision_groups": 20.0,
+            "components": 14.0
+          }
+        },
+        "sampling-O": {
+          "seeds": [
+            1729,
+            1730,
+            1731
+          ],
+          "epochs": [
+            4,
+            4,
+            4
+          ],
+          "train": {
+            "teacher_kl": 0.2951657226532621,
+            "teacher_cross_entropy": 0.4172743138588972,
+            "teacher_entropy": 0.12210859120563507,
+            "utility_mse": 0.19149047351443438
+          },
+          "dev": {
+            "teacher_kl": 0.5973482363175746,
+            "teacher_cross_entropy": 0.7492756981058136,
+            "teacher_entropy": 0.15192746178823907,
+            "utility_mse": 0.33807211257274333
+          },
+          "dev_strata": {
+            "O": {
+              "teacher_kl": 0.5619491691851786,
+              "utility_mse": 0.3448508687636351
+            },
+            "L": {
+              "teacher_kl": 0.6846628054805287,
+              "utility_mse": 0.4344512138412744
+            }
+          },
+          "dev_decisions": {
+            "teacher_utility_regret": 0.022247688491778536,
+            "top_choice_accuracy": 0.7549019607843137,
+            "prediction_tie_fraction": 0.0,
+            "decision_groups": 25.0,
+            "components": 17.0
+          },
+          "dev_same_inventory_decisions": {
+            "teacher_utility_regret": 0.0308909651090291,
+            "top_choice_accuracy": 0.6785714285714285,
+            "prediction_tie_fraction": 0.0,
+            "decision_groups": 20.0,
+            "components": 14.0
+          }
+        }
+      },
+      "optimization_steps": 36864,
+      "samples_seen": 2355456,
+      "elapsed_seconds": 28.85463133396115,
+      "artifact_bytes": 46179893,
+      "initial_function_checks": [],
+      "result": {
+        "path": "artifacts/runs/search-leaf-transfer/v1/sampling/result.json",
+        "sha256": "abec1993e0912aeaf0ae8ef7106aa9385a53f5f4b57c994e833f11c635e715f4"
+      },
+      "verification": {
+        "path": "artifacts/runs/search-leaf-transfer/v1/sampling/verification.json",
+        "sha256": "7b8eff02d743e61c6e11eb878386c15237fa45c7f1ba0999e458091fa963c223",
+        "elapsed_seconds": 4.957922958012205,
+        "passed": true,
+        "prediction_vectors": 41184,
+        "curve_prediction_vectors": 453024,
+        "maximum_restore_difference": 0.0
+      },
+      "maximum_independent_forward_error": 2.2872689009467706e-07,
+      "maximum_portable_export_error": 3.3306690738754696e-16,
+      "epoch64_means": {
+        "sampling-L": {
+          "train": {
+            "teacher_kl": 0.010788186070227555,
+            "utility_mse": 0.0021712643584419896
+          },
+          "dev": {
+            "teacher_kl": 0.7520073893892683,
+            "utility_mse": 0.33105785061348625
+          }
+        },
+        "sampling-O": {
+          "train": {
+            "teacher_kl": 0.010791879636655989,
+            "utility_mse": 0.002372142020129018
+          },
+          "dev": {
+            "teacher_kl": 0.7531621383483211,
+            "utility_mse": 0.3206493390581991
+          }
+        }
+      }
+    },
+    "features": {
+      "git_head": "b322606c2e47e50b47b19e85ee7ad5f07bb916df",
+      "git_dirty": false,
+      "protocol_sha256": "648e91cd3b94ed491a353065689fd5fb66de853fbc656062f8b7e89b76b81696",
+      "summary": {
+        "CAP-H3592": {
+          "seeds": [
+            1729,
+            1730,
+            1731
+          ],
+          "epochs": [
+            2,
+            2,
+            2
+          ],
+          "train": {
+            "teacher_kl": 0.1671293555947735,
+            "teacher_cross_entropy": 0.28923794680040854,
+            "teacher_entropy": 0.12210859120563507,
+            "utility_mse": 0.08757524789337297
+          },
+          "dev": {
+            "teacher_kl": 0.5217432570393311,
+            "teacher_cross_entropy": 0.6736707188275703,
+            "teacher_entropy": 0.15192746178823907,
+            "utility_mse": 0.25935009248718244
+          },
+          "dev_strata": {
+            "O": {
+              "teacher_kl": 0.516779019896629,
+              "utility_mse": 0.26343843951401164
+            },
+            "L": {
+              "teacher_kl": 0.6038005210471477,
+              "utility_mse": 0.33941774158241306
+            }
+          },
+          "dev_decisions": {
+            "teacher_utility_regret": 0.053929907478164306,
+            "top_choice_accuracy": 0.7287581699346406,
+            "prediction_tie_fraction": 0.0,
+            "decision_groups": 25.0,
+            "components": 17.0
+          },
+          "dev_same_inventory_decisions": {
+            "teacher_utility_regret": 0.06548631622348522,
+            "top_choice_accuracy": 0.6706349206349206,
+            "prediction_tie_fraction": 0.0,
+            "decision_groups": 20.0,
+            "components": 14.0
+          }
+        },
+        "P-complete": {
+          "seeds": [
+            1729,
+            1730,
+            1731
+          ],
+          "epochs": [
+            4,
+            4,
+            2
+          ],
+          "train": {
+            "teacher_kl": 0.21633706414096698,
+            "teacher_cross_entropy": 0.33844565534660204,
+            "teacher_entropy": 0.12210859120563507,
+            "utility_mse": 0.13692275490349073
+          },
+          "dev": {
+            "teacher_kl": 0.5235166866336838,
+            "teacher_cross_entropy": 0.6754441484219229,
+            "teacher_entropy": 0.15192746178823907,
+            "utility_mse": 0.27828419707498125
+          },
+          "dev_strata": {
+            "O": {
+              "teacher_kl": 0.5063140890950485,
+              "utility_mse": 0.2805755927722681
+            },
+            "L": {
+              "teacher_kl": 0.6088484029642357,
+              "utility_mse": 0.36354658886167385
+            }
+          },
+          "dev_decisions": {
+            "teacher_utility_regret": 0.015124575256775213,
+            "top_choice_accuracy": 0.8267973856209151,
+            "prediction_tie_fraction": 0.0,
+            "decision_groups": 25.0,
+            "components": 17.0
+          },
+          "dev_same_inventory_decisions": {
+            "teacher_utility_regret": 0.01756451503967986,
+            "top_choice_accuracy": 0.8015873015873015,
+            "prediction_tie_fraction": 0.0,
+            "decision_groups": 20.0,
+            "components": 14.0
+          }
+        },
+        "PT-complete": {
+          "seeds": [
+            1729,
+            1730,
+            1731
+          ],
+          "epochs": [
+            2,
+            2,
+            2
+          ],
+          "train": {
+            "teacher_kl": 0.19938404133579113,
+            "teacher_cross_entropy": 0.3214926325414262,
+            "teacher_entropy": 0.12210859120563507,
+            "utility_mse": 0.11717167472917743
+          },
+          "dev": {
+            "teacher_kl": 0.635124707879148,
+            "teacher_cross_entropy": 0.787052169667387,
+            "teacher_entropy": 0.15192746178823907,
+            "utility_mse": 0.33507397316102533
+          },
+          "dev_strata": {
+            "O": {
+              "teacher_kl": 0.6575420581818783,
+              "utility_mse": 0.3714491645294504
+            },
+            "L": {
+              "teacher_kl": 0.7289561189325929,
+              "utility_mse": 0.4392253276722445
+            }
+          },
+          "dev_decisions": {
+            "teacher_utility_regret": 0.11852494414546999,
+            "top_choice_accuracy": 0.5196078431372549,
+            "prediction_tie_fraction": 0.0,
+            "decision_groups": 25.0,
+            "components": 17.0
+          },
+          "dev_same_inventory_decisions": {
+            "teacher_utility_regret": 0.09710043304970722,
+            "top_choice_accuracy": 0.46428571428571436,
+            "prediction_tie_fraction": 0.0,
+            "decision_groups": 20.0,
+            "components": 14.0
+          }
+        }
+      },
+      "optimization_steps": 55296,
+      "samples_seen": 3533184,
+      "elapsed_seconds": 377.67096025001956,
+      "artifact_bytes": 483888453,
+      "initial_function_checks": [
+        {
+          "seed": 1729,
+          "conditions": [
+            "P-complete",
+            "PT-complete"
+          ],
+          "rows": 730,
+          "maximum_difference": 0.0,
+          "tolerance": 1e-06
+        },
+        {
+          "seed": 1730,
+          "conditions": [
+            "P-complete",
+            "PT-complete"
+          ],
+          "rows": 730,
+          "maximum_difference": 0.0,
+          "tolerance": 1e-06
+        },
+        {
+          "seed": 1731,
+          "conditions": [
+            "P-complete",
+            "PT-complete"
+          ],
+          "rows": 730,
+          "maximum_difference": 0.0,
+          "tolerance": 1e-06
+        }
+      ],
+      "result": {
+        "path": "artifacts/runs/search-leaf-transfer/v1/features/result.json",
+        "sha256": "b64b9d4eb5744ce3363dda47cc0b99a7ddd60aaec18a3f3a911b363b431ccf20"
+      },
+      "verification": {
+        "path": "artifacts/runs/search-leaf-transfer/v1/features/verification.json",
+        "sha256": "62ea7d665a55e619f7d9626870f7b9a24aee7c07a94a8f9b653c2b06bde4a57a",
+        "elapsed_seconds": 22.766735750017688,
+        "passed": true,
+        "prediction_vectors": 61776,
+        "curve_prediction_vectors": 679536,
+        "maximum_restore_difference": 0.0
+      },
+      "maximum_independent_forward_error": 1.249877976339242e-06,
+      "maximum_portable_export_error": 1.2212453270876722e-15,
+      "epoch64_means": {
+        "CAP-H3592": {
+          "train": {
+            "teacher_kl": 0.0021281028145968446,
+            "utility_mse": 0.0005364165953553068
+          },
+          "dev": {
+            "teacher_kl": 0.6321354087773732,
+            "utility_mse": 0.2704601507288892
+          }
+        },
+        "P-complete": {
+          "train": {
+            "teacher_kl": 0.004584956132505033,
+            "utility_mse": 0.0010261182754749466
+          },
+          "dev": {
+            "teacher_kl": 0.6935574333461855,
+            "utility_mse": 0.29118442643580017
+          }
+        },
+        "PT-complete": {
+          "train": {
+            "teacher_kl": 0.0018505922560323332,
+            "utility_mse": 0.0003937315153523875
+          },
+          "dev": {
+            "teacher_kl": 0.9186549145112863,
+            "utility_mse": 0.3628790761490266
+          }
+        }
+      }
+    }
+  },
+  "training_and_verification_seconds": 434.2502502920106
+}
