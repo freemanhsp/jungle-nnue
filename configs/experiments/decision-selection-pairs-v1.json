@@ -1,0 +1,94 @@
+{
+  "schema": "jungle-conditional-ranking-pairs-v1",
+  "record_date": "2026-12-02",
+  "inputs": {
+    "manifest": {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/prepared/manifest.json",
+      "sha256": "a1597b8b8c461d1c1481f8dbfe3c279ad969dd2613ef3d5038874df229ffa639"
+    },
+    "audit": {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/audit.json",
+      "sha256": "924f2acb9ced31c674af8ea92474e62207c9a21bc4d44f68ae468ac188e75a44"
+    },
+    "levels": {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/prepared/levels.json",
+      "sha256": "df6f463f9e309e4c5c70448dd1f9b5d9e940f02cab499ebf0d87bb7254280eff"
+    },
+    "decisions": {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/prepared/decisions.json",
+      "sha256": "aee5ae63411d1029e5f2f3b3caae422e562fa0378a4456fb5a094f7d62316a1b"
+    },
+    "original_training": {
+      "path": "artifacts/runs/f1-data-scale/v1/training/result.json",
+      "sha256": "c54c73a25918d4bba1538c64da6c336404b19d7fa3bc1962b6af88e362148b13"
+    },
+    "diagnosis": {
+      "path": "artifacts/runs/decision-selection/v1/diagnosis-retry3/result.json",
+      "sha256": "101ee3dd6ee17d66cb00a2a4a2bc29179a715cdb85271030708cd92fa862a102"
+    },
+    "stability": {
+      "path": "artifacts/runs/decision-selection/v1/teacher-stability/result.json",
+      "sha256": "4dbf905a501a3f88ecf1017060c9b0292f48d21de40cfe6cb990ec0e56b7780e"
+    },
+    "package": {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/expanded-package.json",
+      "sha256": "2b9d3ee20b60b55accc132fb8c80b68699aa853a85b8f0810b80024e7af28e1f"
+    },
+    "teacher_protocol": {
+      "path": "configs/experiments/teacher-v2-v1.json",
+      "sha256": "c2b2761d50e4bfa3f47fe7086c87739b0968ed792b6e8658f37c0c6cfe007329"
+    },
+    "baseline": {
+      "path": "artifacts/runs/decision-selection/v1/training/result.json",
+      "sha256": "95d269e6344d2e2adfac25b58f164a6c538be8699c4c7cff3f7251370f28cd2a"
+    }
+  },
+  "levels": [
+    "C"
+  ],
+  "spec": {
+    "input": "full",
+    "hidden": 64,
+    "schema": "jungle-f1-piece-square-context-v1"
+  },
+  "seeds": [
+    1729,
+    1730,
+    1731
+  ],
+  "training": {
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "threads": 2,
+    "epochs": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      12,
+      16,
+      24,
+      32,
+      48,
+      64
+    ]
+  },
+  "sampling": "full epoch shuffle without replacement; ceil(N/64) balanced batches; nominal gradient denominator64; equal component weights normalized from all train rows",
+  "selection": {
+    "kl_allowance": 0.03,
+    "minimum_regret_improvement": 0.02,
+    "minimum_bootstrap_improvement_frequency": 0.8,
+    "bootstrap_samples": 2000,
+    "bootstrap_seed": 20261202
+  },
+  "output": "artifacts/runs/decision-selection/v1/train-pair-stability",
+  "limits": {
+    "seconds": 600,
+    "artifact_bytes": 150000000
+  },
+  "checkpoint_semantics": "weights support inference only; no optimizer state or training resumption",
+  "pairs_per_profile": 8,
+  "minimum_stable_pairs": 16,
+  "teacher_seconds": 300
+}
