@@ -61,11 +61,21 @@ def run(root, protocol):
     freeze=json.loads((root/cfg['inputs']['old_freeze']['path']).read_text()); c=Evaluator(root,next(m for m in freeze['models'] if m['condition']=='scale-C' and m['seed']==1729))
     models={'C':c,'handcrafted':handcrafted,'terminal-only':lambda p:0.}; tables=[]; counts=Counter(); maximum=0.
     budget=NodeBudget(cfg['limits']['nodes'],min(deadline,start+300))
+    reused = cfg.get('reuse_root_tables', False)
+    if reused:
+        previous_cases=json.loads((root/cfg['inputs']['root_cases']['path']).read_text())
+        if previous_cases!=selected:
+            raise ValueError('resumed root case inventory differs')
+        tables=json.loads((root/cfg['inputs']['root_tables']['path']).read_text())
+        write_json(output/'tables.json',tables)
     for case in selected:
         p=Position.from_dict(case['position'])
         for name,depth in [('C',1),('C',2),('C',4),('handcrafted',2),('terminal-only',4)]:
-            table=rank_moves(p,models[name],depth,max_nodes=250000,budget=budget); table.update(case=case['id'],evaluator=name)
-            tables.append(table)
+            if reused:
+                table=next(t for t in tables if t['case']==case['id'] and t['evaluator']==name and t['depth']==depth)
+            else:
+                table=rank_moves(p,models[name],depth,max_nodes=250000,budget=budget); table.update(case=case['id'],evaluator=name)
+                tables.append(table)
             if not table['complete']:
                 raise ValueError('incomplete diagnosis root table; preserve outputs')
             a=check_table({**case,'mirrored':False},table,models[name],deadline)
@@ -126,7 +136,7 @@ def run(root, protocol):
             'stable_high_gap_pairs':sum(p['direction_stable'] for p in pairs),'checked_high_gap_pairs':len(pairs),
             'teacher_sorting_gate':bool(pairs and all(p['direction_stable'] for p in pairs)),
             'independent_root_audit':dict(counts),'maximum_score_error':maximum,'elapsed_seconds':time.perf_counter()-start,
-            'scope':'observed-loss diagnostics only; no training, selection or fresh strength claim'}
+            'root_search_repeated':not reused,'scope':'observed-loss diagnostics only; no training, selection or fresh strength claim'}
     report['transport_sha256']={p.name:sha256_file(p) for p in (output/'teacher').iterdir() if p.is_file()}
     report['artifact_bytes']=sum(p.stat().st_size for p in output.rglob('*') if p.is_file())
     if report['artifact_bytes']>cfg['limits']['artifact_bytes']:

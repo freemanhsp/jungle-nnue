@@ -1,0 +1,33 @@
+{
+  "schema": "jungle-decision-diagnosis-protocol-v1",
+  "record_date": "2026-12-02",
+  "inputs": {
+    "matches": {
+      "path": "artifacts/runs/f1-data-scale/v1/matches/result.json",
+      "sha256": "fdc60776adc6467735da7ff0bd45792f908ba78c0d2fa25836bc9c3a5d61f48a"
+    },
+    "old_freeze": {
+      "path": "docs/experiments/f1-data-scale/frozen-models.json",
+      "sha256": "7c7c5025549dc7a92d3ebcb89bc4bf8f7826f5b02c764c269fffb4855018e52a"
+    },
+    "teacher_protocol": {
+      "path": "configs/experiments/teacher-v2-v1.json",
+      "sha256": "c2b2761d50e4bfa3f47fe7086c87739b0968ed792b6e8658f37c0c6cfe007329"
+    },
+    "root_cases": {
+      "path": "artifacts/runs/decision-selection/v1/diagnosis/cases.json",
+      "sha256": "f6b73816f8b1eac8719e573085a38138b62d3212b172be805891df94098ef5a3"
+    },
+    "root_tables": {
+      "path": "artifacts/runs/decision-selection/v1/diagnosis/tables.json",
+      "sha256": "2afda2e48490959d0f5f1bfff96dd4f7bb8ce40a00cdce123e44a3b657f85843"
+    }
+  },
+  "output": "artifacts/runs/decision-selection/v1/diagnosis-retry1",
+  "limits": {
+    "seconds": 900,
+    "nodes": 15000000,
+    "artifact_bytes": 100000000
+  },
+  "reuse_root_tables": true
+}
