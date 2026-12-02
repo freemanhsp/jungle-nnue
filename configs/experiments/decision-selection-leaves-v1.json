@@ -1,0 +1,32 @@
+{
+  "schema": "jungle-decision-leaf-audit-v1",
+  "record_date": "2026-12-02",
+  "output": "artifacts/runs/decision-selection/v1/leaf-audit",
+  "seconds": 60,
+  "inputs": {
+    "root_cases": {
+      "path": "artifacts/runs/decision-selection/v1/diagnosis/cases.json",
+      "sha256": "f6b73816f8b1eac8719e573085a38138b62d3212b172be805891df94098ef5a3"
+    },
+    "root_tables": {
+      "path": "artifacts/runs/decision-selection/v1/diagnosis/tables.json",
+      "sha256": "2afda2e48490959d0f5f1bfff96dd4f7bb8ce40a00cdce123e44a3b657f85843"
+    },
+    "old_freeze": {
+      "path": "docs/experiments/f1-data-scale/frozen-models.json",
+      "sha256": "7c7c5025549dc7a92d3ebcb89bc4bf8f7826f5b02c764c269fffb4855018e52a"
+    },
+    "rank_result": {
+      "path": "artifacts/runs/decision-selection/v1/rank-training/result.json",
+      "sha256": "4bdc055c24e5bef638847fe9b774ae3c91dee08682845572106294448c794631"
+    },
+    "manifest": {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/prepared/manifest.json",
+      "sha256": "a1597b8b8c461d1c1481f8dbfe3c279ad969dd2613ef3d5038874df229ffa639"
+    },
+    "levels": {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/prepared/levels.json",
+      "sha256": "df6f463f9e309e4c5c70448dd1f9b5d9e940f02cab499ebf0d87bb7254280eff"
+    }
+  }
+}
