@@ -1,0 +1,159 @@
+{
+  "schema": "jungle-search-leaf-generation-protocol-v1",
+  "record_date": "2026-12-03",
+  "inputs": {
+    "historical_graph": {
+      "path": "artifacts/data/paired-supervision-v1/prepared/graph-anchors.json.gz",
+      "sha256": "c4253203da189ed719bdf351cb4f1c33709469c8871c0cceb9b3dcb6de832c0b"
+    },
+    "pilot_package": {
+      "path": "artifacts/runs/standard-teacher/v1/package.json",
+      "sha256": "6b9a5383183354877c54270d88f66c73072291a54949fe7eaf15c65946f4134c"
+    },
+    "frozen_f1": {
+      "path": "artifacts/runs/rules-search-baseline/exports-v1/f1-h64-soft.json",
+      "sha256": "53c0920cdfb0defc190076485e28d54a5adcb851b28c8bd843fc8c00aac787cd"
+    },
+    "teacher_protocol": {
+      "path": "configs/experiments/teacher-v2-v1.json",
+      "sha256": "c2b2761d50e4bfa3f47fe7086c87739b0968ed792b6e8658f37c0c6cfe007329"
+    },
+    "old_standard": {
+      "path": "artifacts/runs/standard-dataset/v1/expanded-package.json",
+      "sha256": "ed96a4da47954e6518a50c65f2279f472ccc6e7cb862ed7fea29375f9aece1b3"
+    },
+    "old_transfer": {
+      "path": "artifacts/runs/method-transfer/v2/dataset/expanded-package.json",
+      "sha256": "c77506c157c45fd1e58a28e8016db6a50f04935de8a9021973846eff0a2b4163"
+    },
+    "old_quarantine": {
+      "path": "artifacts/runs/method-transfer/v1/dataset/package.json",
+      "sha256": "cf209c5d58d1537ca12f1196077549bde5bbb4da092865f9b9e8536ee0703c8f"
+    },
+    "frozen_c": {
+      "path": "artifacts/runs/f1-data-scale/v1/training/scale-C-seed1729/model.json",
+      "sha256": "5486abef2b1309150a0c186adb7b42483342e0898fa3ef64387baeca8463ba57",
+      "condition": "scale-C",
+      "seed": 1729,
+      "selected_step": 720,
+      "protocol_sha256": "fbc96d9c1eead2a91aebe41cfcdc9c45f9bc4db09e6a43953a03457e342bf798"
+    },
+    "old_scale": {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/expanded-package.json",
+      "sha256": "2b9d3ee20b60b55accc132fb8c80b68699aa853a85b8f0810b80024e7af28e1f"
+    },
+    "old_scale_matches": {
+      "path": "artifacts/runs/f1-data-scale/v1/matches/result.json",
+      "sha256": "fdc60776adc6467735da7ff0bd45792f908ba78c0d2fa25836bc9c3a5d61f48a"
+    },
+    "root_cases": {
+      "path": "artifacts/runs/decision-selection/v1/diagnosis/cases.json",
+      "sha256": "f6b73816f8b1eac8719e573085a38138b62d3212b172be805891df94098ef5a3"
+    },
+    "root_tables": {
+      "path": "artifacts/runs/decision-selection/v1/diagnosis/tables.json",
+      "sha256": "2afda2e48490959d0f5f1bfff96dd4f7bb8ce40a00cdce123e44a3b657f85843"
+    },
+    "teacher_check": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/teacher-check-device/result.json",
+      "sha256": "4ffc7d70312c4f13a531fb4846d5999886baf160ff7610ac847f6e82a0d23e5a"
+    },
+    "old_transfer_matches": {
+      "path": "artifacts/runs/method-transfer/v2/matches/result.json",
+      "sha256": "cf6199a43c30d7e8f78cb7d41f6c59b2be8194360d82617d2fb2ef09b65f0c55"
+    },
+    "historical_matches_0": {
+      "path": "artifacts/runs/standard-matches/v1/result.json",
+      "sha256": "8e8052475831b5653d4a7fef4757ee26d276bb70592e5e1547943d7feaf4abfe"
+    },
+    "historical_matches_1": {
+      "path": "artifacts/runs/cnn-common-search/v1/matches/result.json",
+      "sha256": "b5b0b73b7b70bf257d909efcdfb8579537c1ab688517b02dfceb192e8022bfd0"
+    },
+    "historical_matches_2": {
+      "path": "artifacts/runs/rules-search-baseline/v1/result.json",
+      "sha256": "8883ad0e15d7edf594a9de7752d8dfb3d3aab9e0eba4702212d3f21e13ddb9d7"
+    },
+    "historical_matches_3": {
+      "path": "artifacts/runs/method-transfer/v2/deep-matches/result.json",
+      "sha256": "f639e61a71ae07cba7d02c648c06d77a6edaf437a202415dcca448a9be465fbd"
+    },
+    "historical_matches_4": {
+      "path": "artifacts/runs/search-depth-matches/v1/result.json",
+      "sha256": "01fd5bc4d5e5cb70c578645c6377b0ae7e8562c88b0d9f0e3f1b72d51ec08769"
+    }
+  },
+  "output": "artifacts/runs/search-leaf-transfer/v1/dataset",
+  "generation": {
+    "seed": 73130300,
+    "profiles": [
+      [
+        "random",
+        "random"
+      ],
+      [
+        "hand",
+        "hand"
+      ],
+      [
+        "f1",
+        "hand"
+      ],
+      [
+        "hand",
+        "f1"
+      ]
+    ],
+    "games_per_profile": {
+      "train": 24,
+      "dev": 8,
+      "confirmation": 8
+    },
+    "epsilon": 0.2,
+    "anchors_per_game": 8,
+    "public_prefix_plies": 16,
+    "search_nodes": 100000
+  },
+  "sampling": {
+    "seed": 73130399,
+    "search_nodes": 100000,
+    "max_depth": 2,
+    "decision_anchors_per_game": 4
+  },
+  "train_selection": {
+    "max_components": 64,
+    "min_components": 48,
+    "rows_per_component": 8,
+    "fallback_rows_per_component": 6
+  },
+  "min_components": {
+    "dev": 24,
+    "confirmation": 24
+  },
+  "protected_packages": [
+    "old_standard",
+    "old_transfer",
+    "old_quarantine",
+    "old_scale"
+  ],
+  "protected_records": [
+    "old_scale_matches",
+    "old_transfer_matches",
+    "historical_matches_0",
+    "historical_matches_1",
+    "historical_matches_2",
+    "historical_matches_3",
+    "historical_matches_4"
+  ],
+  "protected_path_sets": [
+    {
+      "cases": "root_cases",
+      "tables": "root_tables"
+    }
+  ],
+  "limits": {
+    "generation_seconds": 1200,
+    "artifact_bytes": 1000000000
+  },
+  "scope": "one metadata-selected paired O/L recipe; all complete actual pool paths included in union graph; first four root anchors with natural+one uniform candidate common to dev/confirmation; no labels or model selection"
+}
