@@ -2,6 +2,8 @@
 
 更新日期：2026-12-02。
 
+新增[走法决策任务书本地审查](2026-12-02-decision-training-taskbook-assessment.md)：核对最新外部方案与0026结果、C检查点及候选支持，总体赞同先败局复盘、统一候选和选点标准对照；补充开发乐观偏差、候选对稳定性及专项确认边界。仅阅读与归档，尚未启动新实验。
+
 最新：[正式F1数据规模整体验收](f1-data-scale/results.md)，实际548/2,057/5,750行，九模型、一次新确认及64盘共同两层比赛完成并核验。确认平均KL下降，但六项预定校正区间全部含零；排序与棋力未显示可靠收益。附[交互学习曲线](f1-data-scale/learning-curves.html)、[统计](f1-data-scale/analysis-results.json)和[候选范围事后诊断](f1-data-scale/natural-dev-ranking.json)。下一建议固定F1/C数据，统一新候选评价后单独比较选点标准，尚未追加训练。
 
 [固定F1的数据规模原提案](nnue-training-method-transfer/next-batch-proposal.md)：用户要求暂缓特征设计，优先实际教师和原包标签复用，固定F1比较548／约2,000／约5,000～8,000行。附[已有源TRAIN上下文核对](nnue-training-method-transfer/source-context-check.json)；其当时未冻结状态保留，后续实际执行见上方0026。
