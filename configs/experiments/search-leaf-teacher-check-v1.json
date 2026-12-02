@@ -1,0 +1,30 @@
+{
+  "schema": "jungle-leaf-teacher-check-protocol-v1",
+  "record_date": "2026-12-03",
+  "inputs": {
+    "teacher_protocol": {
+      "path": "configs/experiments/teacher-v2-v1.json",
+      "sha256": "c2b2761d50e4bfa3f47fe7086c87739b0968ed792b6e8658f37c0c6cfe007329"
+    },
+    "leaf_audit": {
+      "path": "artifacts/runs/decision-selection/v1/leaf-audit/result.json",
+      "sha256": "a3db6d2779e52b51d3844c7a695f5dfb4dacb4367acbf8f7d63048d312a529dd"
+    },
+    "cases": {
+      "path": "artifacts/runs/decision-selection/v1/diagnosis/cases.json",
+      "sha256": "f6b73816f8b1eac8719e573085a38138b62d3212b172be805891df94098ef5a3"
+    }
+  },
+  "output": "artifacts/runs/search-leaf-transfer/v1/teacher-check",
+  "expected_proved_leaves": 5,
+  "control_leaves": 5,
+  "visits": [
+    64,
+    32
+  ],
+  "primary_visits": 64,
+  "limits": {
+    "seconds": 300
+  },
+  "qualification": "Every independently proved two-ply outcome must be the strict modal class of the primary64 WLD;32 is descriptive. Failed qualification stops bulk labels; no confidence cutoff or teacher budget tuning."
+}
