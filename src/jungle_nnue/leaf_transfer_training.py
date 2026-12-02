@@ -423,7 +423,7 @@ def verify(root, protocol):
             if entry["samples_seen"] != entry["epoch"] * n or entry["step"] != entry["epoch"] * math.ceil(n / cfg["training"]["batch_size"]):
                 raise ValueError("curve exposure differs")
             for split_name in ("train", "dev"):
-                p = _read_predictions(folder / "curve-predictions" / f"epoch{entry["epoch"]}-{split_name}.json.gz", rows[split_name])
+                p = _read_predictions(folder / "curve-predictions" / f"epoch{entry['epoch']}-{split_name}.json.gz", rows[split_name])
                 measured = measure(rows[split_name], p, ds[split_name])
                 if measured != entry["scores"][split_name] or measured["metrics"] != entry["metrics"][split_name]:
                     raise ValueError("saved curve metric recomputation differs")

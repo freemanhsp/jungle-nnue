@@ -65,7 +65,11 @@ def run(root,protocol):
         if v.get('passed') is not True or v['result_sha256']!=cfg['inputs'][result_name]['sha256']:raise ValueError('independent verification missing: '+result_name)
     out=root/cfg['output'];out.mkdir(parents=True,exist_ok=False)
     start=time.perf_counter();deadline=start+cfg['limits']['seconds']
-    rows=[json.loads(line) for line in (root/confirmation['rows_binding']['path']).read_text().splitlines()]
+    row_binding=confirmation['rows_binding']; row_path=root/row_binding['path']
+    if sha256_file(row_path)!=row_binding['sha256'] or row_path.stat().st_size!=row_binding['bytes']:
+        raise ValueError('independently verified confirmation row binding changed')
+    rows=[json.loads(line) for line in row_path.read_text().splitlines()]
+    if len(rows)!=row_binding['rows']:raise ValueError('confirmation row count changed')
     proof=TerminalProof(deadline);proved=[]
     for row in rows:
         if row['terminal']:proved.append({'id':row['id'],'winner':None,'terminal':True});continue
