@@ -2,6 +2,12 @@
 
 更新日期：2026-12-03。
 
+## 2026-12-03 BrainKing公开索引访问核验
+
+用户追问能否开始下载后，实时核对robots并有界执行未修改的BrainKing参考程序；成功批次2个HTTP响应、1个赛事索引页、12个去重ID进入pending，完整棋谱／逐手候选／标签均0。`/en/ArchivedGame`和`/en/ShowGame`仍为Disallow，没有历史正文请求；后续正文下载依赖站方许可或导出，不依赖NNUE训练框架先完成。
+
+默认沙箱域名解析失败，外网执行的系统Python又因默认CA缺失停止；以本机现有`SSL_CERT_FILE=/etc/ssl/cert.pem`重试通过，保留HTTPS验证，未安装依赖／改程序。原始网页、队列和日志在Git忽略的`artifacts/data/brainking/`，检查时93,189字节；[轻量证据](references/2026-12-03-brainking-access-check.json)随Git，[审查第9节](experiments/2026-12-03-data-label-production-assessment.md)补实际命令和边界。原文收录及首次静态审查的“未运行”保留其历史截点。
+
 ## 2026-12-03 局面采集与标准标签生产外部方案审查
 
 用户新增两指南与两参考程序，移入external-reviews并按英文日期名／带日期附件目录归档；四原件89,363字节和SHA-256保持不变，原路径与来源记录在归档清单。完成[本地审查](experiments/2026-12-03-data-label-production-assessment.md)，主Agent和一名只读子Agent核对源码，未执行外部程序、联网、下载、发信、新教师、训练或对局；外文站点数字和测试声明没有本地复现。

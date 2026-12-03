@@ -1,0 +1,68 @@
+{
+  "schema": "jungle-brainking-access-check-v1",
+  "date": "2026-12-03",
+  "git_head": "75778b05ceb193af99147c9e54228d15ad46f5d4",
+  "collector_script_sha256": "18f568ce3398cbe069a196f1ae28df29eb580fcb6fb65111c8fd31b885ed490e",
+  "summary": {
+    "indexes": {
+      "done": 1
+    },
+    "games": {
+      "pending": 12
+    },
+    "candidate_games": 0,
+    "candidate_plies": 0,
+    "unlabeled": true
+  },
+  "unique_discovered_game_ids": [
+    "563395",
+    "563396",
+    "563397",
+    "563398",
+    "563399",
+    "563400",
+    "563401",
+    "563402",
+    "563403",
+    "1491401",
+    "1947083",
+    "2415449"
+  ],
+  "collector_http_successes": [
+    {
+      "time_utc": "2026-12-03T14:02:24.384634+00:00",
+      "status": "http_ok",
+      "url": "https://brainking.com/robots.txt",
+      "http_status": 200,
+      "bytes": 5131,
+      "sha256": "597a2d23abafe7017fb8916f6ca0eedb766bda54fca55eafe78017e20c7013fe",
+      "request_number": 1
+    },
+    {
+      "time_utc": "2026-12-03T14:02:41.481542+00:00",
+      "status": "http_ok",
+      "url": "https://brainking.com/en/Tournaments?tri=22041",
+      "http_status": 200,
+      "bytes": 22943,
+      "sha256": "9d3351907eb6de6b5ab452b24f32d6b0f83f423001dd291e5ccfc89c85f49857",
+      "request_number": 2
+    }
+  ],
+  "collector_network_errors": [
+    {
+      "time_utc": "2026-12-03T14:01:30.633260+00:00",
+      "status": "network_error",
+      "url": "https://brainking.com/robots.txt",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+    }
+  ],
+  "python_ca_workaround": "SSL_CERT_FILE=/etc/ssl/cert.pem; verification kept enabled",
+  "robots_policy": {
+    "index_allowed": true,
+    "archived_game_allowed": false,
+    "show_game_allowed": false,
+    "sha256": "597a2d23abafe7017fb8916f6ca0eedb766bda54fca55eafe78017e20c7013fe"
+  },
+  "historical_game_requests": 0,
+  "source_script_modified": false
+}
