@@ -2,7 +2,7 @@
 
 更新日期：2026-12-03。
 
-`adapt_supplementary_data.py --output artifacts/data/jungle-extra-adaptation/v1`离线解析已下载的Mistboard棋谱、OpenML残局和SUSTech测试棋盘，逐步独立重放并隔离最终字段冲突；保留未知历史／计数，不调用教师或训练。输出是未分配角色的来源候选，接口与各来源边界见[适配规范](../docs/specs/supplementary-data-adaptation.md)。
+`adapt_supplementary_data.py --output artifacts/data/jungle-extra-adaptation/v2 --mistboard-only`只重建Mistboard棋谱和候选，对独立证明入穴胜且仅有尾部行棋方差异的记录保留原文／差异并恢复前面非终局候选；其他冲突仍隔离。省略--mistboard-only同时解析OpenML残局和SUSTech测试棋盘。保留未知历史／计数，不调用教师或训练；输出仍未分配角色，接口见[适配规范](../docs/specs/supplementary-data-adaptation.md)。
 
 0028已完成，入口：`check_leaf_teacher.py`直接教师门；`generate_search_leaves.py`生成与隔离；`label_search_leaves.py`只标注TRAIN/dev并准备显式权重；`check_leaf_transfer_preflight.py`做元信息关系oracle和容量成本门；`run_leaf_transfer_training.py --protocol ...`训练，加`--verify`独立恢复并复算。全部真实运行要求干净已提交checkout，范围和预算见[协议](../docs/experiments/search-leaf-transfer/protocol.md)，实际结果见[最终报告](../docs/experiments/search-leaf-transfer/results.md)。
 

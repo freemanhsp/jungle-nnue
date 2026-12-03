@@ -26,6 +26,7 @@ ATTRIBUTES = ['white_piece0_strength numeric', 'white_piece0_file numeric',
 SOURCE_ANIMALS = ('rat', 'cat', 'wolf', 'dog', 'leopard', 'tiger', 'lion', 'elephant')
 TARGET_RANK = dict(zip(('rat', 'cat', 'dog', 'wolf', 'leopard', 'tiger', 'lion', 'elephant'), range(1, 9)))
 PUBLIC_PREFIX = 16
+ELIGIBLE_REPLAY_STATUSES = {'verified', 'verified_terminal_side_normalized'}
 
 
 def source_square(text):
@@ -86,11 +87,29 @@ def mistboard_record(raw, provenance):
               'no_capture': decoded['no_capture'] == game.position.no_capture,
               'move_number': decoded['move_number'] == len(game.moves) // 2 + 1}
     status = 'illegal_replay' if error else 'verified' if all(checks.values()) else 'final_metadata_conflict'
+    normalization = None
+    if (error is None and not checks['side']
+            and all(checks[field] for field in ('board', 'no_capture', 'move_number'))
+            and log['result'] is not None and log['result']['reason'] == 'den'
+            and log['result']['winner'] == decoded['side'] == -game.position.side):
+        # The final board proves den entry in both replay implementations. Only
+        # the source terminal side is normalized; all earlier states remain intact.
+        fields = source_fen.split()
+        fields[1] = 'r' if game.position.side == 1 else 'b'
+        normalization = {'schema': 'jungle-terminal-side-normalization-v1',
+                         'field': 'side', 'source_value': decoded['side'],
+                         'replayed_value': game.position.side,
+                         'normalized_fen': ' '.join(fields),
+                         'reason': 'independently-verified-den-entry-with-source-mover-side',
+                         'terminal_outcome': log['result'], 'terminal_position_sha256': position_hash(game.position),
+                         'candidate_scope': 'verified-nonterminal-states-before-final'}
+        status = 'verified_terminal_side_normalized'
     return {'schema': 'jungle-external-replay-v1', 'source': 'mistboard',
             'source_game_id': provenance['source_game_id'], 'provenance': provenance,
             'role': 'unassigned', 'status': status, 'full_replay_verified': error is None,
             'source_moves': moves, 'source_fen': source_fen, 'decoded_source_final': decoded,
             'final_checks': checks, 'replay_error': error, 'log': log,
+            'terminal_side_normalization': normalization,
             'source_result_reused': False, 'teacher_labels': 0}
 
 
@@ -214,7 +233,7 @@ def replay_candidates(records):
     membership = {game: group for group, members in graph.components().items() for game in members}
     rows = []
     for record in records:
-        if record['status'] != 'verified':
+        if record['status'] not in ELIGIBLE_REPLAY_STATUSES:
             continue
         game = Game.replay(record['log'])
         moves = [move.to_list() for move in game.moves]
@@ -223,19 +242,22 @@ def replay_candidates(records):
             if adjudicate(position) is not None:
                 continue
             identifier = record['source_game_id'] + '-t' + str(ply)
+            provenance = {**record['provenance'], 'source': 'mistboard',
+                          'candidate_id': identifier, 'history_origin': 'complete-verified-source-replay'}
+            if record.get('terminal_side_normalization') is not None:
+                provenance['terminal_side_normalization'] = record['terminal_side_normalization']
             rows.append({'schema': 'jungle-external-replay-candidate-v1', 'role': 'unassigned',
                          'local_group_id': membership[record['source_game_id']],
                          'request': {'id': identifier, 'initial': game.positions[0].to_dict(),
                                      'moves': moves[:ply], 'mode': 'root', 'visits': 64},
                          'position': position.to_dict(), 'position_sha256': position_hash(position),
-                         'provenance': {**record['provenance'], 'source': 'mistboard',
-                                        'candidate_id': identifier, 'history_origin': 'complete-verified-source-replay'},
+                         'provenance': provenance,
                          'ready_for_standard_labeling': False,
                          'missing_contract': ['joint-historical-grouping', 'frozen-role-assignment']})
     return rows, graph.report()
 
 
-def run(acquisition_path, output, *, repository_root, brainking=None):
+def run(acquisition_path, output, *, repository_root, brainking=None, mistboard_only=False):
     started = time.perf_counter()
     output = Path(output)
     output.mkdir(parents=True, exist_ok=False)
@@ -253,16 +275,20 @@ def run(acquisition_path, output, *, repository_root, brainking=None):
             except ValueError as exc:
                 records.append({'source': 'mistboard', 'source_game_id': provenance['source_game_id'],
                                 'provenance': provenance, 'status': 'parse_error', 'error': str(exc)})
-    openml_url = acquired.state['summaries']['openml']['data_url']
-    raw, provenance = acquired.read(openml_url)
-    openml = list(openml_records(raw, provenance))
-    teaching_url = next(url for url in acquired.resources if url.endswith('/board_positions.txt'))
-    raw, provenance = acquired.read(teaching_url)
-    teaching = list(sustech_records(raw, provenance))
+    openml = teaching = []
+    if not mistboard_only:
+        openml_url = acquired.state['summaries']['openml']['data_url']
+        raw, provenance = acquired.read(openml_url)
+        openml = list(openml_records(raw, provenance))
+        teaching_url = next(url for url in acquired.resources if url.endswith('/board_positions.txt'))
+        raw, provenance = acquired.read(teaching_url)
+        teaching = list(sustech_records(raw, provenance))
     candidates, grouping = replay_candidates(records)
     files = {}
-    for name, rows in (('mistboard-replays', records), ('mistboard-candidates', candidates),
-                       ('openml-positions', openml), ('sustech-positions', teaching)):
+    outputs = [('mistboard-replays', records), ('mistboard-candidates', candidates)]
+    if not mistboard_only:
+        outputs.extend([('openml-positions', openml), ('sustech-positions', teaching)])
+    for name, rows in outputs:
         entry = immutable_jsonl(output / (name + '.jsonl'), rows)
         files[name] = {**entry, 'path': name + '.jsonl'}
     archive = Path(repository_root) / 'docs/references/archives/retrograde.tgz'
@@ -285,6 +311,7 @@ def run(acquisition_path, output, *, repository_root, brainking=None):
                'recorded_utc': datetime.now(timezone.utc).isoformat(),
                'git_head': subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=repository_root, text=True).strip(),
                'acquisition_sha256': acquired.sha256, 'verified_raw_resources': len(acquired.resources),
+               'source_scope': 'mistboard' if mistboard_only else 'all',
                'mistboard': {'chapters': len(records),
                    'replay_verified': sum(bool(r.get('full_replay_verified')) for r in records),
                    'notation_plies': sum(len(r.get('source_moves', [])) for r in records),
@@ -307,6 +334,8 @@ def run(acquisition_path, output, *, repository_root, brainking=None):
                'ready_for_training': False, 'elapsed_seconds': time.perf_counter() - started}
     summary['implementation_sha256'] = {path.name: digest(path.read_bytes()) for path in
         (Path(__file__), Path(repository_root) / 'scripts/adapt_supplementary_data.py')}
+    if mistboard_only:
+        summary['openml'] = summary['sustech'] = {'status': 'not-reprocessed'}
     (output / 'summary.json').write_text(json.dumps(summary, ensure_ascii=False, indent=2) + '\n')
     print(json.dumps(summary, ensure_ascii=False, indent=2))
     if any(r['status'] in ('parse_error', 'illegal_replay') for r in records):
@@ -319,10 +348,11 @@ def main():
     parser.add_argument('--acquisition', default='artifacts/data/jungle-extra-data')
     parser.add_argument('--output', required=True, help='new output directory; existing results are immutable')
     parser.add_argument('--brainking', help='optional read-only snapshot of collector candidate_games.jsonl')
+    parser.add_argument('--mistboard-only', action='store_true', help='rebuild only Mistboard outputs; preserve other source artifacts')
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[3]
     run(root / args.acquisition, root / args.output, repository_root=root,
-        brainking=None if args.brainking is None else root / args.brainking)
+        brainking=None if args.brainking is None else root / args.brainking, mistboard_only=args.mistboard_only)
 
 
 if __name__ == '__main__':

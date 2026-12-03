@@ -18,7 +18,9 @@
 
 从明确标准开局及0/0计数开始重放，逐步检验合法性、换方、计数与终局。项目Game日志再由独立全目标规则重放核验每步哈希和最终裁判。记录原走法、原FEN、重放日志、错误位置和最终四字段检查，不改原文。
 
-状态为verified、final_metadata_conflict、illegal_replay或parse_error。只有四字段一致且完整重放通过的verified记录进入候选文件。行棋方矛盾不会被自动修成成功，非法记录也不会通过截断后成为训练棋谱。合法前缀仅作为审查证据保留。
+状态为verified、verified_terminal_side_normalized、final_metadata_conflict、illegal_replay或parse_error。四字段一致且完整重放通过的verified记录进入候选文件。2026-12-03用户授权恢复32份尾部行棋方冲突：仅在完整走法通过项目和独立重放、最终棋盘／两计步字段一致、最终裁判明确为入穴胜、来源行棋方等于刚获胜走棋方时，登记verified_terminal_side_normalized并恢复终局之前的非终局候选。
+
+原始source_fen及final_checks保持不变，原文不改；terminal_side_normalization逐项保存来源值、重放值、仅调整行棋方的归一化FEN、独立终局证据和候选范围，并随候选来源传递。归一化FEN不用于重放或替代教师标签。非终局冲突、其他最终字段矛盾、非法走法和终局后继续走棋仍隔离；终局状态不进入候选。
 
 来源因重复或无进展等规则终止，不等于项目标准规则已终局；本工具不复用其胜负标签，不自动继续生成棋步。完整来源走法可停在项目非终局状态，候选再由冻结标准教师另行评分。
 
@@ -50,9 +52,9 @@ Leiden只登记本地retrograde.tgz哈希及成员，不提取执行；该包是
 
 在主项目目录运行：
 
-    python3 -B scripts/adapt_supplementary_data.py --output artifacts/data/jungle-extra-adaptation/v1 --brainking artifacts/data/brainking
+    python3 -B scripts/adapt_supplementary_data.py --output artifacts/data/jungle-extra-adaptation/v2 --mistboard-only
 
-省略--brainking则完全不读取该采集输出。新设备需先取得输入原文；旧输出始终保留，重复运行需换版本目录。metadata_conflict有明确隔离计数，不使其他合格来源失败；parse_error或illegal_replay保存报告后返回失败。
+--mistboard-only只重建棋谱／候选两份JSONL，其他来源标为not-reprocessed，避免重复产出OpenML大文件；输入原文绑定仍核对。省略该选项可适配全部三类原文。省略--brainking则完全不读取该采集输出。新设备需先取得输入原文；旧输出始终保留，重复运行需换版本目录。metadata_conflict有明确隔离计数，不使其他合格来源失败；parse_error或illegal_replay保存报告后返回失败。
 
 风险测试入口：
 

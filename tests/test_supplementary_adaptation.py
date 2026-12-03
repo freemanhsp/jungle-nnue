@@ -20,6 +20,19 @@ def chapter(move='a1-a2', fen='t5l/1c3d1/e1w1p1r/7/7/7/R1P1W1E/LD3C1/6T b 1 1'):
     return f'<h2>Moves</h2><ol><li>{move}</li></ol><p>FEN: <code>{fen}</code></p>'.encode()
 
 
+def den_chapter(fen='t2R2l/1c3d1/2w1p1r/7/7/7/2P1W1E/1D3C1/L5T r 14 11', extra_move=False):
+    path = ['a3', 'a4', 'a5', 'a6', 'a7', 'b7', 'b6', 'c6', 'd6', 'd7', 'd8', 'd9']
+    moves = []
+    for turn in range(len(path) - 1):
+        moves.append(path[turn] + '-' + path[turn + 1])
+        if turn < len(path) - 2:
+            moves.append('g9-g8' if turn % 2 == 0 else 'g8-g9')
+    if extra_move:
+        moves.append('d9-d8')
+    items = ''.join('<li>' + move + '</li>' for move in moves)
+    return ('<h2>Moves</h2><ol>' + items + '</ol><p>FEN: <code>' + fen + '</code></p>').encode()
+
+
 class SupplementaryAdaptationTests(unittest.TestCase):
     def test_coordinate_and_fen_orientation(self):
         self.assertEqual(source_square('a1'), 62)
@@ -55,6 +68,33 @@ class SupplementaryAdaptationTests(unittest.TestCase):
         self.assertFalse(record['full_replay_verified'])
         with self.assertRaises(ValueError):
             mistboard_record(chapter() + chapter(), PROVENANCE)
+
+    def test_proven_den_tail_restores_only_nonterminal_candidates(self):
+        raw = den_chapter()
+        record = mistboard_record(raw, PROVENANCE)
+        self.assertEqual(record['status'], 'verified_terminal_side_normalized')
+        self.assertEqual(record['log']['result'], {'winner': 1, 'reason': 'den'})
+        self.assertFalse(record['final_checks']['side'])
+        self.assertIn(record['source_fen'].encode(), raw)
+        normalization = record['terminal_side_normalization']
+        self.assertEqual(normalization['source_value'], 1)
+        self.assertEqual(normalization['replayed_value'], -1)
+        self.assertIn(' b 14 11', normalization['normalized_fen'])
+        candidates, _ = replay_candidates([record])
+        self.assertEqual([r['position']['ply'] for r in candidates], [17, 18, 19, 20])
+        self.assertTrue(all(r['role'] == 'unassigned' for r in candidates))
+        self.assertTrue(all(r['provenance']['terminal_side_normalization'] == normalization for r in candidates))
+
+    def test_terminal_exception_does_not_waive_other_conflicts_or_later_moves(self):
+        fixtures = [den_chapter(fen='t2R2l/1c3d1/2w1p1r/7/7/7/2P1W1E/1D3C1/L5T r 13 11'),
+                    den_chapter(fen='t2R2l/1c3d1/e1w1p1r/7/7/7/2P1W1E/1D3C1/L5T r 14 11'),
+                    den_chapter(extra_move=True)]
+        for raw in fixtures:
+            with self.subTest(raw=raw):
+                record = mistboard_record(raw, PROVENANCE)
+                self.assertNotEqual(record['status'], 'verified_terminal_side_normalized')
+                self.assertIsNone(record['terminal_side_normalization'])
+                self.assertEqual(replay_candidates([record])[0], [])
 
     def test_arff_preserves_unknowns_and_source_class(self):
         newline = chr(10)
