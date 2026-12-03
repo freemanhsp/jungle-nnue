@@ -300,7 +300,7 @@ def run(acquisition_path, output, *, repository_root, brainking=None, mistboard_
         raise ValueError('Leiden archive differs from frozen source-only manifest')
     with tarfile.open(fileobj=io.BytesIO(archive_raw), mode='r:*') as source:
         members = [{'name': m.name, 'bytes': m.size} for m in source.getmembers()]
-    brainking_count = 0
+    brainking_count = None
     brainking_hash = None
     if brainking is not None:
         candidate_file = Path(brainking) / 'candidate_games.jsonl'
@@ -328,7 +328,8 @@ def run(acquisition_path, output, *, repository_root, brainking=None, mistboard_
                'leiden': {'archive_sha256': digest(archive_raw), 'members': members,
                           'status': 'reference_source_archive', 'generated_tablebase_included': False},
                'brainking': {'candidate_rows_snapshot': brainking_count, 'snapshot_sha256': brainking_hash,
-                            'status': 'no_game_records' if not brainking_count else 'source_contract_unverified',
+                            'status': ('not-inspected' if brainking is None else
+                                       'no_game_records' if not brainking_count else 'source_contract_unverified'),
                             'collector_or_database_modified': False},
                'files': files, 'teacher_calls': 0, 'training_runs': 0,
                'ready_for_training': False, 'elapsed_seconds': time.perf_counter() - started}
