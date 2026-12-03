@@ -1,0 +1,252 @@
+{
+  "as_of": "2026-12-03",
+  "git_head_at_review": "e39d6367d890753f5822881fa1fcf46fa72fa348",
+  "method": "Deduplicate archive_member for source coverage and (archive_member, row_zero_based) for historical TRAIN membership. Read saved inventories/audits and five executed experiment TRAIN files only.",
+  "archive": {
+    "bytes": 12633119439,
+    "npz_members": 2327,
+    "config_files": 117,
+    "total_observation_rows_verified": false
+  },
+  "adaptation_coverage": {
+    "unique_npz_members": 362,
+    "covered_container_rows": 17314458,
+    "npz_container_bytes": 2032636485,
+    "file_fraction": 0.1555651052857757,
+    "remaining_not_adapted_members": 1965,
+    "scope": "Container coverage and necessary-field screening; latest audit semantically decoded necessary-condition candidates only. Not complete legality or full trajectory verification of every row."
+  },
+  "additional_globals_only_audit": {
+    "evidence": "docs/experiments/f1-data-scale/source-audit.json",
+    "members_checked": 18,
+    "rows_checked": 821557,
+    "overlap_with_adapted_members": 5,
+    "extra_unique_members": [
+      {
+        "member": "b10c384n_sgd-s143208448-d174140804/tdata/0C9502F828F7F74A.npz",
+        "rows": 50000
+      },
+      {
+        "member": "b10c384n_sgd-s143208448-d174140804/tdata/11BDBE08A724C3D4.npz",
+        "rows": 50000
+      },
+      {
+        "member": "b10c384n_sgd-s143208448-d174140804/tdata/2DD90F820C326EC7.npz",
+        "rows": 50000
+      },
+      {
+        "member": "b10c384n_sgd-s166000640-d196441227/tdata/02FF850C85110263.npz",
+        "rows": 50000
+      },
+      {
+        "member": "b10c384n_sgd-s166000640-d196441227/tdata/0F53A3D4A0DA4086.npz",
+        "rows": 50000
+      },
+      {
+        "member": "b10c384n_sgd-s166000640-d196441227/tdata/11A9BA0CD9E8F455.npz",
+        "rows": 50000
+      },
+      {
+        "member": "b10c384n_sgd-s187654144-d218068063/tdata/00E530B5EE7ABA44.npz",
+        "rows": 50000
+      },
+      {
+        "member": "b10c384n_sgd-s187654144-d218068063/tdata/14E7F47E5958CAA0.npz",
+        "rows": 50000
+      },
+      {
+        "member": "b10c384n_sgd-s187654144-d218068063/tdata/1A8BFFB797E2B7D5.npz",
+        "rows": 50000
+      },
+      {
+        "member": "b10c384n_sgd-s210372608-d240498738/tdata/012E0D4B94DAD5A1.npz",
+        "rows": 50000
+      },
+      {
+        "member": "b10c384n_sgd-s210372608-d240498738/tdata/075A28E880C48119.npz",
+        "rows": 50000
+      },
+      {
+        "member": "b10c384n_sgd-s210372608-d240498738/tdata/0816A9A5EBB82CDF.npz",
+        "rows": 4113
+      },
+      {
+        "member": "b10c384n_sgd-s233204736-d263512651/tdata/9BCC92E15EC51014.npz",
+        "rows": 17444
+      }
+    ],
+    "extra_rows": 571557,
+    "necessary_compatible_rows": 0,
+    "scope": "Public input/context only; zero exact-neutral matches in this bounded sample does not establish incompatibility of all archive members."
+  },
+  "combined_inspection_coverage": {
+    "unique_npz_members": 375,
+    "covered_container_rows": 17886015,
+    "file_fraction": 0.16115169746454663,
+    "remaining_without_recorded_array_inspection": 1952
+  },
+  "historical_original_train": {
+    "unique_source_records_in_executed_train_sets": 32066,
+    "source_game_hashes": 988,
+    "source_npz_members": 234,
+    "largest_single_train_set_rows": 31782,
+    "latest_train_rows": 31630,
+    "latest_train_components": 968,
+    "latest_dev_rows": 4312,
+    "latest_dev_components": 135,
+    "latest_confirmation_rows": 14611,
+    "latest_confirmation_components": 446,
+    "scope": "Membership in executed experiment TRAIN sets, not unique boards or measured optimizer exposure; cumulative game hashes are not a recomputed independent component count. Latest retained TRAIN excludes historical bridge rows."
+  },
+  "latest_standard_teacher_task": {
+    "experiment": "0028",
+    "evidence": "docs/experiments/search-leaf-transfer/results.md",
+    "old_train_rows_reused_per_arm": 5750,
+    "new_train_rows_per_arm": 384,
+    "train_rows_per_arm": 6134,
+    "train_components_per_arm": 400,
+    "new_ordinary_and_leaf_records_total": 768,
+    "dev_rows": 730,
+    "dev_components": 32,
+    "confirmation_rows": 725,
+    "confirmation_components": 32,
+    "total_training_row_exposures_all_15_trajectories": 5888640,
+    "scope": "New standard legal-game fixed-teacher task, not extraction of these labels from original ZIP. Exposure repeats are not additional unique data."
+  },
+  "source_batches": [
+    {
+      "evidence": "docs/experiments/f1-development/source-manifest.json",
+      "members": 10,
+      "new_unique_members": 10
+    },
+    {
+      "evidence": "docs/experiments/shared-relations/source-manifest.json",
+      "members": 80,
+      "new_unique_members": 72
+    },
+    {
+      "evidence": "docs/experiments/pikafish-adaptation/source-manifest.json",
+      "members": 40,
+      "new_unique_members": 40
+    },
+    {
+      "evidence": "docs/experiments/data-supervision-study/source-manifest.json",
+      "members": 160,
+      "new_unique_members": 160
+    },
+    {
+      "evidence": "docs/experiments/supervision-feature-study/preparation.json",
+      "inventory": "new_inventory",
+      "members": 80,
+      "new_unique_members": 80
+    }
+  ],
+  "historical_train_files": [
+    {
+      "path": "artifacts/data/katago-none-development-v1/prepared/train.jsonl",
+      "manifest": "docs/experiments/f1-development/dataset-manifest.json",
+      "split": "train",
+      "rows": 1623,
+      "sha256": "1e033388a5f2554a218b126debecaea3a2f02630cdab12c402c69dad0043d675",
+      "new_unique_source_records": 1623
+    },
+    {
+      "path": "artifacts/data/katago-none-research-v2/prepared/train.jsonl",
+      "manifest": "docs/experiments/shared-relations/dataset-manifest.json",
+      "split": "train",
+      "rows": 11156,
+      "sha256": "b744af314803340265a0f94d65b13d5ecc21a3702281e9dec14396aa768c05a4",
+      "new_unique_source_records": 9768
+    },
+    {
+      "path": "artifacts/data/pikafish-task-v1/prepared/train.jsonl",
+      "manifest": "docs/experiments/pikafish-adaptation/dataset-manifest.json",
+      "split": "train",
+      "rows": 11156,
+      "sha256": "22abc79f736431fbe4320f7d24b52c9e0fd644a3e283f9fc53eaec907e41a442",
+      "new_unique_source_records": 0
+    },
+    {
+      "path": "artifacts/data/data-supervision-v1/prepared/medium.jsonl",
+      "manifest": "docs/experiments/data-supervision-study/dataset-manifest.json",
+      "split": "medium",
+      "rows": 31782,
+      "sha256": "d060305273ffd18f57033e4813d5f6e158c5d52b5adc104b2376cc3bccc7fd78",
+      "new_unique_source_records": 20675
+    },
+    {
+      "path": "artifacts/data/paired-supervision-v1/prepared/train.jsonl",
+      "manifest": "docs/experiments/supervision-feature-study/preparation.json",
+      "split": "train",
+      "rows": 31630,
+      "sha256": "36049eaaa2a54092891ef6887e3bb436a5271dbfee88830ae10937df6a0848b0",
+      "new_unique_source_records": 0
+    }
+  ],
+  "evidence_sha256": {
+    "docs/experiments/data-supervision-study/dataset-manifest.json": "53c9831eb1273918db2870a07da33ab0be82384e230f4a6dd8c4059a09f731d1",
+    "docs/experiments/data-supervision-study/source-manifest.json": "428e74d12ef348740998db0da9b68baf9cb85eee77ba93354d83b9d465409563",
+    "docs/experiments/f1-data-scale/source-audit.json": "715462b96cfb6a04010f58de6ca040137102adec0b3c186fe9475551808a362b",
+    "docs/experiments/f1-development/dataset-manifest.json": "b3d0c1d5b51b0690f2b77087451088dd06c9f5ef9ddd4f1c4e1a6a86badda3d9",
+    "docs/experiments/f1-development/source-manifest.json": "468201d80cf578b4fdd60d0670c81098669e30dcd0e0d426c59ddda0f3649fcf",
+    "docs/experiments/pikafish-adaptation/dataset-manifest.json": "8a8c37f534ba439865ce34de75f7cf0e1bbb27f3e170848f3589d3d06ca48d70",
+    "docs/experiments/pikafish-adaptation/source-manifest.json": "f9edadd6d87f280f1ab363bb49bae03648e898fe58168961a1cf0c392bfec465",
+    "docs/experiments/shared-relations/dataset-manifest.json": "565889387a5e29c382d5a27108bf9e5ddd50d6bdfb2b3ccd7da2c0a703cf634d",
+    "docs/experiments/shared-relations/source-manifest.json": "009569bbd2e88d505b8a81c83a3d55940e33e1801e2e080221f56eb119c99d11",
+    "docs/experiments/supervision-feature-study/preparation.json": "f9187cdc84fa83189c3d398841882555b2d2ef50347e0a5beaf0c65c2ab6733c",
+    "docs/references/dataset-verification.json": "af4ef182fa690538a7c41a02318e455ce8e8b5ae31e8cda8ec87484610ca5011"
+  },
+  "review_limits": [
+    "No raw NPZ payloads or previously uninspected archive members read this round.",
+    "No dev or confirmation dataset/probability payloads read this round.",
+    "No training, teacher calls, matches, network access, or repeated complete archive hashing.",
+    "Only metadata-derived source totals and historical TRAIN identity/hash/count checks performed; all frozen experiment data unchanged."
+  ],
+  "outer_zip_size_review": {
+    "review_date": "2026-12-03",
+    "archive": "../references/research/datasets/katago-animalchess-2025/selfplay.zip",
+    "archive_bytes": 12633119439,
+    "method": "Read ZIP central directory compress_size/file_size only; compare fixed saved member inventories. No member payloads, arrays or full archive hashing read.",
+    "counts": {
+      "adapted_members": 362,
+      "adapted_outer_compressed_bytes": 1972714697,
+      "extra_globals_only_members": 13,
+      "extra_globals_only_outer_compressed_bytes": 65004701,
+      "combined_inspected_members": 375,
+      "combined_inspected_outer_compressed_bytes": 2037719398,
+      "not_array_inspected_members": 1952,
+      "not_array_inspected_outer_compressed_bytes": 10594323094,
+      "all_npz_outer_compressed_bytes": 12632042492
+    },
+    "limits": "These are the selected member compressed payload sizes in the original ZIP, not bytes of validated array content. ZIP headers, configuration files and other non-NPZ members are outside these NPZ payload sums."
+  },
+  "old_filter_explanation_review": {
+    "review_date": "2026-12-03",
+    "semantic_candidates_before_final_role_isolation": 69022,
+    "evidence": "docs/experiments/supervision-feature-study/preparation.json",
+    "scope": "Candidate source records before later hint/bridge/role exclusions; not a maximum reusable count and not all current TRAIN.",
+    "shared_relations_80_member_example": {
+      "evidence": "docs/experiments/shared-relations/dataset-manifest.json",
+      "members": 80,
+      "raw_rows": 3821501,
+      "independent_exclusion_counts_nonexclusive": {
+        "stage1": 1716191,
+        "other_rules": 3786683,
+        "nonstandard_inventory": 905818
+      },
+      "candidate_rows": 14961,
+      "splits": {
+        "train": 11156,
+        "dev": 1700,
+        "test": 2105
+      }
+    },
+    "filter_code_evidence_sha256": {
+      "src/jungle_nnue/data/development.py": "7b12f47f5ef882870c62bbf28abfb20b48bb2cc8aa2cdb51549506e384c136d6",
+      "src/jungle_nnue/data/katago_v201.py": "e2dbad6d0760d16d55b57d62e62109f954bf9a64da46cf4961a0c43a5b9f30ee",
+      "src/jungle_nnue/data/paired_supervision.py": "ae3cff21641aeaa4b5f85cd9d1a295083cf76b29890f519c4d5ecbd96fae4f92",
+      "reference-sources/katago-animalchess/cpp/game/randomopening.cpp": "abb639b6c7613550355e842129d61f9e8447ff67b4a96b05d4f7df5436d3e554"
+    },
+    "limits": "Reviewed saved inventories, configuration and source only. No new NPZ reads. Exclusion counters overlap. Old candidate filtering does not establish whether rejected records can be transformed or relabeled for a separately specified task."
+  }
+}
