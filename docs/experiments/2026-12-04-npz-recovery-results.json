@@ -1,0 +1,404 @@
+{
+  "schema": "jungle-npz-recovery-final-evidence-v1",
+  "record_date": "2026-12-04",
+  "recorded_utc": "2026-12-03T22:04:57.753003+00:00",
+  "status": "complete",
+  "run_git_commit": "08058ceda2d31b0063104fdbabaef7874d786249",
+  "policy": "standard-board-restart-400-200-v1",
+  "training_performed": false,
+  "student_model_forward_calls": 0,
+  "optimizer_steps": 0,
+  "scan": {
+    "members": 2327,
+    "observations": 110919689,
+    "totals": {
+      "eligible_observations": 84987192,
+      "member_candidate_boards": 64680821,
+      "member_games": 2194623,
+      "member_unique_boards": 84503193,
+      "observations": 110919689,
+      "public_observations": 59865,
+      "stage0": 61082896,
+      "stage1": 49836793,
+      "standard_inventory": 85047057,
+      "state_upserts": 64680821
+    },
+    "member_seconds_sum": 14860.558274482202
+  },
+  "seal": {
+    "archive": {
+      "bytes": 12633119439,
+      "central_directory_sha256": "554b50ea79a7bafc301c6585ef152acaeeb5e00befae10e63f2bcb8ffc83bde1",
+      "mtime_ns": 1795892340776823914,
+      "prior_verified_sha256": "6dd2f24d4573ea60774b5e3b268bfa142d2a35f1a4a536e462a421de864494e1",
+      "source_revision": "b327bb2a17fffb306b01514adc2115dba9f681e4"
+    },
+    "candidate_boards": 63795849,
+    "code": {
+      "src/jungle_nnue/captures.py": "04b9effaa37cabd04f7405c12352a3c69a3dc1d5205ff0faa94fd4bb6f29c2c4",
+      "src/jungle_nnue/data/katago_v201.py": "e2dbad6d0760d16d55b57d62e62109f954bf9a64da46cf4961a0c43a5b9f30ee",
+      "src/jungle_nnue/data/label_production.py": "344bc5aefd15d5c13ff0fb10371dce8186e73d6a4c52b3bf5f0f7e0e8182c127",
+      "src/jungle_nnue/data/label_store.py": "8afaf874fd67f2e57ea8a6190005e3f570d61a071cfb524e0648d1c16b5e6798",
+      "src/jungle_nnue/data/npz_recovery.py": "a5407fe45e067dc32649e57a6b9a816bc3a3984e0608dc83c30d8bf7596fd57b",
+      "src/jungle_nnue/data/npz_recovery_decode.py": "a22e76afc85fe491b3cafdc7cbb4218c97f7bc07bb206906e0691025b9d673bb",
+      "src/jungle_nnue/data/paired_supervision.py": "ae3cff21641aeaa4b5f85cd9d1a295083cf76b29890f519c4d5ecbd96fae4f92",
+      "src/jungle_nnue/data/recovery_isolation.py": "4fb223c085e86202bfd9def57964ce2fa4c3fbe90a35f45131a881fbad16a663",
+      "src/jungle_nnue/engine/context.py": "284374bad1671a9f7ec01411c4313ebe61a8eed2cc71e152e2df73ddfa92835d",
+      "src/jungle_nnue/engine/game.py": "b4e34d075167578213f9947e50e7ee73de5bb6f4a17454143f1e011acdb4e29f",
+      "src/jungle_nnue/engine/rules.py": "b179ee76f99bd20749524ec0c9b9381ebdc22391505c7d2060804ded26ac27f3",
+      "src/jungle_nnue/engine/teacher.py": "6df2f3d9ea609b5d0a1302216bc1d4c8f48c6575cb7d5d9df197c4a9404a2410",
+      "src/jungle_nnue/engine/verification.py": "f4e57f0f89f5834ac54542c73838b6acbe2c4999fde2642e655f393071c7f602",
+      "src/jungle_nnue/features.py": "275e2e97a961d0ec1183c4af641ef06850a2970ddec4e33ee2a1874fba5cf633"
+    },
+    "config_sha256": "cf78d30f75faeb480ce265f99d6dca12185996312ce926599dd9222c2816c1a9",
+    "family_count": 83713000,
+    "largest_component_games": 208853,
+    "members_sha256": "c963e89942c449cbb1113340ab8146add998cfa6b755362ea9070a83637f233a",
+    "observed_components": 1899434,
+    "policy": "standard-board-restart-400-200-v1",
+    "protected_candidate_boards": 8447710,
+    "protection_sha256": "f9859b0d0d0c815240905a9e4359c3f9273ae01ef2556ac09f4c7c4db05f069c",
+    "raw_game_count": 2192467,
+    "schema": "jungle-npz-recovery-seal-v1",
+    "sha256": "0c1987382c959034592d3cb40ba04b4a48444069ba8f83309c2e1542ab769253",
+    "unprotected_candidate_boards": 55348139
+  },
+  "code_lineage": [
+    {
+      "evidence": "docs/experiments/2026-12-04-npz-recovery-join-check.json",
+      "kind": "verified-equivalent-query-plan-fix",
+      "members_done": 231,
+      "next_commit": "93675a70388e5325d2e85fae2a67178acf1c6d95",
+      "previous_commit": "f0a8099",
+      "same_relationships": true,
+      "schema_change": "metadata lineage only; existing graph/state tables unchanged",
+      "utc": "2026-12-03T16:25:35.197788+00:00"
+    }
+  ],
+  "requests": {
+    "rows": 2000,
+    "gate_rows": 64,
+    "gate_is_target_prefix": true,
+    "source_members": 1323,
+    "source_games": 2000,
+    "components": 1995,
+    "max_rows_per_component": 3,
+    "component_size_distribution": {
+      "1": 1991,
+      "2": 3,
+      "3": 1
+    },
+    "source_stages": {
+      "0": 1198,
+      "1": 802
+    },
+    "source_rule_combinations": 60,
+    "source_rules": {
+      "{\"draw\": \"count\", \"loop\": \"fivetwo\", \"scoring\": 0}": 20,
+      "{\"draw\": \"count\", \"loop\": \"fivetwo\", \"scoring\": 1}": 21,
+      "{\"draw\": \"count\", \"loop\": \"fivetwo\", \"scoring\": 2}": 24,
+      "{\"draw\": \"count\", \"loop\": \"fivetwo\", \"scoring\": 3}": 16,
+      "{\"draw\": \"count\", \"loop\": \"none\", \"scoring\": 0}": 8,
+      "{\"draw\": \"count\", \"loop\": \"none\", \"scoring\": 1}": 8,
+      "{\"draw\": \"count\", \"loop\": \"none\", \"scoring\": 2}": 8,
+      "{\"draw\": \"count\", \"loop\": \"none\", \"scoring\": 3}": 7,
+      "{\"draw\": \"count\", \"loop\": \"repeatend\", \"scoring\": 0}": 52,
+      "{\"draw\": \"count\", \"loop\": \"repeatend\", \"scoring\": 1}": 58,
+      "{\"draw\": \"count\", \"loop\": \"repeatend\", \"scoring\": 2}": 62,
+      "{\"draw\": \"count\", \"loop\": \"repeatend\", \"scoring\": 3}": 59,
+      "{\"draw\": \"count\", \"loop\": \"seventhree\", \"scoring\": 0}": 20,
+      "{\"draw\": \"count\", \"loop\": \"seventhree\", \"scoring\": 1}": 15,
+      "{\"draw\": \"count\", \"loop\": \"seventhree\", \"scoring\": 2}": 19,
+      "{\"draw\": \"count\", \"loop\": \"seventhree\", \"scoring\": 3}": 24,
+      "{\"draw\": \"count\", \"loop\": \"twoone\", \"scoring\": 0}": 36,
+      "{\"draw\": \"count\", \"loop\": \"twoone\", \"scoring\": 1}": 22,
+      "{\"draw\": \"count\", \"loop\": \"twoone\", \"scoring\": 2}": 28,
+      "{\"draw\": \"count\", \"loop\": \"twoone\", \"scoring\": 3}": 29,
+      "{\"draw\": \"draw\", \"loop\": \"fivetwo\", \"scoring\": 0}": 44,
+      "{\"draw\": \"draw\", \"loop\": \"fivetwo\", \"scoring\": 1}": 24,
+      "{\"draw\": \"draw\", \"loop\": \"fivetwo\", \"scoring\": 2}": 21,
+      "{\"draw\": \"draw\", \"loop\": \"fivetwo\", \"scoring\": 3}": 33,
+      "{\"draw\": \"draw\", \"loop\": \"none\", \"scoring\": 0}": 21,
+      "{\"draw\": \"draw\", \"loop\": \"none\", \"scoring\": 1}": 16,
+      "{\"draw\": \"draw\", \"loop\": \"none\", \"scoring\": 2}": 19,
+      "{\"draw\": \"draw\", \"loop\": \"none\", \"scoring\": 3}": 21,
+      "{\"draw\": \"draw\", \"loop\": \"repeatend\", \"scoring\": 0}": 108,
+      "{\"draw\": \"draw\", \"loop\": \"repeatend\", \"scoring\": 1}": 105,
+      "{\"draw\": \"draw\", \"loop\": \"repeatend\", \"scoring\": 2}": 127,
+      "{\"draw\": \"draw\", \"loop\": \"repeatend\", \"scoring\": 3}": 92,
+      "{\"draw\": \"draw\", \"loop\": \"seventhree\", \"scoring\": 0}": 38,
+      "{\"draw\": \"draw\", \"loop\": \"seventhree\", \"scoring\": 1}": 38,
+      "{\"draw\": \"draw\", \"loop\": \"seventhree\", \"scoring\": 2}": 24,
+      "{\"draw\": \"draw\", \"loop\": \"seventhree\", \"scoring\": 3}": 36,
+      "{\"draw\": \"draw\", \"loop\": \"twoone\", \"scoring\": 0}": 44,
+      "{\"draw\": \"draw\", \"loop\": \"twoone\", \"scoring\": 1}": 55,
+      "{\"draw\": \"draw\", \"loop\": \"twoone\", \"scoring\": 2}": 47,
+      "{\"draw\": \"draw\", \"loop\": \"twoone\", \"scoring\": 3}": 50,
+      "{\"draw\": \"weight\", \"loop\": \"fivetwo\", \"scoring\": 0}": 16,
+      "{\"draw\": \"weight\", \"loop\": \"fivetwo\", \"scoring\": 1}": 13,
+      "{\"draw\": \"weight\", \"loop\": \"fivetwo\", \"scoring\": 2}": 15,
+      "{\"draw\": \"weight\", \"loop\": \"fivetwo\", \"scoring\": 3}": 18,
+      "{\"draw\": \"weight\", \"loop\": \"none\", \"scoring\": 0}": 6,
+      "{\"draw\": \"weight\", \"loop\": \"none\", \"scoring\": 1}": 8,
+      "{\"draw\": \"weight\", \"loop\": \"none\", \"scoring\": 2}": 11,
+      "{\"draw\": \"weight\", \"loop\": \"none\", \"scoring\": 3}": 5,
+      "{\"draw\": \"weight\", \"loop\": \"repeatend\", \"scoring\": 0}": 53,
+      "{\"draw\": \"weight\", \"loop\": \"repeatend\", \"scoring\": 1}": 49,
+      "{\"draw\": \"weight\", \"loop\": \"repeatend\", \"scoring\": 2}": 54,
+      "{\"draw\": \"weight\", \"loop\": \"repeatend\", \"scoring\": 3}": 48,
+      "{\"draw\": \"weight\", \"loop\": \"seventhree\", \"scoring\": 0}": 24,
+      "{\"draw\": \"weight\", \"loop\": \"seventhree\", \"scoring\": 1}": 19,
+      "{\"draw\": \"weight\", \"loop\": \"seventhree\", \"scoring\": 2}": 20,
+      "{\"draw\": \"weight\", \"loop\": \"seventhree\", \"scoring\": 3}": 21,
+      "{\"draw\": \"weight\", \"loop\": \"twoone\", \"scoring\": 0}": 37,
+      "{\"draw\": \"weight\", \"loop\": \"twoone\", \"scoring\": 1}": 26,
+      "{\"draw\": \"weight\", \"loop\": \"twoone\", \"scoring\": 2}": 21,
+      "{\"draw\": \"weight\", \"loop\": \"twoone\", \"scoring\": 3}": 37
+    },
+    "total_piece_count": {
+      "3": 2,
+      "4": 8,
+      "5": 12,
+      "6": 36,
+      "7": 60,
+      "8": 86,
+      "9": 175,
+      "10": 210,
+      "11": 299,
+      "12": 288,
+      "13": 281,
+      "14": 250,
+      "15": 223,
+      "16": 70
+    },
+    "mean_total_pieces": 11.73,
+    "original_labels_reused": 0,
+    "restart_context": "全部side=1／ply=0／no_capture=0；原计步与历史仍未知"
+  },
+  "labels": {
+    "stats": {
+      "pending": 0,
+      "running": 0,
+      "done": 2000,
+      "failed": 0,
+      "total": 2000,
+      "provenances": 2000,
+      "committed_labels": 2000,
+      "attempts": 2018
+    },
+    "physical_teacher_calls": 2018,
+    "native_work_seconds": 5378.087289500108,
+    "interruptions": [
+      {
+        "type": "ValueError",
+        "error": "teacher process ended without a response",
+        "retryable": false
+      },
+      {
+        "type": "TimeoutError",
+        "error": "teacher session deadline",
+        "retryable": true
+      },
+      {
+        "type": "TimeoutError",
+        "error": "teacher session deadline",
+        "retryable": true
+      },
+      {
+        "type": "TimeoutError",
+        "error": "teacher session deadline",
+        "retryable": true
+      },
+      {
+        "type": "TimeoutError",
+        "error": "teacher session deadline",
+        "retryable": true
+      },
+      {
+        "type": "TimeoutError",
+        "error": "teacher session deadline",
+        "retryable": true
+      },
+      {
+        "type": "TimeoutError",
+        "error": "teacher session deadline",
+        "retryable": true
+      },
+      {
+        "type": "TimeoutError",
+        "error": "teacher session deadline",
+        "retryable": true
+      },
+      {
+        "type": "TimeoutError",
+        "error": "teacher session deadline",
+        "retryable": true
+      },
+      {
+        "type": "TimeoutError",
+        "error": "teacher session deadline",
+        "retryable": true
+      },
+      {
+        "type": "TimeoutError",
+        "error": "teacher session deadline",
+        "retryable": true
+      },
+      {
+        "type": "TimeoutError",
+        "error": "teacher session deadline",
+        "retryable": true
+      },
+      {
+        "type": "TimeoutError",
+        "error": "teacher session deadline",
+        "retryable": true
+      },
+      {
+        "type": "TimeoutError",
+        "error": "teacher session deadline",
+        "retryable": true
+      },
+      {
+        "type": "TimeoutError",
+        "error": "teacher session deadline",
+        "retryable": true
+      },
+      {
+        "type": "TimeoutError",
+        "error": "teacher session deadline",
+        "retryable": true
+      },
+      {
+        "type": "TimeoutError",
+        "error": "teacher session deadline",
+        "retryable": true
+      },
+      {
+        "type": "TimeoutError",
+        "error": "teacher session deadline",
+        "retryable": true
+      }
+    ],
+    "verified_labels": 2000,
+    "teacher_spec": {
+      "schema": "jungle-standard-teacher-spec-v1",
+      "protocol_path": "configs/experiments/teacher-v2-v1.json",
+      "protocol_sha256": "c2b2761d50e4bfa3f47fe7086c87739b0968ed792b6e8658f37c0c6cfe007329",
+      "build_sha256": "35e882466db887322cf2ae49b287d1ac72345ffa3a7df16ebc28d39f5d1c2946",
+      "binary_sha256": "e31523df583d50b8fa549a302a0cd37d5e081b4f58f302d0bbcb1b0ee6cc1d3b",
+      "model_sha256": "8cb07eff56893f1d93115cbbc7925a0f97c80343af5bd6022812f07eee6b2b20",
+      "tuner_sha256": "1ac3fb8f289f45c4e7c45ba059e1eb7c4dd6606449308b00cadc2abb8837b69c",
+      "source_revision": "f7743af9e29bdc27c1dcef17e42086edf07cb076",
+      "target": "source-root-search-wld-stm",
+      "order": [
+        "W",
+        "L",
+        "D"
+      ],
+      "rules": "scoring0-DRAW-NONE-400-200",
+      "pv_auditor_sha256": "3333985afbd25b048805de4d484bd5ed2b4f60d884a9cb8ee0d5c0904b927374"
+    },
+    "argmax_classes": {
+      "L": 268,
+      "D": 1438,
+      "W": 294
+    },
+    "mean_wld": [
+      0.17957555283199844,
+      0.17293667488138087,
+      0.6474877722866207
+    ],
+    "high_confidence_0_9_count": 795
+  },
+  "integration": {
+    "passed": true,
+    "loader_rows": 2000,
+    "input_shapes": [
+      [
+        2000,
+        16
+      ],
+      [
+        2000,
+        16
+      ],
+      [
+        2000,
+        17
+      ]
+    ],
+    "target_shape": [
+      2000,
+      3
+    ],
+    "weight_shape": [
+      2000
+    ],
+    "weights": "暂存单位权重，正式实验权重尚未冻结"
+  },
+  "resources": {
+    "registry_bytes": 15553601536,
+    "registry_directory_bytes": 15655598591,
+    "runs_directory_bytes": 58355342,
+    "free_bytes": 60792033280,
+    "pipeline_01_elapsed_seconds": 12987.576614583959,
+    "pipeline_02_elapsed_seconds": 5469.461323791998,
+    "teacher_initial_budget_seconds": 7200.0,
+    "teacher_resumed_budget_seconds": 7195.0
+  },
+  "inputs": [
+    {
+      "path": "artifacts/runs/npz-recovery/v1/pipeline-01/result.json",
+      "bytes": 87377,
+      "sha256": "19d138437ae38873c57cfd8c13b7fea6091793bff9d5ef462e8d046a0dc95854"
+    },
+    {
+      "path": "artifacts/runs/npz-recovery/v1/pipeline-02/result.json",
+      "bytes": 52863,
+      "sha256": "29b89a953eea0197386e2508a505981285a673cc5bab09305596858eaec57197"
+    },
+    {
+      "path": "artifacts/runs/npz-recovery/v1/opencl-check-01/result.json",
+      "bytes": 1388,
+      "sha256": "8a3f36c46410ee0a38d886d87ec0f1af91305ed6a469341af5ad28b6a6a3dc3a"
+    },
+    {
+      "path": "artifacts/runs/npz-recovery/v1/opencl-recovery-01.json",
+      "bytes": 1228,
+      "sha256": "ec3da96eef880bf688f0f408eb11bf0281e1bc465026e15e0743e5fce2118443"
+    },
+    {
+      "path": "artifacts/runs/npz-recovery/v1/pipeline-02/tasks-gate.jsonl",
+      "bytes": 173918,
+      "sha256": "0b67e62ffbbd4fe21824a50501fa24763463ceb5c08ee98d47aa7933894872a6"
+    },
+    {
+      "path": "artifacts/runs/npz-recovery/v1/pipeline-02/tasks-target.jsonl",
+      "bytes": 5436319,
+      "sha256": "e56f37c28792aaaf1236908ac834442ba992acf6d06fc19b6ec3acfbfd993f58"
+    },
+    {
+      "path": "artifacts/runs/npz-recovery/v1/pipeline-02/train-labeled.jsonl",
+      "bytes": 10052915,
+      "sha256": "a2fa5ffa49a17bbf2350d6971c76f715f25efc18e877208a2ce5a115df329f74"
+    },
+    {
+      "path": "artifacts/data/npz-recovery/v1/registry.scan.jsonl",
+      "bytes": 910061,
+      "sha256": "23accbce21a2510257c452f53e3ae64abb7989d50820fc0f6a4a40a80f8a9031"
+    }
+  ],
+  "limitations": [
+    "未恢复原始完整对局、历史与计步，未证明标准开局可达。",
+    "未保护候选仍含终局；本批只逐条认证所选非终局请求。",
+    "重启棋盘标签不是自然标准对局数据的同分布增量。",
+    "正式训练前仍需冻结采样manifest、分量权重与新的独立评价。",
+    "本批未进行学生训练、学生前向或对局，不作棋力结论。"
+  ],
+  "audit_script": {
+    "path": "artifacts/runs/npz-recovery/v1/final-audit.py",
+    "bytes": 8516,
+    "sha256": "f966f0aba2686a488cd8a9daee3052f460916b25eed1c42b79d4fe35bf2dbc9d"
+  }
+}
