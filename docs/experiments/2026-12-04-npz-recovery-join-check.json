@@ -1,0 +1,43 @@
+{
+  "same_relationships": true,
+  "comparisons": [
+    {
+      "join": "JOIN",
+      "rows": 25000,
+      "seconds": 0.30347483401419595,
+      "query_plan": [
+        [
+          3,
+          0,
+          215,
+          "SCAN f"
+        ],
+        [
+          5,
+          0,
+          45,
+          "SEARCH i USING PRIMARY KEY (key=?)"
+        ]
+      ]
+    },
+    {
+      "join": "CROSS JOIN",
+      "rows": 25000,
+      "seconds": 0.011791875003837049,
+      "query_plan": [
+        [
+          3,
+          0,
+          215,
+          "SCAN i"
+        ],
+        [
+          5,
+          0,
+          45,
+          "SEARCH f USING PRIMARY KEY (key=?)"
+        ]
+      ]
+    }
+  ]
+}

@@ -166,6 +166,7 @@ class Registry:
             self.set('config', cfg)
             self.set('archive', binding)
             self.set('code', {p: sha256_file(root / p) for p in CODE})
+            self.set('code_lineage', [])
             self.set('protection', protection)
             self.set('protection_sha256', digest(protection))
             self.set('sealed', None)
@@ -270,7 +271,10 @@ class Registry:
             self.db.execute('CREATE TEMP TABLE IF NOT EXISTS incoming(key BLOB PRIMARY KEY, owner INTEGER) WITHOUT ROWID')
             self.db.execute('DELETE FROM incoming')
             self.db.executemany('INSERT INTO incoming VALUES(?,?)', owners.items())
-            for row in self.db.execute('SELECT i.owner,f.owner,f.protected FROM incoming i JOIN families f USING(key)').fetchall():
+            # CROSS JOIN fixes the loop order: the bounded incoming table must
+            # lead. Without it SQLite scans the entire cumulative family table
+            # once per member, even though both tables have primary-key indexes.
+            for row in self.db.execute('SELECT i.owner,f.owner,f.protected FROM incoming i CROSS JOIN families f USING(key)').fetchall():
                 if row[1] is not None:
                     self.union(row[0], row[1])
                 if row[2]:
@@ -350,6 +354,7 @@ class Registry:
             components = self.db.execute('SELECT COUNT(*),COALESCE(MAX(size),0) FROM games WHERE parent=0 AND observed=1').fetchone()
             bound = {'schema': 'jungle-npz-recovery-seal-v1', 'policy': POLICY,
                      'config_sha256': digest(self.get('config')), 'code': self.get('code'),
+                     'code_lineage': self.get('code_lineage'),
                      'protection_sha256': self.get('protection_sha256'), 'archive': self.get('archive'),
                      'members_sha256': digest([tuple(r) for r in self.db.execute(
                          'SELECT name,bytes,crc,sha256,rows FROM members ORDER BY id')]),
