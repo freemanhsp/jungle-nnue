@@ -1,0 +1,143 @@
+{
+  "schema": "jungle-supplementary-adaptation-v1",
+  "recorded_utc": "2026-12-03T15:07:41.130975+00:00",
+  "git_head": "d57562d56b8331db36b21e48c91db0442d31cb18",
+  "acquisition_sha256": "52054c29eab0863b20639ab1d2ab2e21a83a377d6e697d62600ade12a88022a7",
+  "verified_raw_resources": 65,
+  "mistboard": {
+    "chapters": 58,
+    "replay_verified": 58,
+    "notation_plies": 6944,
+    "status_counts": {
+      "final_metadata_conflict": 33,
+      "verified": 25
+    },
+    "final_field_mismatches": {
+      "board": 0,
+      "side": 33,
+      "no_capture": 0,
+      "move_number": 0
+    },
+    "post_prefix_nonterminal_candidates": 2730,
+    "public_prefix_plies": 16,
+    "local_grouping": {
+      "unique_games": 58,
+      "board_reflection_families": 5937,
+      "repeated_board_family_rows": 79,
+      "cross_game_board_links": 63,
+      "connected_components": 57,
+      "largest_component_rows": 267,
+      "largest_component_fraction": 0.044381648936170214,
+      "largest_component_games": 2,
+      "top_component_row_counts": [
+        267,
+        267,
+        225,
+        219,
+        217,
+        214,
+        183,
+        180,
+        178,
+        175
+      ],
+      "scope": "sample only; board-only grouping includes x-reflection and ignores history/context, conservatively"
+    },
+    "joint_historical_grouping_complete": false
+  },
+  "openml": {
+    "parsed_rows": 44819,
+    "source_classes": {
+      "w": 23062,
+      "b": 17422,
+      "d": 4335
+    },
+    "complete_target_states": 0,
+    "source_labels_reused": 0
+  },
+  "sustech": {
+    "parsed_boards": 20,
+    "known_side_boards": 20,
+    "complete_target_states": 1,
+    "statistics_are_teacher_labels": false
+  },
+  "leiden": {
+    "archive_sha256": "e999a5791e7468ae07791e35b802e2e62d9925719887cd25a0fef0977976906d",
+    "members": [
+      {
+        "name": "Makefile",
+        "bytes": 1115
+      },
+      {
+        "name": "convert.cc",
+        "bytes": 1411
+      },
+      {
+        "name": "constants.h",
+        "bytes": 1092
+      },
+      {
+        "name": "convert.h",
+        "bytes": 676
+      },
+      {
+        "name": "main.cc",
+        "bytes": 10103
+      },
+      {
+        "name": "output_writer.h",
+        "bytes": 1959
+      },
+      {
+        "name": "history.h",
+        "bytes": 767
+      },
+      {
+        "name": "output_writer.cc",
+        "bytes": 4423
+      }
+    ],
+    "status": "reference_source_archive",
+    "generated_tablebase_included": false
+  },
+  "brainking": {
+    "candidate_rows_snapshot": 0,
+    "snapshot_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "status": "no_game_records",
+    "collector_or_database_modified": false
+  },
+  "files": {
+    "mistboard-replays": {
+      "path": "mistboard-replays.jsonl",
+      "sha256": "b4b9d1c06dfb9c365ea9232cfdc7100f57a7aef4964666f0c03d4e750c04baf1",
+      "bytes": 848698,
+      "rows": 58
+    },
+    "mistboard-candidates": {
+      "path": "mistboard-candidates.jsonl",
+      "sha256": "a41fd39b048ae0e4a695183d2003608c6f29ab775c98f71d1b9aef22d559caa1",
+      "bytes": 5681788,
+      "rows": 2730
+    },
+    "openml-positions": {
+      "path": "openml-positions.jsonl",
+      "sha256": "fb1f33167eedda1609ba7d368bbb0530c9ca22d8a3e9a7beea005b8d159ccc70",
+      "bytes": 48398230,
+      "rows": 44819
+    },
+    "sustech-positions": {
+      "path": "sustech-positions.jsonl",
+      "sha256": "53fe24ac19123a626d3de29ab8bc26b394c12f77b2496f52c3d65d3c2696c1f0",
+      "bytes": 21632,
+      "rows": 20
+    }
+  },
+  "teacher_calls": 0,
+  "training_runs": 0,
+  "ready_for_training": false,
+  "elapsed_seconds": 2.2830603329930454,
+  "implementation_sha256": {
+    "supplementary_adaptation.py": "24607161cc168b19e6efe5390a342b64be70fe95aeec776fcc0c0736421b89a8",
+    "adapt_supplementary_data.py": "f2478681edaa1b30e0b12e777c4ad048d7cc69b13cbf85e07c7ee64428a62478"
+  }
+}

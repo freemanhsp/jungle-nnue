@@ -2,6 +2,8 @@
 
 更新日期：2026-12-03。
 
+新增[补充外部来源适配](supplementary-data-adaptation.md)：Mistboard完整重放和最终四字段一致性、OpenML来源残局／未知状态、教学棋盘明确先手与计数边界；输出role=unassigned，不直接进入教师队列。
+
 新增[持久化标签生产接口](standard-label-production.md)：TRAIN完整请求、冻结教师规格、原root/recommend方式下的根WLD、SQLite租约及恢复、原文/独立审查、兼容标签复用和不可覆盖导出；外部记谱须先独立完成来源适配。
 
 新增[普通／实际搜索叶子数据规范](search-leaf-transfer.md)：完整历史缓存、联合隔离、显式分量／层权重、一次确认边界及独立oracle。完整位置与关系模型见[pikafish-transfer-v2](pikafish-transfer-v2.md)。0028真实训练、唯一新确认与共同搜索已[验收](../experiments/search-leaf-transfer/results.md)，当前T整体拟合退化，部署效率仍未验证。

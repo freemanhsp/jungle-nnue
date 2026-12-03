@@ -2,7 +2,7 @@
 
 更新日期：2026-12-03。
 
-新增[补充数据取得](2026-12-03-supplementary-data.md)：OpenML44,819二子记录、Mistboard58章节/6,944记谱半步和20个教学测试局面已下载，共65份原文/约1.89MiB。字节、官方MD5与记谱结构已核对，标准规则重放及标签适配尚未完成；原文在Git忽略的artifacts，支持重复下载与离线核验。
+新增[补充数据取得](2026-12-03-supplementary-data.md)：OpenML44,819二子记录、Mistboard58章节/6,944记谱半步和20个教学测试局面已下载，共65份原文/约1.89MiB。随后[来源适配](../experiments/2026-12-03-supplementary-data-adaptation.md)完成全部Mistboard走法重放，25份最终字段一致并产出2,730候选，33份行棋方矛盾隔离；OpenML与教学棋盘保留来源／未知历史契约。尚未联合历史划分或批量标注；原文和大输出在Git忽略的artifacts。
 
 新增[BrainKing公开索引实测证据](2026-12-03-brainking-access-check.json)：1个索引页发现12个棋谱ID，尚无完整棋谱或标签；实时robots仍禁止历史正文自动访问。原始网页与SQLite在Git忽略的`artifacts/data/brainking/`，具体命令、CA处理与边界见[本地审查第9节](../experiments/2026-12-03-data-label-production-assessment.md)。
 
