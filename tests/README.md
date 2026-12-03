@@ -2,6 +2,8 @@
 
 更新日期：2026-12-03。
 
+原包小规模回收统计新增四项检查：test_recovery_audit.py核对互斥资格／少子保留、跨规则和阶段的棋盘镜像去重、保存来源哈希变更拒绝及预算超时。入口：`PYTHONPATH=src python3 -B -m unittest discover -s tests -p test_recovery_audit.py -v`；关联V201和来源抽样检查按已有入口运行。真实六分片扫描是独立有界统计，不纳入默认单测，见[计划](../docs/experiments/recovery-audit/plan.md)。
+
 持久化标注新增9项独立风险：test_label_store.py覆盖完整历史/预算/规格身份、来源角色隔离、租约防旧worker、有限重试、重开持久化与事务故障回滚；test_label_production.py核对来源状态/保护角色、第一阶段WLD换方和不可覆盖的分预算导出。入口：PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_label*.py' -v。下载另用test_supplementary_download.py的两个离线用例核对缓存改写及章节/记谱边界。真实教师恢复检查单独执行，不进入默认测试，见[施工](../docs/experiments/data-label-production/plan.md)。
 
 0028新增独立风险：`test_leaf_teacher_check.py`核对两步胜负主类及完整PV输入；`test_search_leaf_sampling.py`覆盖实际调用路径、重叠隔离、成对选择与元信息边界；`test_search_leaf_labels.py`检查三层显式权重、完整历史缓存身份与确认不读；`test_pikafish_transfer_features.py`／`test_pikafish_transfer_model.py`核对同异方语义、静态闭包、双视角镜像、完整后层与独立导出；`test_leaf_transfer_preflight.py`检查不同友方等级仍保留关系、水岸和阻塞跳河oracle；`test_leaf_transfer_training.py`核对完整曝光、指定TRAIN/dev读取、NumPy指标、P/PT同初始函数与断点身份。真实教师、训练和比赛已按[0028协议](../docs/experiments/search-leaf-transfer/protocol.md)执行并核验，不纳入默认重测试。

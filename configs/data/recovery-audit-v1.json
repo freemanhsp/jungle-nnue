@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "dataset_id": "katago-recovery-audit-2026-12-03",
+  "source_revision": "b327bb2a17fffb306b01514adc2115dba9f681e4",
+  "archive_bytes": 12633119439,
+  "archive_sha256_from_prior_verification": "6dd2f24d4573ea60774b5e3b268bfa142d2a35f1a4a536e462a421de864494e1",
+  "training_steps": [
+    120443904,
+    176852992,
+    232200192
+  ],
+  "files_per_period": 2,
+  "max_member_bytes": 16777216,
+  "selected_archive_members": [
+    "b10c384n_sgd-s120443904-d152723728/tdata/CB7AE86F354B11B2.npz",
+    "b10c384n_sgd-s120443904-d152723728/tdata/D79E910BEF24FE84.npz",
+    "b10c384n_sgd-s176852992-d207271747/tdata/E8489849C53C1736.npz",
+    "b10c384n_sgd-s176852992-d207271747/tdata/EEC21192D31576FD.npz",
+    "b10c384n_sgd-s232200192-d262515730/tdata/D544F41F65FDD867.npz",
+    "b10c384n_sgd-s232200192-d262515730/tdata/E2EC49EE271733E7.npz"
+  ],
+  "coverage_evidence": "docs/experiments/2026-12-03-data-usage-recap.json",
+  "max_rows_per_file": 50000,
+  "max_total_seconds": 180,
+  "max_sample_bytes": 100663296,
+  "scope": "Offline recovery eligibility statistics only; no teacher, training, role assignment or candidate export."
+}
