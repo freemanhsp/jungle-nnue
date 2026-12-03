@@ -1,0 +1,1223 @@
+{
+  "record_date": "2026-12-03",
+  "schema": "jungle-supplementary-acquisition-evidence-v1",
+  "output": "artifacts/data/jungle-extra-data",
+  "acquisition_sha256": "52054c29eab0863b20639ab1d2ab2e21a83a377d6e697d62600ade12a88022a7",
+  "resources": [
+    {
+      "source": "sustech",
+      "url": "https://raw.githubusercontent.com/Layheng-Hok/Jungle-Chess/main/database/board_positions.txt",
+      "final_url": "https://raw.githubusercontent.com/Layheng-Hok/Jungle-Chess/main/database/board_positions.txt",
+      "path": "raw/31795345f25629ca4342ac7b749191b3af4b9f7780e74b5e0463150cb1478a93.bin",
+      "sha256": "31795345f25629ca4342ac7b749191b3af4b9f7780e74b5e0463150cb1478a93",
+      "bytes": 22742,
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:17:00.778720+00:00"
+    },
+    {
+      "source": "sustech",
+      "url": "https://raw.githubusercontent.com/Layheng-Hok/Jungle-Chess/main/database/Engine%20Testing%20Record.xlsx",
+      "final_url": "https://raw.githubusercontent.com/Layheng-Hok/Jungle-Chess/main/database/Engine%20Testing%20Record.xlsx",
+      "path": "raw/5885ac45e732b6fbe9382ed9347699d33a30aa669e3b9d77ddb8e2113a6f220a.bin",
+      "sha256": "5885ac45e732b6fbe9382ed9347699d33a30aa669e3b9d77ddb8e2113a6f220a",
+      "bytes": 14302,
+      "http_status": 200,
+      "content_type": "application/octet-stream",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:17:03.488105+00:00"
+    },
+    {
+      "source": "openml",
+      "url": "https://www.openml.org/api/v1/json/data/41027",
+      "final_url": "https://openml.org/api/v1/json/data/41027",
+      "path": "raw/1bb34da0105f24ea7f0af22ab48c332fa792235ade4d087926c6b495600573e5.json",
+      "sha256": "1bb34da0105f24ea7f0af22ab48c332fa792235ade4d087926c6b495600573e5",
+      "bytes": 2159,
+      "http_status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:19:38.008519+00:00"
+    },
+    {
+      "source": "openml",
+      "url": "https://openml.org/data/v1/download/18631418/jungle_chess_2pcs_raw_endgame_complete.arff",
+      "final_url": "https://openml.org/datasets/0004/41027/dataset_41027.arff",
+      "path": "raw/647f9cded1b34558bd4587106bfabcb908e706194e78d3014fea6d594e909d75.bin",
+      "sha256": "647f9cded1b34558bd4587106bfabcb908e706194e78d3014fea6d594e909d75",
+      "bytes": 627769,
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:19:40.747141+00:00"
+    },
+    {
+      "source": "robots",
+      "url": "https://mistboard.com/robots.txt",
+      "final_url": "https://mistboard.com/robots.txt",
+      "path": "raw/daec5bb2fcb209bd02a0c947592639da256888e116c09a79143f267a33e7ab7a.bin",
+      "sha256": "daec5bb2fcb209bd02a0c947592639da256888e116c09a79143f267a33e7ab7a",
+      "bytes": 87,
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:19:41.612839+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE",
+      "final_url": "https://mistboard.com/study/4UhOMlsE",
+      "path": "raw/c7e2c5a526519a342d09fcb4153f053c30685dbf6c8fd360b60445b4977168bb.bin",
+      "sha256": "c7e2c5a526519a342d09fcb4153f053c30685dbf6c8fd360b60445b4977168bb",
+      "bytes": 41848,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:19:44.372198+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/gkqmdAYv",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/gkqmdAYv",
+      "path": "raw/cc661e946ca3117eba42a1382e569c9ab7a8b52a0487c512265c446621589b6c.bin",
+      "sha256": "cc661e946ca3117eba42a1382e569c9ab7a8b52a0487c512265c446621589b6c",
+      "bytes": 21196,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:19:47.399714+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/p8BlhE7X",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/p8BlhE7X",
+      "path": "raw/d2477c1fc0f11ab8a1de409c078b16da13b7bd8dccf9967509a43a845200da10.bin",
+      "sha256": "d2477c1fc0f11ab8a1de409c078b16da13b7bd8dccf9967509a43a845200da10",
+      "bytes": 21226,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:19:50.344786+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/kBHIb2qr",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/kBHIb2qr",
+      "path": "raw/eabe0d0cfc140845aec950b8d0837b7e0392b0f3565a7fa5c6927ebe7a946ed8.bin",
+      "sha256": "eabe0d0cfc140845aec950b8d0837b7e0392b0f3565a7fa5c6927ebe7a946ed8",
+      "bytes": 21023,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:19:53.397224+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/5KG61ueV",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/5KG61ueV",
+      "path": "raw/efefdaa41874299283e37af5a1a76e7f113ae6c5e6cc8e5fc0ee4509ad2e4bc1.bin",
+      "sha256": "efefdaa41874299283e37af5a1a76e7f113ae6c5e6cc8e5fc0ee4509ad2e4bc1",
+      "bytes": 23125,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:19:56.387162+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/w6A7PEd9",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/w6A7PEd9",
+      "path": "raw/35364fba954cd5ec8f86fd8c2f67a6ced369fcc4a5168cd6d5b3b266cd4917ac.bin",
+      "sha256": "35364fba954cd5ec8f86fd8c2f67a6ced369fcc4a5168cd6d5b3b266cd4917ac",
+      "bytes": 22482,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:19:59.346468+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/mYnCDz5q",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/mYnCDz5q",
+      "path": "raw/c8fc3f9f939e24c279fae49ebd3d54265365a525942b22fc899576ec12a3e2b8.bin",
+      "sha256": "c8fc3f9f939e24c279fae49ebd3d54265365a525942b22fc899576ec12a3e2b8",
+      "bytes": 22055,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:20:02.386715+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/Hbsn0vbU",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/Hbsn0vbU",
+      "path": "raw/953b89230165c98f5df961f560902b802c16b0decb04789da10c098112afc6b4.bin",
+      "sha256": "953b89230165c98f5df961f560902b802c16b0decb04789da10c098112afc6b4",
+      "bytes": 20862,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:20:05.460552+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/3uk4taG4",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/3uk4taG4",
+      "path": "raw/a356688014100a92b02bd038a8b7dd638716e2c5f0ccfee6b3182aa32278df66.bin",
+      "sha256": "a356688014100a92b02bd038a8b7dd638716e2c5f0ccfee6b3182aa32278df66",
+      "bytes": 21026,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:20:08.341911+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/n56lXEF6",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/n56lXEF6",
+      "path": "raw/1330252c7acad5b4b3928929097d718fa5efb92c0c5abd2fcda00137fe9d90e6.bin",
+      "sha256": "1330252c7acad5b4b3928929097d718fa5efb92c0c5abd2fcda00137fe9d90e6",
+      "bytes": 22232,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:20:11.350145+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/uL9YJyMn",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/uL9YJyMn",
+      "path": "raw/4a8f0d24e34d13f8b415e3d4315d5d14e796a4f173d892c45826fb82b837e848.bin",
+      "sha256": "4a8f0d24e34d13f8b415e3d4315d5d14e796a4f173d892c45826fb82b837e848",
+      "bytes": 21453,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:20:14.443344+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/FK4kaG7j",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/FK4kaG7j",
+      "path": "raw/d137b1b479b19a093cd10090b8a0275f02c7f31b7e185e78e02a68d9139afff2.bin",
+      "sha256": "d137b1b479b19a093cd10090b8a0275f02c7f31b7e185e78e02a68d9139afff2",
+      "bytes": 22106,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:20:17.460976+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/74fAn8kt",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/74fAn8kt",
+      "path": "raw/059b5d3c81a3244622ae2102c67fb955061aca14867cf09fcabd33d5e1f346af.bin",
+      "sha256": "059b5d3c81a3244622ae2102c67fb955061aca14867cf09fcabd33d5e1f346af",
+      "bytes": 20477,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:20:20.386866+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/G3V2IkmF",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/G3V2IkmF",
+      "path": "raw/0c3195b602b608675b4bddc87577bd435f7993e3c9261c1093a9bfb9b5e2cd06.bin",
+      "sha256": "0c3195b602b608675b4bddc87577bd435f7993e3c9261c1093a9bfb9b5e2cd06",
+      "bytes": 20964,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:20:23.382237+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/9PpkBye4",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/9PpkBye4",
+      "path": "raw/d44134def2146a6c0bdf840274bd8416e7a6137b0f9813662d514129b3aff257.bin",
+      "sha256": "d44134def2146a6c0bdf840274bd8416e7a6137b0f9813662d514129b3aff257",
+      "bytes": 20736,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:20:26.530354+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/lzn42z9U",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/lzn42z9U",
+      "path": "raw/344a17b7baeaba022e90bda5341220d6564a381c5e1b79185912b33f7bf31131.bin",
+      "sha256": "344a17b7baeaba022e90bda5341220d6564a381c5e1b79185912b33f7bf31131",
+      "bytes": 21525,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:20:29.328145+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/FVDPjjjj",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/FVDPjjjj",
+      "path": "raw/d771e3951abdac6c24ebe88bc2f19f457505be229120084425a94bde34026045.bin",
+      "sha256": "d771e3951abdac6c24ebe88bc2f19f457505be229120084425a94bde34026045",
+      "bytes": 20956,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:20:32.316594+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/d6stMqc6",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/d6stMqc6",
+      "path": "raw/8894024209370723203c6c663dab8566a136b8add2b8072ad505b6c69e65d47e.bin",
+      "sha256": "8894024209370723203c6c663dab8566a136b8add2b8072ad505b6c69e65d47e",
+      "bytes": 23649,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:20:35.417188+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/0OsAevBX",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/0OsAevBX",
+      "path": "raw/9da72bd2de92b7abbd63b70ac41813014ac343deae4f9ea1d875419cad281588.bin",
+      "sha256": "9da72bd2de92b7abbd63b70ac41813014ac343deae4f9ea1d875419cad281588",
+      "bytes": 22974,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:20:38.347879+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/MQsIA2MH",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/MQsIA2MH",
+      "path": "raw/1b03e0171f282c93d17e7514bb64241c624fe81dd700e1fc8beebabd2d23d988.bin",
+      "sha256": "1b03e0171f282c93d17e7514bb64241c624fe81dd700e1fc8beebabd2d23d988",
+      "bytes": 22936,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:20:41.342368+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/ikTMLr6E",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/ikTMLr6E",
+      "path": "raw/1c038525efca23cfe3294b7017bf03c00ceabd9ccc7ae3d4337e70ccaeebbd38.bin",
+      "sha256": "1c038525efca23cfe3294b7017bf03c00ceabd9ccc7ae3d4337e70ccaeebbd38",
+      "bytes": 22914,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:20:44.362110+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/wZVAVMKo",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/wZVAVMKo",
+      "path": "raw/ecd506382f59c014f377d207baddf4d1b472956284515785c15a2f3e902046e5.bin",
+      "sha256": "ecd506382f59c014f377d207baddf4d1b472956284515785c15a2f3e902046e5",
+      "bytes": 22473,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:20:47.478431+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/TRlq6k53",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/TRlq6k53",
+      "path": "raw/7561664fda7b4482fbd3eefb318735c99084861d5aacc9a32fcf6407d2926383.bin",
+      "sha256": "7561664fda7b4482fbd3eefb318735c99084861d5aacc9a32fcf6407d2926383",
+      "bytes": 22423,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:20:50.422019+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/B5AEwpK6",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/B5AEwpK6",
+      "path": "raw/21d7e6cb45475316121cf6d51f85bc4bc83c8c87082462d8906fd0f9cad9a444.bin",
+      "sha256": "21d7e6cb45475316121cf6d51f85bc4bc83c8c87082462d8906fd0f9cad9a444",
+      "bytes": 22268,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:20:53.413793+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/P5Wkz4BI",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/P5Wkz4BI",
+      "path": "raw/1ab5032d94c39c95486e31acd2b2000a5aae722387dd47829191b2a8bbc92541.bin",
+      "sha256": "1ab5032d94c39c95486e31acd2b2000a5aae722387dd47829191b2a8bbc92541",
+      "bytes": 22227,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:20:56.386175+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/edRfcWLD",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/edRfcWLD",
+      "path": "raw/9fdc55cd63a37795d2501b4964aa5a6560a340651456d58029d8b01e85b06485.bin",
+      "sha256": "9fdc55cd63a37795d2501b4964aa5a6560a340651456d58029d8b01e85b06485",
+      "bytes": 22024,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:20:59.429693+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/KFgtHoaQ",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/KFgtHoaQ",
+      "path": "raw/8c03b6c105b38098f463bd2563e41c6457668b7634fec64a3730e9ba630863b3.bin",
+      "sha256": "8c03b6c105b38098f463bd2563e41c6457668b7634fec64a3730e9ba630863b3",
+      "bytes": 22247,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:21:02.380452+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/13ozFAt3",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/13ozFAt3",
+      "path": "raw/5ae27aea259e032f531d9f8151cb53aff7358f035466011d888d64102fa7642c.bin",
+      "sha256": "5ae27aea259e032f531d9f8151cb53aff7358f035466011d888d64102fa7642c",
+      "bytes": 22413,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:21:05.345457+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/DhtYKmbo",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/DhtYKmbo",
+      "path": "raw/494a96faf764a649b406cce78a0649eba48901de11591e53ef8ef8eea2391794.bin",
+      "sha256": "494a96faf764a649b406cce78a0649eba48901de11591e53ef8ef8eea2391794",
+      "bytes": 22147,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:21:08.449139+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/uvA4CXt9",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/uvA4CXt9",
+      "path": "raw/94279cef4f7a1fd4686af7fdab7077cb48df669e6b0753527f8c430774e58640.bin",
+      "sha256": "94279cef4f7a1fd4686af7fdab7077cb48df669e6b0753527f8c430774e58640",
+      "bytes": 21352,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:21:11.492626+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/wWwzogVH",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/wWwzogVH",
+      "path": "raw/5898bb65d4d22d94e22ff901e5c11886c967a0a2b55722dd2d29ba24caf2fdfd.bin",
+      "sha256": "5898bb65d4d22d94e22ff901e5c11886c967a0a2b55722dd2d29ba24caf2fdfd",
+      "bytes": 21351,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:21:14.378004+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/DlZpbag7",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/DlZpbag7",
+      "path": "raw/8a9e76a2ec8147d3e2254ff91001bc9cf568b8a46de8ba809ba0429da4c9a4ff.bin",
+      "sha256": "8a9e76a2ec8147d3e2254ff91001bc9cf568b8a46de8ba809ba0429da4c9a4ff",
+      "bytes": 21351,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:21:17.352228+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/vPRCt7jL",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/vPRCt7jL",
+      "path": "raw/eae58bc41ae53978c1d28cb2122e8156dc427b3e062433cfe244689de4cea499.bin",
+      "sha256": "eae58bc41ae53978c1d28cb2122e8156dc427b3e062433cfe244689de4cea499",
+      "bytes": 21350,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:21:20.505440+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/fthfaIkn",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/fthfaIkn",
+      "path": "raw/bae6eafe1787e79901d05b125d09007818f6b021cbea2e3a00439bf1615ba473.bin",
+      "sha256": "bae6eafe1787e79901d05b125d09007818f6b021cbea2e3a00439bf1615ba473",
+      "bytes": 21350,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:21:23.435341+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/mt3PnciV",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/mt3PnciV",
+      "path": "raw/2f12a0749225f8806a56a4871f4c999bb9978fb33778d019571af6c42ffbe9f7.bin",
+      "sha256": "2f12a0749225f8806a56a4871f4c999bb9978fb33778d019571af6c42ffbe9f7",
+      "bytes": 21352,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:21:26.397215+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/uAPxiLtE",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/uAPxiLtE",
+      "path": "raw/b3fc853f8f95a508cf1d3596df3f0f7261acaa11223b008c8bc891ccba592b52.bin",
+      "sha256": "b3fc853f8f95a508cf1d3596df3f0f7261acaa11223b008c8bc891ccba592b52",
+      "bytes": 21349,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:21:29.419812+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/mbJ2QHiH",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/mbJ2QHiH",
+      "path": "raw/3041fe5f8af20efe2cf0a01888d24d11dc2eefbb85c201a6ba1cd0598d65c76f.bin",
+      "sha256": "3041fe5f8af20efe2cf0a01888d24d11dc2eefbb85c201a6ba1cd0598d65c76f",
+      "bytes": 21353,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:21:32.407062+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/bCAg9TJv",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/bCAg9TJv",
+      "path": "raw/b9dc784cbc228f5cca047c2cb4d4fe18f9a55b0496664b9e9e44a87f6a355692.bin",
+      "sha256": "b9dc784cbc228f5cca047c2cb4d4fe18f9a55b0496664b9e9e44a87f6a355692",
+      "bytes": 21350,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:21:35.482856+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/TGAtkKS4",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/TGAtkKS4",
+      "path": "raw/6616db4c42e153581988d62898f1d2abff77e6ba21d62d33088779b8af5b602c.bin",
+      "sha256": "6616db4c42e153581988d62898f1d2abff77e6ba21d62d33088779b8af5b602c",
+      "bytes": 22616,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:21:38.404177+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/Ms7jwqxL",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/Ms7jwqxL",
+      "path": "raw/fac47f21f21c005b9f290b9210cbaa00821d2d1d1cf049fa2b9f475726b0b75a.bin",
+      "sha256": "fac47f21f21c005b9f290b9210cbaa00821d2d1d1cf049fa2b9f475726b0b75a",
+      "bytes": 20451,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:21:41.473931+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/yZUBu9g8",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/yZUBu9g8",
+      "path": "raw/c912025a597327861431da2b980b7be4d491d817c7799f6fcd74d9fe3e603e56.bin",
+      "sha256": "c912025a597327861431da2b980b7be4d491d817c7799f6fcd74d9fe3e603e56",
+      "bytes": 20475,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:21:44.504277+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/PbjszurZ",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/PbjszurZ",
+      "path": "raw/8751f17828d53a526a3880be91c1f9cd2bfadc8764172b7f209823c786c6694b.bin",
+      "sha256": "8751f17828d53a526a3880be91c1f9cd2bfadc8764172b7f209823c786c6694b",
+      "bytes": 20504,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:21:47.411922+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/DJK0J5sg",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/DJK0J5sg",
+      "path": "raw/5dff587e2985bafe682378e487c55df7af10f6ba85ddb6b6791fe39f04d724cd.bin",
+      "sha256": "5dff587e2985bafe682378e487c55df7af10f6ba85ddb6b6791fe39f04d724cd",
+      "bytes": 20532,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:21:50.409497+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/BJsbG6fv",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/BJsbG6fv",
+      "path": "raw/6ce084066ae96c5f36ddf69501d46dd6da5a21243617c1c039ad31818eb29e87.bin",
+      "sha256": "6ce084066ae96c5f36ddf69501d46dd6da5a21243617c1c039ad31818eb29e87",
+      "bytes": 20588,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:21:53.539341+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/cgM2YqOm",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/cgM2YqOm",
+      "path": "raw/bf304d8849ca89ad4d89c32ab25ae41ec2f118393e392b0f5f747717952835ed.bin",
+      "sha256": "bf304d8849ca89ad4d89c32ab25ae41ec2f118393e392b0f5f747717952835ed",
+      "bytes": 20619,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:21:56.455738+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/8Fp3QD13",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/8Fp3QD13",
+      "path": "raw/50402e88ea366de84fd2603b4c3fa6a845d1e2b6f33f5780520d938be06cc3a6.bin",
+      "sha256": "50402e88ea366de84fd2603b4c3fa6a845d1e2b6f33f5780520d938be06cc3a6",
+      "bytes": 20645,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:21:59.446476+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/4NoXdXTU",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/4NoXdXTU",
+      "path": "raw/7011a7caf965671fa0a587a3e9aebf8977e78ae70d6f4e3237b9a7c511a77a94.bin",
+      "sha256": "7011a7caf965671fa0a587a3e9aebf8977e78ae70d6f4e3237b9a7c511a77a94",
+      "bytes": 20646,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:22:02.469195+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/t18B1UxU",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/t18B1UxU",
+      "path": "raw/4fbcda5b91bd2221ec5e0db5076868ef2cf6186b857386bc6275886c5fea951b.bin",
+      "sha256": "4fbcda5b91bd2221ec5e0db5076868ef2cf6186b857386bc6275886c5fea951b",
+      "bytes": 20675,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:22:05.499494+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/fVA2IAl4",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/fVA2IAl4",
+      "path": "raw/d8802cbc3c0ec2e7f3a8b618f77f56080375d6a9398abb0b2f99b87ed716f8fc.bin",
+      "sha256": "d8802cbc3c0ec2e7f3a8b618f77f56080375d6a9398abb0b2f99b87ed716f8fc",
+      "bytes": 20751,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:22:08.524952+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/wXO6YDk9",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/wXO6YDk9",
+      "path": "raw/b1298f7acfe7ad55c4cc950cd3c4df100c5895fb786d8f153647fabcdbf6e8df.bin",
+      "sha256": "b1298f7acfe7ad55c4cc950cd3c4df100c5895fb786d8f153647fabcdbf6e8df",
+      "bytes": 20771,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:22:11.429502+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/NdABnB2Z",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/NdABnB2Z",
+      "path": "raw/6708c3c59bd20bdfb163523e094c7fa23f6b4fa382e111b60ebaed508a96fab7.bin",
+      "sha256": "6708c3c59bd20bdfb163523e094c7fa23f6b4fa382e111b60ebaed508a96fab7",
+      "bytes": 20798,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:22:14.509520+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/GAJnoSnW",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/GAJnoSnW",
+      "path": "raw/6ac2bf7044ac306db974d097da7726f68f8b458c74e00ee74d1661fdbc7bf8af.bin",
+      "sha256": "6ac2bf7044ac306db974d097da7726f68f8b458c74e00ee74d1661fdbc7bf8af",
+      "bytes": 20812,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:22:17.496862+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/4UhOMlsE/I9rhx2E4",
+      "final_url": "https://mistboard.com/study/4UhOMlsE/I9rhx2E4",
+      "path": "raw/3e5e6f599773a1020009609542a4e330d426deaa9e1f57ce0e334b5bd62804a4.bin",
+      "sha256": "3e5e6f599773a1020009609542a4e330d426deaa9e1f57ce0e334b5bd62804a4",
+      "bytes": 20840,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:22:20.425945+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/xzzhAld5",
+      "final_url": "https://mistboard.com/study/xzzhAld5",
+      "path": "raw/40c4e6ccc4e507f1322a6cdfdc7376751ece90e7546d1a106a2b58b31eff65a4.bin",
+      "sha256": "40c4e6ccc4e507f1322a6cdfdc7376751ece90e7546d1a106a2b58b31eff65a4",
+      "bytes": 22183,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:22:23.463940+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/xzzhAld5/QP3lG9Cf",
+      "final_url": "https://mistboard.com/study/xzzhAld5/QP3lG9Cf",
+      "path": "raw/71bb8147c36180e016aafa35f936708b59eae4fc78432668e31893247303b760.bin",
+      "sha256": "71bb8147c36180e016aafa35f936708b59eae4fc78432668e31893247303b760",
+      "bytes": 21153,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:22:26.567001+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/xzzhAld5/eYlv81WI",
+      "final_url": "https://mistboard.com/study/xzzhAld5/eYlv81WI",
+      "path": "raw/4108b020e8b5c50201d5866da571c525bf2476190b9f1cd3319cfaaf004c5a76.bin",
+      "sha256": "4108b020e8b5c50201d5866da571c525bf2476190b9f1cd3319cfaaf004c5a76",
+      "bytes": 20761,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:22:29.490306+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/xzzhAld5/PqrytU1I",
+      "final_url": "https://mistboard.com/study/xzzhAld5/PqrytU1I",
+      "path": "raw/523a5c45d7299856a0b353cf316faf3b004acb1627bd5e7f30bf82ffb44f23ee.bin",
+      "sha256": "523a5c45d7299856a0b353cf316faf3b004acb1627bd5e7f30bf82ffb44f23ee",
+      "bytes": 20428,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:22:32.437086+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/xzzhAld5/lbGFBE2I",
+      "final_url": "https://mistboard.com/study/xzzhAld5/lbGFBE2I",
+      "path": "raw/390d906a472c198952c85b9794263b984ffa1de3b0c88c61c1ee5e190fb16b83.bin",
+      "sha256": "390d906a472c198952c85b9794263b984ffa1de3b0c88c61c1ee5e190fb16b83",
+      "bytes": 23614,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:22:35.509760+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/xzzhAld5/g9mzWSN8",
+      "final_url": "https://mistboard.com/study/xzzhAld5/g9mzWSN8",
+      "path": "raw/7d7af447f530d1bbc24172867b667070b7c24a510325e8329ce7048db7dddda9.bin",
+      "sha256": "7d7af447f530d1bbc24172867b667070b7c24a510325e8329ce7048db7dddda9",
+      "bytes": 21126,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:22:38.463312+00:00"
+    },
+    {
+      "source": "mistboard",
+      "url": "https://mistboard.com/study/xzzhAld5/PKXarVfT",
+      "final_url": "https://mistboard.com/study/xzzhAld5/PKXarVfT",
+      "path": "raw/fe70b569c5120fbe9ba1611f78bb4d7780205e62b53b58c089b7b221a44fc6c5.bin",
+      "sha256": "fe70b569c5120fbe9ba1611f78bb4d7780205e62b53b58c089b7b221a44fc6c5",
+      "bytes": 20930,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "complete": true,
+      "acquired_utc": "2026-12-03T14:22:41.532280+00:00"
+    }
+  ],
+  "summaries": {
+    "sustech": {
+      "text_lines": 493,
+      "files": 2,
+      "ready_for_standard_training": false,
+      "reason": "test boards and match statistics; no verified full game history",
+      "licence": "not yet verified"
+    },
+    "openml": {
+      "rows": 44819,
+      "attributes": [
+        "white_piece0_strength numeric",
+        "white_piece0_file numeric",
+        "white_piece0_rank numeric",
+        "black_piece0_strength numeric",
+        "black_piece0_file numeric",
+        "black_piece0_rank numeric",
+        "class {w,b,d}"
+      ],
+      "published_md5_verified": true,
+      "ready_for_standard_training": false,
+      "reason": "source endgame classes lack explicit complete target history",
+      "dataset_id": 41027,
+      "name": "jungle_chess_2pcs_raw_endgame_complete",
+      "licence": "Public",
+      "data_url": "https://openml.org/data/v1/download/18631418/jungle_chess_2pcs_raw_endgame_complete.arff",
+      "data_sha256": "647f9cded1b34558bd4587106bfabcb908e706194e78d3014fea6d594e909d75"
+    },
+    "mistboard": {
+      "studies": [
+        {
+          "study": "4UhOMlsE",
+          "expected": 52,
+          "discovered": 52,
+          "downloaded": 52,
+          "chapter_urls": [
+            "https://mistboard.com/study/4UhOMlsE/gkqmdAYv",
+            "https://mistboard.com/study/4UhOMlsE/p8BlhE7X",
+            "https://mistboard.com/study/4UhOMlsE/kBHIb2qr",
+            "https://mistboard.com/study/4UhOMlsE/5KG61ueV",
+            "https://mistboard.com/study/4UhOMlsE/w6A7PEd9",
+            "https://mistboard.com/study/4UhOMlsE/mYnCDz5q",
+            "https://mistboard.com/study/4UhOMlsE/Hbsn0vbU",
+            "https://mistboard.com/study/4UhOMlsE/3uk4taG4",
+            "https://mistboard.com/study/4UhOMlsE/n56lXEF6",
+            "https://mistboard.com/study/4UhOMlsE/uL9YJyMn",
+            "https://mistboard.com/study/4UhOMlsE/FK4kaG7j",
+            "https://mistboard.com/study/4UhOMlsE/74fAn8kt",
+            "https://mistboard.com/study/4UhOMlsE/G3V2IkmF",
+            "https://mistboard.com/study/4UhOMlsE/9PpkBye4",
+            "https://mistboard.com/study/4UhOMlsE/lzn42z9U",
+            "https://mistboard.com/study/4UhOMlsE/FVDPjjjj",
+            "https://mistboard.com/study/4UhOMlsE/d6stMqc6",
+            "https://mistboard.com/study/4UhOMlsE/0OsAevBX",
+            "https://mistboard.com/study/4UhOMlsE/MQsIA2MH",
+            "https://mistboard.com/study/4UhOMlsE/ikTMLr6E",
+            "https://mistboard.com/study/4UhOMlsE/wZVAVMKo",
+            "https://mistboard.com/study/4UhOMlsE/TRlq6k53",
+            "https://mistboard.com/study/4UhOMlsE/B5AEwpK6",
+            "https://mistboard.com/study/4UhOMlsE/P5Wkz4BI",
+            "https://mistboard.com/study/4UhOMlsE/edRfcWLD",
+            "https://mistboard.com/study/4UhOMlsE/KFgtHoaQ",
+            "https://mistboard.com/study/4UhOMlsE/13ozFAt3",
+            "https://mistboard.com/study/4UhOMlsE/DhtYKmbo",
+            "https://mistboard.com/study/4UhOMlsE/uvA4CXt9",
+            "https://mistboard.com/study/4UhOMlsE/wWwzogVH",
+            "https://mistboard.com/study/4UhOMlsE/DlZpbag7",
+            "https://mistboard.com/study/4UhOMlsE/vPRCt7jL",
+            "https://mistboard.com/study/4UhOMlsE/fthfaIkn",
+            "https://mistboard.com/study/4UhOMlsE/mt3PnciV",
+            "https://mistboard.com/study/4UhOMlsE/uAPxiLtE",
+            "https://mistboard.com/study/4UhOMlsE/mbJ2QHiH",
+            "https://mistboard.com/study/4UhOMlsE/bCAg9TJv",
+            "https://mistboard.com/study/4UhOMlsE/TGAtkKS4",
+            "https://mistboard.com/study/4UhOMlsE/Ms7jwqxL",
+            "https://mistboard.com/study/4UhOMlsE/yZUBu9g8",
+            "https://mistboard.com/study/4UhOMlsE/PbjszurZ",
+            "https://mistboard.com/study/4UhOMlsE/DJK0J5sg",
+            "https://mistboard.com/study/4UhOMlsE/BJsbG6fv",
+            "https://mistboard.com/study/4UhOMlsE/cgM2YqOm",
+            "https://mistboard.com/study/4UhOMlsE/8Fp3QD13",
+            "https://mistboard.com/study/4UhOMlsE/4NoXdXTU",
+            "https://mistboard.com/study/4UhOMlsE/t18B1UxU",
+            "https://mistboard.com/study/4UhOMlsE/fVA2IAl4",
+            "https://mistboard.com/study/4UhOMlsE/wXO6YDk9",
+            "https://mistboard.com/study/4UhOMlsE/NdABnB2Z",
+            "https://mistboard.com/study/4UhOMlsE/GAJnoSnW",
+            "https://mistboard.com/study/4UhOMlsE/I9rhx2E4"
+          ]
+        },
+        {
+          "study": "xzzhAld5",
+          "expected": 6,
+          "discovered": 6,
+          "downloaded": 6,
+          "chapter_urls": [
+            "https://mistboard.com/study/xzzhAld5/QP3lG9Cf",
+            "https://mistboard.com/study/xzzhAld5/eYlv81WI",
+            "https://mistboard.com/study/xzzhAld5/PqrytU1I",
+            "https://mistboard.com/study/xzzhAld5/lbGFBE2I",
+            "https://mistboard.com/study/xzzhAld5/g9mzWSN8",
+            "https://mistboard.com/study/xzzhAld5/PKXarVfT"
+          ]
+        }
+      ],
+      "chapter_pages": 58,
+      "legal_replay_verified": false,
+      "ready_for_standard_training": false,
+      "licence": "not yet verified"
+    }
+  },
+  "verification": {
+    "schema": "jungle-supplementary-verification-v1",
+    "verified_resources": 65,
+    "raw_bytes": 1977122,
+    "network_requests": 0,
+    "ready_for_standard_training": false,
+    "openml": {
+      "rows": 44819,
+      "attributes": [
+        "white_piece0_strength numeric",
+        "white_piece0_file numeric",
+        "white_piece0_rank numeric",
+        "black_piece0_strength numeric",
+        "black_piece0_file numeric",
+        "black_piece0_rank numeric",
+        "class {w,b,d}"
+      ],
+      "published_md5_verified": true,
+      "ready_for_standard_training": false,
+      "reason": "source endgame classes lack explicit complete target history"
+    },
+    "mistboard": {
+      "chapters": 58,
+      "notation_plies": 6944,
+      "entries": [
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/gkqmdAYv",
+          "plies": 103,
+          "raw_sha256": "cc661e946ca3117eba42a1382e569c9ab7a8b52a0487c512265c446621589b6c"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/p8BlhE7X",
+          "plies": 105,
+          "raw_sha256": "d2477c1fc0f11ab8a1de409c078b16da13b7bd8dccf9967509a43a845200da10"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/kBHIb2qr",
+          "plies": 91,
+          "raw_sha256": "eabe0d0cfc140845aec950b8d0837b7e0392b0f3565a7fa5c6927ebe7a946ed8"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/5KG61ueV",
+          "plies": 241,
+          "raw_sha256": "efefdaa41874299283e37af5a1a76e7f113ae6c5e6cc8e5fc0ee4509ad2e4bc1"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/w6A7PEd9",
+          "plies": 194,
+          "raw_sha256": "35364fba954cd5ec8f86fd8c2f67a6ced369fcc4a5168cd6d5b3b266cd4917ac"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/mYnCDz5q",
+          "plies": 164,
+          "raw_sha256": "c8fc3f9f939e24c279fae49ebd3d54265365a525942b22fc899576ec12a3e2b8"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/Hbsn0vbU",
+          "plies": 79,
+          "raw_sha256": "953b89230165c98f5df961f560902b802c16b0decb04789da10c098112afc6b4"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/3uk4taG4",
+          "plies": 91,
+          "raw_sha256": "a356688014100a92b02bd038a8b7dd638716e2c5f0ccfee6b3182aa32278df66"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/n56lXEF6",
+          "plies": 177,
+          "raw_sha256": "1330252c7acad5b4b3928929097d718fa5efb92c0c5abd2fcda00137fe9d90e6"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/uL9YJyMn",
+          "plies": 121,
+          "raw_sha256": "4a8f0d24e34d13f8b415e3d4315d5d14e796a4f173d892c45826fb82b837e848"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/FK4kaG7j",
+          "plies": 168,
+          "raw_sha256": "d137b1b479b19a093cd10090b8a0275f02c7f31b7e185e78e02a68d9139afff2"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/74fAn8kt",
+          "plies": 68,
+          "raw_sha256": "059b5d3c81a3244622ae2102c67fb955061aca14867cf09fcabd33d5e1f346af"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/G3V2IkmF",
+          "plies": 102,
+          "raw_sha256": "0c3195b602b608675b4bddc87577bd435f7993e3c9261c1093a9bfb9b5e2cd06"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/9PpkBye4",
+          "plies": 87,
+          "raw_sha256": "d44134def2146a6c0bdf840274bd8416e7a6137b0f9813662d514129b3aff257"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/lzn42z9U",
+          "plies": 143,
+          "raw_sha256": "344a17b7baeaba022e90bda5341220d6564a381c5e1b79185912b33f7bf31131"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/FVDPjjjj",
+          "plies": 102,
+          "raw_sha256": "d771e3951abdac6c24ebe88bc2f19f457505be229120084425a94bde34026045"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/d6stMqc6",
+          "plies": 283,
+          "raw_sha256": "8894024209370723203c6c663dab8566a136b8add2b8072ad505b6c69e65d47e"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/0OsAevBX",
+          "plies": 235,
+          "raw_sha256": "9da72bd2de92b7abbd63b70ac41813014ac343deae4f9ea1d875419cad281588"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/MQsIA2MH",
+          "plies": 233,
+          "raw_sha256": "1b03e0171f282c93d17e7514bb64241c624fe81dd700e1fc8beebabd2d23d988"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/ikTMLr6E",
+          "plies": 230,
+          "raw_sha256": "1c038525efca23cfe3294b7017bf03c00ceabd9ccc7ae3d4337e70ccaeebbd38"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/wZVAVMKo",
+          "plies": 199,
+          "raw_sha256": "ecd506382f59c014f377d207baddf4d1b472956284515785c15a2f3e902046e5"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/TRlq6k53",
+          "plies": 196,
+          "raw_sha256": "7561664fda7b4482fbd3eefb318735c99084861d5aacc9a32fcf6407d2926383"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/B5AEwpK6",
+          "plies": 184,
+          "raw_sha256": "21d7e6cb45475316121cf6d51f85bc4bc83c8c87082462d8906fd0f9cad9a444"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/P5Wkz4BI",
+          "plies": 177,
+          "raw_sha256": "1ab5032d94c39c95486e31acd2b2000a5aae722387dd47829191b2a8bbc92541"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/edRfcWLD",
+          "plies": 167,
+          "raw_sha256": "9fdc55cd63a37795d2501b4964aa5a6560a340651456d58029d8b01e85b06485"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/KFgtHoaQ",
+          "plies": 177,
+          "raw_sha256": "8c03b6c105b38098f463bd2563e41c6457668b7634fec64a3730e9ba630863b3"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/13ozFAt3",
+          "plies": 176,
+          "raw_sha256": "5ae27aea259e032f531d9f8151cb53aff7358f035466011d888d64102fa7642c"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/DhtYKmbo",
+          "plies": 170,
+          "raw_sha256": "494a96faf764a649b406cce78a0649eba48901de11591e53ef8ef8eea2391794"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/uvA4CXt9",
+          "plies": 100,
+          "raw_sha256": "94279cef4f7a1fd4686af7fdab7077cb48df669e6b0753527f8c430774e58640"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/wWwzogVH",
+          "plies": 100,
+          "raw_sha256": "5898bb65d4d22d94e22ff901e5c11886c967a0a2b55722dd2d29ba24caf2fdfd"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/DlZpbag7",
+          "plies": 100,
+          "raw_sha256": "8a9e76a2ec8147d3e2254ff91001bc9cf568b8a46de8ba809ba0429da4c9a4ff"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/vPRCt7jL",
+          "plies": 100,
+          "raw_sha256": "eae58bc41ae53978c1d28cb2122e8156dc427b3e062433cfe244689de4cea499"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/fthfaIkn",
+          "plies": 100,
+          "raw_sha256": "bae6eafe1787e79901d05b125d09007818f6b021cbea2e3a00439bf1615ba473"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/mt3PnciV",
+          "plies": 100,
+          "raw_sha256": "2f12a0749225f8806a56a4871f4c999bb9978fb33778d019571af6c42ffbe9f7"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/uAPxiLtE",
+          "plies": 100,
+          "raw_sha256": "b3fc853f8f95a508cf1d3596df3f0f7261acaa11223b008c8bc891ccba592b52"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/mbJ2QHiH",
+          "plies": 100,
+          "raw_sha256": "3041fe5f8af20efe2cf0a01888d24d11dc2eefbb85c201a6ba1cd0598d65c76f"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/bCAg9TJv",
+          "plies": 100,
+          "raw_sha256": "b9dc784cbc228f5cca047c2cb4d4fe18f9a55b0496664b9e9e44a87f6a355692"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/TGAtkKS4",
+          "plies": 191,
+          "raw_sha256": "6616db4c42e153581988d62898f1d2abff77e6ba21d62d33088779b8af5b602c"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/Ms7jwqxL",
+          "plies": 33,
+          "raw_sha256": "fac47f21f21c005b9f290b9210cbaa00821d2d1d1cf049fa2b9f475726b0b75a"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/yZUBu9g8",
+          "plies": 35,
+          "raw_sha256": "c912025a597327861431da2b980b7be4d491d817c7799f6fcd74d9fe3e603e56"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/PbjszurZ",
+          "plies": 37,
+          "raw_sha256": "8751f17828d53a526a3880be91c1f9cd2bfadc8764172b7f209823c786c6694b"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/DJK0J5sg",
+          "plies": 39,
+          "raw_sha256": "5dff587e2985bafe682378e487c55df7af10f6ba85ddb6b6791fe39f04d724cd"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/BJsbG6fv",
+          "plies": 43,
+          "raw_sha256": "6ce084066ae96c5f36ddf69501d46dd6da5a21243617c1c039ad31818eb29e87"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/cgM2YqOm",
+          "plies": 45,
+          "raw_sha256": "bf304d8849ca89ad4d89c32ab25ae41ec2f118393e392b0f5f747717952835ed"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/8Fp3QD13",
+          "plies": 47,
+          "raw_sha256": "50402e88ea366de84fd2603b4c3fa6a845d1e2b6f33f5780520d938be06cc3a6"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/4NoXdXTU",
+          "plies": 47,
+          "raw_sha256": "7011a7caf965671fa0a587a3e9aebf8977e78ae70d6f4e3237b9a7c511a77a94"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/t18B1UxU",
+          "plies": 49,
+          "raw_sha256": "4fbcda5b91bd2221ec5e0db5076868ef2cf6186b857386bc6275886c5fea951b"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/fVA2IAl4",
+          "plies": 55,
+          "raw_sha256": "d8802cbc3c0ec2e7f3a8b618f77f56080375d6a9398abb0b2f99b87ed716f8fc"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/wXO6YDk9",
+          "plies": 56,
+          "raw_sha256": "b1298f7acfe7ad55c4cc950cd3c4df100c5895fb786d8f153647fabcdbf6e8df"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/NdABnB2Z",
+          "plies": 58,
+          "raw_sha256": "6708c3c59bd20bdfb163523e094c7fa23f6b4fa382e111b60ebaed508a96fab7"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/GAJnoSnW",
+          "plies": 59,
+          "raw_sha256": "6ac2bf7044ac306db974d097da7726f68f8b458c74e00ee74d1661fdbc7bf8af"
+        },
+        {
+          "source_url": "https://mistboard.com/study/4UhOMlsE/I9rhx2E4",
+          "plies": 61,
+          "raw_sha256": "3e5e6f599773a1020009609542a4e330d426deaa9e1f57ce0e334b5bd62804a4"
+        },
+        {
+          "source_url": "https://mistboard.com/study/xzzhAld5/QP3lG9Cf",
+          "plies": 104,
+          "raw_sha256": "71bb8147c36180e016aafa35f936708b59eae4fc78432668e31893247303b760"
+        },
+        {
+          "source_url": "https://mistboard.com/study/xzzhAld5/eYlv81WI",
+          "plies": 80,
+          "raw_sha256": "4108b020e8b5c50201d5866da571c525bf2476190b9f1cd3319cfaaf004c5a76"
+        },
+        {
+          "source_url": "https://mistboard.com/study/xzzhAld5/PqrytU1I",
+          "plies": 57,
+          "raw_sha256": "523a5c45d7299856a0b353cf316faf3b004acb1627bd5e7f30bf82ffb44f23ee"
+        },
+        {
+          "source_url": "https://mistboard.com/study/xzzhAld5/lbGFBE2I",
+          "plies": 283,
+          "raw_sha256": "390d906a472c198952c85b9794263b984ffa1de3b0c88c61c1ee5e190fb16b83"
+        },
+        {
+          "source_url": "https://mistboard.com/study/xzzhAld5/g9mzWSN8",
+          "plies": 109,
+          "raw_sha256": "7d7af447f530d1bbc24172867b667070b7c24a510325e8329ce7048db7dddda9"
+        },
+        {
+          "source_url": "https://mistboard.com/study/xzzhAld5/PKXarVfT",
+          "plies": 93,
+          "raw_sha256": "fe70b569c5120fbe9ba1611f78bb4d7780205e62b53b58c089b7b221a44fc6c5"
+        }
+      ],
+      "legal_replay_verified": false
+    },
+    "sustech": {
+      "board_sections": 20
+    }
+  },
+  "raw_originals_git_tracked": false,
+  "training_performed": false
+}
