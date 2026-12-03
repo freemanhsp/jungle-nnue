@@ -2,7 +2,7 @@
 
 更新日期：2026-12-03。
 
-新增用户提供的[标准标签生产指南](2026-12-03-ai-review-standard-label-production.md)、[BrainKing 采集指南](2026-12-03-ai-review-brainking-data-collection.md)和[两份随附程序](attachments/2026-12-03-data-labeling/README.md)。四个原件共 89,363 字节，原文字节保持不变；两份中文文件改为英文日期名，脚本保留原英文名并移入带日期的附件目录。收录是外部建议归档，不代表已执行采集或已批准其中的扩量计划。
+新增用户提供的[标准标签生产指南](2026-12-03-ai-review-standard-label-production.md)、[BrainKing 采集指南](2026-12-03-ai-review-brainking-data-collection.md)和[两份随附程序](attachments/2026-12-03-data-labeling/README.md)。四个原件共 89,363 字节，原文字节保持不变；两份中文文件改为英文日期名，脚本保留原英文名并移入带日期的附件目录。[本地审查](../experiments/2026-12-03-data-label-production-assessment.md)赞同持久化标注方向，补清已有常驻接口、来源／原文绑定、根标签阶段与候选适配；建议收窄首版并保留实战错选诊断。收录是外部建议归档，不代表已执行采集或已批准其中的扩量计划。
 
 新增[研究状态账本与下一步决策](2026-12-03-ai-review-research-state-ledger.md)，用户提供，27,292字节原文保持不变。汇总截至0027的证据，建议先做一次普通／搜索叶子采样对照，再进行同架构P-only／P+T；[本地审查](../experiments/2026-12-03-research-ledger-assessment.md)赞同重点，补清新叶子标签质量、分量权重和确认衔接。原文是外部建议，不是已冻结训练协议。
 

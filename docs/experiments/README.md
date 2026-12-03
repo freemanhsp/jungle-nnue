@@ -2,6 +2,8 @@
 
 更新日期：2026-12-03。
 
+新增[局面采集与标准标签生产本地审查](2026-12-03-data-label-production-assessment.md)：四份外部材料按日期归档，源码核对确认常驻教师／完整请求键／关联分组已经存在；真正缺口是持久化标签队列和外部来源适配。两参考脚本有来源身份、原文哈希、静默覆盖、失败状态与解析边界问题，建议先做最小可恢复工具，再按实战错选证据选择干预。仅归档与静态审查，未启动下载、标签生产或新训练。
+
 0028已完成[整体验收](search-leaf-transfer/results.md)：15轨迹、725行独立确认和128盘比赛全部核验。叶子采样没有可靠收益，同架构T使KL退化；87个两步证明状态教师主类正确，学生仍有严重错向，未确认棋力优势。[训练阶段](search-leaf-transfer/training.md)、[交互曲线](search-leaf-transfer/learning-curves.html)和[资源／环境](search-leaf-transfer/resources.json)可独立查阅。
 
 [0028连续协议](search-leaf-transfer/protocol.md)与[准备门验收](search-leaf-transfer/preflight.md)保留当时冻结及准备证据；后续训练／确认／比赛已由上方报告收束。以下旧评审的“未启动”是当时记录。
