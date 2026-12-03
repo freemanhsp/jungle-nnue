@@ -10,7 +10,7 @@ import zipfile
 from jungle_nnue.data.katago_v201 import board_family, decode_row
 from jungle_nnue.data.label_production import enqueue_tasks
 from jungle_nnue.data.label_store import LabelStore
-from jungle_nnue.data.npz_recovery import Registry, prepare_tasks, scan, validate_task
+from jungle_nnue.data.npz_recovery import Registry, StorageBudget, prepare_tasks, scan, validate_task
 from jungle_nnue.data.paired_supervision import numeric_arrays
 from v201_fixtures import raw_row, write_npz
 
@@ -42,7 +42,7 @@ class NPZRecoveryTests(unittest.TestCase):
                'archive_sha256_from_prior_verification': hashlib.sha256(archive.read_bytes()).hexdigest(),
                'expected_npz_members': len(groups), 'max_member_bytes': 1000000,
                'max_rows_per_member': 100, 'decode_chunk_rows': 2,
-               'reserve_free_bytes': 0, 'max_registry_bytes': 100000000}
+               'reserve_free_bytes': 0, 'max_registry_bytes': 100000000, 'transaction_headroom_bytes': 0}
         protection = {'blocked_games': [decode_row(row(g)).game_hash for g in blocked],
                       'blocked_families': [], 'public_families': list(public), 'inputs': []}
         registry = Registry(self.path / 'registry.sqlite3')
@@ -139,6 +139,26 @@ class NPZRecoveryTests(unittest.TestCase):
         forged['provenance']['source_game_id'] = 'new-name'
         with self.assertRaises(ValueError):
             validate_task(reg, forged)
+        for field, value in [('source', 'invented'), ('original_ply', 17),
+                             ('original_history_available', True), ('source_labels_reused', True)]:
+            forged = json.loads(json.dumps(large[0]))
+            forged['provenance'][field] = value
+            with self.assertRaisesRegex(ValueError, 'preparation proof'):
+                validate_task(reg, forged)
+
+    def test_storage_failure_rolls_back_member_and_blocks_seal(self):
+        reg, cfg, _ = self.registry([[row(2)]])
+        reg.set('config', {**cfg, 'max_registry_bytes': 1})
+        with self.assertRaises(StorageBudget):
+            self.ingest(reg, 1)
+        self.assertEqual(reg.status()['members_done'], 0)
+        self.assertEqual(reg.db.execute('SELECT COUNT(*) FROM states').fetchone()[0], 0)
+        reg.set('config', cfg)
+        self.ingest(reg, 1)
+        reg.set('config', {**cfg, 'max_registry_bytes': 1})
+        with self.assertRaises(StorageBudget):
+            reg.seal()
+        self.assertIsNone(reg.get('sealed'))
 
     def test_invalid_observation_stops_whole_member(self):
         bad = row(3)

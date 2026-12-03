@@ -10,6 +10,7 @@ from pathlib import Path
 import shutil
 import sqlite3
 import time
+import uuid
 import zipfile
 
 import numpy as np
@@ -31,7 +32,16 @@ CODE = ('src/jungle_nnue/data/npz_recovery.py',
         'src/jungle_nnue/data/npz_recovery_decode.py',
         'src/jungle_nnue/data/recovery_isolation.py',
         'src/jungle_nnue/data/katago_v201.py',
-        'src/jungle_nnue/data/paired_supervision.py')
+        'src/jungle_nnue/data/paired_supervision.py',
+        'src/jungle_nnue/data/label_production.py',
+        'src/jungle_nnue/data/label_store.py',
+        'src/jungle_nnue/engine/rules.py',
+        'src/jungle_nnue/engine/context.py',
+        'src/jungle_nnue/engine/game.py',
+        'src/jungle_nnue/engine/verification.py',
+        'src/jungle_nnue/engine/teacher.py',
+        'src/jungle_nnue/captures.py',
+        'src/jungle_nnue/features.py')
 DDL = """
 CREATE TABLE meta(key TEXT PRIMARY KEY, value TEXT NOT NULL) WITHOUT ROWID;
 CREATE TABLE members(id INTEGER PRIMARY KEY, name TEXT UNIQUE NOT NULL, bytes INTEGER NOT NULL,
@@ -44,11 +54,16 @@ CREATE TABLE public(key BLOB PRIMARY KEY) WITHOUT ROWID;
 CREATE TABLE states(key BLOB PRIMARY KEY, board BLOB NOT NULL, family BLOB NOT NULL,
  game INTEGER NOT NULL, member INTEGER NOT NULL, row INTEGER NOT NULL, stage INTEGER NOT NULL,
  pieces INTEGER NOT NULL, occurrences INTEGER NOT NULL, stage_mask INTEGER NOT NULL) WITHOUT ROWID;
+CREATE TABLE prepared_proofs(key BLOB PRIMARY KEY, task_sha256 TEXT NOT NULL) WITHOUT ROWID;
 """
 
 
 def digest(value):
     return hashlib.sha256(canonical_json(value).encode()).hexdigest()
+
+
+class StorageBudget(ValueError):
+    pass
 
 
 def archive_inventory(path, cfg):
@@ -121,6 +136,14 @@ class Registry:
 
     def set(self, key, value):
         self.db.execute('INSERT OR REPLACE INTO meta VALUES(?,?)', (key, canonical_json(value)))
+
+    def check_storage(self, extra=0):
+        cfg = self.get('config')
+        footprint = sum(p.stat().st_size for p in self.path.parent.rglob('*') if p.is_file())
+        free = shutil.disk_usage(self.path.parent).free
+        if free < cfg['reserve_free_bytes'] + extra or footprint + extra > cfg['max_registry_bytes']:
+            raise StorageBudget('registry directory/transaction exceeds storage budget: ' +
+                                canonical_json({'bytes': footprint, 'free_bytes': free, 'reserve_extra': extra}))
 
     @contextmanager
     def transaction(self):
@@ -290,6 +313,7 @@ class Registry:
             totals = Counter(self.get('totals'))
             totals.update(stats)
             self.set('totals', dict(totals))
+            self.check_storage()
         return stats
 
     def status(self):
@@ -303,6 +327,7 @@ class Registry:
             return self.status()
         if self.db.execute('SELECT COUNT(*) FROM members WHERE done=0').fetchone()[0]:
             raise ValueError('all bound members must finish before TRAIN isolation can be sealed')
+        self.check_storage(self.db.execute('SELECT COUNT(*) FROM games').fetchone()[0] * 512 + 1048576)
         if self.db.execute('PRAGMA integrity_check').fetchone()[0] != 'ok':
             raise ValueError('registry integrity check failed')
         self.parents.clear()
@@ -334,6 +359,7 @@ class Registry:
                      'family_count': self.db.execute('SELECT COUNT(*) FROM families').fetchone()[0],
                      'raw_game_count': self.db.execute('SELECT COUNT(*) FROM games WHERE observed=1').fetchone()[0]}
             self.set('sealed', {**bound, 'sha256': digest(bound)})
+            self.check_storage()
         return self.status()
 
     def selected(self, limit, after='', per_component=256):
@@ -345,8 +371,15 @@ class Registry:
         lower = bytes.fromhex(after) if after else b''
         counts = Counter()
         count = 0
+        started = time.monotonic()
+        self.selection_progress = {'examined': 0, 'last_state_key': after, 'stop_reason': 'exhausted'}
         for row in self.db.execute('SELECT s.*,g.canonical FROM states s JOIN games g ON s.game=g.id '
                                    'WHERE g.protected=0 AND s.key>? ORDER BY s.key', (lower,)):
+            if (self.selection_progress['examined'] >= 1000000 or time.monotonic() - started >= 300):
+                self.selection_progress['stop_reason'] = 'selection_budget'
+                return
+            self.selection_progress['examined'] += 1
+            self.selection_progress['last_state_key'] = row['key'].hex()
             if counts[row['canonical']] >= per_component:
                 continue
             p = Position(tuple(v - 8 for v in row['board']))
@@ -357,6 +390,7 @@ class Registry:
             yield row, p
             count += 1
             if count >= limit:
+                self.selection_progress['stop_reason'] = 'batch_limit'
                 return
 
 
@@ -364,7 +398,7 @@ class Registry:
 def member_arrays(archive, member, cfg, scratch):
     scratch = Path(scratch)
     scratch.mkdir(parents=True, exist_ok=True)
-    path = scratch / ('member-' + str(member['id']) + '.npz')
+    path = scratch / ('member-' + str(member['id']) + '-' + uuid.uuid4().hex + '.npz')
     try:
         with zipfile.ZipFile(archive) as source:
             info = source.getinfo(member['name'])
@@ -387,17 +421,21 @@ def scan(registry, root, cfg, archive, *, seconds=3600, max_members=0, recover_l
     log = registry.path.with_suffix('.scan.jsonl')
     with exclusive(registry.path, recover_lock):
         for member in registry.db.execute('SELECT * FROM members WHERE done=0 ORDER BY id').fetchall():
-            free = shutil.disk_usage(registry.path.parent).free
-            footprint = sum(p.stat().st_size for p in registry.path.parent.glob(registry.path.name + '*') if p.is_file())
-            if free < cfg['reserve_free_bytes'] or footprint >= cfg['max_registry_bytes']:
+            try:
+                registry.check_storage(cfg.get('transaction_headroom_bytes', 536870912))
+            except StorageBudget:
                 reason = 'storage_budget'
                 break
             if time.monotonic() - started >= seconds or (max_members and done >= max_members):
                 reason = 'run_budget'
                 break
             begin = time.monotonic()
-            with member_arrays(archive, member, cfg, registry.path.parent / 'scratch') as (arrays, sha):
-                stats = registry.ingest(member, arrays, sha)
+            try:
+                with member_arrays(archive, member, cfg, registry.path.parent / 'scratch') as (arrays, sha):
+                    stats = registry.ingest(member, arrays, sha)
+            except StorageBudget:
+                reason = 'storage_budget_rolled_back_member'
+                break
             event = {'member': member['name'], 'ordinal': member['id'], 'stats': stats,
                      'seconds': time.monotonic() - begin, 'database_bytes': registry.path.stat().st_size}
             with log.open('a') as stream:
@@ -460,6 +498,12 @@ def prepare_tasks(registry, archive, cfg, *, limit, after='', per_component=256)
                         'source_labels_reused': False, 'occurrences': row['occurrences'],
                         'observed_stage_mask': row['stage_mask']}}
                 checked_task(task)
+                existing = registry.db.execute('SELECT task_sha256 FROM prepared_proofs WHERE key=?',
+                                               (row['key'],)).fetchone()
+                task_sha = digest(task)
+                if existing is not None and existing[0] != task_sha:
+                    raise ValueError('prepared proof changed for the same sealed state')
+                registry.db.execute('INSERT OR IGNORE INTO prepared_proofs VALUES(?,?)', (row['key'], task_sha))
                 tasks[row['key']] = task
     for row, _ in selected:
         yield tasks[row['key']]
@@ -472,6 +516,9 @@ def validate_task(registry, task):
     if seal is None or proof.get('seal_sha256') != seal['sha256']:
         raise ValueError('task does not belong to the sealed registry')
     key = bytes.fromhex(proof['registry_state_key'])
+    prepared = registry.db.execute('SELECT task_sha256 FROM prepared_proofs WHERE key=?', (key,)).fetchone()
+    if prepared is None or prepared[0] != digest(task):
+        raise ValueError('complete request/provenance differs from its verified preparation proof')
     row = registry.db.execute('SELECT s.*,g.key AS game_key,g.canonical,g.protected,m.name,m.sha256 '
                              'FROM states s JOIN games g ON s.game=g.id JOIN members m ON s.member=m.id '
                              'WHERE s.key=?', (key,)).fetchone()
@@ -524,15 +571,18 @@ def main(argv=None):
         if path.exists():
             parser.error('refuse to replace an existing registry')
         protection = build_protection(root, cfg['protection'])
+        temporary = path.with_name('.' + path.name + '-' + uuid.uuid4().hex + '.initializing')
         try:
-            with Registry(path) as registry:
+            with Registry(temporary) as registry:
                 result = registry.initialize(root, cfg, args.archive, protection)
+            os.link(temporary, path)
         except BaseException:
-            path.unlink(missing_ok=True)
-            Path(str(path) + '-journal').unlink(missing_ok=True)
             raise
+        finally:
+            temporary.unlink(missing_ok=True)
+            Path(str(temporary) + '-journal').unlink(missing_ok=True)
     else:
-        readonly = args.action in ('status', 'prepare', 'enqueue')
+        readonly = args.action in ('status', 'enqueue')
         with Registry(path, readonly) as registry:
             if args.action == 'status':
                 result = registry.status()
@@ -545,10 +595,12 @@ def main(argv=None):
                     with exclusive(registry.path):
                         result = registry.seal()
                 elif args.action == 'prepare':
-                    result = immutable_jsonl(args.output, prepare_tasks(registry, args.archive, cfg,
-                        limit=args.limit, after=args.after, per_component=args.per_component))
-                    if result['rows']:
-                        result['last_state_key'] = list(jsonl(args.output))[-1]['provenance']['registry_state_key']
+                    with registry.transaction():
+                        result = immutable_jsonl(args.output, prepare_tasks(registry, args.archive, cfg,
+                            limit=args.limit, after=args.after, per_component=args.per_component))
+                        registry.check_storage()
+                    result['selection'] = registry.selection_progress
+                    result['last_state_key'] = registry.selection_progress['last_state_key']
                 else:
                     _, spec = teacher_binding(root, args.teacher)
                     with LabelStore(args.labels_db) as store:

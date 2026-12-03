@@ -2,7 +2,7 @@
 
 更新日期：2026-12-04。
 
-原包回收流程风险入口：`PYTHONPATH=src:tests .venv/bin/python -B -m unittest test_npz_recovery test_recovery_isolation -v`，11项合成检查覆盖跨stage／规则／重复库存的图桥接、公共名单、全量封存门、整片回滚／续扫、输入变更拒绝、restart任务与重复缓存；不调用教师或读取旧评价标签。向量格式单独入口为 `test_npz_recovery_decode.py`，真实原包与教师验收另作运行记录。
+原包回收流程风险入口：`PYTHONPATH=src:tests .venv/bin/python -B -m unittest test_npz_recovery test_recovery_isolation -v`，12项合成检查覆盖跨stage／规则／重复库存的图桥接、公共名单、全量封存门、整片回滚／续扫、输入变更拒绝、restart任务与重复缓存；不调用教师或读取旧评价标签。向量格式单独入口为 `test_npz_recovery_decode.py`，真实原包与教师验收另作运行记录。
 
 原包小规模回收统计新增四项检查：test_recovery_audit.py核对互斥资格／少子保留、跨规则和阶段的棋盘镜像去重、保存来源哈希变更拒绝及预算超时。入口：`PYTHONPATH=src python3 -B -m unittest discover -s tests -p test_recovery_audit.py -v`；关联V201和来源抽样检查按已有入口运行。真实六分片扫描是独立有界统计，不纳入默认单测，见[计划](../docs/experiments/recovery-audit/plan.md)。
 

@@ -96,5 +96,6 @@
     },
     "public_prefix_plies": 16
   },
-  "scope": "Full observation graph; standard-inventory board restart tasks; TRAIN only after global seal; no automatic model training."
+  "scope": "Full observation graph; standard-inventory board restart tasks; TRAIN only after global seal; no automatic model training.",
+  "transaction_headroom_bytes": 536870912
 }
