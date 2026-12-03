@@ -1,0 +1,84 @@
+{
+  "record_date": "2026-12-03",
+  "schema": "jungle-label-production-artifacts-v1",
+  "files": [
+    {
+      "path": "artifacts/runs/data-label-production/v1/already-done/result.json",
+      "bytes": 1400,
+      "sha256": "1b9c49f3d9c78df1fb5fb891449d3e2034757825da77857974db599eb3736f9c"
+    },
+    {
+      "path": "artifacts/runs/data-label-production/v1/first/result.json",
+      "bytes": 1397,
+      "sha256": "59d62c57ac7bff20b58719a5e86e537e10f320281442ab7a4fa3129c7ec7e297"
+    },
+    {
+      "path": "artifacts/runs/data-label-production/v1/first/transport/requests.jsonl",
+      "bytes": 540,
+      "sha256": "91bc9fc74175fdf9afb87199ad5dec45db9ec0852781b257ddc895827ce1380d"
+    },
+    {
+      "path": "artifacts/runs/data-label-production/v1/first/transport/responses.jsonl",
+      "bytes": 25744,
+      "sha256": "f13b99f5d179de50abe7ec94893ad8537db34bef380fa6be11613efa82abe730"
+    },
+    {
+      "path": "artifacts/runs/data-label-production/v1/first/transport/stderr.log",
+      "bytes": 1345,
+      "sha256": "56d832e5d773fadbd18a5f28e191eddf5b3eb2a54196ddcddc1577479f268d11"
+    },
+    {
+      "path": "artifacts/runs/data-label-production/v1/labels.sqlite3",
+      "bytes": 651264,
+      "sha256": "524f71c7fc3ec6ec2f0ce1233c7f956fc9f5d164653a88e832d96c480f2f88a3"
+    },
+    {
+      "path": "artifacts/runs/data-label-production/v1/result.json",
+      "bytes": 13129,
+      "sha256": "4990a619bc0e2a2ee9990af4d41e94bc5b87e5c5ff171a314a4b3875eece84ac"
+    },
+    {
+      "path": "artifacts/runs/data-label-production/v1/resume/result.json",
+      "bytes": 1397,
+      "sha256": "98936389a93ac7803a258e3776a1d24b26e8acbb6f8a568aa1e2535313d21b5f"
+    },
+    {
+      "path": "artifacts/runs/data-label-production/v1/resume/transport/requests.jsonl",
+      "bytes": 4134,
+      "sha256": "6179700c51b390bf439a669da5d132c174b01a9f85d304d32d822a4220a1de10"
+    },
+    {
+      "path": "artifacts/runs/data-label-production/v1/resume/transport/responses.jsonl",
+      "bytes": 228904,
+      "sha256": "cfd71e0450c4d78be30379e9b8cd91c7577dda3947f23e118980016d247f55b3"
+    },
+    {
+      "path": "artifacts/runs/data-label-production/v1/resume/transport/stderr.log",
+      "bytes": 1345,
+      "sha256": "5bc6192e5bebdb654e1080d6386db200a105451b55d68cde00e48ea4255c0dda"
+    },
+    {
+      "path": "artifacts/runs/data-label-production/v1/reuse-bundle.json",
+      "bytes": 310104,
+      "sha256": "a873c54599b73d1239fb5fdace19aaaa25d092d7da3bdbf9ba22c7b88d56d3b1"
+    },
+    {
+      "path": "artifacts/runs/data-label-production/v1/tasks.jsonl",
+      "bytes": 7093,
+      "sha256": "e5f5f1a1d495aab808306f45de507264ac2ed7da236c324c3189d176afa5e3a5"
+    },
+    {
+      "path": "artifacts/runs/data-label-production/v1/train-v32.jsonl",
+      "bytes": 13708,
+      "sha256": "1a43ecb34a7c347cffa252395db09c9ff5a2d11c361696c2d4e7b7238f9e1a8e"
+    },
+    {
+      "path": "artifacts/runs/data-label-production/v1/train-v64.jsonl",
+      "bytes": 13593,
+      "sha256": "56917ef0b224a55dfb69812f7009de543d247f18014ca032cc45d89b36c0b673"
+    }
+  ],
+  "persistent_bytes": 1275097,
+  "db": "artifacts/runs/data-label-production/v1/labels.sqlite3",
+  "original_outputs_git_tracked": false
+}
