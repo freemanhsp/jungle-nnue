@@ -1,0 +1,30 @@
+{
+  "schema": "jungle-label-production-check-protocol-v1",
+  "record_date": "2026-12-03",
+  "inputs": {
+    "package": {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/package.json",
+      "sha256": "38423e2f6c90f358fed875a0294886144f187c9ca7c9a2bfdf8fb38f089fa066"
+    },
+    "teacher_protocol": {
+      "path": "configs/experiments/teacher-v2-v1.json",
+      "sha256": "c2b2761d50e4bfa3f47fe7086c87739b0968ed792b6e8658f37c0c6cfe007329"
+    },
+    "transport_requests": {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/label-transport/requests.jsonl",
+      "sha256": "477ce2a7564ec7340176225a925a60dba59e53c1799c29a05a6e99521cfca58e"
+    },
+    "transport_responses": {
+      "path": "artifacts/runs/f1-data-scale/v1/dataset/label-transport/responses.jsonl",
+      "sha256": "564e5450778ce1c45166c8dde1dba8d9b24d424b754d983f870bb3bb6da9efa8"
+    }
+  },
+  "output": "artifacts/runs/data-label-production/v1",
+  "reuse_rows": 3,
+  "reuse_mode": "recommend",
+  "native_visits": 32,
+  "limits": {
+    "seconds": 300,
+    "artifact_bytes": 134217728
+  }
+}

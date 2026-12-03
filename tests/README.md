@@ -2,6 +2,8 @@
 
 更新日期：2026-12-03。
 
+持久化标注新增9项独立风险：test_label_store.py覆盖完整历史/预算/规格身份、来源角色隔离、租约防旧worker、有限重试、重开持久化与事务故障回滚；test_label_production.py核对来源状态/保护角色、第一阶段WLD换方和不可覆盖的分预算导出。入口：PYTHONPATH=src python3 -B -m unittest discover -s tests -p 'test_label*.py' -v。下载另用test_supplementary_download.py的两个离线用例核对缓存改写及章节/记谱边界。真实教师恢复检查单独执行，不进入默认测试，见[施工](../docs/experiments/data-label-production/plan.md)。
+
 0028新增独立风险：`test_leaf_teacher_check.py`核对两步胜负主类及完整PV输入；`test_search_leaf_sampling.py`覆盖实际调用路径、重叠隔离、成对选择与元信息边界；`test_search_leaf_labels.py`检查三层显式权重、完整历史缓存身份与确认不读；`test_pikafish_transfer_features.py`／`test_pikafish_transfer_model.py`核对同异方语义、静态闭包、双视角镜像、完整后层与独立导出；`test_leaf_transfer_preflight.py`检查不同友方等级仍保留关系、水岸和阻塞跳河oracle；`test_leaf_transfer_training.py`核对完整曝光、指定TRAIN/dev读取、NumPy指标、P/PT同初始函数与断点身份。真实教师、训练和比赛已按[0028协议](../docs/experiments/search-leaf-transfer/protocol.md)执行并核验，不纳入默认重测试。
 
 确认／比赛／分析风险由`test_leaf_transfer_confirmation.py`、`test_leaf_transfer_matches.py`、`test_leaf_transfer_analysis.py`覆盖：显式分量权重、三种子先平均后配对、缺失种子／分量拒绝、同子力高差和终局成员边界、完整历史教师缓存、冻结文件身份、共同搜索预算及证明胜负的换方。确认汇总int64序列化失败后，增加原生JSON整数检查，并以`test_leaf_transfer_recovery.py`检查缺失／多余预测拒绝、保存行身份和精确终局值。运行前44项集成及修复后13项相关回归通过；真实15轨迹、725确认行和128棋谱的独立核验见[验收](../docs/experiments/search-leaf-transfer/results.md)。整理文档不重复已通过的测试、教师、模型前向或比赛。
