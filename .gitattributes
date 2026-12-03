@@ -6,6 +6,10 @@ docs/references/original/** -text
 docs/references/dataset-selfplay.cfg -text
 docs/references/release-text/**/*.cfg -text
 reference-sources/** -text
+# Preserve the user-supplied external plans and companion programs verbatim.
+docs/external-reviews/2026-12-03-ai-review-brainking-data-collection.md -text
+docs/external-reviews/2026-12-03-ai-review-standard-label-production.md -text
+docs/external-reviews/attachments/2026-12-03-data-labeling/*.py -text
 # Frozen machine evidence retains the CSV writer's original CRLF and hashes.
 docs/experiments/f1-data-scale/learning-curves.csv -text whitespace=cr-at-eol
 docs/experiments/search-leaf-transfer/learning-curves.csv -text whitespace=cr-at-eol

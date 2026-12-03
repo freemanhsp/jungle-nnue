@@ -1,0 +1,36 @@
+{
+  "schema": "jungle-external-review-archive-v1",
+  "collected_date": "2026-12-03",
+  "document_date": "2026-12-03",
+  "provided_by": "user",
+  "author": "not stated",
+  "baseline_commit": "ce39e1f",
+  "original_bytes_preserved": true,
+  "execution_status": "archived only; scripts not executed",
+  "files": [
+    {
+      "original_path": "docs/experiments/BrainKing棋谱采集与双线推进指南.md",
+      "path": "docs/external-reviews/2026-12-03-ai-review-brainking-data-collection.md",
+      "bytes": 15395,
+      "sha256": "b9de5400ab87541b33e038a83bf64ed88097b0d2e038560f04e8f80074dccc48"
+    },
+    {
+      "original_path": "docs/experiments/斗兽棋NNUE标签生产工具_本地实施指南.md",
+      "path": "docs/external-reviews/2026-12-03-ai-review-standard-label-production.md",
+      "bytes": 30041,
+      "sha256": "390268a8c4ef298979588cff7dc4e74115da62a63c134a2c07bc51b104f2d6fa"
+    },
+    {
+      "original_path": "docs/experiments/brainking_collector.py",
+      "path": "docs/external-reviews/attachments/2026-12-03-data-labeling/brainking_collector.py",
+      "bytes": 21223,
+      "sha256": "18f568ce3398cbe069a196f1ae28df29eb580fcb6fb65111c8fd31b885ed490e"
+    },
+    {
+      "original_path": "docs/experiments/download_jungle_data.py",
+      "path": "docs/external-reviews/attachments/2026-12-03-data-labeling/download_jungle_data.py",
+      "bytes": 22704,
+      "sha256": "c8b851069714040fc0a9bcc757b502ab73f78feb253fb09aeb5eaefdff2e539c"
+    }
+  ]
+}

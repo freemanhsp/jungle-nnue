@@ -2,6 +2,8 @@
 
 更新日期：2026-12-03。
 
+新增用户提供的[标准标签生产指南](2026-12-03-ai-review-standard-label-production.md)、[BrainKing 采集指南](2026-12-03-ai-review-brainking-data-collection.md)和[两份随附程序](attachments/2026-12-03-data-labeling/README.md)。四个原件共 89,363 字节，原文字节保持不变；两份中文文件改为英文日期名，脚本保留原英文名并移入带日期的附件目录。收录是外部建议归档，不代表已执行采集或已批准其中的扩量计划。
+
 新增[研究状态账本与下一步决策](2026-12-03-ai-review-research-state-ledger.md)，用户提供，27,292字节原文保持不变。汇总截至0027的证据，建议先做一次普通／搜索叶子采样对照，再进行同架构P-only／P+T；[本地审查](../experiments/2026-12-03-research-ledger-assessment.md)赞同重点，补清新叶子标签质量、分量权重和确认衔接。原文是外部建议，不是已冻结训练协议。
 
 新增[Pikafish 特征迁移源码核验设计稿](2026-12-02-ai-review-pikafish-feature-transfer.md)，用户提供，37,392 字节原文保持不变。[本地审查](../experiments/2026-12-02-pikafish-feature-transfer-assessment.md)核验固定上游 `1c66b9b` 及正式快照差异，赞同迁移方向，补充旧实现、保护语义和工程次序；尚未执行其中的编码、训练或性能验收。
@@ -34,6 +36,12 @@
 - [棋类价值模型的公开效果与基准](2026-11-30-model-evaluation-search-brief.md)：本项目编写的检索委托，包含背景、问题、指标可比性、已知材料与证据要求；不是已收到的外部分析或新实验结果。
 
 ## 已收录材料
+
+### 局面采集与标准标签生产
+
+- [标准标签生产原文](2026-12-03-ai-review-standard-label-production.md)：文内及收录日期 2026-12-03，30,041 字节，SHA-256：`390268a8c4ef298979588cff7dc4e74115da62a63c134a2c07bc51b104f2d6fa`。提出局面／标签／特征分离、持久化任务库、教师吞吐验证与多来源扩量，具体路径和 `datagen` 接口是建议。
+- [BrainKing 采集原文](2026-12-03-ai-review-brainking-data-collection.md)：文内及收录日期 2026-12-03，15,395 字节，SHA-256：`b9de5400ab87541b33e038a83bf64ed88097b0d2e038560f04e8f80074dccc48`。站点数字与外部测试尚未在本地复现；索引 ID、成功棋谱、合法局面和标准标签须分别统计。
+- [程序说明及映射](attachments/2026-12-03-data-labeling/README.md)与[完整归档清单](attachments/2026-12-03-data-labeling/archive-manifest.json)：`brainking_collector.py` 21,223 字节，`download_jungle_data.py` 22,704 字节。它们作为第三方参考原件保留，没有纳入项目正式脚本入口。本轮没有运行两程序、下载、发信或新教师调用。
 
 ### 研究状态账本与下一步决策
 
