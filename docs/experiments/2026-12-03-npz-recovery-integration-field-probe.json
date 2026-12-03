@@ -1,0 +1,1082 @@
+{
+  "schema": "jungle-npz-recovery-integration-field-probe-v1",
+  "record_date": "2026-12-03",
+  "source_revision": "b327bb2a17fffb306b01514adc2115dba9f681e4",
+  "saved_six_shard_audit_sha256": "1d8ffc31af20994827da784fe004f083b2b30659d518aff4120c35faaf0812f5",
+  "sample_manifest_sha256": "dd678758cc1727b450c0606532bf3f8df98bf20e257354cb4f5c013c46ddd38e",
+  "files": [
+    {
+      "archive_member": "b10c384n_sgd-s120443904-d152723728/tdata/CB7AE86F354B11B2.npz",
+      "path": "npz/CB7AE86F354B11B2.npz",
+      "bytes": 5834868,
+      "sha256": "81667d7c139b88983b385c8a27fb2789bd77874a6327f2380132eecbcef76b48",
+      "inspected_prefix_rows": 3,
+      "numeric_arrays_fully_read_or_crc_rechecked": false,
+      "rows": [
+        {
+          "row_zero_based": 0,
+          "raw_row_sha256": "1d50199569a920ff3afee9286ca999886ad1ee77ee9f41b09247efffe4d1710d",
+          "game_hash": "2e312f0b0196df80922ac4956ede8428",
+          "cohort": "other_rules_stage0",
+          "stage": 0,
+          "chosen_square": null,
+          "turn_index_actions": 126,
+          "start_history_actions": 0.0,
+          "source_mode": 0.0,
+          "initial_turn_number_metadata": 0.0,
+          "source_total_block": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "source_no_capture_block": [
+            1.0,
+            0.44337767362594604,
+            0.08716084808111191,
+            0.0002935879456344992,
+            2.530548340318184e-11,
+            4.757536443535107e-36,
+            -1.0
+          ],
+          "total_remaining_check": {
+            "status": "disabled",
+            "remaining_integer": null,
+            "all_five_transforms_and_parity_verified": false
+          },
+          "no_capture_remaining_check": {
+            "status": "exact-reencoded-remaining-on-this-sample",
+            "remaining_integer": 122,
+            "all_five_transforms_and_parity_verified": true,
+            "absolute_counter_recovered": false,
+            "original_limit_recovered": false
+          },
+          "source_rules": [
+            3,
+            "count",
+            "repeatend"
+          ],
+          "source_draw_utility": -0.5653557777404785,
+          "source_advantage": [
+            0.0,
+            0.0
+          ],
+          "original_absolute_side": null,
+          "source_ply": null,
+          "source_no_capture": null
+        },
+        {
+          "row_zero_based": 1,
+          "raw_row_sha256": "944b4ac3128b6499a161e1ecf5ac09b7683d61dc8af7ec3d4a31869bc83051dc",
+          "game_hash": "2e312f0b0196df80922ac4956ede8428",
+          "cohort": "other_rules_stage0",
+          "stage": 0,
+          "chosen_square": null,
+          "turn_index_actions": 132,
+          "start_history_actions": 0.0,
+          "source_mode": 0.0,
+          "initial_turn_number_metadata": 0.0,
+          "source_total_block": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "source_no_capture_block": [
+            1.0,
+            0.2952301800251007,
+            0.025732513517141342,
+            5.030455668020295e-06,
+            1.2729810671845604e-16,
+            0.0,
+            1.0
+          ],
+          "total_remaining_check": {
+            "status": "disabled",
+            "remaining_integer": null,
+            "all_five_transforms_and_parity_verified": false
+          },
+          "no_capture_remaining_check": {
+            "status": "exact-reencoded-remaining-on-this-sample",
+            "remaining_integer": 183,
+            "all_five_transforms_and_parity_verified": true,
+            "absolute_counter_recovered": false,
+            "original_limit_recovered": false
+          },
+          "source_rules": [
+            3,
+            "count",
+            "repeatend"
+          ],
+          "source_draw_utility": 0.5653557777404785,
+          "source_advantage": [
+            0.0,
+            0.0
+          ],
+          "original_absolute_side": null,
+          "source_ply": null,
+          "source_no_capture": null
+        },
+        {
+          "row_zero_based": 2,
+          "raw_row_sha256": "81e030ca30b065ee8d280405ec8089a183d59624ecdf0b9520673aa3b4f8a305",
+          "game_hash": "2e312f0b0196df80922ac4956ede8428",
+          "cohort": "stage1",
+          "stage": 1,
+          "chosen_square": 47,
+          "turn_index_actions": 133,
+          "start_history_actions": 0.0,
+          "source_mode": 0.0,
+          "initial_turn_number_metadata": 0.0,
+          "source_total_block": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "source_no_capture_block": [
+            1.0,
+            0.2952301800251007,
+            0.025732513517141342,
+            5.030455668020295e-06,
+            1.2729810671845604e-16,
+            0.0,
+            1.0
+          ],
+          "total_remaining_check": {
+            "status": "disabled",
+            "remaining_integer": null,
+            "all_five_transforms_and_parity_verified": false
+          },
+          "no_capture_remaining_check": {
+            "status": "exact-reencoded-remaining-on-this-sample",
+            "remaining_integer": 183,
+            "all_five_transforms_and_parity_verified": true,
+            "absolute_counter_recovered": false,
+            "original_limit_recovered": false
+          },
+          "source_rules": [
+            3,
+            "count",
+            "repeatend"
+          ],
+          "source_draw_utility": 0.5653557777404785,
+          "source_advantage": [
+            0.0,
+            0.0
+          ],
+          "original_absolute_side": null,
+          "source_ply": null,
+          "source_no_capture": null
+        }
+      ]
+    },
+    {
+      "archive_member": "b10c384n_sgd-s120443904-d152723728/tdata/D79E910BEF24FE84.npz",
+      "path": "npz/D79E910BEF24FE84.npz",
+      "bytes": 5855451,
+      "sha256": "a49010b9af56ee06c97e1e5c950955a3be2a093110eb6fe7ac3b383c57374ce4",
+      "inspected_prefix_rows": 3,
+      "numeric_arrays_fully_read_or_crc_rechecked": false,
+      "rows": [
+        {
+          "row_zero_based": 0,
+          "raw_row_sha256": "af536cb995988a563776d21799a147d1916438e586dc52422acf9aca6518672d",
+          "game_hash": "07b218442b057b3fb3d96b96ab134051",
+          "cohort": "other_rules_stage0",
+          "stage": 0,
+          "chosen_square": null,
+          "turn_index_actions": 106,
+          "start_history_actions": 2.0,
+          "source_mode": 7.0,
+          "initial_turn_number_metadata": 0.0,
+          "source_total_block": [
+            1.0,
+            0.4404316544532776,
+            0.08543495088815689,
+            0.0002746535756159574,
+            2.071837840178503e-11,
+            2.442600707513088e-36,
+            1.0
+          ],
+          "source_no_capture_block": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total_remaining_check": {
+            "status": "exact-reencoded-remaining-on-this-sample",
+            "remaining_integer": 123,
+            "all_five_transforms_and_parity_verified": true,
+            "absolute_counter_recovered": false,
+            "original_limit_recovered": false
+          },
+          "no_capture_remaining_check": {
+            "status": "disabled",
+            "remaining_integer": null,
+            "all_five_transforms_and_parity_verified": false
+          },
+          "source_rules": [
+            0,
+            "draw",
+            "seventhree"
+          ],
+          "source_draw_utility": 0.48824208974838257,
+          "source_advantage": [
+            1.0,
+            0.673496425151825
+          ],
+          "original_absolute_side": null,
+          "source_ply": null,
+          "source_no_capture": null
+        },
+        {
+          "row_zero_based": 1,
+          "raw_row_sha256": "911c25b5776feaecda64e8ad7f7ab18fd6a39bcd992ea4f7219f9756341bf282",
+          "game_hash": "07b218442b057b3fb3d96b96ab134051",
+          "cohort": "other_rules_stage0",
+          "stage": 0,
+          "chosen_square": null,
+          "turn_index_actions": 114,
+          "start_history_actions": 2.0,
+          "source_mode": 7.0,
+          "initial_turn_number_metadata": 0.0,
+          "source_total_block": [
+            1.0,
+            0.4523344933986664,
+            0.09255057573318481,
+            0.00035858910996466875,
+            4.610959877804355e-11,
+            3.5153703834598946e-35,
+            1.0
+          ],
+          "source_no_capture_block": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total_remaining_check": {
+            "status": "exact-reencoded-remaining-on-this-sample",
+            "remaining_integer": 119,
+            "all_five_transforms_and_parity_verified": true,
+            "absolute_counter_recovered": false,
+            "original_limit_recovered": false
+          },
+          "no_capture_remaining_check": {
+            "status": "disabled",
+            "remaining_integer": null,
+            "all_five_transforms_and_parity_verified": false
+          },
+          "source_rules": [
+            0,
+            "draw",
+            "seventhree"
+          ],
+          "source_draw_utility": 0.48824208974838257,
+          "source_advantage": [
+            1.0,
+            0.673496425151825
+          ],
+          "original_absolute_side": null,
+          "source_ply": null,
+          "source_no_capture": null
+        },
+        {
+          "row_zero_based": 2,
+          "raw_row_sha256": "73c08b9b75ea7fc2756e67aeb0407febb6e216d17132b7676fa4c30524dc9210",
+          "game_hash": "07b218442b057b3fb3d96b96ab134051",
+          "cohort": "stage1",
+          "stage": 1,
+          "chosen_square": 37,
+          "turn_index_actions": 119,
+          "start_history_actions": 2.0,
+          "source_mode": 7.0,
+          "initial_turn_number_metadata": 0.0,
+          "source_total_block": [
+            1.0,
+            0.458406001329422,
+            0.09632764011621475,
+            0.00040973498835228384,
+            6.878743408211818e-11,
+            1.3336148713971936e-34,
+            1.0
+          ],
+          "source_no_capture_block": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total_remaining_check": {
+            "status": "exact-reencoded-remaining-on-this-sample",
+            "remaining_integer": 117,
+            "all_five_transforms_and_parity_verified": true,
+            "absolute_counter_recovered": false,
+            "original_limit_recovered": false
+          },
+          "no_capture_remaining_check": {
+            "status": "disabled",
+            "remaining_integer": null,
+            "all_five_transforms_and_parity_verified": false
+          },
+          "source_rules": [
+            0,
+            "draw",
+            "seventhree"
+          ],
+          "source_draw_utility": 0.48824208974838257,
+          "source_advantage": [
+            1.0,
+            0.673496425151825
+          ],
+          "original_absolute_side": null,
+          "source_ply": null,
+          "source_no_capture": null
+        }
+      ]
+    },
+    {
+      "archive_member": "b10c384n_sgd-s176852992-d207271747/tdata/E8489849C53C1736.npz",
+      "path": "npz/E8489849C53C1736.npz",
+      "bytes": 5858352,
+      "sha256": "76f822b1040dc2cdbf4f971b0b206a12f757cdbc34a5923df8c831a97e21727e",
+      "inspected_prefix_rows": 3,
+      "numeric_arrays_fully_read_or_crc_rechecked": false,
+      "rows": [
+        {
+          "row_zero_based": 0,
+          "raw_row_sha256": "1466c15aabc15ad50b1eb14040f83bacc13089e4290d27f83ba87a4842460f52",
+          "game_hash": "8be3bcdfee7cd6f366d3e03dd08627d4",
+          "cohort": "stage1",
+          "stage": 1,
+          "chosen_square": 28,
+          "turn_index_actions": 21,
+          "start_history_actions": 6.0,
+          "source_mode": 0.0,
+          "initial_turn_number_metadata": 0.0,
+          "source_total_block": [
+            1.0,
+            0.24495844542980194,
+            0.014698644168674946,
+            7.779009365549427e-07,
+            4.7073106411227615e-19,
+            0.0,
+            1.0
+          ],
+          "source_no_capture_block": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total_remaining_check": {
+            "status": "exact-reencoded-remaining-on-this-sample",
+            "remaining_integer": 211,
+            "all_five_transforms_and_parity_verified": true,
+            "absolute_counter_recovered": false,
+            "original_limit_recovered": false
+          },
+          "no_capture_remaining_check": {
+            "status": "disabled",
+            "remaining_integer": null,
+            "all_five_transforms_and_parity_verified": false
+          },
+          "source_rules": [
+            0,
+            "draw",
+            "repeatend"
+          ],
+          "source_draw_utility": -0.16920103132724762,
+          "source_advantage": [
+            0.0,
+            0.0
+          ],
+          "original_absolute_side": null,
+          "source_ply": null,
+          "source_no_capture": null
+        },
+        {
+          "row_zero_based": 1,
+          "raw_row_sha256": "a27b9d2bfc8c3583fe68d13a027d184a90b982d0f6bad02898fe596016ab9d5b",
+          "game_hash": "8be3bcdfee7cd6f366d3e03dd08627d4",
+          "cohort": "stage1",
+          "stage": 1,
+          "chosen_square": 24,
+          "turn_index_actions": 23,
+          "start_history_actions": 6.0,
+          "source_mode": 0.0,
+          "initial_turn_number_metadata": 0.0,
+          "source_total_block": [
+            1.0,
+            0.24659696221351624,
+            0.014995576813817024,
+            8.315287232107949e-07,
+            5.749522023787777e-19,
+            0.0,
+            -1.0
+          ],
+          "source_no_capture_block": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total_remaining_check": {
+            "status": "exact-reencoded-remaining-on-this-sample",
+            "remaining_integer": 210,
+            "all_five_transforms_and_parity_verified": true,
+            "absolute_counter_recovered": false,
+            "original_limit_recovered": false
+          },
+          "no_capture_remaining_check": {
+            "status": "disabled",
+            "remaining_integer": null,
+            "all_five_transforms_and_parity_verified": false
+          },
+          "source_rules": [
+            0,
+            "draw",
+            "repeatend"
+          ],
+          "source_draw_utility": 0.16920103132724762,
+          "source_advantage": [
+            0.0,
+            0.0
+          ],
+          "original_absolute_side": null,
+          "source_ply": null,
+          "source_no_capture": null
+        },
+        {
+          "row_zero_based": 2,
+          "raw_row_sha256": "200facedd06ff15d9cebf709932c53f220fb71ee11ee997a0c6e1aec35510f3e",
+          "game_hash": "8be3bcdfee7cd6f366d3e03dd08627d4",
+          "cohort": "stage1",
+          "stage": 1,
+          "chosen_square": 18,
+          "turn_index_actions": 31,
+          "start_history_actions": 6.0,
+          "source_mode": 0.0,
+          "initial_turn_number_metadata": 0.0,
+          "source_total_block": [
+            1.0,
+            0.25326135754585266,
+            0.016244513913989067,
+            1.0856482504095766e-06,
+            1.279579751628692e-18,
+            0.0,
+            -1.0
+          ],
+          "source_no_capture_block": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total_remaining_check": {
+            "status": "exact-reencoded-remaining-on-this-sample",
+            "remaining_integer": 206,
+            "all_five_transforms_and_parity_verified": true,
+            "absolute_counter_recovered": false,
+            "original_limit_recovered": false
+          },
+          "no_capture_remaining_check": {
+            "status": "disabled",
+            "remaining_integer": null,
+            "all_five_transforms_and_parity_verified": false
+          },
+          "source_rules": [
+            0,
+            "draw",
+            "repeatend"
+          ],
+          "source_draw_utility": 0.16920103132724762,
+          "source_advantage": [
+            0.0,
+            0.0
+          ],
+          "original_absolute_side": null,
+          "source_ply": null,
+          "source_no_capture": null
+        }
+      ]
+    },
+    {
+      "archive_member": "b10c384n_sgd-s176852992-d207271747/tdata/EEC21192D31576FD.npz",
+      "path": "npz/EEC21192D31576FD.npz",
+      "bytes": 5875400,
+      "sha256": "568aa1a1a9931ef80a6c29278d8858ee8fb0d8006f9ee347745675fff1142fd5",
+      "inspected_prefix_rows": 3,
+      "numeric_arrays_fully_read_or_crc_rechecked": false,
+      "rows": [
+        {
+          "row_zero_based": 0,
+          "raw_row_sha256": "f116f73f8e25f3448a4c063f73a3d32976d05c4f18d5490eca1d5f2b4d628d5a",
+          "game_hash": "a3bdd31d18c55e2d3ddd968ae37348e1",
+          "cohort": "stage1",
+          "stage": 1,
+          "chosen_square": 53,
+          "turn_index_actions": 101,
+          "start_history_actions": 4.0,
+          "source_mode": 7.0,
+          "initial_turn_number_metadata": 0.0,
+          "source_total_block": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "source_no_capture_block": [
+            1.0,
+            0.6838614344596863,
+            0.31981903314590454,
+            0.022370772436261177,
+            1.1195485058124177e-05,
+            3.139132888409754e-17,
+            1.0
+          ],
+          "total_remaining_check": {
+            "status": "disabled",
+            "remaining_integer": null,
+            "all_five_transforms_and_parity_verified": false
+          },
+          "no_capture_remaining_check": {
+            "status": "exact-reencoded-remaining-on-this-sample",
+            "remaining_integer": 57,
+            "all_five_transforms_and_parity_verified": true,
+            "absolute_counter_recovered": false,
+            "original_limit_recovered": false
+          },
+          "source_rules": [
+            3,
+            "weight",
+            "repeatend"
+          ],
+          "source_draw_utility": 0.982109785079956,
+          "source_advantage": [
+            1.0,
+            0.2912502586841583
+          ],
+          "original_absolute_side": null,
+          "source_ply": null,
+          "source_no_capture": null
+        },
+        {
+          "row_zero_based": 1,
+          "raw_row_sha256": "db624e477f9ea09dc5340a3c874ba5c6b324b8ff603faf30a22c3e7d25bd650a",
+          "game_hash": "a3bdd31d18c55e2d3ddd968ae37348e1",
+          "cohort": "other_rules_stage0",
+          "stage": 0,
+          "chosen_square": null,
+          "turn_index_actions": 110,
+          "start_history_actions": 4.0,
+          "source_mode": 7.0,
+          "initial_turn_number_metadata": 0.0,
+          "source_total_block": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "source_no_capture_block": [
+            1.0,
+            0.7070409655570984,
+            0.35345467925071716,
+            0.031220927834510803,
+            3.0432482162723318e-05,
+            8.799499181340233e-16,
+            -1.0
+          ],
+          "total_remaining_check": {
+            "status": "disabled",
+            "remaining_integer": null,
+            "all_five_transforms_and_parity_verified": false
+          },
+          "no_capture_remaining_check": {
+            "status": "exact-reencoded-remaining-on-this-sample",
+            "remaining_integer": 52,
+            "all_five_transforms_and_parity_verified": true,
+            "absolute_counter_recovered": false,
+            "original_limit_recovered": false
+          },
+          "source_rules": [
+            3,
+            "weight",
+            "repeatend"
+          ],
+          "source_draw_utility": -0.982109785079956,
+          "source_advantage": [
+            1.0,
+            -0.2912502586841583
+          ],
+          "original_absolute_side": null,
+          "source_ply": null,
+          "source_no_capture": null
+        },
+        {
+          "row_zero_based": 2,
+          "raw_row_sha256": "718693793529fff4c1157447127cd23a67fd5e6eee3659b4e30aa7bd0ccaf908",
+          "game_hash": "a3bdd31d18c55e2d3ddd968ae37348e1",
+          "cohort": "stage1",
+          "stage": 1,
+          "chosen_square": 47,
+          "turn_index_actions": 115,
+          "start_history_actions": 4.0,
+          "source_mode": 7.0,
+          "initial_turn_number_metadata": 0.0,
+          "source_total_block": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "source_no_capture_block": [
+            1.0,
+            0.7165313363075256,
+            0.3678794503211975,
+            0.035673994570970535,
+            4.539993096841499e-05,
+            3.3382377367756604e-15,
+            -1.0
+          ],
+          "total_remaining_check": {
+            "status": "disabled",
+            "remaining_integer": null,
+            "all_five_transforms_and_parity_verified": false
+          },
+          "no_capture_remaining_check": {
+            "status": "exact-reencoded-remaining-on-this-sample",
+            "remaining_integer": 50,
+            "all_five_transforms_and_parity_verified": true,
+            "absolute_counter_recovered": false,
+            "original_limit_recovered": false
+          },
+          "source_rules": [
+            3,
+            "weight",
+            "repeatend"
+          ],
+          "source_draw_utility": -0.982109785079956,
+          "source_advantage": [
+            1.0,
+            -0.2912502586841583
+          ],
+          "original_absolute_side": null,
+          "source_ply": null,
+          "source_no_capture": null
+        }
+      ]
+    },
+    {
+      "archive_member": "b10c384n_sgd-s232200192-d262515730/tdata/D544F41F65FDD867.npz",
+      "path": "npz/D544F41F65FDD867.npz",
+      "bytes": 1566799,
+      "sha256": "4df78ece9271ee2b53bb67faa71d1fdefc23e7d45361e0637bf19ae35c9c5679",
+      "inspected_prefix_rows": 3,
+      "numeric_arrays_fully_read_or_crc_rechecked": false,
+      "rows": [
+        {
+          "row_zero_based": 0,
+          "raw_row_sha256": "eb4e42e004ec3e840d42a24b4b0b8bf59aa58c2f4d63b3a87a52e77af0dfb92c",
+          "game_hash": "4ce187b6c6db91456045be67904e2ae8",
+          "cohort": null,
+          "stage": 1,
+          "chosen_square": 52,
+          "turn_index_actions": 1,
+          "start_history_actions": 0.0,
+          "source_mode": 0.0,
+          "initial_turn_number_metadata": 0.0,
+          "source_total_block": [
+            1.0,
+            0.11304152756929398,
+            0.0014444885309785604,
+            3.407064075311439e-10,
+            3.954948900166444e-29,
+            0.0,
+            1.0
+          ],
+          "source_no_capture_block": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total_remaining_check": {
+            "status": "exact-reencoded-remaining-on-this-sample",
+            "remaining_integer": 327,
+            "all_five_transforms_and_parity_verified": true,
+            "absolute_counter_recovered": false,
+            "original_limit_recovered": false
+          },
+          "no_capture_remaining_check": {
+            "status": "disabled",
+            "remaining_integer": null,
+            "all_five_transforms_and_parity_verified": false
+          },
+          "source_rules": [
+            3,
+            "draw",
+            "fivetwo"
+          ],
+          "source_draw_utility": -0.1914987564086914,
+          "source_advantage": [
+            0.0,
+            0.0
+          ],
+          "original_absolute_side": null,
+          "source_ply": null,
+          "source_no_capture": null
+        },
+        {
+          "row_zero_based": 1,
+          "raw_row_sha256": "eb4e42e004ec3e840d42a24b4b0b8bf59aa58c2f4d63b3a87a52e77af0dfb92c",
+          "game_hash": "4ce187b6c6db91456045be67904e2ae8",
+          "cohort": null,
+          "stage": 1,
+          "chosen_square": 52,
+          "turn_index_actions": 1,
+          "start_history_actions": 0.0,
+          "source_mode": 0.0,
+          "initial_turn_number_metadata": 0.0,
+          "source_total_block": [
+            1.0,
+            0.11304152756929398,
+            0.0014444885309785604,
+            3.407064075311439e-10,
+            3.954948900166444e-29,
+            0.0,
+            1.0
+          ],
+          "source_no_capture_block": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "total_remaining_check": {
+            "status": "exact-reencoded-remaining-on-this-sample",
+            "remaining_integer": 327,
+            "all_five_transforms_and_parity_verified": true,
+            "absolute_counter_recovered": false,
+            "original_limit_recovered": false
+          },
+          "no_capture_remaining_check": {
+            "status": "disabled",
+            "remaining_integer": null,
+            "all_five_transforms_and_parity_verified": false
+          },
+          "source_rules": [
+            3,
+            "draw",
+            "fivetwo"
+          ],
+          "source_draw_utility": -0.1914987564086914,
+          "source_advantage": [
+            0.0,
+            0.0
+          ],
+          "original_absolute_side": null,
+          "source_ply": null,
+          "source_no_capture": null
+        },
+        {
+          "row_zero_based": 2,
+          "raw_row_sha256": "251f0c6354028c433c7696195d196284771351436ddede3466c26c02848680b1",
+          "game_hash": "d9d45df8ebfc2b38323ccc69f6a40bf4",
+          "cohort": null,
+          "stage": 1,
+          "chosen_square": 11,
+          "turn_index_actions": 1,
+          "start_history_actions": 1.0,
+          "source_mode": 7.0,
+          "initial_turn_number_metadata": 0.0,
+          "source_total_block": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "source_no_capture_block": [
+            1.0,
+            0.31981903314590454,
+            0.032712433487176895,
+            1.1195485058124177e-05,
+            1.4032295087723114e-15,
+            0.0,
+            1.0
+          ],
+          "total_remaining_check": {
+            "status": "disabled",
+            "remaining_integer": null,
+            "all_five_transforms_and_parity_verified": false
+          },
+          "no_capture_remaining_check": {
+            "status": "exact-reencoded-remaining-on-this-sample",
+            "remaining_integer": 171,
+            "all_five_transforms_and_parity_verified": true,
+            "absolute_counter_recovered": false,
+            "original_limit_recovered": false
+          },
+          "source_rules": [
+            0,
+            "draw",
+            "repeatend"
+          ],
+          "source_draw_utility": -0.14296332001686096,
+          "source_advantage": [
+            1.0,
+            -0.8679627776145935
+          ],
+          "original_absolute_side": null,
+          "source_ply": null,
+          "source_no_capture": null
+        }
+      ]
+    },
+    {
+      "archive_member": "b10c384n_sgd-s232200192-d262515730/tdata/E2EC49EE271733E7.npz",
+      "path": "npz/E2EC49EE271733E7.npz",
+      "bytes": 5950967,
+      "sha256": "2a4ebc256a095d930d8581e8463719e87033e289b8c1f473eaab3415b8c6848a",
+      "inspected_prefix_rows": 3,
+      "numeric_arrays_fully_read_or_crc_rechecked": false,
+      "rows": [
+        {
+          "row_zero_based": 0,
+          "raw_row_sha256": "270da7a2fb726b144757a6bcd3deb56b66f3c3205bdb2384ec40da6b12e69257",
+          "game_hash": "9c4dbcff5bb38f772f9c5f77ec8056fa",
+          "cohort": "stage1",
+          "stage": 1,
+          "chosen_square": 58,
+          "turn_index_actions": 353,
+          "start_history_actions": 0.0,
+          "source_mode": 7.0,
+          "initial_turn_number_metadata": 0.0,
+          "source_total_block": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "source_no_capture_block": [
+            1.0,
+            0.869358241558075,
+            0.6570467948913574,
+            0.24659696221351624,
+            0.014995576813817024,
+            8.315287232107949e-07,
+            1.0
+          ],
+          "total_remaining_check": {
+            "status": "disabled",
+            "remaining_integer": null,
+            "all_five_transforms_and_parity_verified": false
+          },
+          "no_capture_remaining_check": {
+            "status": "exact-reencoded-remaining-on-this-sample",
+            "remaining_integer": 21,
+            "all_five_transforms_and_parity_verified": true,
+            "absolute_counter_recovered": false,
+            "original_limit_recovered": false
+          },
+          "source_rules": [
+            3,
+            "count",
+            "fivetwo"
+          ],
+          "source_draw_utility": -0.7265244722366333,
+          "source_advantage": [
+            1.0,
+            -0.6555675268173218
+          ],
+          "original_absolute_side": null,
+          "source_ply": null,
+          "source_no_capture": null
+        },
+        {
+          "row_zero_based": 1,
+          "raw_row_sha256": "382066cb6b8be8d87a4bf57e28449b3fc471f3df5ca306ba3e4d469e93e3505d",
+          "game_hash": "9c4dbcff5bb38f772f9c5f77ec8056fa",
+          "cohort": "other_rules_stage0",
+          "stage": 0,
+          "chosen_square": null,
+          "turn_index_actions": 356,
+          "start_history_actions": 0.0,
+          "source_mode": 7.0,
+          "initial_turn_number_metadata": 0.0,
+          "source_total_block": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "source_no_capture_block": [
+            1.0,
+            0.8810272812843323,
+            0.6838614344596863,
+            0.2817692756652832,
+            0.022370772436261177,
+            3.1545437195745762e-06,
+            1.0
+          ],
+          "total_remaining_check": {
+            "status": "disabled",
+            "remaining_integer": null,
+            "all_five_transforms_and_parity_verified": false
+          },
+          "no_capture_remaining_check": {
+            "status": "exact-reencoded-remaining-on-this-sample",
+            "remaining_integer": 19,
+            "all_five_transforms_and_parity_verified": true,
+            "absolute_counter_recovered": false,
+            "original_limit_recovered": false
+          },
+          "source_rules": [
+            3,
+            "count",
+            "fivetwo"
+          ],
+          "source_draw_utility": -0.7265244722366333,
+          "source_advantage": [
+            1.0,
+            -0.6555675268173218
+          ],
+          "original_absolute_side": null,
+          "source_ply": null,
+          "source_no_capture": null
+        },
+        {
+          "row_zero_based": 2,
+          "raw_row_sha256": "c95e2b67159f6e702de810ed11d08ab9ce28c21cf8603f57738aac83ff6efc8b",
+          "game_hash": "9c4dbcff5bb38f772f9c5f77ec8056fa",
+          "cohort": "other_rules_stage0",
+          "stage": 0,
+          "chosen_square": null,
+          "turn_index_actions": 360,
+          "start_history_actions": 0.0,
+          "source_mode": 7.0,
+          "initial_turn_number_metadata": 0.0,
+          "source_total_block": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "source_no_capture_block": [
+            1.0,
+            0.8928530216217041,
+            0.7117702960968018,
+            0.3219582736492157,
+            0.03337327018380165,
+            1.1967291356995702e-05,
+            1.0
+          ],
+          "total_remaining_check": {
+            "status": "disabled",
+            "remaining_integer": null,
+            "all_five_transforms_and_parity_verified": false
+          },
+          "no_capture_remaining_check": {
+            "status": "exact-reencoded-remaining-on-this-sample",
+            "remaining_integer": 17,
+            "all_five_transforms_and_parity_verified": true,
+            "absolute_counter_recovered": false,
+            "original_limit_recovered": false
+          },
+          "source_rules": [
+            3,
+            "count",
+            "fivetwo"
+          ],
+          "source_draw_utility": -0.7265244722366333,
+          "source_advantage": [
+            1.0,
+            -0.6555675268173218
+          ],
+          "original_absolute_side": null,
+          "source_ply": null,
+          "source_no_capture": null
+        }
+      ]
+    }
+  ],
+  "scope": "First three rows per saved shard only; remaining-counter roundtrip probe, no full-state certification or new statistical census. All source absolute counters remain unknown.",
+  "checked_rows": 18,
+  "checked_source_hash_bytes": 30941837,
+  "whole_archive_read_or_hashed": false,
+  "teacher_calls": 0,
+  "training_runs": 0,
+  "protected_label_reads": 0,
+  "complete_source_states_certified": 0,
+  "train_rows_added": 0,
+  "source_code_sha256": {
+    "src/jungle_nnue/data/katago_v201.py": "e2dbad6d0760d16d55b57d62e62109f954bf9a64da46cf4961a0c43a5b9f30ee",
+    "src/jungle_nnue/data/recovery_audit.py": "79b833edba21b9ddf8b8f09afd5491d159787303042d03d4076bcdb48b91e174",
+    "src/jungle_nnue/data/label_production.py": "344bc5aefd15d5c13ff0fb10371dce8186e73d6a4c52b3bf5f0f7e0e8182c127",
+    "src/jungle_nnue/engine/rules.py": "b179ee76f99bd20749524ec0c9b9381ebdc22391505c7d2060804ded26ac27f3",
+    "src/jungle_nnue/engine/teacher.py": "6df2f3d9ea609b5d0a1302216bc1d4c8f48c6575cb7d5d9df197c4a9404a2410",
+    "reference-sources/katago-animalchess/cpp/neuralnet/nninputs.cpp": "6e72d3f76ead28407d5f15b380b6dd5660fe2013aaf80026f109910e761ac05f",
+    "reference-sources/katago-animalchess/cpp/game/board.cpp": "be025baab7c233b762d564d8fc1bf65dc9c02d6136cf3ec35e76fa740212e08f",
+    "reference-sources/katago-animalchess/cpp/game/boardhistory.cpp": "843a899296c912c408ae8d1ee770913f8c2cfcce08886e664db21fdfeb812f61",
+    "reference-sources/katago-animalchess/cpp/game/randomopening.cpp": "abb639b6c7613550355e842129d61f9e8447ff67b4a96b05d4f7df5436d3e554",
+    "reference-sources/katago-animalchess/cpp/program/play.cpp": "d5a1dba115ccea5392a47bb429c8a23af3dc981b30d8cfb9e7d964427ffdc9a5",
+    "reference-sources/katago-animalchess/cpp/dataio/trainingwrite.cpp": "510fb5992894ed0fff9de2cfeb92665ce8b961294cc047324463d252a181684a"
+  },
+  "elapsed_seconds": 0.039281792007386684
+}

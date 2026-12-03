@@ -2,6 +2,8 @@
 
 更新日期：2026-12-03。
 
+新增[12.63GB原包回收接入审查](docs/experiments/2026-12-03-npz-recovery-integration-assessment.md)：复用六片统计，明确状态恢复、来源隔离与标注请求转换的缺口；18行字段核对未产生新TRAIN，正式NPZ接入仍待实现。
+
 完成[原包小规模回收统计](docs/experiments/recovery-audit/results.md)：六个新分片／262,885行，706旧候选，110,959其他规则stage0和90,774 stage1观察通过库存限制；合计154,326棋盘／镜像族，完整状态与新教师标签尚未建立。无教师或训练，入口scripts/audit_recovery.py，边界见[计划](docs/experiments/recovery-audit/plan.md)。
 
 最新[0028完整核心迁移与搜索叶子验收](docs/experiments/search-leaf-transfer/results.md)已收束：15条真实训练、725行独立确认和128盘共同搜索全部核验。叶子采样没有可靠收益，完整T使整体教师KL退化；模型学到信息但没有稳定棋力收益。新87个两步证明状态的教师主类全部正确，学生仍有少量高置信度错向。下一建议固定模型诊断新实战失误，见[当前研究状态](docs/research-state.md)。以下分轮记录保留历史截点，当前事实以最新报告和status为准。
