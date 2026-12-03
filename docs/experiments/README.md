@@ -2,7 +2,7 @@
 
 更新日期：2026-12-03。
 
-新增[原包小规模回收统计](recovery-audit/plan.md)：用户同意六个新分片的有界审查，互斥区分旧候选、同规则标签排除、其他规则和stage1，统计跨规则／阶段棋盘去重；完整状态和TRAIN资格另行验证，不启动教师或训练。
+完成[原包小规模回收统计](recovery-audit/results.md)：六新分片262,885行，706旧候选、110,959其他规则stage0与90,774 stage1库存合格；棋盘／镜像族154,326，只有观察候选，完整状态及TRAIN仍未验证。累计接触381片，余1,946片无数组检查记录；无新教师或训练，[原计划](recovery-audit/plan.md)保留执行边界。
 
 新增[补充数据与持久化标注器验收](data-label-production/results.md)：65份补充原文、3旧标签复用和3新评分完成；数据库退出续尾/空队列零调用及独立审查通过。外部棋谱尚待标准重放适配，没有新训练或确认评价；[施工](data-label-production/plan.md)与[标签规范](../specs/standard-label-production.md)可独立查阅。
 
