@@ -52,7 +52,7 @@ Leiden只登记本地retrograde.tgz哈希及成员，不提取执行；该包是
 
 在主项目目录运行：
 
-    python3 -B scripts/adapt_supplementary_data.py --output artifacts/data/jungle-extra-adaptation/v2 --mistboard-only
+    python3 -B scripts/adapt_supplementary_data.py --output artifacts/data/jungle-extra-adaptation/v4 --mistboard-only
 
 --mistboard-only只重建棋谱／候选两份JSONL，其他来源标为not-reprocessed，避免重复产出OpenML大文件；输入原文绑定仍核对。省略该选项可适配全部三类原文。省略--brainking则完全不读取该采集输出。新设备需先取得输入原文；旧输出始终保留，重复运行需换版本目录。metadata_conflict有明确隔离计数，不使其他合格来源失败；parse_error或illegal_replay保存报告后返回失败。
 

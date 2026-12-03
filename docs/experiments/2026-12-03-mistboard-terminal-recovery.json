@@ -1,0 +1,150 @@
+{
+  "schema": "jungle-mistboard-terminal-recovery-evidence-v1",
+  "recorded_date": "2026-12-03",
+  "run_summary": {
+    "schema": "jungle-supplementary-adaptation-v1",
+    "recorded_utc": "2026-12-03T15:31:43.427246+00:00",
+    "git_head": "315ace67ca27af09037e8e8fd736d13eac226b0f",
+    "acquisition_sha256": "52054c29eab0863b20639ab1d2ab2e21a83a377d6e697d62600ade12a88022a7",
+    "verified_raw_resources": 65,
+    "source_scope": "mistboard",
+    "mistboard": {
+      "chapters": 58,
+      "replay_verified": 58,
+      "notation_plies": 6944,
+      "status_counts": {
+        "verified_terminal_side_normalized": 32,
+        "verified": 25,
+        "final_metadata_conflict": 1
+      },
+      "final_field_mismatches": {
+        "board": 0,
+        "side": 33,
+        "no_capture": 0,
+        "move_number": 0
+      },
+      "post_prefix_nonterminal_candidates": 5810,
+      "public_prefix_plies": 16,
+      "local_grouping": {
+        "unique_games": 58,
+        "board_reflection_families": 5937,
+        "repeated_board_family_rows": 79,
+        "cross_game_board_links": 63,
+        "connected_components": 57,
+        "largest_component_rows": 267,
+        "largest_component_fraction": 0.044381648936170214,
+        "largest_component_games": 2,
+        "top_component_row_counts": [
+          267,
+          267,
+          225,
+          219,
+          217,
+          214,
+          183,
+          180,
+          178,
+          175
+        ],
+        "scope": "sample only; board-only grouping includes x-reflection and ignores history/context, conservatively"
+      },
+      "joint_historical_grouping_complete": false
+    },
+    "openml": {
+      "status": "not-reprocessed"
+    },
+    "sustech": {
+      "status": "not-reprocessed"
+    },
+    "leiden": {
+      "archive_sha256": "e999a5791e7468ae07791e35b802e2e62d9925719887cd25a0fef0977976906d",
+      "members": [
+        {
+          "name": "Makefile",
+          "bytes": 1115
+        },
+        {
+          "name": "convert.cc",
+          "bytes": 1411
+        },
+        {
+          "name": "constants.h",
+          "bytes": 1092
+        },
+        {
+          "name": "convert.h",
+          "bytes": 676
+        },
+        {
+          "name": "main.cc",
+          "bytes": 10103
+        },
+        {
+          "name": "output_writer.h",
+          "bytes": 1959
+        },
+        {
+          "name": "history.h",
+          "bytes": 767
+        },
+        {
+          "name": "output_writer.cc",
+          "bytes": 4423
+        }
+      ],
+      "status": "reference_source_archive",
+      "generated_tablebase_included": false
+    },
+    "brainking": {
+      "candidate_rows_snapshot": null,
+      "snapshot_sha256": null,
+      "status": "not-inspected",
+      "collector_or_database_modified": false
+    },
+    "files": {
+      "mistboard-replays": {
+        "path": "mistboard-replays.jsonl",
+        "sha256": "e7462b702968822b4ed00a5e1281fe31350b14d0482554a739ea5527fb617937",
+        "bytes": 864745,
+        "rows": 58
+      },
+      "mistboard-candidates": {
+        "path": "mistboard-candidates.jsonl",
+        "sha256": "307405bad31c2f9944057d390ef0f2319f55045fad11e36c177f70d2e5a1c511",
+        "bytes": 13806617,
+        "rows": 5810
+      }
+    },
+    "teacher_calls": 0,
+    "training_runs": 0,
+    "ready_for_training": false,
+    "elapsed_seconds": 1.5235603749752045,
+    "implementation_sha256": {
+      "supplementary_adaptation.py": "38c6cbd5492365469b22fea3546909c0e303b8fe17c02a83e61837a9b50b08ea",
+      "adapt_supplementary_data.py": "f2478681edaa1b30e0b12e777c4ad048d7cc69b13cbf85e07c7ee64428a62478"
+    }
+  },
+  "verification": {
+    "schema": "jungle-terminal-side-recovery-verification-v1",
+    "recorded_date": "2026-12-03",
+    "source_summary_sha256": "2446d083d1230d1c2ff0f7f46aafb7c41ad50855bdcf2e6ce1f623a7decbf802",
+    "previous_summary_sha256": "a689a91dae23bce3646dc9db2e75b0de1142f98552e8fdd6835b77b347b759b8",
+    "restored_games": 32,
+    "previous_candidates": 2730,
+    "added_candidates": 3080,
+    "total_candidates": 5810,
+    "candidate_games": 57,
+    "local_candidate_groups": 56,
+    "original_rows_unchanged": 2730,
+    "independent_candidate_histories_checked": 5810,
+    "remaining_quarantined_games": [
+      "mistboard-4UhOMlsE/KFgtHoaQ"
+    ],
+    "original_fen_and_history_preserved_games": 58,
+    "terminal_candidates": 0,
+    "v2_v3_replay_and_candidate_bytes_equal": true,
+    "brainking_accessed": false,
+    "teacher_calls": 0,
+    "training_runs": 0
+  }
+}
