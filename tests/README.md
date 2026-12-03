@@ -2,7 +2,7 @@
 
 更新日期：2026-12-04。
 
-连续控制器新增3项边界检查：`PYTHONPATH=src:tests .venv/bin/python -B -m unittest test_npz_recovery_pipeline -v`，验证未封存预算停止不会调用教师、专用队列拒绝篡改／其他封存、教师正确性错误阻止大批入队与导出。均使用小型合成NPZ与替身，不代替真实教师验收。
+连续控制器新增4项边界／接口检查：`PYTHONPATH=src:tests .venv/bin/python -B -m unittest test_npz_recovery_pipeline -v`，验证未封存预算停止不会调用教师、专用队列拒绝篡改／其他封存、教师正确性错误阻止大批入队与导出、标准行可接入现有F1张量加载器。均使用小型合成NPZ与替身，不代替真实教师验收。
 
 原包回收流程风险入口：`PYTHONPATH=src:tests .venv/bin/python -B -m unittest test_npz_recovery test_recovery_isolation -v`，12项合成检查覆盖跨stage／规则／重复库存的图桥接、公共名单、全量封存门、整片回滚／续扫、输入变更拒绝、restart任务与重复缓存；不调用教师或读取旧评价标签。向量格式单独入口为 `test_npz_recovery_decode.py`，真实原包与教师验收另作运行记录。
 

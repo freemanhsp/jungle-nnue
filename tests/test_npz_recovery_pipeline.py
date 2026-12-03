@@ -8,7 +8,7 @@ import unittest
 from unittest.mock import patch
 import zipfile
 
-from jungle_nnue.data.label_production import enqueue_tasks
+from jungle_nnue.data.label_production import enqueue_tasks, export_rows, immutable_jsonl
 from jungle_nnue.data.label_store import LabelStore
 from jungle_nnue.data.npz_recovery import Registry, prepare_tasks
 from jungle_nnue.data.npz_recovery_pipeline import bind_queue, execute
@@ -90,6 +90,25 @@ class RecoveryPipelineTests(unittest.TestCase):
         verify.assert_not_called()
         self.assertFalse((self.base / 'teacher-stop/train-labeled.jsonl').exists())
         self.assertFalse(any(s['stage'] == 'enqueue_target' for s in result['stages']))
+
+    def test_export_is_accepted_by_standard_loader_and_f1_tensor_interface(self):
+        self.seal()
+        tasks = list(prepare_tasks(self.registry, self.archive, self.cfg, limit=1))
+        spec = {'teacher': 'synthetic'}
+        with LabelStore(self.labels) as store:
+            enqueue_tasks(store, tasks, spec)
+            claim = store.claim('synthetic-fixture', lease_seconds=10)
+            # Only format integration; this is not a genuine teacher response.
+            store.complete(claim['request_key'], claim['token'], {'id': tasks[0]['request']['id']},
+                           {'origin': 'synthetic-format-fixture'}, [.125, .625, .25])
+            proof = immutable_jsonl(self.base / 'train.jsonl', export_rows(store))
+        from jungle_nnue.leaf_transfer_training import read_rows
+        from jungle_nnue.training import tensors
+        rows = read_rows(self.base, {**proof, 'path': 'train.jsonl'}, 'train')
+        inputs, targets, weights = tensors(rows)
+        self.assertEqual(targets.tolist(), [[.125, .625, .25]])
+        self.assertEqual(len(inputs[0]), 1)
+        self.assertEqual(weights.tolist(), [1.])
 
 
 if __name__ == '__main__':
