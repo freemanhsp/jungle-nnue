@@ -11,7 +11,7 @@ import subprocess
 import time
 
 from ..data.development import sha256_file
-from ..data.standard_teacher import assets
+from ..data.standard_teacher import assets, native_command
 from ..data.supervision_study import committed_config
 from .game import Game
 from .rules import Move, Position, play
@@ -132,7 +132,7 @@ def batch(root,cfg,name,requests,seconds,gpu=True):
         checked_request({k:v for k,v in req.items() if k!='mode'})
     payload=''.join(json.dumps(r,separators=(',',':'))+'\n' for r in requests)
     (folder/'requests.jsonl').write_text(payload)
-    command=[str(binary),'--gpu',str(base/'b10c384nbt.bin.gz'),str(base/'opencl-default-fp32.txt'),str(folder/'local-cache')] if gpu else [str(binary),'--inspect']
+    command=native_command(root, cfg, binary, folder) if gpu else [str(binary),'--inspect']
     start=time.perf_counter(); error=None; code=None
     with (folder/'responses.jsonl').open('w') as out,(folder/'stderr.log').open('w') as err:
         try: code=subprocess.run(command,input=payload,text=True,stdout=out,stderr=err,timeout=seconds).returncode

@@ -1,6 +1,8 @@
 # 基于 NNUE 的斗兽棋局面评估方法研究与实现
 
-更新日期：2026-12-03。
+更新日期：2026-12-04。
+
+新增[WSL/CUDA教师开发入口](docs/specs/cuda-teacher-dev.md)：同权重FP32构建、完成TRAIN样本的独立标注库与跨后端对照；编译、64状态检查和20项快速回归已通过，用户已授权本地提交及GPU速度验证。见[运行记录](docs/experiments/2026-12-04-wsl-cuda-label-dev.md)。
 
 新增[12.63GB原包回收接入审查](docs/experiments/2026-12-03-npz-recovery-integration-assessment.md)：复用六片统计，明确状态恢复、来源隔离与标注请求转换的缺口；18行字段核对未产生新TRAIN，正式NPZ接入仍待实现。
 

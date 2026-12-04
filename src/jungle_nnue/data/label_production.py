@@ -73,6 +73,11 @@ def teacher_binding(root, protocol):
             'target': 'source-root-search-wld-stm', 'order': ['W', 'L', 'D'],
             'rules': 'scoring0-DRAW-NONE-400-200',
             'pv_auditor_sha256': sha256_file(root / 'src/jungle_nnue/data/teacher_pv_prefix.py')}
+    if cfg.get('backend') == 'cuda':
+        spec.update(backend='cuda', precision='fp32', device_index=built['device_index'],
+                    cuda_architectures=built['cuda_architectures'],
+                    nvcc_version=built['nvcc_version'], cudnn_version=built['cudnn_version'],
+                    cudnn_library_sha256=built['cudnn_library_sha256'])
     return cfg, spec
 
 
