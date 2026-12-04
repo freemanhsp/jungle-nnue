@@ -47,13 +47,15 @@ def parse_reply(lines, position, limits):
         return int(fields[fields.index(key)+1])
     depth, nodes, milliseconds = integer('depth'), integer('nodes'), integer('time')
     score = integer('cp')
-    if not 1 <= depth <= limits['depth'] or not 0 <= nodes <= limits['nodes']+1 or milliseconds < 0:
+    # PVS/LMR can tick twice per ancestor while unwinding an aborted search.
+    slack = 2*limits['depth']+1
+    if not 1 <= depth <= limits['depth'] or not 0 <= nodes <= limits['nodes']+slack or milliseconds < 0:
         raise ValueError('Misty incomplete iteration or invalid consumption')
     if fields.count('pv') != 1 or fields[-1] != text or fields[-2] != 'pv':
         raise ValueError('Misty root PV does not match returned move')
     return {'move':move.to_list(),'completed_depth':depth,'nodes':nodes,
             'reported_milliseconds':milliseconds,'score_cp':score,'score_perspective':'side_to_move',
-            'uci':text,'pv_is_root_move_only':True}
+            'uci':text,'pv_is_root_move_only':True,'node_cap_overshoot':max(0,nodes-limits['nodes'])}
 
 
 class Misty:
@@ -87,6 +89,8 @@ class Misty:
             while lf in self.buffer:
                 line,self.buffer = self.buffer.split(lf,1)
                 value = line.decode('utf8').strip(); lines.append(value)
+                if hasattr(self,'latest'):
+                    self.latest['response_lines']=list(lines)
                 if finished(value):
                     return lines
             remaining = deadline-time.perf_counter()
@@ -100,16 +104,26 @@ class Misty:
                 raise ValueError('Misty response exceeds protocol bound')
             self.buffer += chunk
 
-    def choose(self, position, limits):
+    def choose(self, position, limits, deadline=None):
         current = fen(position)
         command = f"go depth {limits['depth']} movetime {limits['movetime']} nodes {limits['nodes']} noise 0 seed 1729"
         started = time.perf_counter()
+        self.latest = {'request_fen':current,'request_go':command,'response_lines':[],
+                       'reps_supplied':False}
         self.send('position fen '+current)
         self.send(command)
-        lines = self.until(lambda line:line.startswith('bestmove '),2+limits['movetime']/1000)
+        watchdog = 2+limits['movetime']/1000
+        if deadline is not None:
+            watchdog = min(watchdog,deadline-time.perf_counter())
+        try:
+            lines = self.until(lambda line:line.startswith('bestmove '),watchdog)
+        except BaseException:
+            self.latest['seconds']=time.perf_counter()-started
+            raise
         elapsed = time.perf_counter()-started
+        self.latest.update(response_lines=lines,seconds=elapsed)
         return {**parse_reply(lines,position,limits),'seconds':elapsed,
-                'request_fen':current,'request_go':command,'response_lines':lines,'reps_supplied':False}
+                **self.latest}
 
     def close(self):
         if self.process.poll() is None:

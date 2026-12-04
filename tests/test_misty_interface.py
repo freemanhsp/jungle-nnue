@@ -24,4 +24,12 @@ class MistyInterfaceTests(unittest.TestCase):
                       ["info depth 2 nodes 1 time 0 score cp 0 pv a7a6"]*2+["bestmove a7a6"]):
             with self.assertRaises(ValueError):parse_reply(lines,p,limits)
 
+    def test_abort_research_ticks_are_charged_but_excessive_consumption_rejected(self):
+        limits={'depth':2,'nodes':10000}
+        lines=['info depth 2 nodes 10003 time 1 score cp 0 pv a7a6','bestmove a7a6']
+        s=parse_reply(lines,initial_position(),limits)
+        self.assertEqual(s['nodes'],10003);self.assertEqual(s['node_cap_overshoot'],3)
+        with self.assertRaises(ValueError):
+            parse_reply([lines[0].replace('10003','10006'),lines[1]],initial_position(),limits)
+
 if __name__=='__main__':unittest.main()

@@ -83,7 +83,7 @@
   "verification_seconds": 300,
   "max_nodes": 500000000,
   "artifact_bytes": 200000000,
-  "output": "artifacts/runs/misty-ladder/v1",
+  "output": "artifacts/runs/misty-ladder/v2",
   "referee": "jungle-scoring0-draw-none-v1:400/200/NONE",
   "native_rule_assumptions": "unmodified snapshot path repetition and no total-ply limit; no reps supplied",
   "noise": 0,
