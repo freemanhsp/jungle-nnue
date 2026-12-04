@@ -1,6 +1,6 @@
 # 基于 NNUE 的斗兽棋局面评估方法研究与实现
 
-更新日期：2026-12-03。
+更新日期：2026-12-04。
 
 新增[12.63GB原包回收接入审查](docs/experiments/2026-12-03-npz-recovery-integration-assessment.md)：复用六片统计，明确状态恢复、来源隔离与标注请求转换的缺口；18行字段核对未产生新TRAIN，正式NPZ接入仍待实现。
 
@@ -28,6 +28,7 @@
 
 ## 从这里开始
 
+- [从最小基线到皮卡鱼：已训练模型、逐层参数与特征详解](docs/2026-12-04-model-architecture-guide.md)
 - [0028本轮验收：完整特征、采样、确认、128盘与下一步](docs/experiments/search-leaf-transfer/results.md)
 - [0022～0024历史验收：12次训练、独立确认、32盘](docs/experiments/standard-training/round-summary.md)
 - [新一轮训练前清单：已做什么、检查结果、限制和待评审提案](docs/experiments/training-readiness/review-checklist.md)
