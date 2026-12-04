@@ -1,0 +1,48 @@
+{
+  "schema": "jungle-npz-label-expansion-startup-evidence-v1",
+  "record_date": "2026-12-04",
+  "recorded_utc": "2026-12-04T02:40:28.400416+00:00",
+  "status": "running",
+  "run_code_commit": "08058ceda2d31b0063104fdbabaef7874d786249",
+  "label_target": 10000,
+  "teacher_seconds_budget": 28800,
+  "requests": {
+    "rows": 10000,
+    "nested_previous_2000_unchanged": true,
+    "source_games": 9942,
+    "source_members": 2267,
+    "components": 9872,
+    "maximum_rows_per_component": 18,
+    "path": "artifacts/runs/npz-recovery/v1/pipeline-03/tasks-target.jsonl",
+    "sha256": "9a9be4d675e8a569995a16ac18b78cd43b32fa4c52ef4a4eef926f14e92f9601"
+  },
+  "enqueue": {
+    "rows": 10000,
+    "new_jobs": 8000,
+    "existing_jobs": 2000
+  },
+  "gate_verification": {
+    "passed": true,
+    "verified_labels": 2000,
+    "stats": {
+      "pending": 0,
+      "running": 0,
+      "done": 2000,
+      "failed": 0,
+      "total": 2000,
+      "provenances": 2000,
+      "committed_labels": 2000,
+      "attempts": 2018
+    },
+    "teacher_called": false
+  },
+  "job_counts_snapshot": {
+    "done": 2021,
+    "pending": 7978,
+    "running": 1
+  },
+  "new_completed_at_snapshot": 21,
+  "final_pipeline_result": "artifacts/runs/npz-recovery/v1/pipeline-03/result.json",
+  "training_performed": false,
+  "scope": "Startup acceptance and running snapshot, not final batch completion or strength result."
+}
