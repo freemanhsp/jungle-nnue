@@ -2,6 +2,8 @@
 
 更新日期：2026-12-04。
 
+新增F1重启对照的6项风险检查：`PYTHONPATH=src:tests .venv/bin/python -B -m unittest test_restart_training test_restart_matches -v`，覆盖域内质量与48／16配对采样、请求嵌套与标签变化、镜像隔离、开局碰撞跳过、换色与续尾合并。真实九次训练／80盘比赛单独执行；scripts/verify_restart_training.py复算保存预测和恢复checkpoint，不重训，见[验收](../docs/experiments/f1-restart/results.md)。
+
 连续控制器新增4项边界／接口检查：`PYTHONPATH=src:tests .venv/bin/python -B -m unittest test_npz_recovery_pipeline -v`，验证未封存预算停止不会调用教师、专用队列拒绝篡改／其他封存、教师正确性错误阻止大批入队与导出、标准行可接入现有F1张量加载器。均使用小型合成NPZ与替身，不代替真实教师验收。
 
 原包回收流程风险入口：`PYTHONPATH=src:tests .venv/bin/python -B -m unittest test_npz_recovery test_recovery_isolation -v`，12项合成检查覆盖跨stage／规则／重复库存的图桥接、公共名单、全量封存门、整片回滚／续扫、输入变更拒绝、restart任务与重复缓存；不调用教师或读取旧评价标签。向量格式单独入口为 `test_npz_recovery_decode.py`，真实原包与教师验收另作运行记录。

@@ -1,0 +1,67 @@
+{
+  "schema": "jungle-restart-saved-verification-v1",
+  "record_date": "2026-12-04",
+  "training_result_sha256": "2b1ba0ba8551fc6a1bb27db33970f1c00881beb18434433efe0f2a020a79e940",
+  "verifier_sha256": "061695d888d6aec26eb976f753788a4abe52dd28d6f80f66aeb5e2439271b1f8",
+  "passed": true,
+  "prediction_files_recomputed": 288,
+  "maximum_metric_difference": 4.440892098500626e-16,
+  "checkpoints_restored": [
+    {
+      "condition": "N",
+      "seed": 1729,
+      "step": 384,
+      "restored_sha256": "170722eeb7f66c30fdb847174db7caad60c356129a01878b3bede1f55323cc33"
+    },
+    {
+      "condition": "R2",
+      "seed": 1729,
+      "step": 1152,
+      "restored_sha256": "fbdb07b28a37abf7837497b79f9987db2829db716c445497f6f6d27effdf0c13"
+    },
+    {
+      "condition": "R10",
+      "seed": 1729,
+      "step": 1152,
+      "restored_sha256": "728940dda8cce7961942e052232feb4dc0e0706fb5c730a6e51490125f90ca1e"
+    },
+    {
+      "condition": "N",
+      "seed": 1730,
+      "step": 384,
+      "restored_sha256": "509872c6fd63ae800ed3db0e0142a307a7509fc5022156f9a4ebe41db2bbd8c6"
+    },
+    {
+      "condition": "R2",
+      "seed": 1730,
+      "step": 768,
+      "restored_sha256": "546461056db177c8c252b0373c24c41ab8432b34c7a1478898d5d575ed0317a1"
+    },
+    {
+      "condition": "R10",
+      "seed": 1730,
+      "step": 768,
+      "restored_sha256": "3071d4b9d6d4b8eb7ff8d7122f0686052c9ce2582343941da9ed4c33dc8cd9e4"
+    },
+    {
+      "condition": "N",
+      "seed": 1731,
+      "step": 384,
+      "restored_sha256": "9db8be84234a63815820852e7390e8d5643a86b76cfd40caf63d6ddc6326b611"
+    },
+    {
+      "condition": "R2",
+      "seed": 1731,
+      "step": 768,
+      "restored_sha256": "b3c5e90cab4575d55f75250c9ec5eea21f6367000b40443b0b2f6731e1c9b8ab"
+    },
+    {
+      "condition": "R10",
+      "seed": 1731,
+      "step": 768,
+      "restored_sha256": "3a328fd593bd3fc8a2eae4d3e92e5ba1c147819b2624716520478bbba35de56b"
+    }
+  ],
+  "confirmation_opened": false,
+  "elapsed_seconds": 3.5220087089692242
+}

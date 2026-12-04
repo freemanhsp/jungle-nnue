@@ -1,0 +1,66 @@
+{
+  "record_date": "2026-12-04",
+  "scope": "post-hoc descriptive prior shift; no fitting or selection; not a causal decomposition",
+  "conditions": {
+    "N": {
+      "training_prior_wld": [
+        0.36972867448004554,
+        0.2543153751941692,
+        0.3759559503257845
+      ],
+      "constant_prior_dev": {
+        "teacher_cross_entropy": 1.0767966688602741,
+        "teacher_entropy": 0.15192746178823907,
+        "teacher_kl": 0.9248692070720349,
+        "utility_mse": 0.4886081849182376,
+        "rows": 730,
+        "components": 32
+      },
+      "selected_model_mean_dev_wld": [
+        0.30443961350371523,
+        0.23878808085508332,
+        0.4567723056412014
+      ]
+    },
+    "R2": {
+      "training_prior_wld": [
+        0.3222087926864756,
+        0.2339100718928046,
+        0.443881135420719
+      ],
+      "constant_prior_dev": {
+        "teacher_cross_entropy": 1.0606993615735754,
+        "teacher_entropy": 0.15192746178823907,
+        "teacher_kl": 0.9087718997853363,
+        "utility_mse": 0.48621910450840694,
+        "rows": 730,
+        "components": 32
+      },
+      "selected_model_mean_dev_wld": [
+        0.2808069568834828,
+        0.2427318907332393,
+        0.47646115238327785
+      ]
+    },
+    "R10": {
+      "training_prior_wld": [
+        0.32286447896322507,
+        0.2324490378255349,
+        0.44468648321123927
+      ],
+      "constant_prior_dev": {
+        "teacher_cross_entropy": 1.0607545923078026,
+        "teacher_entropy": 0.15192746178823907,
+        "teacher_kl": 0.9088271305195634,
+        "utility_mse": 0.486352696426112,
+        "rows": 730,
+        "components": 32
+      },
+      "selected_model_mean_dev_wld": [
+        0.27319519295215855,
+        0.2428692820575242,
+        0.4839355249903176
+      ]
+    }
+  }
+}
