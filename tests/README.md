@@ -4,6 +4,8 @@
 
 Dandelion 预算停止核验边界：`.venv/bin/python -B -m unittest discover -s tests -p 'test_dandelion_audit_scope.py' -v`，五项小检查覆盖完整赛程／显式前缀、缺盘乱序、伪造完成／中断胜负、未回答请求的完整历史，以及中断盘不进入胜负分母。真实保存记录独立核验见[范围说明](../docs/experiments/dandelion-matches/scope-and-analysis.md)，不重跑比赛。
 
+Dandelion 战术复盘辅助：`.venv/bin/python -B -m unittest discover -s tests -p 'test_dandelion_tactical_helpers.py' -v`，两项检查保证局部威胁统计尊重计步终局，以及冻结效用正确换方。完整棋谱事件统计与短期证明另作有界分析，不进入默认单测。
+
 人机棋盘接口：`PYTHONPATH=src .venv/bin/python -B -m unittest discover -s tests -p 'test_playground.py' -v`，四项小检查覆盖非法／重复落子、概率换方、AI 后悔棋及接手完整历史，使用合成评价器，不调用真实教师。浏览器交互与冻结模型的少量落子另行验收，见[使用说明](../docs/playground.md)。
 
 Dandelion 混合对弈：`PYTHONPATH=src:tests .venv/bin/python -B -m unittest test_dandelion_matches test_capacity_restart_matches test_teacher_v2 -v`，检查完整历史、换色计分、认输语义、回答缓存恢复、未完成深度拒绝与冻结权重。真实 48 盘按[协议](../docs/experiments/dandelion-matches/protocol.md)独立执行，不进入默认测试。
