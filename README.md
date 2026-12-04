@@ -2,6 +2,8 @@
 
 更新日期：2026-12-04。
 
+2026-12-04已完成[容量与关系模型新标签对照](docs/experiments/capacity-restart/results.md)：F1-H64／H512、P／PT共24轨迹（18新训练、6复用）及160盘共同搜索全部核验。R10开发KL分别0.564892／0.591886／0.509240／0.674033；P对手工8胜5和3负、对自身N为4胜10和2负；宽F1对小F1为4胜10和2负，PT对P为0胜11和5负。结果只是旧dev与八个新开局、单模型种子的有限证据，无新独立概率确认或人类水平认证。建议冻结P与宽F1候选、小F1成本基线，先验证更多新开局和训练种子，再决定泛化／特征干预；本轮已收束。
+
 新增[12.63GB原包回收接入审查](docs/experiments/2026-12-03-npz-recovery-integration-assessment.md)：复用六片统计，明确状态恢复、来源隔离与标注请求转换的缺口；18行字段核对未产生新TRAIN，正式NPZ接入仍待实现。
 
 完成[原包小规模回收统计](docs/experiments/recovery-audit/results.md)：六个新分片／262,885行，706旧候选，110,959其他规则stage0和90,774 stage1观察通过库存限制；合计154,326棋盘／镜像族，完整状态与新教师标签尚未建立。无教师或训练，入口scripts/audit_recovery.py，边界见[计划](docs/experiments/recovery-audit/plan.md)。

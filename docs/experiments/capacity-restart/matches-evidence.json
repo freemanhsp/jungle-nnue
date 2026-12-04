@@ -1,0 +1,4613 @@
+{
+  "protocol_sha256": "f348402ef3abee069552ef93517ce0b923376628171dff6b374fb0b8c607d234",
+  "training_result": {
+    "path": "artifacts/runs/capacity-restart/v1/training/result.json",
+    "sha256": "754f02181a8895ff34662f55bf18c55923498e06282e3974ae5bd2a1de2406d4"
+  },
+  "data_protocol": {
+    "path": "configs/experiments/capacity-restart-v1.json",
+    "sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34"
+  },
+  "players": {
+    "F1-H64-N": {
+      "path": "artifacts/runs/f1-restart/v1/training/N-seed1729/model.json",
+      "sha256": "45bcddf4a8d017e38de08fb5b548bec10c8749372aa8504cafcae49251fdfcf3",
+      "spec": {
+        "kind": "f1",
+        "hidden": 64
+      },
+      "binding": {
+        "protocol_sha256": "302d5cf41f3331af446d881d52302ae57589bca34e3439181bafd8d3a77962a0",
+        "condition": "N",
+        "seed": 1729,
+        "step": 384
+      }
+    },
+    "F1-H64-R10": {
+      "path": "artifacts/runs/f1-restart/v1/training/R10-seed1729/model.json",
+      "sha256": "acab8673bd9c743c95d861034593fc557d0f8396d39245db67292bb29e51759b",
+      "spec": {
+        "kind": "f1",
+        "hidden": 64
+      },
+      "binding": {
+        "protocol_sha256": "302d5cf41f3331af446d881d52302ae57589bca34e3439181bafd8d3a77962a0",
+        "condition": "R10",
+        "seed": 1729,
+        "step": 1152
+      }
+    },
+    "F1-H512-N": {
+      "path": "artifacts/runs/capacity-restart/v1/training/F1-H512-N-seed1729/model.json",
+      "sha256": "e9da1902784871908d178f947171bdd1256e7d2297932264ca6bef65a4adb83b",
+      "spec": {
+        "kind": "f1",
+        "hidden": 512
+      },
+      "binding": {
+        "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+        "condition": "F1-H512-N",
+        "seed": 1729,
+        "step": 192
+      }
+    },
+    "F1-H512-R10": {
+      "path": "artifacts/runs/capacity-restart/v1/training/F1-H512-R10-seed1729/model.json",
+      "sha256": "8b2afb4af1c29a1bad624702101c868c855a5d3d6c4359df75ab631425d865a3",
+      "spec": {
+        "kind": "f1",
+        "hidden": 512
+      },
+      "binding": {
+        "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+        "condition": "F1-H512-R10",
+        "seed": 1729,
+        "step": 384
+      }
+    },
+    "P-H128-N": {
+      "path": "artifacts/runs/capacity-restart/v1/training/P-H128-N-seed1729/model.json",
+      "sha256": "ec50c11a9198b423a4c0a4527fb8eb5f6da6bf86cb29620599b86cf42af1793e",
+      "spec": {
+        "kind": "transfer",
+        "hidden": 128,
+        "relations": "none",
+        "mirror": true
+      },
+      "binding": {
+        "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+        "condition": "P-H128-N",
+        "seed": 1729,
+        "step": 384
+      }
+    },
+    "P-H128-R10": {
+      "path": "artifacts/runs/capacity-restart/v1/training/P-H128-R10-seed1729/model.json",
+      "sha256": "1393c26923c764988e2e77a86d30e0fe942c1d48fcd63739026107a8522cd4d4",
+      "spec": {
+        "kind": "transfer",
+        "hidden": 128,
+        "relations": "none",
+        "mirror": true
+      },
+      "binding": {
+        "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+        "condition": "P-H128-R10",
+        "seed": 1729,
+        "step": 768
+      }
+    },
+    "PT-H128-N": {
+      "path": "artifacts/runs/capacity-restart/v1/training/PT-H128-N-seed1729/model.json",
+      "sha256": "ace1d85acc0def59bcd1d0020e9394d1fa416db24f328dc2debd613df197704d",
+      "spec": {
+        "kind": "transfer",
+        "hidden": 128,
+        "relations": "both",
+        "mirror": true
+      },
+      "binding": {
+        "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+        "condition": "PT-H128-N",
+        "seed": 1729,
+        "step": 96
+      }
+    },
+    "PT-H128-R10": {
+      "path": "artifacts/runs/capacity-restart/v1/training/PT-H128-R10-seed1729/model.json",
+      "sha256": "268ec7ff3ca14040c3454202d0a80d7748c399a69dfb35fe79d32ce569e89e35",
+      "spec": {
+        "kind": "transfer",
+        "hidden": 128,
+        "relations": "both",
+        "mirror": true
+      },
+      "binding": {
+        "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+        "condition": "PT-H128-R10",
+        "seed": 1729,
+        "step": 96
+      }
+    }
+  },
+  "code_sha256": {
+    "src/jungle_nnue/__init__.py": "d3c6a303b6da74b382e238047948a376d3de592e9eb961bcdc7bdc6148b47b02",
+    "src/jungle_nnue/accumulators.py": "d16255c3e8e8634a3ffdb1467a8964ef2d46277696c64ae0190e273ab937aa86",
+    "src/jungle_nnue/capacity_restart_matches.py": "d58ff5049ce2cdc886ebe620c04298ad7b679c328ab9a315e3b056cad6e4ed66",
+    "src/jungle_nnue/capacity_restart_training.py": "fb04cccadbd830fd1a3f92c47882ff8d588d734d1259f9694216c2d878697ca2",
+    "src/jungle_nnue/capture_validation.py": "58bdfa18c811f3fe85c934ac1622e834fe5d27bb779f600f09b5e5935f93bb92",
+    "src/jungle_nnue/captures.py": "04b9effaa37cabd04f7405c12352a3c69a3dc1d5205ff0faa94fd4bb6f29c2c4",
+    "src/jungle_nnue/comparison.py": "8ca584cc47f310c9b811f0bc324ffd413b2fde315fc102ab3b908bcf74422805",
+    "src/jungle_nnue/convergence_evaluation.py": "34802c9e0c84310f12c87d351c7563616b0187065de6297de5c161b87317361f",
+    "src/jungle_nnue/convergence_training.py": "f31dc5ae3d59678a035f431559140aa5d6ea1bbd6df011d344ca5a2024aba654",
+    "src/jungle_nnue/data/__init__.py": "b7de7b6772c175f79021c668a99b2f596986ca466e0db24d018337ed2c8ecccb",
+    "src/jungle_nnue/data/audit.py": "b58fe084fc9d7c59fadc324bdd936f37ce757f712de2f4d3162eea7bfc9e763c",
+    "src/jungle_nnue/data/development.py": "7b12f47f5ef882870c62bbf28abfb20b48bb2cc8aa2cdb51549506e384c136d6",
+    "src/jungle_nnue/data/grouping.py": "a908af5a1b37c8ac7e76586598414f287c0a642e01760e80721a9d9822c50391",
+    "src/jungle_nnue/data/katago_v201.py": "e2dbad6d0760d16d55b57d62e62109f954bf9a64da46cf4961a0c43a5b9f30ee",
+    "src/jungle_nnue/data/label_production.py": "344bc5aefd15d5c13ff0fb10371dce8186e73d6a4c52b3bf5f0f7e0e8182c127",
+    "src/jungle_nnue/data/label_production_check.py": "126511406df8b0cef57739cd263be8f24fb01f9244737aea21cd654498bab1a5",
+    "src/jungle_nnue/data/label_store.py": "8afaf874fd67f2e57ea8a6190005e3f570d61a071cfb524e0648d1c16b5e6798",
+    "src/jungle_nnue/data/npz_recovery.py": "a5407fe45e067dc32649e57a6b9a816bc3a3984e0608dc83c30d8bf7596fd57b",
+    "src/jungle_nnue/data/npz_recovery_decode.py": "a22e76afc85fe491b3cafdc7cbb4218c97f7bc07bb206906e0691025b9d673bb",
+    "src/jungle_nnue/data/npz_recovery_pipeline.py": "515c7d7d237c1a79a73e35c275e1e19996a3a24a1af877cf8860fcc59c76eb16",
+    "src/jungle_nnue/data/paired_diagnostics.py": "7e11263efe2ce42c0047544d13cc7e6e428601a738d90b0ff24c3a3f1a6367c2",
+    "src/jungle_nnue/data/paired_supervision.py": "ae3cff21641aeaa4b5f85cd9d1a295083cf76b29890f519c4d5ecbd96fae4f92",
+    "src/jungle_nnue/data/pikafish_reserve.py": "0140943a13017477078cbed8271f14a2a2fb990220ec35cbd6a007a91c9b6dc9",
+    "src/jungle_nnue/data/recovery_audit.py": "79b833edba21b9ddf8b8f09afd5491d159787303042d03d4076bcdb48b91e174",
+    "src/jungle_nnue/data/recovery_isolation.py": "4fb223c085e86202bfd9def57964ce2fa4c3fbe90a35f45131a881fbad16a663",
+    "src/jungle_nnue/data/research.py": "70f0a219f29afdc363bd850963712d59c86d9e28b48c23c3744fecf3ccd4bec8",
+    "src/jungle_nnue/data/sampling.py": "087170a6644880cb7448e370ee8b3c24ea33c409542bca454ddcd778c96de235",
+    "src/jungle_nnue/data/scale_dataset.py": "f4b9c1597f11c40dde1cf7df704edf597c9eaab959a45dc3f49f71b0fa43993a",
+    "src/jungle_nnue/data/search_leaf_labels.py": "f304caf35ae5d653690f185d39a09b594c310c8b8300c7a99eae1193d1c8f451",
+    "src/jungle_nnue/data/search_leaf_sampling.py": "0f99d1b08266d8621dbfaef2dd59548fdbac48e7544731b09327a9bbd77fde49",
+    "src/jungle_nnue/data/source_values.py": "6fe7dd6d1452fa226c02d45a0d288963e72a3ad9a41a4da52ed38340080ffe59",
+    "src/jungle_nnue/data/standard_dataset.py": "309378e8235f73a80dbd4bd4f7d406b71aa4ebb00c9d5362563f1384fdf5a118",
+    "src/jungle_nnue/data/standard_dataset_audit.py": "8abdaf85acbe5b5846ad1f15389c376b130d4097dbf98cddc00dbda2df2dc4e9",
+    "src/jungle_nnue/data/standard_readiness_verification.py": "aad6701cb113b43150b36d35a4e99083fe6acd852165f05f7317b7a7f79b5bfc",
+    "src/jungle_nnue/data/standard_teacher.py": "fa299e494b82ff6e3491cd9a4b69f92946427a6aa63cbddab1773b2b120df237",
+    "src/jungle_nnue/data/standard_teacher_stability.py": "5d9b4e6462ae210cb1b91b53c6f13dcba7bd28341e7ca882a3f6400bebee6234",
+    "src/jungle_nnue/data/standard_teacher_subset.py": "40ecb03ab3a9edf45268da9648b960cc1ee89d66c2baa360b750095f6c15a785",
+    "src/jungle_nnue/data/standard_teacher_verification.py": "aa0843e301784697911446e79a9a1ca1ab934451e1106f6b17b5005db57742fd",
+    "src/jungle_nnue/data/standard_training_inputs.py": "ce5270d9373c4f0c58d6ad84f0ecf73e16fe09bb63c40051a1f8184ccf23093d",
+    "src/jungle_nnue/data/supervision_study.py": "afebf4cc9bc267d37a1cf221974d13a71ce458a013f43eb25a990d6f22bbbc37",
+    "src/jungle_nnue/data/supplementary_adaptation.py": "38c6cbd5492365469b22fea3546909c0e303b8fe17c02a83e61837a9b50b08ea",
+    "src/jungle_nnue/data/supplementary_download.py": "ea12989087b00f234c1c1afa2902efd3609b3ce1aad210cf87688ee55652edc1",
+    "src/jungle_nnue/data/teacher_pv_prefix.py": "3333985afbd25b048805de4d484bd5ed2b4f60d884a9cb8ee0d5c0904b927374",
+    "src/jungle_nnue/data/teacher_session.py": "407f58430ba0533770cfb1e60fbd797a5622b0e8de27f45191b2247a11a7fdb8",
+    "src/jungle_nnue/data/teacher_v2_pilot.py": "c606a22b89a83581304e4283de0b06f8bcb7b3d9e9a8de449452f675ad0321e5",
+    "src/jungle_nnue/data/transfer_dataset.py": "bda04928af7a782b5e8ffb71b45a70c5103bf31d4b753f735fe4a9047ae8e3f5",
+    "src/jungle_nnue/data/transitions.py": "62e8e94103cfc0da6b6915f708aff9b9602a681d3064951dee821d4f7ccae998",
+    "src/jungle_nnue/decision_diagnosis.py": "0a800a52f400d114ea2ba6ebdd87f9f0551e1128dc0dd28fb9544e9d8f81ae77",
+    "src/jungle_nnue/decision_leaf_audit.py": "4b2fbbbfbf205bbff7a284b1564605dbcbdf30c09001c99818fa102653780335",
+    "src/jungle_nnue/decision_rank_training.py": "c725dd238f01ac5dfa545b8a976714fffc13ca81fa60964b5442ddd4244834b9",
+    "src/jungle_nnue/decision_selection.py": "54ba4f2398237b09732591578d444748ec2ee687c81373ab8f1c0288230bc136",
+    "src/jungle_nnue/engine/__init__.py": "8f8a63ff4a6854fa5330587653d545c3e4b0885b31f899aaaa6c27964429df52",
+    "src/jungle_nnue/engine/cnn.py": "ca668c63090794be3cec86dcc353f5a85a5694a5ffca004d7c28140b60cf7951",
+    "src/jungle_nnue/engine/cnn_match.py": "4a05c20818eb363138202a8a0e3a212dd198ab3cf6d19ed0ec10be6dd017215d",
+    "src/jungle_nnue/engine/cnn_match_verification.py": "b69085bd6727859e26ea72ab8363132fef91f53c3479f4c12befa773bd6b8dff",
+    "src/jungle_nnue/engine/context.py": "284374bad1671a9f7ec01411c4313ebe61a8eed2cc71e152e2df73ddfa92835d",
+    "src/jungle_nnue/engine/decision_diagnostic.py": "2c169ccad30f16e917704cac32482ee73b2ef7dfd865dde5dc10c0dd48448e7f",
+    "src/jungle_nnue/engine/decision_verification.py": "edac3a253359ecec9b8ecce0d95f60b68965b72a2f25507919af586ec7ccba22",
+    "src/jungle_nnue/engine/depth_match.py": "4fe94957b99b65609bc8454e4ea6b0934d2d1c6409da2fc147e024221a5425fa",
+    "src/jungle_nnue/engine/depth_match_verification.py": "5fef7bcdf20e5b0816038b9e1569af3c2d134ea4330f60168cd437a55d8aa638",
+    "src/jungle_nnue/engine/diagnostic.py": "b6187d8770923a35cb8097cd6c1034e4a9cb4638f90838f6811a001103b4e399",
+    "src/jungle_nnue/engine/evaluation.py": "987cdf5e2ee6222f86c4e0a9fb66909266a21b5557bce4922feaa7b17c487644",
+    "src/jungle_nnue/engine/export.py": "66db3b66f3231712592b12f104504531183f2bf51fce6af5b536a8d9287405f6",
+    "src/jungle_nnue/engine/game.py": "b4e34d075167578213f9947e50e7ee73de5bb6f4a17454143f1e011acdb4e29f",
+    "src/jungle_nnue/engine/reference_check.py": "ad58b7f6c3389a577171895bc67ab7efdb22901491576dc7c9a8290589f42d00",
+    "src/jungle_nnue/engine/rules.py": "b179ee76f99bd20749524ec0c9b9381ebdc22391505c7d2060804ded26ac27f3",
+    "src/jungle_nnue/engine/search.py": "6253f5c55a403a03333a2d365eef0af39dae7160aba17dcd845184ae8b08ec7b",
+    "src/jungle_nnue/engine/teacher.py": "6df2f3d9ea609b5d0a1302216bc1d4c8f48c6575cb7d5d9df197c4a9404a2410",
+    "src/jungle_nnue/engine/teacher_v2.py": "6514ba43b4bc68de788bca3d1a5dc933e4ef351961c6c627ef443fc2488185ed",
+    "src/jungle_nnue/engine/teacher_verification.py": "c4d05cfc1342e6049d35d0e2dacdcd1c550a5a828596c9c118451b2a99663d3c",
+    "src/jungle_nnue/engine/verification.py": "f4e57f0f89f5834ac54542c73838b6acbe2c4999fde2642e655f393071c7f602",
+    "src/jungle_nnue/features.py": "275e2e97a961d0ec1183c4af641ef06850a2970ddec4e33ee2a1874fba5cf633",
+    "src/jungle_nnue/holdout.py": "c6ac9a2e18cc623b2c58344f94c25b7f490eb01de68d2428adfa12db0c8f6ad2",
+    "src/jungle_nnue/incremental_comparison.py": "0f675ea90bbb21d5f6706c765def3340401c3d75d287d2860d42fa971f0b3cf5",
+    "src/jungle_nnue/inference.py": "85519c6c8e205601640dad5e07cf6865a52a3affd046c5971632e925adedf04f",
+    "src/jungle_nnue/leaf_teacher_check.py": "e5150d96431cf060de69b0dea85e0d7261890aa8f94466755ac7c4a5e3e5ac38",
+    "src/jungle_nnue/leaf_transfer_analysis.py": "a0f806da7c9ff0f5776248be2581dff13b6ce8a15a51389689e93d143da256e4",
+    "src/jungle_nnue/leaf_transfer_confirmation.py": "9b7236106c50060839fe71f255ae9ac7dd6947a1f892f5b239b86132149567c7",
+    "src/jungle_nnue/leaf_transfer_matches.py": "aaa5b128c0d4d5801338d6dbb5bff6a48cbf57786cc59698149b89d3000aa7d4",
+    "src/jungle_nnue/leaf_transfer_preflight.py": "8bc3a6911a314176fa18587063f0a973768de6c87020ba2edaaa43daf59d4619",
+    "src/jungle_nnue/leaf_transfer_recovery.py": "a45f218b9c5ed54992d4f4511ca20b4e74c99c7f8db0a47289600bd5614cccf3",
+    "src/jungle_nnue/leaf_transfer_training.py": "c98c1624f2c6303cbbb4e4e1381f120c9d8060d4d00ca2b5407e4a69f4a443c0",
+    "src/jungle_nnue/method_transfer.py": "ae93f64cc856b59450c22941b742a4cf907de981ec1430ef6698755acce5e4dd",
+    "src/jungle_nnue/model.py": "fbc1c574a484d75eba9269104e7f3b3747feafa495a910d007c6ec7ac3e44c26",
+    "src/jungle_nnue/paired_evaluation.py": "65655b1c937f35e1a31583c6d49c97a1f6087cb2b4fc9ba9251a940400a35f34",
+    "src/jungle_nnue/paired_metrics.py": "57cc9fdb536084c0aa949723a6232c0cc3ec529d3845b7881add1a344b86afdc",
+    "src/jungle_nnue/paired_training.py": "3d89b2316cec7918b9a7e51c8c1235af7125e941d108e0a052f55954aa48abfc",
+    "src/jungle_nnue/piece_sharing.py": "399a38d46b2eaa21fd79b0c062886a6f7d6260ea80f221333732c08da39c5130",
+    "src/jungle_nnue/piece_sharing_study.py": "ed4859f230587f4ab70b22ea3eda0a46ce4f6cfecefe499f2ee93add1ab210f5",
+    "src/jungle_nnue/pikafish_features.py": "f655ea324e84c2203b677e54947fbd7a08bb855629cbeab5cfe90a0bf95b99b6",
+    "src/jungle_nnue/pikafish_holdout.py": "317c101844c12416981f8e9cdc6d05b9b6777a020708ffb8b2a6a9f86e7fce47",
+    "src/jungle_nnue/pikafish_inference.py": "d6ef272f53090e01023b5d327c93acaa7a498b98e8e4ff1500038991145016ef",
+    "src/jungle_nnue/pikafish_model.py": "1652caaadb244d9e4534696d85c3be1b38a4e9572325d052cb9fb2277bd1aff5",
+    "src/jungle_nnue/pikafish_training.py": "51c5437ec2db64edfb0e80ec653f77b2581cec8e66fd65638f92b082c92a486a",
+    "src/jungle_nnue/pikafish_transfer/__init__.py": "360abee4a41e7124fbb3b133d7dba03c9d3f5a8900be82aa292333242f906cad",
+    "src/jungle_nnue/pikafish_transfer/export.py": "39db376bef2fcb7092374779d3f34855508f48df92fd609a928a87d0c8026f54",
+    "src/jungle_nnue/pikafish_transfer/features.py": "8200c763cf54a17fefced86626a8257958e1a70b9fafecbf3628506a0ec397a3",
+    "src/jungle_nnue/pikafish_transfer/geometry.py": "35527e9f4d2fca9181a744c26758b7359ba49a3c8fe6a6a48476aad6ec7d0f26",
+    "src/jungle_nnue/pikafish_transfer/inference.py": "72aa5d9afd5e0ba2a19b2d1d8a4eb402db9535e928ef6fb66381ed01230e94e8",
+    "src/jungle_nnue/pikafish_transfer/model.py": "32753da042b655235c3fab29dbd2327e717d8cb28649d0c69e26a4c89f9a49c4",
+    "src/jungle_nnue/pikafish_transfer/vocabulary.py": "571f97051885e0c0071d43490ea2d8be2872256640081030c1aa67e8a602f27b",
+    "src/jungle_nnue/restart_matches.py": "91b3531e47e51a8c36b839e59da612c1f3caa19cd50341d5ac3ec2904ee82765",
+    "src/jungle_nnue/restart_training.py": "3e801c6ae9e2b89aae16033153c661d08ded31fff8c93abd116a1ab0f2126812",
+    "src/jungle_nnue/scale_preflight.py": "2d00c3c1fd291eb50d81d10f05c4d3e6fa365e8600361f5fb0352402bb59cd0e",
+    "src/jungle_nnue/scale_training.py": "e24d3db7d45bc373f3464f22ba21bc189311aefad4784a6a09b4b71457313d57",
+    "src/jungle_nnue/screening.py": "e6691508598217e6f91b95cf98c2c191cb5d90c2a3bc3b838061c8c800ce824c",
+    "src/jungle_nnue/signal_diagnostics.py": "e813fa1edc005d29d051c8eee5a7df3d9b6b3b3d5d993bf3066f7e0efa3779ff",
+    "src/jungle_nnue/signal_training.py": "c0aed868b9065ee9d35f83b97105a9520834ff9e429d13e9feefe3a1493775c4",
+    "src/jungle_nnue/stability_diagnostics.py": "bd70fb41b7fed81b9978922adf6a346dcd3f4e4e0a9394ce2b469230693aeac6",
+    "src/jungle_nnue/stability_inference.py": "24390795db1577e6c76ed437907f13dfaa8085b0e44eb7366d0f1d5b2da126a1",
+    "src/jungle_nnue/stability_model.py": "a26154fd89a70781f5431ceae9017b51c3a7f14557b041eadf62aea3880653cd",
+    "src/jungle_nnue/stability_spec.py": "4ef721f1dcdc33a0114032f9d563074db770fbfefa359453630fe7019347ee7e",
+    "src/jungle_nnue/stability_training.py": "1c93db28a34b2553c7157b3dc3a7abcd4008c4f4c9d7fef23219116a6677ed76",
+    "src/jungle_nnue/standard_confirmation.py": "e14213499e0fa085d270641732af6996af0658528026732074f4668480f496a1",
+    "src/jungle_nnue/standard_confirmation_recovery.py": "b0faac9e3347c879667554b23ebf08649249dd2d62a65fa9f8dd30c90abe3f31",
+    "src/jungle_nnue/standard_evaluation.py": "5d9be2cf37bd47b7b75a23f479eb41471698ff5ec413b3bb9f41ef5e6c7c50d9",
+    "src/jungle_nnue/standard_matches.py": "06041aefb4badf29bae4d72bd8cd2b79b4570e40448910f5d0ab6a8ffeb2f6d9",
+    "src/jungle_nnue/standard_training.py": "c066e71566dc5c7d8622449b15395f34ae69017551cb412ba80a0431048ff176",
+    "src/jungle_nnue/standard_training_verification.py": "9b561bc891ea197e511e7f24868527b161a01e7588df5cb76ae5cbb10aab11fe",
+    "src/jungle_nnue/supervision_training.py": "8c1e555df370eefb6ab21165301e852284483847d93092172ecb3f7bab34d481",
+    "src/jungle_nnue/training.py": "fdfb6c1135f5360c010c27969a38ab1ecbf04ae4976f1c5951c3a18159effaf6",
+    "src/jungle_nnue/transfer_analysis.py": "b53e65e9cfce7bfcaab563c4d9c5ff000eaaaef1c5a6aad5e77283a60c2221a0",
+    "src/jungle_nnue/transfer_depth_plan.py": "0f8ab08c48fcc2ab31c20bf5cc8e28607855e1612854c1213f490fc88086507f",
+    "src/jungle_nnue/transfer_domains.py": "3d8a1c807d5623846345ad1c8447eeb0fa93263499a4fb941b3fed4fd8b1ae26",
+    "src/jungle_nnue/transfer_evaluation.py": "6f825731577a0836984eee8862c6182899daa63dd511f584adb62e3d12af4eb9",
+    "src/jungle_nnue/transfer_plan.py": "59cd06d92e6084a5655c718e1246fc8ca20aa572badf4a70537e8cb2de2ed060"
+  },
+  "schema": "jungle-capacity-restart-matches-v1",
+  "games": [
+    {
+      "id": "pair0-opening0-swap0",
+      "pair": [
+        "F1-H64-R10",
+        "handcrafted"
+      ],
+      "opening_index": 0,
+      "swap": 0,
+      "black": "F1-H64-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 49141,
+      "seconds": 1.4020268361782655,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 267,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair0-opening0-swap0.json",
+      "sha256": "0a65ab55045d37ec92b8b14d2bb6da2fc517355641c8809109ecf5ccfcd2ed68"
+    },
+    {
+      "id": "pair0-opening0-swap1",
+      "pair": [
+        "F1-H64-R10",
+        "handcrafted"
+      ],
+      "opening_index": 0,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "F1-H64-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 321,
+      "nodes": 19128,
+      "seconds": 0.43822388077387586,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 321
+      },
+      "board_side_repeats": 194,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair0-opening0-swap1.json",
+      "sha256": "13e8a4450220709626cdb4051ba48c9c042d888ff4e613a5dedb1a1c801ea28f"
+    },
+    {
+      "id": "pair0-opening1-swap0",
+      "pair": [
+        "F1-H64-R10",
+        "handcrafted"
+      ],
+      "opening_index": 1,
+      "swap": 0,
+      "black": "F1-H64-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 37945,
+      "seconds": 1.089428490435239,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 278,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair0-opening1-swap0.json",
+      "sha256": "93f553de3f171ce35fad65a74b9b5ed1e31227d1147d5882bab9b4394be0f2d1"
+    },
+    {
+      "id": "pair0-opening1-swap1",
+      "pair": [
+        "F1-H64-R10",
+        "handcrafted"
+      ],
+      "opening_index": 1,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "F1-H64-R10",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 156,
+      "nodes": 19795,
+      "seconds": 0.6152551359846257,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 155,
+        "1": 1
+      },
+      "board_side_repeats": 71,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair0-opening1-swap1.json",
+      "sha256": "926ea0286c04c4f20c9df1de3391c94e7fa06aafb9156c36ca6e86295623a756"
+    },
+    {
+      "id": "pair0-opening2-swap0",
+      "pair": [
+        "F1-H64-R10",
+        "handcrafted"
+      ],
+      "opening_index": 2,
+      "swap": 0,
+      "black": "F1-H64-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 290,
+      "nodes": 25237,
+      "seconds": 0.6597662013373338,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 290
+      },
+      "board_side_repeats": 182,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair0-opening2-swap0.json",
+      "sha256": "1abed82fbcda19a71d737d7695a5aa3cf8f6eb345a4d18d1a8d30140078b5e38"
+    },
+    {
+      "id": "pair0-opening2-swap1",
+      "pair": [
+        "F1-H64-R10",
+        "handcrafted"
+      ],
+      "opening_index": 2,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "F1-H64-R10",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 31,
+      "nodes": 2905,
+      "seconds": 0.08285608078585938,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 30,
+        "1": 1
+      },
+      "board_side_repeats": 0,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair0-opening2-swap1.json",
+      "sha256": "aaba53d88c1e22755663ccdbaee0eab07d7acb9ac23e5ccc7749ba1c2120fad9"
+    },
+    {
+      "id": "pair0-opening3-swap0",
+      "pair": [
+        "F1-H64-R10",
+        "handcrafted"
+      ],
+      "opening_index": 3,
+      "swap": 0,
+      "black": "F1-H64-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 41617,
+      "seconds": 1.1688562430790626,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 284,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair0-opening3-swap0.json",
+      "sha256": "a525816742153adb377c296aeb0defb10d4a691f90d3f39acee267b17b5f09b8"
+    },
+    {
+      "id": "pair0-opening3-swap1",
+      "pair": [
+        "F1-H64-R10",
+        "handcrafted"
+      ],
+      "opening_index": 3,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "F1-H64-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 29992,
+      "seconds": 0.7547950777225196,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 250,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair0-opening3-swap1.json",
+      "sha256": "b3c81e70075eb1889ed5fdca4c29ee52ca8cd8a3246b7d5b3889de883219c074"
+    },
+    {
+      "id": "pair0-opening4-swap0",
+      "pair": [
+        "F1-H64-R10",
+        "handcrafted"
+      ],
+      "opening_index": 4,
+      "swap": 0,
+      "black": "F1-H64-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 201,
+      "nodes": 26684,
+      "seconds": 0.8341323271160945,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 201
+      },
+      "board_side_repeats": 130,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair0-opening4-swap0.json",
+      "sha256": "cd1051b94279e411d7a879b5f24dcfc557ebb747faecffbd54dd6387e751731c"
+    },
+    {
+      "id": "pair0-opening4-swap1",
+      "pair": [
+        "F1-H64-R10",
+        "handcrafted"
+      ],
+      "opening_index": 4,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "F1-H64-R10",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 35,
+      "nodes": 4623,
+      "seconds": 0.1442031709011644,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 34,
+        "1": 1
+      },
+      "board_side_repeats": 0,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair0-opening4-swap1.json",
+      "sha256": "3638af9d58a6b871e21b0625222fc0892171c222ed9d194da16771e1e9bc30cd"
+    },
+    {
+      "id": "pair0-opening5-swap0",
+      "pair": [
+        "F1-H64-R10",
+        "handcrafted"
+      ],
+      "opening_index": 5,
+      "swap": 0,
+      "black": "F1-H64-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 35506,
+      "seconds": 1.020631710474845,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 250,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair0-opening5-swap0.json",
+      "sha256": "3cc6a0816da99df92bc5ef2fdad2cc3bb6c45285a8c502391e192269ee984f9a"
+    },
+    {
+      "id": "pair0-opening5-swap1",
+      "pair": [
+        "F1-H64-R10",
+        "handcrafted"
+      ],
+      "opening_index": 5,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "F1-H64-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 40389,
+      "seconds": 1.105776785989292,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 300,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair0-opening5-swap1.json",
+      "sha256": "5693a140103690bc7474f468e9f461bffdd1e7bc07fbb6151681a5578c2a2669"
+    },
+    {
+      "id": "pair0-opening6-swap0",
+      "pair": [
+        "F1-H64-R10",
+        "handcrafted"
+      ],
+      "opening_index": 6,
+      "swap": 0,
+      "black": "F1-H64-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 86,
+      "nodes": 10599,
+      "seconds": 0.3190475369337946,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 85,
+        "1": 1
+      },
+      "board_side_repeats": 0,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair0-opening6-swap0.json",
+      "sha256": "ef3be9cceab19934993617db41cf005ada858b63941c129d6fb07b35f058c7b1"
+    },
+    {
+      "id": "pair0-opening6-swap1",
+      "pair": [
+        "F1-H64-R10",
+        "handcrafted"
+      ],
+      "opening_index": 6,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "F1-H64-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 317,
+      "nodes": 33344,
+      "seconds": 0.9831857365206815,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 317
+      },
+      "board_side_repeats": 231,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair0-opening6-swap1.json",
+      "sha256": "20262597fc7c67dcd3c35ac6989e25511db07631d6062a2936e7bfd26e1bb7ac"
+    },
+    {
+      "id": "pair0-opening7-swap0",
+      "pair": [
+        "F1-H64-R10",
+        "handcrafted"
+      ],
+      "opening_index": 7,
+      "swap": 0,
+      "black": "F1-H64-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 18253,
+      "seconds": 0.5347194616333582,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 184
+      },
+      "board_side_repeats": 114,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair0-opening7-swap0.json",
+      "sha256": "ad3f771093497c153000fe1eeb0d1f947c072610370b529830583d579dfba8c9"
+    },
+    {
+      "id": "pair0-opening7-swap1",
+      "pair": [
+        "F1-H64-R10",
+        "handcrafted"
+      ],
+      "opening_index": 7,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "F1-H64-R10",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 64,
+      "nodes": 6884,
+      "seconds": 0.21208950388245285,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 63,
+        "1": 1
+      },
+      "board_side_repeats": 1,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair0-opening7-swap1.json",
+      "sha256": "a73d29e946b2fe784c8ccf3c79ece867d975a10c9a67744d13b6c0cba9b08cb7"
+    },
+    {
+      "id": "pair1-opening0-swap0",
+      "pair": [
+        "F1-H512-R10",
+        "handcrafted"
+      ],
+      "opening_index": 0,
+      "swap": 0,
+      "black": "F1-H512-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 67,
+      "nodes": 7261,
+      "seconds": 0.22689183172769845,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 66,
+        "1": 1
+      },
+      "board_side_repeats": 0,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair1-opening0-swap0.json",
+      "sha256": "a88851fc1ba5d71892b0af989bb78a2b51b889fdfa93c7de9763b048ab55d325"
+    },
+    {
+      "id": "pair1-opening0-swap1",
+      "pair": [
+        "F1-H512-R10",
+        "handcrafted"
+      ],
+      "opening_index": 0,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "F1-H512-R10",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 97,
+      "nodes": 9822,
+      "seconds": 0.30999295983929187,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 96,
+        "1": 1
+      },
+      "board_side_repeats": 0,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair1-opening0-swap1.json",
+      "sha256": "d5c3948fd8ca418683759af39974671e69eff19710b92ef075e201b25be211bf"
+    },
+    {
+      "id": "pair1-opening1-swap0",
+      "pair": [
+        "F1-H512-R10",
+        "handcrafted"
+      ],
+      "opening_index": 1,
+      "swap": 0,
+      "black": "F1-H512-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 20293,
+      "seconds": 0.6992722983122803,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 184
+      },
+      "board_side_repeats": 129,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair1-opening1-swap0.json",
+      "sha256": "23f8c2d5ce5bf8a574d01569022ba2025b588599d4bf7ff2e09b1464c1a8db6a"
+    },
+    {
+      "id": "pair1-opening1-swap1",
+      "pair": [
+        "F1-H512-R10",
+        "handcrafted"
+      ],
+      "opening_index": 1,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "F1-H512-R10",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 16,
+      "nodes": 1948,
+      "seconds": 0.06675220606848598,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 15,
+        "1": 1
+      },
+      "board_side_repeats": 0,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair1-opening1-swap1.json",
+      "sha256": "9e6e6c893aa559a09fe99f11ddb448427575e2491d6adb7d5523d74efbced40b"
+    },
+    {
+      "id": "pair1-opening2-swap0",
+      "pair": [
+        "F1-H512-R10",
+        "handcrafted"
+      ],
+      "opening_index": 2,
+      "swap": 0,
+      "black": "F1-H512-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 34423,
+      "seconds": 1.0093196994275786,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 297,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair1-opening2-swap0.json",
+      "sha256": "00a7ef73955c6e94c6a218a9aa6ba8f319b8adb366db6c46029caa2a1cf61eb5"
+    },
+    {
+      "id": "pair1-opening2-swap1",
+      "pair": [
+        "F1-H512-R10",
+        "handcrafted"
+      ],
+      "opening_index": 2,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "F1-H512-R10",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 285,
+      "nodes": 27231,
+      "seconds": 0.8319078366621397,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 284,
+        "1": 1
+      },
+      "board_side_repeats": 139,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair1-opening2-swap1.json",
+      "sha256": "eb248131addf48c62e6bb06a9ff5b14305684b4cb57cba1fcf0ffa8034d70503"
+    },
+    {
+      "id": "pair1-opening3-swap0",
+      "pair": [
+        "F1-H512-R10",
+        "handcrafted"
+      ],
+      "opening_index": 3,
+      "swap": 0,
+      "black": "F1-H512-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 49,
+      "nodes": 5946,
+      "seconds": 0.19933387386845425,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 48,
+        "1": 1
+      },
+      "board_side_repeats": 0,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair1-opening3-swap0.json",
+      "sha256": "9d400f43f588982f90bd4e487c5082b01f2b88931da2d18391c706ccbab9781f"
+    },
+    {
+      "id": "pair1-opening3-swap1",
+      "pair": [
+        "F1-H512-R10",
+        "handcrafted"
+      ],
+      "opening_index": 3,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "F1-H512-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 27722,
+      "seconds": 0.769074801413808,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 285,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair1-opening3-swap1.json",
+      "sha256": "c1919e1e534455477ef208679a205d63eff9661b893e4c5835d276413f41c2ad"
+    },
+    {
+      "id": "pair1-opening4-swap0",
+      "pair": [
+        "F1-H512-R10",
+        "handcrafted"
+      ],
+      "opening_index": 4,
+      "swap": 0,
+      "black": "F1-H512-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 201,
+      "nodes": 22995,
+      "seconds": 0.7902077586040832,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 201
+      },
+      "board_side_repeats": 126,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair1-opening4-swap0.json",
+      "sha256": "679e3f7fdc77c2991ed95b30e9a61d4c294ad838b83400b5374fd70b336670ff"
+    },
+    {
+      "id": "pair1-opening4-swap1",
+      "pair": [
+        "F1-H512-R10",
+        "handcrafted"
+      ],
+      "opening_index": 4,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "F1-H512-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 231,
+      "nodes": 17233,
+      "seconds": 0.5013957896153443,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 231
+      },
+      "board_side_repeats": 145,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair1-opening4-swap1.json",
+      "sha256": "561eef03e58a6c6b5356d8481daa74bf149f87cc390122a2adba45d48c6bbca4"
+    },
+    {
+      "id": "pair1-opening5-swap0",
+      "pair": [
+        "F1-H512-R10",
+        "handcrafted"
+      ],
+      "opening_index": 5,
+      "swap": 0,
+      "black": "F1-H512-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 183,
+      "nodes": 26293,
+      "seconds": 0.907056663709227,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 182,
+        "1": 1
+      },
+      "board_side_repeats": 97,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair1-opening5-swap0.json",
+      "sha256": "3e20ee5b2cf608e3c04b95018d7be619256678ccb599cc8c0b64fb40a4dd41f4"
+    },
+    {
+      "id": "pair1-opening5-swap1",
+      "pair": [
+        "F1-H512-R10",
+        "handcrafted"
+      ],
+      "opening_index": 5,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "F1-H512-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 21286,
+      "seconds": 0.7028676673653536,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 184
+      },
+      "board_side_repeats": 85,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair1-opening5-swap1.json",
+      "sha256": "5ab3eb79dc03bb6f1de679f53eb2d54f2570fc19d4e0fb6430d45deac1e305b8"
+    },
+    {
+      "id": "pair1-opening6-swap0",
+      "pair": [
+        "F1-H512-R10",
+        "handcrafted"
+      ],
+      "opening_index": 6,
+      "swap": 0,
+      "black": "F1-H512-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 266,
+      "nodes": 26787,
+      "seconds": 0.8397440736880526,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 266
+      },
+      "board_side_repeats": 179,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair1-opening6-swap0.json",
+      "sha256": "d5cfc07eef53a7213249d26186c9e76bc1420a3b59f521a32a37b6c739cec3a4"
+    },
+    {
+      "id": "pair1-opening6-swap1",
+      "pair": [
+        "F1-H512-R10",
+        "handcrafted"
+      ],
+      "opening_index": 6,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "F1-H512-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 283,
+      "nodes": 25973,
+      "seconds": 0.7896243669092655,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 283
+      },
+      "board_side_repeats": 178,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair1-opening6-swap1.json",
+      "sha256": "9f8a3eb6bd8369af54dcebc68318566737e164e303a3a83fb3bbba58035a83b8"
+    },
+    {
+      "id": "pair1-opening7-swap0",
+      "pair": [
+        "F1-H512-R10",
+        "handcrafted"
+      ],
+      "opening_index": 7,
+      "swap": 0,
+      "black": "F1-H512-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 257,
+      "nodes": 34643,
+      "seconds": 1.2099036690196954,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 257
+      },
+      "board_side_repeats": 171,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair1-opening7-swap0.json",
+      "sha256": "fefb2835cbd2f8c434379c364ea43fe615293393fcc6a06129701ef3f7b4261f"
+    },
+    {
+      "id": "pair1-opening7-swap1",
+      "pair": [
+        "F1-H512-R10",
+        "handcrafted"
+      ],
+      "opening_index": 7,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "F1-H512-R10",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "no_moves"
+      },
+      "turns": 105,
+      "nodes": 10241,
+      "seconds": 0.31469583738362417,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 104,
+        "1": 1
+      },
+      "board_side_repeats": 1,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair1-opening7-swap1.json",
+      "sha256": "9e65ebf31ce71942d86a026346676b64439c307d1c177be772b14fafacc7460f"
+    },
+    {
+      "id": "pair2-opening0-swap0",
+      "pair": [
+        "P-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 0,
+      "swap": 0,
+      "black": "P-H128-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 74,
+      "nodes": 10579,
+      "seconds": 0.7329576240153983,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 73,
+        "1": 1
+      },
+      "board_side_repeats": 0,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair2-opening0-swap0.json",
+      "sha256": "9d7cd2e894ffc97e620ebb8a29720fc853273ffbbd448a9386a6be3c8394fb4b"
+    },
+    {
+      "id": "pair2-opening0-swap1",
+      "pair": [
+        "P-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 0,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "P-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 85,
+      "nodes": 6870,
+      "seconds": 0.37188662093831226,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 84,
+        "1": 1
+      },
+      "board_side_repeats": 0,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair2-opening0-swap1.json",
+      "sha256": "64362e753e67c4e64ba467eb349c3c4874ddebd4722472a5d5c73017d433e54b"
+    },
+    {
+      "id": "pair2-opening1-swap0",
+      "pair": [
+        "P-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 1,
+      "swap": 0,
+      "black": "P-H128-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 78,
+      "nodes": 8217,
+      "seconds": 0.49332308099837974,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 77,
+        "1": 1
+      },
+      "board_side_repeats": 0,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair2-opening1-swap0.json",
+      "sha256": "633fcc008c59419e7bee44b5684b6540427749b6244754515c0d4affdba03788"
+    },
+    {
+      "id": "pair2-opening1-swap1",
+      "pair": [
+        "P-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 1,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "P-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 287,
+      "nodes": 22993,
+      "seconds": 1.1906193254399113,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 287
+      },
+      "board_side_repeats": 185,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair2-opening1-swap1.json",
+      "sha256": "73ffb03c2ffa829fed4e9a02649440b5f719440a85d25f0cf4c71705fe53b28a"
+    },
+    {
+      "id": "pair2-opening2-swap0",
+      "pair": [
+        "P-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 2,
+      "swap": 0,
+      "black": "P-H128-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 260,
+      "nodes": 29065,
+      "seconds": 1.8307934520416893,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 260
+      },
+      "board_side_repeats": 177,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair2-opening2-swap0.json",
+      "sha256": "1ab30365a743455d8040d816c6c630b37b9b6cd3a769289f5418e12da19f5ccd"
+    },
+    {
+      "id": "pair2-opening2-swap1",
+      "pair": [
+        "P-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 2,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "P-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 378,
+      "nodes": 40347,
+      "seconds": 2.4128955804626457,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 377,
+        "1": 1
+      },
+      "board_side_repeats": 304,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair2-opening2-swap1.json",
+      "sha256": "b7a89523525c469986b79b6ecd5c6588bf69b96a88d9ecf3bf01d83b81f34692"
+    },
+    {
+      "id": "pair2-opening3-swap0",
+      "pair": [
+        "P-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 3,
+      "swap": 0,
+      "black": "P-H128-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 59,
+      "nodes": 8261,
+      "seconds": 0.5216851659934036,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 58,
+        "1": 1
+      },
+      "board_side_repeats": 0,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair2-opening3-swap0.json",
+      "sha256": "1a24d9db7e2734e9dccd914a99ef4d6de0198904cbe93606dfd0e136c5961c7b"
+    },
+    {
+      "id": "pair2-opening3-swap1",
+      "pair": [
+        "P-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 3,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "P-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 24,
+      "nodes": 3050,
+      "seconds": 0.1700862481375225,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 23,
+        "1": 1
+      },
+      "board_side_repeats": 0,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair2-opening3-swap1.json",
+      "sha256": "7f8a9d0aefa28bfb5e8a2fa1b25eb733be0ea0581279289bc1b1ac5321a4a3c0"
+    },
+    {
+      "id": "pair2-opening4-swap0",
+      "pair": [
+        "P-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 4,
+      "swap": 0,
+      "black": "P-H128-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 37,
+      "nodes": 3491,
+      "seconds": 0.20374875125708058,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 36,
+        "1": 1
+      },
+      "board_side_repeats": 0,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair2-opening4-swap0.json",
+      "sha256": "d6f13453e5b64745a8157371860229975212eda362dc586e73f70ec760f013f4"
+    },
+    {
+      "id": "pair2-opening4-swap1",
+      "pair": [
+        "P-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 4,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "P-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 180,
+      "nodes": 17016,
+      "seconds": 0.9175217024749145,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 179,
+        "1": 1
+      },
+      "board_side_repeats": 127,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair2-opening4-swap1.json",
+      "sha256": "c374866b65b3f216196d91510ba9530d16656833f4850377ec5a247bf1fced5f"
+    },
+    {
+      "id": "pair2-opening5-swap0",
+      "pair": [
+        "P-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 5,
+      "swap": 0,
+      "black": "P-H128-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 302,
+      "nodes": 36995,
+      "seconds": 2.4107152088545263,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 302
+      },
+      "board_side_repeats": 183,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair2-opening5-swap0.json",
+      "sha256": "d27270e8a8ac400ecfbfd46f1dbbe0120b72b672ed490edfc4a413301d208310"
+    },
+    {
+      "id": "pair2-opening5-swap1",
+      "pair": [
+        "P-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 5,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "P-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 114,
+      "nodes": 11879,
+      "seconds": 0.7259624172002077,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 113,
+        "1": 1
+      },
+      "board_side_repeats": 47,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair2-opening5-swap1.json",
+      "sha256": "35634057c5a6a1f84012e3be740b771cb2235bd527bedf24d151434b3cf73107"
+    },
+    {
+      "id": "pair2-opening6-swap0",
+      "pair": [
+        "P-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 6,
+      "swap": 0,
+      "black": "P-H128-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 59,
+      "nodes": 6429,
+      "seconds": 0.3983870820957236,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 58,
+        "1": 1
+      },
+      "board_side_repeats": 0,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair2-opening6-swap0.json",
+      "sha256": "efe8f125c45ec24099e44c4a9a78fdc6e946eb78b0a0301e0f57949a9539aa81"
+    },
+    {
+      "id": "pair2-opening6-swap1",
+      "pair": [
+        "P-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 6,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "P-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 239,
+      "nodes": 32684,
+      "seconds": 2.193658993986901,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 239
+      },
+      "board_side_repeats": 194,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair2-opening6-swap1.json",
+      "sha256": "55e820b20eaee3f5ba36ea1f77a76e8d65e0c7c02341c6545b60b9e494edc231"
+    },
+    {
+      "id": "pair2-opening7-swap0",
+      "pair": [
+        "P-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 7,
+      "swap": 0,
+      "black": "P-H128-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 288,
+      "nodes": 30558,
+      "seconds": 1.8209912838647142,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 288
+      },
+      "board_side_repeats": 194,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair2-opening7-swap0.json",
+      "sha256": "fd1ca0bc28278693e6a3b9e66e7274567bcff6625c343d07e7d5b21f5aaa5674"
+    },
+    {
+      "id": "pair2-opening7-swap1",
+      "pair": [
+        "P-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 7,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "P-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 24,
+      "nodes": 3165,
+      "seconds": 0.18228062591515481,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 23,
+        "1": 1
+      },
+      "board_side_repeats": 1,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair2-opening7-swap1.json",
+      "sha256": "02a46be648663e7e2158c54b1ce81ee91db43bc2e42719f36d92d53684151046"
+    },
+    {
+      "id": "pair3-opening0-swap0",
+      "pair": [
+        "PT-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 0,
+      "swap": 0,
+      "black": "PT-H128-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 264,
+      "nodes": 23126,
+      "seconds": 1.9718935425044037,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 264
+      },
+      "board_side_repeats": 175,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair3-opening0-swap0.json",
+      "sha256": "88b92ee9c16a17bd445aee6a0c91774306edcf1ac0c1e4c2d0fa4fff56d5e87c"
+    },
+    {
+      "id": "pair3-opening0-swap1",
+      "pair": [
+        "PT-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 0,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "PT-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 239,
+      "nodes": 18933,
+      "seconds": 1.4528112018597312,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 239
+      },
+      "board_side_repeats": 179,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair3-opening0-swap1.json",
+      "sha256": "fced4ab2eddf588f193e72c4c0cf045d5bca64d7ba8fe84d61ea6bae81a08691"
+    },
+    {
+      "id": "pair3-opening1-swap0",
+      "pair": [
+        "PT-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 1,
+      "swap": 0,
+      "black": "PT-H128-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 216,
+      "nodes": 16500,
+      "seconds": 1.4164546692045406,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 216
+      },
+      "board_side_repeats": 159,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair3-opening1-swap0.json",
+      "sha256": "d6bfd7533c76e0a521daf9944516275a2fceb6d840f64e090dc64d3e437dedb6"
+    },
+    {
+      "id": "pair3-opening1-swap1",
+      "pair": [
+        "PT-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 1,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "PT-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 246,
+      "nodes": 27126,
+      "seconds": 2.3940522499615327,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 246
+      },
+      "board_side_repeats": 167,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair3-opening1-swap1.json",
+      "sha256": "76752e4545348b693468f48907e6d85a5a17065acd2e9475e3ab7e1a5b6abb5e"
+    },
+    {
+      "id": "pair3-opening2-swap0",
+      "pair": [
+        "PT-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 2,
+      "swap": 0,
+      "black": "PT-H128-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 212,
+      "nodes": 15907,
+      "seconds": 1.238638958078809,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 212
+      },
+      "board_side_repeats": 139,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair3-opening2-swap0.json",
+      "sha256": "52ade2e82c98c9a45c83b556ad78e550f3998eb641c70e186923699a12ab47fd"
+    },
+    {
+      "id": "pair3-opening2-swap1",
+      "pair": [
+        "PT-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 2,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "PT-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 25545,
+      "seconds": 1.6683508783462457,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 276,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair3-opening2-swap1.json",
+      "sha256": "fcee98f89a57a214a2c50c2a894a7527583317cfd9f38642aa7b5e24fa3aea6c"
+    },
+    {
+      "id": "pair3-opening3-swap0",
+      "pair": [
+        "PT-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 3,
+      "swap": 0,
+      "black": "PT-H128-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 17899,
+      "seconds": 1.4838763730949722,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 184
+      },
+      "board_side_repeats": 152,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair3-opening3-swap0.json",
+      "sha256": "98be7bc28c7e5a0e383a43c9f0216d7e93c824b172098ea8bbf065b19b31da61"
+    },
+    {
+      "id": "pair3-opening3-swap1",
+      "pair": [
+        "PT-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 3,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "PT-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 57,
+      "nodes": 7261,
+      "seconds": 0.6912945419899188,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 56,
+        "1": 1
+      },
+      "board_side_repeats": 0,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair3-opening3-swap1.json",
+      "sha256": "f28d85e326e1100460fe522bc911ae1abf9710434b5fec6642533c0a6aed8e70"
+    },
+    {
+      "id": "pair3-opening4-swap0",
+      "pair": [
+        "PT-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 4,
+      "swap": 0,
+      "black": "PT-H128-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 270,
+      "nodes": 19969,
+      "seconds": 1.542834325984586,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 270
+      },
+      "board_side_repeats": 191,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair3-opening4-swap0.json",
+      "sha256": "6ada086ee08564d5cabac165b59b9042c96759484b0c8fb9bec12920017eaf33"
+    },
+    {
+      "id": "pair3-opening4-swap1",
+      "pair": [
+        "PT-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 4,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "PT-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 21,
+      "nodes": 1904,
+      "seconds": 0.15747062407899648,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 20,
+        "1": 1
+      },
+      "board_side_repeats": 0,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair3-opening4-swap1.json",
+      "sha256": "1ffc7fbcabd76656566e4208486b93bee31e3585e3f66f2393c59bcc45239ced"
+    },
+    {
+      "id": "pair3-opening5-swap0",
+      "pair": [
+        "PT-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 5,
+      "swap": 0,
+      "black": "PT-H128-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 232,
+      "nodes": 19448,
+      "seconds": 1.7533754963078536,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 232
+      },
+      "board_side_repeats": 151,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair3-opening5-swap0.json",
+      "sha256": "890dad9f349a1669a0cfc42cb202e39321d617ce9cc7e827a65312a9ca5774ff"
+    },
+    {
+      "id": "pair3-opening5-swap1",
+      "pair": [
+        "PT-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 5,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "PT-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 78,
+      "nodes": 8359,
+      "seconds": 0.6892421669908799,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 77,
+        "1": 1
+      },
+      "board_side_repeats": 0,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair3-opening5-swap1.json",
+      "sha256": "342557eb4f3a4236b2c2a8e5763f5b68cfdbb14de9bb873352daa641e81f4559"
+    },
+    {
+      "id": "pair3-opening6-swap0",
+      "pair": [
+        "PT-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 6,
+      "swap": 0,
+      "black": "PT-H128-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 28211,
+      "seconds": 1.9674813422607258,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 284,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair3-opening6-swap0.json",
+      "sha256": "13c6d0a370e5c539e92a49a86da27e1442a58333518934c42ef4a627a45dd2a5"
+    },
+    {
+      "id": "pair3-opening6-swap1",
+      "pair": [
+        "PT-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 6,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "PT-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 273,
+      "nodes": 20902,
+      "seconds": 1.5736760825384408,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 273
+      },
+      "board_side_repeats": 188,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair3-opening6-swap1.json",
+      "sha256": "4b1abfa9c0bb092c2a03af7524f617037c326f6fc249c277ec7791a61b08075c"
+    },
+    {
+      "id": "pair3-opening7-swap0",
+      "pair": [
+        "PT-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 7,
+      "swap": 0,
+      "black": "PT-H128-R10",
+      "white": "handcrafted",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 260,
+      "nodes": 23551,
+      "seconds": 2.2096338705159724,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 260
+      },
+      "board_side_repeats": 173,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair3-opening7-swap0.json",
+      "sha256": "8655f039bec1c5bf5fe46f82f780ab1501a52b6d5f1787a32f6a34da41dc093e"
+    },
+    {
+      "id": "pair3-opening7-swap1",
+      "pair": [
+        "PT-H128-R10",
+        "handcrafted"
+      ],
+      "opening_index": 7,
+      "swap": 1,
+      "black": "handcrafted",
+      "white": "PT-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 28141,
+      "seconds": 2.3757767906645313,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 278,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair3-opening7-swap1.json",
+      "sha256": "36aa7049ce7b45ae8dd298066d4a76460e8161401d1cc6cd7831f183d3c93352"
+    },
+    {
+      "id": "pair4-opening0-swap0",
+      "pair": [
+        "F1-H64-R10",
+        "F1-H64-N"
+      ],
+      "opening_index": 0,
+      "swap": 0,
+      "black": "F1-H64-R10",
+      "white": "F1-H64-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 49335,
+      "seconds": 1.709061868779827,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 309,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair4-opening0-swap0.json",
+      "sha256": "47e4de0ac7768f7b167c84857111a0b6133d82b7dfdc71a9c08b1ca1c98fd040"
+    },
+    {
+      "id": "pair4-opening0-swap1",
+      "pair": [
+        "F1-H64-R10",
+        "F1-H64-N"
+      ],
+      "opening_index": 0,
+      "swap": 1,
+      "black": "F1-H64-N",
+      "white": "F1-H64-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 51011,
+      "seconds": 1.8184672323986888,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 306,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair4-opening0-swap1.json",
+      "sha256": "e70de776accd1ffebe96c4fc6d89d68c166509285de79e2ed13c4704b2862f2d"
+    },
+    {
+      "id": "pair4-opening1-swap0",
+      "pair": [
+        "F1-H64-R10",
+        "F1-H64-N"
+      ],
+      "opening_index": 1,
+      "swap": 0,
+      "black": "F1-H64-R10",
+      "white": "F1-H64-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 51144,
+      "seconds": 1.7652072629425675,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 303,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair4-opening1-swap0.json",
+      "sha256": "9e5ec160addfeed7add7ad3d3caaaf5b3ec7a2f4aa91bf4702c70cec275207d9"
+    },
+    {
+      "id": "pair4-opening1-swap1",
+      "pair": [
+        "F1-H64-R10",
+        "F1-H64-N"
+      ],
+      "opening_index": 1,
+      "swap": 1,
+      "black": "F1-H64-N",
+      "white": "F1-H64-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 48063,
+      "seconds": 1.6794669691007584,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 308,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair4-opening1-swap1.json",
+      "sha256": "71c327ac4760f66056c1642953b4b9d940d1286092d2e18285c3805babdd96c0"
+    },
+    {
+      "id": "pair4-opening2-swap0",
+      "pair": [
+        "F1-H64-R10",
+        "F1-H64-N"
+      ],
+      "opening_index": 2,
+      "swap": 0,
+      "black": "F1-H64-R10",
+      "white": "F1-H64-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 218,
+      "nodes": 32658,
+      "seconds": 1.1531385070993565,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 218
+      },
+      "board_side_repeats": 170,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair4-opening2-swap0.json",
+      "sha256": "63fd3d56aa42b867c8a10ab7670cfb93de3cb826ca1d5afd556eeaeeff61e6db"
+    },
+    {
+      "id": "pair4-opening2-swap1",
+      "pair": [
+        "F1-H64-R10",
+        "F1-H64-N"
+      ],
+      "opening_index": 2,
+      "swap": 1,
+      "black": "F1-H64-N",
+      "white": "F1-H64-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 324,
+      "nodes": 36861,
+      "seconds": 1.2538430446293205,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 324
+      },
+      "board_side_repeats": 284,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair4-opening2-swap1.json",
+      "sha256": "300fa79431b49fe710355e2539af9d74080083e6b909a4a1054c634c45786674"
+    },
+    {
+      "id": "pair4-opening3-swap0",
+      "pair": [
+        "F1-H64-R10",
+        "F1-H64-N"
+      ],
+      "opening_index": 3,
+      "swap": 0,
+      "black": "F1-H64-R10",
+      "white": "F1-H64-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 69089,
+      "seconds": 2.5203418016899377,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 280,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair4-opening3-swap0.json",
+      "sha256": "88a0a921e1a781342bd6b69a9862c2e83e6802ae1a959dbefdf08d2280bc0de8"
+    },
+    {
+      "id": "pair4-opening3-swap1",
+      "pair": [
+        "F1-H64-R10",
+        "F1-H64-N"
+      ],
+      "opening_index": 3,
+      "swap": 1,
+      "black": "F1-H64-N",
+      "white": "F1-H64-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 31562,
+      "seconds": 1.1510234648594633,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 184
+      },
+      "board_side_repeats": 120,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair4-opening3-swap1.json",
+      "sha256": "51385b99159a5a088134b7b7c6ece7c54bfbbd0a063ac2e3dbb0000eaae9b11c"
+    },
+    {
+      "id": "pair4-opening4-swap0",
+      "pair": [
+        "F1-H64-R10",
+        "F1-H64-N"
+      ],
+      "opening_index": 4,
+      "swap": 0,
+      "black": "F1-H64-R10",
+      "white": "F1-H64-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 201,
+      "nodes": 31534,
+      "seconds": 1.0835562457796186,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 201
+      },
+      "board_side_repeats": 173,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair4-opening4-swap0.json",
+      "sha256": "2223a0269486df17aeb35599043fe750a6a1e0508961e297ce85cb799ea1808e"
+    },
+    {
+      "id": "pair4-opening4-swap1",
+      "pair": [
+        "F1-H64-R10",
+        "F1-H64-N"
+      ],
+      "opening_index": 4,
+      "swap": 1,
+      "black": "F1-H64-N",
+      "white": "F1-H64-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 43468,
+      "seconds": 1.4023992330767214,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 337,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair4-opening4-swap1.json",
+      "sha256": "6a088ab246100ac3bd00043ecbb4e60210389cdc270bb2f9ac703272b79289ec"
+    },
+    {
+      "id": "pair4-opening5-swap0",
+      "pair": [
+        "F1-H64-R10",
+        "F1-H64-N"
+      ],
+      "opening_index": 5,
+      "swap": 0,
+      "black": "F1-H64-R10",
+      "white": "F1-H64-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 79615,
+      "seconds": 2.9218614301644266,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 241,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair4-opening5-swap0.json",
+      "sha256": "97ac9c5e5ed857810ad4476c0fcd12107021fee3f6860f57612e38f393f4307f"
+    },
+    {
+      "id": "pair4-opening5-swap1",
+      "pair": [
+        "F1-H64-R10",
+        "F1-H64-N"
+      ],
+      "opening_index": 5,
+      "swap": 1,
+      "black": "F1-H64-N",
+      "white": "F1-H64-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 206,
+      "nodes": 27146,
+      "seconds": 0.9542467557475902,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 206
+      },
+      "board_side_repeats": 145,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair4-opening5-swap1.json",
+      "sha256": "809777e7fbfd49fca7e6cc27886034e192df662dab9866de91e98c88068372be"
+    },
+    {
+      "id": "pair4-opening6-swap0",
+      "pair": [
+        "F1-H64-R10",
+        "F1-H64-N"
+      ],
+      "opening_index": 6,
+      "swap": 0,
+      "black": "F1-H64-R10",
+      "white": "F1-H64-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 58444,
+      "seconds": 2.075795572134666,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 311,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair4-opening6-swap0.json",
+      "sha256": "f4d56384e0d39245ef8e119fef051d80ed67437e60f76604bce3af0b727d2116"
+    },
+    {
+      "id": "pair4-opening6-swap1",
+      "pair": [
+        "F1-H64-R10",
+        "F1-H64-N"
+      ],
+      "opening_index": 6,
+      "swap": 1,
+      "black": "F1-H64-N",
+      "white": "F1-H64-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 222,
+      "nodes": 28487,
+      "seconds": 0.9698563382844441,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 222
+      },
+      "board_side_repeats": 170,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair4-opening6-swap1.json",
+      "sha256": "31eca83389142ceaab93a92791ba82ab960e2835862c784bfcf321182cb28ac4"
+    },
+    {
+      "id": "pair4-opening7-swap0",
+      "pair": [
+        "F1-H64-R10",
+        "F1-H64-N"
+      ],
+      "opening_index": 7,
+      "swap": 0,
+      "black": "F1-H64-R10",
+      "white": "F1-H64-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 26755,
+      "seconds": 0.9505240360158496,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 184
+      },
+      "board_side_repeats": 125,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair4-opening7-swap0.json",
+      "sha256": "b63b23ca842fda9267aca6bb44d11ccaf24ef345b564a949f8bb3c41d02fe7fe"
+    },
+    {
+      "id": "pair4-opening7-swap1",
+      "pair": [
+        "F1-H64-R10",
+        "F1-H64-N"
+      ],
+      "opening_index": 7,
+      "swap": 1,
+      "black": "F1-H64-N",
+      "white": "F1-H64-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 32918,
+      "seconds": 1.2048580796690658,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 184
+      },
+      "board_side_repeats": 136,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair4-opening7-swap1.json",
+      "sha256": "90f73466cd9050f558feda0fe8834a18fc03b6beb41f3735ca531f93e3b9cc12"
+    },
+    {
+      "id": "pair5-opening0-swap0",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H512-N"
+      ],
+      "opening_index": 0,
+      "swap": 0,
+      "black": "F1-H512-R10",
+      "white": "F1-H512-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 28669,
+      "seconds": 1.1948504679603502,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 184
+      },
+      "board_side_repeats": 147,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair5-opening0-swap0.json",
+      "sha256": "71ae644950bcf499155be1f7ba335b88aff60b3950cabd06e668a1eaa8de932f"
+    },
+    {
+      "id": "pair5-opening0-swap1",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H512-N"
+      ],
+      "opening_index": 0,
+      "swap": 1,
+      "black": "F1-H512-N",
+      "white": "F1-H512-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 25272,
+      "seconds": 1.0374036811990663,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 184
+      },
+      "board_side_repeats": 138,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair5-opening0-swap1.json",
+      "sha256": "2f183989704ea95e9916f05e295a009e5b6495c87a3808782155215405424abb"
+    },
+    {
+      "id": "pair5-opening1-swap0",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H512-N"
+      ],
+      "opening_index": 1,
+      "swap": 0,
+      "black": "F1-H512-R10",
+      "white": "F1-H512-N",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 334,
+      "nodes": 68065,
+      "seconds": 2.7241313743870705,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 333,
+        "1": 1
+      },
+      "board_side_repeats": 272,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair5-opening1-swap0.json",
+      "sha256": "ce3e180dd2d9344b32c9f9fe422b469ac6910610cd32d0b173a9f9320b2d86ca"
+    },
+    {
+      "id": "pair5-opening1-swap1",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H512-N"
+      ],
+      "opening_index": 1,
+      "swap": 1,
+      "black": "F1-H512-N",
+      "white": "F1-H512-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 206,
+      "nodes": 31186,
+      "seconds": 1.243896675761789,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 206
+      },
+      "board_side_repeats": 162,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair5-opening1-swap1.json",
+      "sha256": "9498540ae3ac8f962f9287aa35e438ce3e55fa214f7277e4bfa409217c075885"
+    },
+    {
+      "id": "pair5-opening2-swap0",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H512-N"
+      ],
+      "opening_index": 2,
+      "swap": 0,
+      "black": "F1-H512-R10",
+      "white": "F1-H512-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 59837,
+      "seconds": 2.4668662074254826,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 305,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair5-opening2-swap0.json",
+      "sha256": "747f8427a1e95fcabe586551ba9f46ff1af394bd56665843710c60adbcbfe95a"
+    },
+    {
+      "id": "pair5-opening2-swap1",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H512-N"
+      ],
+      "opening_index": 2,
+      "swap": 1,
+      "black": "F1-H512-N",
+      "white": "F1-H512-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 370,
+      "nodes": 51637,
+      "seconds": 2.1396089602494612,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 370
+      },
+      "board_side_repeats": 304,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair5-opening2-swap1.json",
+      "sha256": "f9f7a558471d113f12955d442d05396d3cf3541b662dcbbf9d1890123288109c"
+    },
+    {
+      "id": "pair5-opening3-swap0",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H512-N"
+      ],
+      "opening_index": 3,
+      "swap": 0,
+      "black": "F1-H512-R10",
+      "white": "F1-H512-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 54087,
+      "seconds": 2.200078255380504,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 299,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair5-opening3-swap0.json",
+      "sha256": "ecb9268f5714f85fe079dbbf5d60b19cb9f013d1393fd18b709a6e074591b60e"
+    },
+    {
+      "id": "pair5-opening3-swap1",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H512-N"
+      ],
+      "opening_index": 3,
+      "swap": 1,
+      "black": "F1-H512-N",
+      "white": "F1-H512-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 31843,
+      "seconds": 1.3254807541379705,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 184
+      },
+      "board_side_repeats": 128,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair5-opening3-swap1.json",
+      "sha256": "0a58caa338014348401a7bf617685c026de420913825616a8522db9fb96b8cb2"
+    },
+    {
+      "id": "pair5-opening4-swap0",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H512-N"
+      ],
+      "opening_index": 4,
+      "swap": 0,
+      "black": "F1-H512-R10",
+      "white": "F1-H512-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 201,
+      "nodes": 32438,
+      "seconds": 1.336007910198532,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 201
+      },
+      "board_side_repeats": 134,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair5-opening4-swap0.json",
+      "sha256": "86b8a28c34f47876712dbb624f7ef3a87d8758449e79fb195ac09a8c52bd7a6c"
+    },
+    {
+      "id": "pair5-opening4-swap1",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H512-N"
+      ],
+      "opening_index": 4,
+      "swap": 1,
+      "black": "F1-H512-N",
+      "white": "F1-H512-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 201,
+      "nodes": 25088,
+      "seconds": 1.0027546643395908,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 201
+      },
+      "board_side_repeats": 168,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair5-opening4-swap1.json",
+      "sha256": "d2d838582caa82eeb24ea2a13cb9610751bf6a5c4115252152b3828dc1022cb0"
+    },
+    {
+      "id": "pair5-opening5-swap0",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H512-N"
+      ],
+      "opening_index": 5,
+      "swap": 0,
+      "black": "F1-H512-R10",
+      "white": "F1-H512-N",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 181,
+      "nodes": 23538,
+      "seconds": 0.9622267893282697,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 180,
+        "1": 1
+      },
+      "board_side_repeats": 129,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair5-opening5-swap0.json",
+      "sha256": "6e7657d3d0fadc0cb9a87466ddbefd4b100ef3c70b0d25f810e0ce19af79d2c7"
+    },
+    {
+      "id": "pair5-opening5-swap1",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H512-N"
+      ],
+      "opening_index": 5,
+      "swap": 1,
+      "black": "F1-H512-N",
+      "white": "F1-H512-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 206,
+      "nodes": 25315,
+      "seconds": 0.9826967484550551,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 206
+      },
+      "board_side_repeats": 154,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair5-opening5-swap1.json",
+      "sha256": "e79c25ea9c48f9bf946485ff506690c76a1f30f0e5b3cf30830b6fb5a3d8a236"
+    },
+    {
+      "id": "pair5-opening6-swap0",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H512-N"
+      ],
+      "opening_index": 6,
+      "swap": 0,
+      "black": "F1-H512-R10",
+      "white": "F1-H512-N",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 25,
+      "nodes": 3336,
+      "seconds": 0.13353433413431048,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 24,
+        "1": 1
+      },
+      "board_side_repeats": 0,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair5-opening6-swap0.json",
+      "sha256": "50fd8694fc52fad8a82d1ba504665102ba3747c96219f03260088d434c7de7ae"
+    },
+    {
+      "id": "pair5-opening6-swap1",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H512-N"
+      ],
+      "opening_index": 6,
+      "swap": 1,
+      "black": "F1-H512-N",
+      "white": "F1-H512-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 216,
+      "nodes": 25178,
+      "seconds": 0.9629944672924466,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 216
+      },
+      "board_side_repeats": 166,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair5-opening6-swap1.json",
+      "sha256": "fb64880ce83fb69e5567efc7d202532c4de2de253a6a07b2ad5303d9dde9d7b2"
+    },
+    {
+      "id": "pair5-opening7-swap0",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H512-N"
+      ],
+      "opening_index": 7,
+      "swap": 0,
+      "black": "F1-H512-R10",
+      "white": "F1-H512-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 377,
+      "nodes": 67885,
+      "seconds": 2.7906197411357425,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 377
+      },
+      "board_side_repeats": 291,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair5-opening7-swap0.json",
+      "sha256": "147e69c76c3d502b8428a182fe3fd1dbdc85ef55cb8b5f25417fa7383a55af4f"
+    },
+    {
+      "id": "pair5-opening7-swap1",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H512-N"
+      ],
+      "opening_index": 7,
+      "swap": 1,
+      "black": "F1-H512-N",
+      "white": "F1-H512-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 32359,
+      "seconds": 1.3455320395878516,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 184
+      },
+      "board_side_repeats": 147,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair5-opening7-swap1.json",
+      "sha256": "652cc25169da9920c548a8ee5347718dd0d6408ea0b4460a1ccb4fce41b76410"
+    },
+    {
+      "id": "pair6-opening0-swap0",
+      "pair": [
+        "P-H128-R10",
+        "P-H128-N"
+      ],
+      "opening_index": 0,
+      "swap": 0,
+      "black": "P-H128-R10",
+      "white": "P-H128-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 214,
+      "nodes": 39665,
+      "seconds": 3.596085454453714,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 214
+      },
+      "board_side_repeats": 168,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair6-opening0-swap0.json",
+      "sha256": "e19e103ea02dbc081f4290905b3d98ad47fc92d493a7abfa950cbd7f900bc8f2"
+    },
+    {
+      "id": "pair6-opening0-swap1",
+      "pair": [
+        "P-H128-R10",
+        "P-H128-N"
+      ],
+      "opening_index": 0,
+      "swap": 1,
+      "black": "P-H128-N",
+      "white": "P-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 59781,
+      "seconds": 5.338025679462589,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 295,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair6-opening0-swap1.json",
+      "sha256": "972abc296031fbcc8564fe77af90bd325837feb5c4cd398509f387cf0371ea08"
+    },
+    {
+      "id": "pair6-opening1-swap0",
+      "pair": [
+        "P-H128-R10",
+        "P-H128-N"
+      ],
+      "opening_index": 1,
+      "swap": 0,
+      "black": "P-H128-R10",
+      "white": "P-H128-N",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 16,
+      "nodes": 2381,
+      "seconds": 0.20489270909456536,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 15,
+        "1": 1
+      },
+      "board_side_repeats": 0,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair6-opening1-swap0.json",
+      "sha256": "75e65e0822ff21d83f8386f422bdc13da01f1d5e5e05b447566379a2e5573530"
+    },
+    {
+      "id": "pair6-opening1-swap1",
+      "pair": [
+        "P-H128-R10",
+        "P-H128-N"
+      ],
+      "opening_index": 1,
+      "swap": 1,
+      "black": "P-H128-N",
+      "white": "P-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 116,
+      "nodes": 27183,
+      "seconds": 2.452135716623161,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 115,
+        "1": 1
+      },
+      "board_side_repeats": 79,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair6-opening1-swap1.json",
+      "sha256": "22404c43c598fa0da4221551bd32e54270738ac20009e837b70c0eac101f6136"
+    },
+    {
+      "id": "pair6-opening2-swap0",
+      "pair": [
+        "P-H128-R10",
+        "P-H128-N"
+      ],
+      "opening_index": 2,
+      "swap": 0,
+      "black": "P-H128-R10",
+      "white": "P-H128-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 208,
+      "nodes": 25004,
+      "seconds": 2.08146000438137,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 208
+      },
+      "board_side_repeats": 155,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair6-opening2-swap0.json",
+      "sha256": "377e5a7f753ede8984dbcee057204fa6702ac8f6d96f1f37924d575c44a594f5"
+    },
+    {
+      "id": "pair6-opening2-swap1",
+      "pair": [
+        "P-H128-R10",
+        "P-H128-N"
+      ],
+      "opening_index": 2,
+      "swap": 1,
+      "black": "P-H128-N",
+      "white": "P-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 234,
+      "nodes": 59127,
+      "seconds": 5.418599036231171,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 233,
+        "1": 1
+      },
+      "board_side_repeats": 172,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair6-opening2-swap1.json",
+      "sha256": "b296b560e9e70ed98ba68f071b1b7b316aaed4f97c7d8c304dca31a8eb218a1a"
+    },
+    {
+      "id": "pair6-opening3-swap0",
+      "pair": [
+        "P-H128-R10",
+        "P-H128-N"
+      ],
+      "opening_index": 3,
+      "swap": 0,
+      "black": "P-H128-R10",
+      "white": "P-H128-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 204,
+      "nodes": 26623,
+      "seconds": 2.2586449188529514,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 204
+      },
+      "board_side_repeats": 154,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair6-opening3-swap0.json",
+      "sha256": "1fb586a36233c11d4a8160b4788ec9bfb2b6c5cc3effdb97388a96a3752d4199"
+    },
+    {
+      "id": "pair6-opening3-swap1",
+      "pair": [
+        "P-H128-R10",
+        "P-H128-N"
+      ],
+      "opening_index": 3,
+      "swap": 1,
+      "black": "P-H128-N",
+      "white": "P-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 383,
+      "nodes": 50475,
+      "seconds": 4.335516413964797,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 382,
+        "1": 1
+      },
+      "board_side_repeats": 314,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair6-opening3-swap1.json",
+      "sha256": "55a8e41ff144a82d36ddadea1debdeb23c3ae5dc8310e2f1e97f322121c62d8f"
+    },
+    {
+      "id": "pair6-opening4-swap0",
+      "pair": [
+        "P-H128-R10",
+        "P-H128-N"
+      ],
+      "opening_index": 4,
+      "swap": 0,
+      "black": "P-H128-R10",
+      "white": "P-H128-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 209,
+      "nodes": 32804,
+      "seconds": 2.7459093717625365,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 209
+      },
+      "board_side_repeats": 167,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair6-opening4-swap0.json",
+      "sha256": "7860d859322a7c794204cff9d89ae6591e367be86860ea2935c4588a1499f216"
+    },
+    {
+      "id": "pair6-opening4-swap1",
+      "pair": [
+        "P-H128-R10",
+        "P-H128-N"
+      ],
+      "opening_index": 4,
+      "swap": 1,
+      "black": "P-H128-N",
+      "white": "P-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 213,
+      "nodes": 34606,
+      "seconds": 3.0204806602559984,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 213
+      },
+      "board_side_repeats": 159,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair6-opening4-swap1.json",
+      "sha256": "a4f75c5546dd89aa872485a2371628fe9df0ba4e4f061c6804ab8a73e0aadade"
+    },
+    {
+      "id": "pair6-opening5-swap0",
+      "pair": [
+        "P-H128-R10",
+        "P-H128-N"
+      ],
+      "opening_index": 5,
+      "swap": 0,
+      "black": "P-H128-R10",
+      "white": "P-H128-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 50095,
+      "seconds": 4.404818455106579,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 290,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair6-opening5-swap0.json",
+      "sha256": "e43a6f8097cbca5df9a72676a43f89c4b4983f262b736997fbc49ad516ffaf30"
+    },
+    {
+      "id": "pair6-opening5-swap1",
+      "pair": [
+        "P-H128-R10",
+        "P-H128-N"
+      ],
+      "opening_index": 5,
+      "swap": 1,
+      "black": "P-H128-N",
+      "white": "P-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 186,
+      "nodes": 21473,
+      "seconds": 1.8761149130878039,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 185,
+        "1": 1
+      },
+      "board_side_repeats": 142,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair6-opening5-swap1.json",
+      "sha256": "3752522bf08bc74b4ce839c876b5c2a500ab0a9a008cd14679c0ba4875f9dabf"
+    },
+    {
+      "id": "pair6-opening6-swap0",
+      "pair": [
+        "P-H128-R10",
+        "P-H128-N"
+      ],
+      "opening_index": 6,
+      "swap": 0,
+      "black": "P-H128-R10",
+      "white": "P-H128-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 54892,
+      "seconds": 4.848117157176603,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 314,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair6-opening6-swap0.json",
+      "sha256": "b5877f1750640790411c0358a80ce95733f4d205dd823ad31e966622cdef467d"
+    },
+    {
+      "id": "pair6-opening6-swap1",
+      "pair": [
+        "P-H128-R10",
+        "P-H128-N"
+      ],
+      "opening_index": 6,
+      "swap": 1,
+      "black": "P-H128-N",
+      "white": "P-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 148,
+      "nodes": 24707,
+      "seconds": 2.229944546299521,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 147,
+        "1": 1
+      },
+      "board_side_repeats": 93,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair6-opening6-swap1.json",
+      "sha256": "ef8e0fd84f7949d1eb82f15077355d5145ff8bc49a65668a458f93c1eb1898e1"
+    },
+    {
+      "id": "pair6-opening7-swap0",
+      "pair": [
+        "P-H128-R10",
+        "P-H128-N"
+      ],
+      "opening_index": 7,
+      "swap": 0,
+      "black": "P-H128-R10",
+      "white": "P-H128-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 34296,
+      "seconds": 2.740744382783305,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 297,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair6-opening7-swap0.json",
+      "sha256": "dd2071efb9df87035df7795b4f31e301f52f628e502852b14e9ca2b0ad0ab5a3"
+    },
+    {
+      "id": "pair6-opening7-swap1",
+      "pair": [
+        "P-H128-R10",
+        "P-H128-N"
+      ],
+      "opening_index": 7,
+      "swap": 1,
+      "black": "P-H128-N",
+      "white": "P-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 58284,
+      "seconds": 4.927282965974882,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 292,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair6-opening7-swap1.json",
+      "sha256": "e70437eb5804f9247a051604eb3c43ac23db5362eb9da5841cfcd4ce4fb3db03"
+    },
+    {
+      "id": "pair7-opening0-swap0",
+      "pair": [
+        "PT-H128-R10",
+        "PT-H128-N"
+      ],
+      "opening_index": 0,
+      "swap": 0,
+      "black": "PT-H128-R10",
+      "white": "PT-H128-N",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 38,
+      "nodes": 3948,
+      "seconds": 0.5453752560424618,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 37,
+        "1": 1
+      },
+      "board_side_repeats": 0,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair7-opening0-swap0.json",
+      "sha256": "970be6b5ec825a1070a47ec35db36d25bcd29fb04ab9a93b60d774c673745cfc"
+    },
+    {
+      "id": "pair7-opening0-swap1",
+      "pair": [
+        "PT-H128-R10",
+        "PT-H128-N"
+      ],
+      "opening_index": 0,
+      "swap": 1,
+      "black": "PT-H128-N",
+      "white": "PT-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 41765,
+      "seconds": 5.660368869488593,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 325,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair7-opening0-swap1.json",
+      "sha256": "f81e33b6dceed9b935bb8f007336f6271456bdf8bc7d966fb6a4b6e627772eae"
+    },
+    {
+      "id": "pair7-opening1-swap0",
+      "pair": [
+        "PT-H128-R10",
+        "PT-H128-N"
+      ],
+      "opening_index": 1,
+      "swap": 0,
+      "black": "PT-H128-R10",
+      "white": "PT-H128-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 229,
+      "nodes": 15864,
+      "seconds": 1.964117672177963,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 229
+      },
+      "board_side_repeats": 192,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair7-opening1-swap0.json",
+      "sha256": "cd169b137ceb07a580f2017e6226f20e1c0bb0e14878a203a3affb7d0958bf8d"
+    },
+    {
+      "id": "pair7-opening1-swap1",
+      "pair": [
+        "PT-H128-R10",
+        "PT-H128-N"
+      ],
+      "opening_index": 1,
+      "swap": 1,
+      "black": "PT-H128-N",
+      "white": "PT-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 218,
+      "nodes": 30525,
+      "seconds": 4.377089421090204,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 218
+      },
+      "board_side_repeats": 179,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair7-opening1-swap1.json",
+      "sha256": "46a6676acc8c044b6138a0f2e8f145df3680d596de10d3b00666784b61664e24"
+    },
+    {
+      "id": "pair7-opening2-swap0",
+      "pair": [
+        "PT-H128-R10",
+        "PT-H128-N"
+      ],
+      "opening_index": 2,
+      "swap": 0,
+      "black": "PT-H128-R10",
+      "white": "PT-H128-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 33664,
+      "seconds": 4.124828027095646,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 336,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair7-opening2-swap0.json",
+      "sha256": "a12eff2703008ae37af95d765d3395cb0c7b670f966a37350bce03d38260f1d3"
+    },
+    {
+      "id": "pair7-opening2-swap1",
+      "pair": [
+        "PT-H128-R10",
+        "PT-H128-N"
+      ],
+      "opening_index": 2,
+      "swap": 1,
+      "black": "PT-H128-N",
+      "white": "PT-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 17633,
+      "seconds": 2.595755246002227,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 184
+      },
+      "board_side_repeats": 170,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair7-opening2-swap1.json",
+      "sha256": "c35d0b76d8c65fc8f840d5425ad4cd66cfcece63ef4d16dedcd48aebb7ee384e"
+    },
+    {
+      "id": "pair7-opening3-swap0",
+      "pair": [
+        "PT-H128-R10",
+        "PT-H128-N"
+      ],
+      "opening_index": 3,
+      "swap": 0,
+      "black": "PT-H128-R10",
+      "white": "PT-H128-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 211,
+      "nodes": 36736,
+      "seconds": 5.043683458527084,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 211
+      },
+      "board_side_repeats": 184,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair7-opening3-swap0.json",
+      "sha256": "85953137dfa313e068edf904d930ebf0f29134ea376b7ffd8e10668d08e3b8bd"
+    },
+    {
+      "id": "pair7-opening3-swap1",
+      "pair": [
+        "PT-H128-R10",
+        "PT-H128-N"
+      ],
+      "opening_index": 3,
+      "swap": 1,
+      "black": "PT-H128-N",
+      "white": "PT-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 28778,
+      "seconds": 3.9529057980980724,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 184
+      },
+      "board_side_repeats": 164,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair7-opening3-swap1.json",
+      "sha256": "20279a8fa3508e69fa8bf2bb08eb10e108f87c29b6f4b1944858e25bb8783212"
+    },
+    {
+      "id": "pair7-opening4-swap0",
+      "pair": [
+        "PT-H128-R10",
+        "PT-H128-N"
+      ],
+      "opening_index": 4,
+      "swap": 0,
+      "black": "PT-H128-R10",
+      "white": "PT-H128-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 201,
+      "nodes": 27055,
+      "seconds": 3.592474253207911,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 201
+      },
+      "board_side_repeats": 161,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair7-opening4-swap0.json",
+      "sha256": "35c7b90bc6bae883a06229745028f1a9df7bfff7900ce70dc29099b8f9a29744"
+    },
+    {
+      "id": "pair7-opening4-swap1",
+      "pair": [
+        "PT-H128-R10",
+        "PT-H128-N"
+      ],
+      "opening_index": 4,
+      "swap": 1,
+      "black": "PT-H128-N",
+      "white": "PT-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 26,
+      "nodes": 4001,
+      "seconds": 0.5410545829799958,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 25,
+        "1": 1
+      },
+      "board_side_repeats": 0,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair7-opening4-swap1.json",
+      "sha256": "f0b651e3090ec547117f5abb96c4fb23241c31245f59acaffb7c4e11e3a0185d"
+    },
+    {
+      "id": "pair7-opening5-swap0",
+      "pair": [
+        "PT-H128-R10",
+        "PT-H128-N"
+      ],
+      "opening_index": 5,
+      "swap": 0,
+      "black": "PT-H128-R10",
+      "white": "PT-H128-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 18758,
+      "seconds": 2.7114618298364803,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 184
+      },
+      "board_side_repeats": 148,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair7-opening5-swap0.json",
+      "sha256": "a5c225bbd433b6b2121183b6de6f3886a4270019a9d4f2c55a372f86ceaf334d"
+    },
+    {
+      "id": "pair7-opening5-swap1",
+      "pair": [
+        "PT-H128-R10",
+        "PT-H128-N"
+      ],
+      "opening_index": 5,
+      "swap": 1,
+      "black": "PT-H128-N",
+      "white": "PT-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 238,
+      "nodes": 31424,
+      "seconds": 4.254930668044835,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 238
+      },
+      "board_side_repeats": 189,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair7-opening5-swap1.json",
+      "sha256": "a72d8780a3f082eea0191bfba08a074345ffddd783f60a5e85f4c4efb079e7d9"
+    },
+    {
+      "id": "pair7-opening6-swap0",
+      "pair": [
+        "PT-H128-R10",
+        "PT-H128-N"
+      ],
+      "opening_index": 6,
+      "swap": 0,
+      "black": "PT-H128-R10",
+      "white": "PT-H128-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 15627,
+      "seconds": 2.1770024158176966,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 184
+      },
+      "board_side_repeats": 145,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair7-opening6-swap0.json",
+      "sha256": "1bfee4e96c96dba049e09364ea025cb40bc997bb4c8ba6f7e390a67c1ee5fbd7"
+    },
+    {
+      "id": "pair7-opening6-swap1",
+      "pair": [
+        "PT-H128-R10",
+        "PT-H128-N"
+      ],
+      "opening_index": 6,
+      "swap": 1,
+      "black": "PT-H128-N",
+      "white": "PT-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 223,
+      "nodes": 21322,
+      "seconds": 2.968214628053829,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 223
+      },
+      "board_side_repeats": 178,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair7-opening6-swap1.json",
+      "sha256": "9673e8470bdd90bdb53c7c74290f488cf9b03fe6a97fa1b762e25a211c2ad230"
+    },
+    {
+      "id": "pair7-opening7-swap0",
+      "pair": [
+        "PT-H128-R10",
+        "PT-H128-N"
+      ],
+      "opening_index": 7,
+      "swap": 0,
+      "black": "PT-H128-R10",
+      "white": "PT-H128-N",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 23554,
+      "seconds": 3.419460825738497,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 184
+      },
+      "board_side_repeats": 164,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair7-opening7-swap0.json",
+      "sha256": "13e63be95664b95e74e8970bc6a665cb5cd1c08ecede26f0ccc4ec3d71fc2548"
+    },
+    {
+      "id": "pair7-opening7-swap1",
+      "pair": [
+        "PT-H128-R10",
+        "PT-H128-N"
+      ],
+      "opening_index": 7,
+      "swap": 1,
+      "black": "PT-H128-N",
+      "white": "PT-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 19284,
+      "seconds": 2.7571629208978266,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 184
+      },
+      "board_side_repeats": 159,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair7-opening7-swap1.json",
+      "sha256": "e6106a0e8f73fed72c9b08406668db3f58cfbe747c970dc65e1ff6d944e4bf8c"
+    },
+    {
+      "id": "pair8-opening0-swap0",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H64-R10"
+      ],
+      "opening_index": 0,
+      "swap": 0,
+      "black": "F1-H512-R10",
+      "white": "F1-H64-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 232,
+      "nodes": 36846,
+      "seconds": 1.3584387481678277,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 232
+      },
+      "board_side_repeats": 177,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair8-opening0-swap0.json",
+      "sha256": "d5afce2986a9760673ddf4d365f317c202a5ce817473f6ff07f9c57b7ea72bc2"
+    },
+    {
+      "id": "pair8-opening0-swap1",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H64-R10"
+      ],
+      "opening_index": 0,
+      "swap": 1,
+      "black": "F1-H64-R10",
+      "white": "F1-H512-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 31035,
+      "seconds": 1.2034360503894277,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 184
+      },
+      "board_side_repeats": 150,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair8-opening0-swap1.json",
+      "sha256": "5b85d97e9b75efdcf2ba77a141be2d34bd7b70e560010e978d9a3ffa5e8e7238"
+    },
+    {
+      "id": "pair8-opening1-swap0",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H64-R10"
+      ],
+      "opening_index": 1,
+      "swap": 0,
+      "black": "F1-H512-R10",
+      "white": "F1-H64-R10",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 12,
+      "nodes": 2021,
+      "seconds": 0.0936044180416502,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 11,
+        "1": 1
+      },
+      "board_side_repeats": 0,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair8-opening1-swap0.json",
+      "sha256": "47827a311fc9dd678ff39998fadbcd675ef733e49b28a89883674bbb22bbb2bd"
+    },
+    {
+      "id": "pair8-opening1-swap1",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H64-R10"
+      ],
+      "opening_index": 1,
+      "swap": 1,
+      "black": "F1-H64-R10",
+      "white": "F1-H512-R10",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 20,
+      "nodes": 3086,
+      "seconds": 0.11587224685354158,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 19,
+        "1": 1
+      },
+      "board_side_repeats": 0,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair8-opening1-swap1.json",
+      "sha256": "287a81bcbeaebdffa67b184c0f301f2adb0ec623e191f12487f9315a96ccdc36"
+    },
+    {
+      "id": "pair8-opening2-swap0",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H64-R10"
+      ],
+      "opening_index": 2,
+      "swap": 0,
+      "black": "F1-H512-R10",
+      "white": "F1-H64-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 226,
+      "nodes": 25261,
+      "seconds": 0.9142445906763896,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 226
+      },
+      "board_side_repeats": 181,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair8-opening2-swap0.json",
+      "sha256": "d01b2618b8958c5bc6219d46632f03aed069f95ffdeacee7c87b60944f9b7a5c"
+    },
+    {
+      "id": "pair8-opening2-swap1",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H64-R10"
+      ],
+      "opening_index": 2,
+      "swap": 1,
+      "black": "F1-H64-R10",
+      "white": "F1-H512-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 216,
+      "nodes": 26813,
+      "seconds": 0.9847382408916019,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 216
+      },
+      "board_side_repeats": 175,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair8-opening2-swap1.json",
+      "sha256": "7f6acf2b8ebbb839081575fad9115e47689f23bdf0a5421a9c4d3164aa71065e"
+    },
+    {
+      "id": "pair8-opening3-swap0",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H64-R10"
+      ],
+      "opening_index": 3,
+      "swap": 0,
+      "black": "F1-H512-R10",
+      "white": "F1-H64-R10",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 123,
+      "nodes": 17362,
+      "seconds": 0.6579422072973102,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 122,
+        "1": 1
+      },
+      "board_side_repeats": 71,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair8-opening3-swap0.json",
+      "sha256": "709e59276c9bca5dd45ef46e2e001795663e29c422cffb3e2eca5be961a7e44d"
+    },
+    {
+      "id": "pair8-opening3-swap1",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H64-R10"
+      ],
+      "opening_index": 3,
+      "swap": 1,
+      "black": "F1-H64-R10",
+      "white": "F1-H512-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 31797,
+      "seconds": 1.2260308352997527,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 184
+      },
+      "board_side_repeats": 124,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair8-opening3-swap1.json",
+      "sha256": "c8abac6b01843c770a2fd6e796b8f8f8c8a85cd5c8dcfab7a36194157b3a3261"
+    },
+    {
+      "id": "pair8-opening4-swap0",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H64-R10"
+      ],
+      "opening_index": 4,
+      "swap": 0,
+      "black": "F1-H512-R10",
+      "white": "F1-H64-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 201,
+      "nodes": 42368,
+      "seconds": 1.812907383136917,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 201
+      },
+      "board_side_repeats": 170,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair8-opening4-swap0.json",
+      "sha256": "984d68d6ac1e568234bd9bf5b2f6ea93cec0781a126d6e66e901058e9d71596b"
+    },
+    {
+      "id": "pair8-opening4-swap1",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H64-R10"
+      ],
+      "opening_index": 4,
+      "swap": 1,
+      "black": "F1-H64-R10",
+      "white": "F1-H512-R10",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 233,
+      "nodes": 28648,
+      "seconds": 1.0994832965661772,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 232,
+        "1": 1
+      },
+      "board_side_repeats": 157,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair8-opening4-swap1.json",
+      "sha256": "e16f4aecf0c855afe85fcc2a47ce7ee434920b30fde02cef4d1d2db6c812a6c7"
+    },
+    {
+      "id": "pair8-opening5-swap0",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H64-R10"
+      ],
+      "opening_index": 5,
+      "swap": 0,
+      "black": "F1-H512-R10",
+      "white": "F1-H64-R10",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 121,
+      "nodes": 19847,
+      "seconds": 0.8139540474512614,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 120,
+        "1": 1
+      },
+      "board_side_repeats": 72,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair8-opening5-swap0.json",
+      "sha256": "c8f28fd3ec6461d6e97c7d7ebfa7efa162134a22c0680a77e4aa933e472df3a4"
+    },
+    {
+      "id": "pair8-opening5-swap1",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H64-R10"
+      ],
+      "opening_index": 5,
+      "swap": 1,
+      "black": "F1-H64-R10",
+      "white": "F1-H512-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 29404,
+      "seconds": 1.1879222953575663,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 184
+      },
+      "board_side_repeats": 109,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair8-opening5-swap1.json",
+      "sha256": "d656d01781ff35a0848db65ddb1b907d41623e0f2b37486f04ef5e4173d82955"
+    },
+    {
+      "id": "pair8-opening6-swap0",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H64-R10"
+      ],
+      "opening_index": 6,
+      "swap": 0,
+      "black": "F1-H512-R10",
+      "white": "F1-H64-R10",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 25,
+      "nodes": 2986,
+      "seconds": 0.11559508502250537,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 24,
+        "1": 1
+      },
+      "board_side_repeats": 0,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair8-opening6-swap0.json",
+      "sha256": "e836143d9268d2a0bafd9229771f491c88c8ddcd6d13f3150166e350c74d31fb"
+    },
+    {
+      "id": "pair8-opening6-swap1",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H64-R10"
+      ],
+      "opening_index": 6,
+      "swap": 1,
+      "black": "F1-H64-R10",
+      "white": "F1-H512-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 224,
+      "nodes": 35730,
+      "seconds": 1.3321516690775752,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 224
+      },
+      "board_side_repeats": 182,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair8-opening6-swap1.json",
+      "sha256": "d3610918e7b809f129a04d6fb387fbd8f7f72c603b5c0b56b7de81eaeb34a0bc"
+    },
+    {
+      "id": "pair8-opening7-swap0",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H64-R10"
+      ],
+      "opening_index": 7,
+      "swap": 0,
+      "black": "F1-H512-R10",
+      "white": "F1-H64-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 26227,
+      "seconds": 0.9941192060359754,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 184
+      },
+      "board_side_repeats": 134,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair8-opening7-swap0.json",
+      "sha256": "b34a48b693f7c7ecc2932ac9e42c0c18f99ac59d7ee695f1fa2f7f7c71135707"
+    },
+    {
+      "id": "pair8-opening7-swap1",
+      "pair": [
+        "F1-H512-R10",
+        "F1-H64-R10"
+      ],
+      "opening_index": 7,
+      "swap": 1,
+      "black": "F1-H64-R10",
+      "white": "F1-H512-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 29943,
+      "seconds": 1.110178665490821,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 184
+      },
+      "board_side_repeats": 146,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair8-opening7-swap1.json",
+      "sha256": "6cf0f2ef6b42d5de325e982bbd918e1c6479a9bfb260dbcabbcbe0839c284c03"
+    },
+    {
+      "id": "pair9-opening0-swap0",
+      "pair": [
+        "PT-H128-R10",
+        "P-H128-R10"
+      ],
+      "opening_index": 0,
+      "swap": 0,
+      "black": "PT-H128-R10",
+      "white": "P-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 242,
+      "nodes": 34444,
+      "seconds": 3.500350132933818,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 241,
+        "1": 1
+      },
+      "board_side_repeats": 167,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair9-opening0-swap0.json",
+      "sha256": "8feae9e16bee8075b078c416c92f086fa84513525338d4fce10c3edfd9935c2d"
+    },
+    {
+      "id": "pair9-opening0-swap1",
+      "pair": [
+        "PT-H128-R10",
+        "P-H128-R10"
+      ],
+      "opening_index": 0,
+      "swap": 1,
+      "black": "P-H128-R10",
+      "white": "PT-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "max_plies"
+      },
+      "turns": 384,
+      "nodes": 61644,
+      "seconds": 6.747245797130745,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 384
+      },
+      "board_side_repeats": 325,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair9-opening0-swap1.json",
+      "sha256": "d2e5774c09379cde6d29332bec5695f26b8c5dd7dca88f845121d5b487062487"
+    },
+    {
+      "id": "pair9-opening1-swap0",
+      "pair": [
+        "PT-H128-R10",
+        "P-H128-R10"
+      ],
+      "opening_index": 1,
+      "swap": 0,
+      "black": "PT-H128-R10",
+      "white": "P-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 209,
+      "nodes": 37235,
+      "seconds": 4.093969333101995,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 209
+      },
+      "board_side_repeats": 174,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair9-opening1-swap0.json",
+      "sha256": "83ecf4f3a295b7f2caf7466b155b14598066f88e63022128ae657d3dccaed2f3"
+    },
+    {
+      "id": "pair9-opening1-swap1",
+      "pair": [
+        "PT-H128-R10",
+        "P-H128-R10"
+      ],
+      "opening_index": 1,
+      "swap": 1,
+      "black": "P-H128-R10",
+      "white": "PT-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 238,
+      "nodes": 39846,
+      "seconds": 3.9911543734488077,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 238
+      },
+      "board_side_repeats": 164,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair9-opening1-swap1.json",
+      "sha256": "198a981dd67e175d2f6cf0b9e77d90391337383d10b14b9a07a028a353f443b6"
+    },
+    {
+      "id": "pair9-opening2-swap0",
+      "pair": [
+        "PT-H128-R10",
+        "P-H128-R10"
+      ],
+      "opening_index": 2,
+      "swap": 0,
+      "black": "PT-H128-R10",
+      "white": "P-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 226,
+      "nodes": 33328,
+      "seconds": 3.402257823792752,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 226
+      },
+      "board_side_repeats": 177,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair9-opening2-swap0.json",
+      "sha256": "1840403d09cae28b0c63e8dd4c3230771a9f2718f69d9e546529a70f838ea3b4"
+    },
+    {
+      "id": "pair9-opening2-swap1",
+      "pair": [
+        "PT-H128-R10",
+        "P-H128-R10"
+      ],
+      "opening_index": 2,
+      "swap": 1,
+      "black": "P-H128-R10",
+      "white": "PT-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 227,
+      "nodes": 34600,
+      "seconds": 3.9071462159627117,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 227
+      },
+      "board_side_repeats": 187,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair9-opening2-swap1.json",
+      "sha256": "87b5a985fdd40af766e5f068fcd635f8c167c184c4b10292d182cb0021c56de3"
+    },
+    {
+      "id": "pair9-opening3-swap0",
+      "pair": [
+        "PT-H128-R10",
+        "P-H128-R10"
+      ],
+      "opening_index": 3,
+      "swap": 0,
+      "black": "PT-H128-R10",
+      "white": "P-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 211,
+      "nodes": 25523,
+      "seconds": 2.7223368361010216,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 211
+      },
+      "board_side_repeats": 168,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair9-opening3-swap0.json",
+      "sha256": "866a2361578cef2805a5e0ee85e45634fbb9ad4881fff89ae4445b71a655e52a"
+    },
+    {
+      "id": "pair9-opening3-swap1",
+      "pair": [
+        "PT-H128-R10",
+        "P-H128-R10"
+      ],
+      "opening_index": 3,
+      "swap": 1,
+      "black": "P-H128-R10",
+      "white": "PT-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 226,
+      "nodes": 31863,
+      "seconds": 3.9180563021218404,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 226
+      },
+      "board_side_repeats": 190,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair9-opening3-swap1.json",
+      "sha256": "e62534b8ada890343390bd669c752f3c32b44e21368f589092d82abfae1b2bdf"
+    },
+    {
+      "id": "pair9-opening4-swap0",
+      "pair": [
+        "PT-H128-R10",
+        "P-H128-R10"
+      ],
+      "opening_index": 4,
+      "swap": 0,
+      "black": "PT-H128-R10",
+      "white": "P-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 207,
+      "nodes": 21736,
+      "seconds": 2.1357932080863975,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 207
+      },
+      "board_side_repeats": 176,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair9-opening4-swap0.json",
+      "sha256": "10d8a3d062c7c32f3ec284494f6af19fb459a11c034a8204f328b3329394125b"
+    },
+    {
+      "id": "pair9-opening4-swap1",
+      "pair": [
+        "PT-H128-R10",
+        "P-H128-R10"
+      ],
+      "opening_index": 4,
+      "swap": 1,
+      "black": "P-H128-R10",
+      "white": "PT-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 212,
+      "nodes": 27258,
+      "seconds": 2.7941885494510643,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 212
+      },
+      "board_side_repeats": 169,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair9-opening4-swap1.json",
+      "sha256": "aa23fbf67deafe36b1d925460ae2e4e4817a9df2c63801467da91c382a8aa9bf"
+    },
+    {
+      "id": "pair9-opening5-swap0",
+      "pair": [
+        "PT-H128-R10",
+        "P-H128-R10"
+      ],
+      "opening_index": 5,
+      "swap": 0,
+      "black": "PT-H128-R10",
+      "white": "P-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 58,
+      "nodes": 7278,
+      "seconds": 0.764048419019673,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 57,
+        "1": 1
+      },
+      "board_side_repeats": 0,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair9-opening5-swap0.json",
+      "sha256": "2db6410945eb760960609b952f24cfc002d00533243ac4fc88c7b8d0ed30877e"
+    },
+    {
+      "id": "pair9-opening5-swap1",
+      "pair": [
+        "PT-H128-R10",
+        "P-H128-R10"
+      ],
+      "opening_index": 5,
+      "swap": 1,
+      "black": "P-H128-R10",
+      "white": "PT-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 101,
+      "nodes": 13541,
+      "seconds": 1.4622511666966602,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 100,
+        "1": 1
+      },
+      "board_side_repeats": 51,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair9-opening5-swap1.json",
+      "sha256": "4ebb90e5c6c0cd1fa8ede148e9c40b1bc5b03f252a4cffab82a3af2d3c2a28a6"
+    },
+    {
+      "id": "pair9-opening6-swap0",
+      "pair": [
+        "PT-H128-R10",
+        "P-H128-R10"
+      ],
+      "opening_index": 6,
+      "swap": 0,
+      "black": "PT-H128-R10",
+      "white": "P-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 32,
+      "nodes": 3797,
+      "seconds": 0.3755231670802459,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 31,
+        "1": 1
+      },
+      "board_side_repeats": 0,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair9-opening6-swap0.json",
+      "sha256": "f3f62af2cf1ab888a029f2e1b81d59d66bf453008d5b29c2432c1fef55eff3a8"
+    },
+    {
+      "id": "pair9-opening6-swap1",
+      "pair": [
+        "PT-H128-R10",
+        "P-H128-R10"
+      ],
+      "opening_index": 6,
+      "swap": 1,
+      "black": "P-H128-R10",
+      "white": "PT-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 214,
+      "nodes": 39015,
+      "seconds": 4.266187000903301,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 214
+      },
+      "board_side_repeats": 161,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair9-opening6-swap1.json",
+      "sha256": "17f6964270283e848effb2e5c2172459d7bc849f5c06f0d0e3a6286fdd237954"
+    },
+    {
+      "id": "pair9-opening7-swap0",
+      "pair": [
+        "PT-H128-R10",
+        "P-H128-R10"
+      ],
+      "opening_index": 7,
+      "swap": 0,
+      "black": "PT-H128-R10",
+      "white": "P-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 188,
+      "nodes": 34158,
+      "seconds": 3.919336917984765,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 187,
+        "1": 1
+      },
+      "board_side_repeats": 153,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair9-opening7-swap0.json",
+      "sha256": "0445096dbbeeca2b68494154a45b09856eac1de60ae036a38950293fbed245e0"
+    },
+    {
+      "id": "pair9-opening7-swap1",
+      "pair": [
+        "PT-H128-R10",
+        "P-H128-R10"
+      ],
+      "opening_index": 7,
+      "swap": 1,
+      "black": "P-H128-R10",
+      "white": "PT-H128-R10",
+      "complete": true,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "nodes": 26953,
+      "seconds": 3.1456657425733283,
+      "rejected_nodes": 0,
+      "completed_depth_counts": {
+        "2": 184
+      },
+      "board_side_repeats": 151,
+      "path": "artifacts/runs/capacity-restart/v1/matches/games/pair9-opening7-swap1.json",
+      "sha256": "98e54059de95d967553d839efdfb64da5371f2eb55cde888f03726f3e53b0c9a"
+    }
+  ],
+  "git_head": "a1d179e24851ac207965b9e9c7f30c5c40662847",
+  "complete": true,
+  "expected_games": 160,
+  "summary": {
+    "F1-H64-R10 / handcrafted": {
+      "games": 16,
+      "wins": 2,
+      "draws": 11,
+      "losses": 3,
+      "score_fraction": 0.46875,
+      "mean_played_plies": 249.3125,
+      "terminal_reasons": {
+        "max_plies": 6,
+        "no_capture": 5,
+        "den": 5
+      }
+    },
+    "F1-H512-R10 / handcrafted": {
+      "games": 16,
+      "wins": 4,
+      "draws": 9,
+      "losses": 3,
+      "score_fraction": 0.53125,
+      "mean_played_plies": 198.5,
+      "terminal_reasons": {
+        "den": 6,
+        "no_capture": 7,
+        "max_plies": 2,
+        "no_moves": 1
+      }
+    },
+    "P-H128-R10 / handcrafted": {
+      "games": 16,
+      "wins": 8,
+      "draws": 5,
+      "losses": 3,
+      "score_fraction": 0.65625,
+      "mean_played_plies": 155.5,
+      "terminal_reasons": {
+        "den": 11,
+        "no_capture": 5
+      }
+    },
+    "PT-H128-R10 / handcrafted": {
+      "games": 16,
+      "wins": 1,
+      "draws": 13,
+      "losses": 2,
+      "score_fraction": 0.46875,
+      "mean_played_plies": 231.5,
+      "terminal_reasons": {
+        "no_capture": 10,
+        "max_plies": 3,
+        "den": 3
+      }
+    },
+    "F1-H64-R10 / F1-H64-N": {
+      "games": 16,
+      "wins": 0,
+      "draws": 16,
+      "losses": 0,
+      "score_fraction": 0.5,
+      "mean_played_plies": 299.6875,
+      "terminal_reasons": {
+        "max_plies": 8,
+        "no_capture": 8
+      }
+    },
+    "F1-H512-R10 / F1-H512-N": {
+      "games": 16,
+      "wins": 2,
+      "draws": 13,
+      "losses": 1,
+      "score_fraction": 0.53125,
+      "mean_played_plies": 238.8125,
+      "terminal_reasons": {
+        "no_capture": 11,
+        "den": 3,
+        "max_plies": 2
+      }
+    },
+    "P-H128-R10 / P-H128-N": {
+      "games": 16,
+      "wins": 4,
+      "draws": 10,
+      "losses": 2,
+      "score_fraction": 0.5625,
+      "mean_played_plies": 253.1875,
+      "terminal_reasons": {
+        "no_capture": 5,
+        "max_plies": 5,
+        "den": 6
+      }
+    },
+    "PT-H128-R10 / PT-H128-N": {
+      "games": 16,
+      "wins": 1,
+      "draws": 14,
+      "losses": 1,
+      "score_fraction": 0.5,
+      "mean_played_plies": 203.5,
+      "terminal_reasons": {
+        "den": 2,
+        "max_plies": 2,
+        "no_capture": 12
+      }
+    },
+    "F1-H512-R10 / F1-H64-R10": {
+      "games": 16,
+      "wins": 4,
+      "draws": 10,
+      "losses": 2,
+      "score_fraction": 0.5625,
+      "mean_played_plies": 159.5625,
+      "terminal_reasons": {
+        "no_capture": 10,
+        "den": 6
+      }
+    },
+    "PT-H128-R10 / P-H128-R10": {
+      "games": 16,
+      "wins": 0,
+      "draws": 11,
+      "losses": 5,
+      "score_fraction": 0.34375,
+      "mean_played_plies": 197.4375,
+      "terminal_reasons": {
+        "den": 5,
+        "max_plies": 1,
+        "no_capture": 10
+      }
+    }
+  },
+  "charged_nodes": 4413270,
+  "elapsed_seconds": 311.5376441249973,
+  "maximum_forward_difference": 3.3306690738754696e-16,
+  "forward_sha256": "8605da5b1c00a75786b7ca4ed8eaef4db2a27dc0aef0cf1ae2fb151ee9857310",
+  "opening_sha256": "8af4a974d4579aff9ba00f2b37a6adf7105449dec7627918b3b21b59bf854773",
+  "isolation_families": 16784,
+  "training_performed": false,
+  "confirmation_opened": false
+}
