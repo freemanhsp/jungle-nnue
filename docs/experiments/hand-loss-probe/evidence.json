@@ -1,0 +1,1970 @@
+{
+  "schema": "jungle-hand-loss-probe-v1",
+  "record_date": "2026-12-05",
+  "git_head": "2161529c3e28604bfea4d132203da35696e7f57b",
+  "protocol_sha256": "ea388fd0ee65c24b57bc44ca38dde6b4e27429e5924cf5d190034ce19a39bf38",
+  "complete": true,
+  "seconds": 15.336517041025218,
+  "teacher_calls": 0,
+  "training_steps": 0,
+  "independent_confirmation": false,
+  "result_sha256": "b7b97654fee2599a09ea25434ad595231f714196dbd46d2601f948020911314b",
+  "code_sha256": {
+    "src/jungle_nnue/__init__.py": "d3c6a303b6da74b382e238047948a376d3de592e9eb961bcdc7bdc6148b47b02",
+    "src/jungle_nnue/accumulators.py": "d16255c3e8e8634a3ffdb1467a8964ef2d46277696c64ae0190e273ab937aa86",
+    "src/jungle_nnue/capacity_restart_matches.py": "d58ff5049ce2cdc886ebe620c04298ad7b679c328ab9a315e3b056cad6e4ed66",
+    "src/jungle_nnue/capacity_restart_training.py": "fb04cccadbd830fd1a3f92c47882ff8d588d734d1259f9694216c2d878697ca2",
+    "src/jungle_nnue/capture_validation.py": "58bdfa18c811f3fe85c934ac1622e834fe5d27bb779f600f09b5e5935f93bb92",
+    "src/jungle_nnue/captures.py": "04b9effaa37cabd04f7405c12352a3c69a3dc1d5205ff0faa94fd4bb6f29c2c4",
+    "src/jungle_nnue/comparison.py": "8ca584cc47f310c9b811f0bc324ffd413b2fde315fc102ab3b908bcf74422805",
+    "src/jungle_nnue/convergence_evaluation.py": "34802c9e0c84310f12c87d351c7563616b0187065de6297de5c161b87317361f",
+    "src/jungle_nnue/convergence_training.py": "f31dc5ae3d59678a035f431559140aa5d6ea1bbd6df011d344ca5a2024aba654",
+    "src/jungle_nnue/dandelion_matches.py": "cef3233b9ee673269da224c31d1c918d4e1b35192656b5db15d3bb3c01eafacb",
+    "src/jungle_nnue/data/__init__.py": "b7de7b6772c175f79021c668a99b2f596986ca466e0db24d018337ed2c8ecccb",
+    "src/jungle_nnue/data/audit.py": "b58fe084fc9d7c59fadc324bdd936f37ce757f712de2f4d3162eea7bfc9e763c",
+    "src/jungle_nnue/data/development.py": "7b12f47f5ef882870c62bbf28abfb20b48bb2cc8aa2cdb51549506e384c136d6",
+    "src/jungle_nnue/data/grouping.py": "a908af5a1b37c8ac7e76586598414f287c0a642e01760e80721a9d9822c50391",
+    "src/jungle_nnue/data/katago_v201.py": "e2dbad6d0760d16d55b57d62e62109f954bf9a64da46cf4961a0c43a5b9f30ee",
+    "src/jungle_nnue/data/label_production.py": "344bc5aefd15d5c13ff0fb10371dce8186e73d6a4c52b3bf5f0f7e0e8182c127",
+    "src/jungle_nnue/data/label_production_check.py": "126511406df8b0cef57739cd263be8f24fb01f9244737aea21cd654498bab1a5",
+    "src/jungle_nnue/data/label_store.py": "8afaf874fd67f2e57ea8a6190005e3f570d61a071cfb524e0648d1c16b5e6798",
+    "src/jungle_nnue/data/npz_recovery.py": "a5407fe45e067dc32649e57a6b9a816bc3a3984e0608dc83c30d8bf7596fd57b",
+    "src/jungle_nnue/data/npz_recovery_decode.py": "a22e76afc85fe491b3cafdc7cbb4218c97f7bc07bb206906e0691025b9d673bb",
+    "src/jungle_nnue/data/npz_recovery_pipeline.py": "515c7d7d237c1a79a73e35c275e1e19996a3a24a1af877cf8860fcc59c76eb16",
+    "src/jungle_nnue/data/paired_diagnostics.py": "7e11263efe2ce42c0047544d13cc7e6e428601a738d90b0ff24c3a3f1a6367c2",
+    "src/jungle_nnue/data/paired_supervision.py": "ae3cff21641aeaa4b5f85cd9d1a295083cf76b29890f519c4d5ecbd96fae4f92",
+    "src/jungle_nnue/data/pikafish_reserve.py": "0140943a13017477078cbed8271f14a2a2fb990220ec35cbd6a007a91c9b6dc9",
+    "src/jungle_nnue/data/recovery_audit.py": "79b833edba21b9ddf8b8f09afd5491d159787303042d03d4076bcdb48b91e174",
+    "src/jungle_nnue/data/recovery_isolation.py": "4fb223c085e86202bfd9def57964ce2fa4c3fbe90a35f45131a881fbad16a663",
+    "src/jungle_nnue/data/research.py": "70f0a219f29afdc363bd850963712d59c86d9e28b48c23c3744fecf3ccd4bec8",
+    "src/jungle_nnue/data/sampling.py": "087170a6644880cb7448e370ee8b3c24ea33c409542bca454ddcd778c96de235",
+    "src/jungle_nnue/data/scale_dataset.py": "f4b9c1597f11c40dde1cf7df704edf597c9eaab959a45dc3f49f71b0fa43993a",
+    "src/jungle_nnue/data/search_leaf_labels.py": "f304caf35ae5d653690f185d39a09b594c310c8b8300c7a99eae1193d1c8f451",
+    "src/jungle_nnue/data/search_leaf_sampling.py": "0f99d1b08266d8621dbfaef2dd59548fdbac48e7544731b09327a9bbd77fde49",
+    "src/jungle_nnue/data/source_values.py": "6fe7dd6d1452fa226c02d45a0d288963e72a3ad9a41a4da52ed38340080ffe59",
+    "src/jungle_nnue/data/standard_dataset.py": "309378e8235f73a80dbd4bd4f7d406b71aa4ebb00c9d5362563f1384fdf5a118",
+    "src/jungle_nnue/data/standard_dataset_audit.py": "8abdaf85acbe5b5846ad1f15389c376b130d4097dbf98cddc00dbda2df2dc4e9",
+    "src/jungle_nnue/data/standard_readiness_verification.py": "aad6701cb113b43150b36d35a4e99083fe6acd852165f05f7317b7a7f79b5bfc",
+    "src/jungle_nnue/data/standard_teacher.py": "fa299e494b82ff6e3491cd9a4b69f92946427a6aa63cbddab1773b2b120df237",
+    "src/jungle_nnue/data/standard_teacher_stability.py": "5d9b4e6462ae210cb1b91b53c6f13dcba7bd28341e7ca882a3f6400bebee6234",
+    "src/jungle_nnue/data/standard_teacher_subset.py": "40ecb03ab3a9edf45268da9648b960cc1ee89d66c2baa360b750095f6c15a785",
+    "src/jungle_nnue/data/standard_teacher_verification.py": "aa0843e301784697911446e79a9a1ca1ab934451e1106f6b17b5005db57742fd",
+    "src/jungle_nnue/data/standard_training_inputs.py": "ce5270d9373c4f0c58d6ad84f0ecf73e16fe09bb63c40051a1f8184ccf23093d",
+    "src/jungle_nnue/data/supervision_study.py": "afebf4cc9bc267d37a1cf221974d13a71ce458a013f43eb25a990d6f22bbbc37",
+    "src/jungle_nnue/data/supplementary_adaptation.py": "38c6cbd5492365469b22fea3546909c0e303b8fe17c02a83e61837a9b50b08ea",
+    "src/jungle_nnue/data/supplementary_download.py": "ea12989087b00f234c1c1afa2902efd3609b3ce1aad210cf87688ee55652edc1",
+    "src/jungle_nnue/data/teacher_pv_prefix.py": "3333985afbd25b048805de4d484bd5ed2b4f60d884a9cb8ee0d5c0904b927374",
+    "src/jungle_nnue/data/teacher_session.py": "407f58430ba0533770cfb1e60fbd797a5622b0e8de27f45191b2247a11a7fdb8",
+    "src/jungle_nnue/data/teacher_v2_pilot.py": "c606a22b89a83581304e4283de0b06f8bcb7b3d9e9a8de449452f675ad0321e5",
+    "src/jungle_nnue/data/transfer_dataset.py": "bda04928af7a782b5e8ffb71b45a70c5103bf31d4b753f735fe4a9047ae8e3f5",
+    "src/jungle_nnue/data/transitions.py": "62e8e94103cfc0da6b6915f708aff9b9602a681d3064951dee821d4f7ccae998",
+    "src/jungle_nnue/decision_diagnosis.py": "0a800a52f400d114ea2ba6ebdd87f9f0551e1128dc0dd28fb9544e9d8f81ae77",
+    "src/jungle_nnue/decision_leaf_audit.py": "4b2fbbbfbf205bbff7a284b1564605dbcbdf30c09001c99818fa102653780335",
+    "src/jungle_nnue/decision_rank_training.py": "c725dd238f01ac5dfa545b8a976714fffc13ca81fa60964b5442ddd4244834b9",
+    "src/jungle_nnue/decision_selection.py": "54ba4f2398237b09732591578d444748ec2ee687c81373ab8f1c0288230bc136",
+    "src/jungle_nnue/engine/__init__.py": "8f8a63ff4a6854fa5330587653d545c3e4b0885b31f899aaaa6c27964429df52",
+    "src/jungle_nnue/engine/cnn.py": "ca668c63090794be3cec86dcc353f5a85a5694a5ffca004d7c28140b60cf7951",
+    "src/jungle_nnue/engine/cnn_match.py": "4a05c20818eb363138202a8a0e3a212dd198ab3cf6d19ed0ec10be6dd017215d",
+    "src/jungle_nnue/engine/cnn_match_verification.py": "b69085bd6727859e26ea72ab8363132fef91f53c3479f4c12befa773bd6b8dff",
+    "src/jungle_nnue/engine/context.py": "284374bad1671a9f7ec01411c4313ebe61a8eed2cc71e152e2df73ddfa92835d",
+    "src/jungle_nnue/engine/decision_diagnostic.py": "2c169ccad30f16e917704cac32482ee73b2ef7dfd865dde5dc10c0dd48448e7f",
+    "src/jungle_nnue/engine/decision_verification.py": "edac3a253359ecec9b8ecce0d95f60b68965b72a2f25507919af586ec7ccba22",
+    "src/jungle_nnue/engine/depth_match.py": "4fe94957b99b65609bc8454e4ea6b0934d2d1c6409da2fc147e024221a5425fa",
+    "src/jungle_nnue/engine/depth_match_verification.py": "5fef7bcdf20e5b0816038b9e1569af3c2d134ea4330f60168cd437a55d8aa638",
+    "src/jungle_nnue/engine/diagnostic.py": "b6187d8770923a35cb8097cd6c1034e4a9cb4638f90838f6811a001103b4e399",
+    "src/jungle_nnue/engine/evaluation.py": "987cdf5e2ee6222f86c4e0a9fb66909266a21b5557bce4922feaa7b17c487644",
+    "src/jungle_nnue/engine/export.py": "66db3b66f3231712592b12f104504531183f2bf51fce6af5b536a8d9287405f6",
+    "src/jungle_nnue/engine/game.py": "b4e34d075167578213f9947e50e7ee73de5bb6f4a17454143f1e011acdb4e29f",
+    "src/jungle_nnue/engine/hand_loss_probe.py": "bb726811ca38fc9b135d8b10e06fcda6fb8eea67b174646d6a45eb773d07ba72",
+    "src/jungle_nnue/engine/optimized_search.py": "51efda6b8e5f7a5db9711b76a42ef1228027efa03506dbe9634540efbc603cf1",
+    "src/jungle_nnue/engine/reference_check.py": "ad58b7f6c3389a577171895bc67ab7efdb22901491576dc7c9a8290589f42d00",
+    "src/jungle_nnue/engine/rules.py": "b179ee76f99bd20749524ec0c9b9381ebdc22391505c7d2060804ded26ac27f3",
+    "src/jungle_nnue/engine/search.py": "6253f5c55a403a03333a2d365eef0af39dae7160aba17dcd845184ae8b08ec7b",
+    "src/jungle_nnue/engine/search_experiment.py": "a7110e58e5508d4b5ca9db7d8d9836213d0f4df27255657e7290a6e3f17d79c5",
+    "src/jungle_nnue/engine/teacher.py": "6df2f3d9ea609b5d0a1302216bc1d4c8f48c6575cb7d5d9df197c4a9404a2410",
+    "src/jungle_nnue/engine/teacher_v2.py": "6514ba43b4bc68de788bca3d1a5dc933e4ef351961c6c627ef443fc2488185ed",
+    "src/jungle_nnue/engine/teacher_verification.py": "c4d05cfc1342e6049d35d0e2dacdcd1c550a5a828596c9c118451b2a99663d3c",
+    "src/jungle_nnue/engine/verification.py": "f4e57f0f89f5834ac54542c73838b6acbe2c4999fde2642e655f393071c7f602",
+    "src/jungle_nnue/features.py": "275e2e97a961d0ec1183c4af641ef06850a2970ddec4e33ee2a1874fba5cf633",
+    "src/jungle_nnue/holdout.py": "c6ac9a2e18cc623b2c58344f94c25b7f490eb01de68d2428adfa12db0c8f6ad2",
+    "src/jungle_nnue/incremental_comparison.py": "0f675ea90bbb21d5f6706c765def3340401c3d75d287d2860d42fa971f0b3cf5",
+    "src/jungle_nnue/inference.py": "85519c6c8e205601640dad5e07cf6865a52a3affd046c5971632e925adedf04f",
+    "src/jungle_nnue/leaf_teacher_check.py": "e5150d96431cf060de69b0dea85e0d7261890aa8f94466755ac7c4a5e3e5ac38",
+    "src/jungle_nnue/leaf_transfer_analysis.py": "a0f806da7c9ff0f5776248be2581dff13b6ce8a15a51389689e93d143da256e4",
+    "src/jungle_nnue/leaf_transfer_confirmation.py": "9b7236106c50060839fe71f255ae9ac7dd6947a1f892f5b239b86132149567c7",
+    "src/jungle_nnue/leaf_transfer_matches.py": "aaa5b128c0d4d5801338d6dbb5bff6a48cbf57786cc59698149b89d3000aa7d4",
+    "src/jungle_nnue/leaf_transfer_preflight.py": "8bc3a6911a314176fa18587063f0a973768de6c87020ba2edaaa43daf59d4619",
+    "src/jungle_nnue/leaf_transfer_recovery.py": "a45f218b9c5ed54992d4f4511ca20b4e74c99c7f8db0a47289600bd5614cccf3",
+    "src/jungle_nnue/leaf_transfer_training.py": "c98c1624f2c6303cbbb4e4e1381f120c9d8060d4d00ca2b5407e4a69f4a443c0",
+    "src/jungle_nnue/method_transfer.py": "ae93f64cc856b59450c22941b742a4cf907de981ec1430ef6698755acce5e4dd",
+    "src/jungle_nnue/model.py": "fbc1c574a484d75eba9269104e7f3b3747feafa495a910d007c6ec7ac3e44c26",
+    "src/jungle_nnue/paired_evaluation.py": "65655b1c937f35e1a31583c6d49c97a1f6087cb2b4fc9ba9251a940400a35f34",
+    "src/jungle_nnue/paired_metrics.py": "57cc9fdb536084c0aa949723a6232c0cc3ec529d3845b7881add1a344b86afdc",
+    "src/jungle_nnue/paired_training.py": "3d89b2316cec7918b9a7e51c8c1235af7125e941d108e0a052f55954aa48abfc",
+    "src/jungle_nnue/piece_sharing.py": "399a38d46b2eaa21fd79b0c062886a6f7d6260ea80f221333732c08da39c5130",
+    "src/jungle_nnue/piece_sharing_study.py": "ed4859f230587f4ab70b22ea3eda0a46ce4f6cfecefe499f2ee93add1ab210f5",
+    "src/jungle_nnue/pikafish_features.py": "f655ea324e84c2203b677e54947fbd7a08bb855629cbeab5cfe90a0bf95b99b6",
+    "src/jungle_nnue/pikafish_holdout.py": "317c101844c12416981f8e9cdc6d05b9b6777a020708ffb8b2a6a9f86e7fce47",
+    "src/jungle_nnue/pikafish_inference.py": "d6ef272f53090e01023b5d327c93acaa7a498b98e8e4ff1500038991145016ef",
+    "src/jungle_nnue/pikafish_model.py": "1652caaadb244d9e4534696d85c3be1b38a4e9572325d052cb9fb2277bd1aff5",
+    "src/jungle_nnue/pikafish_training.py": "51c5437ec2db64edfb0e80ec653f77b2581cec8e66fd65638f92b082c92a486a",
+    "src/jungle_nnue/pikafish_transfer/__init__.py": "360abee4a41e7124fbb3b133d7dba03c9d3f5a8900be82aa292333242f906cad",
+    "src/jungle_nnue/pikafish_transfer/export.py": "39db376bef2fcb7092374779d3f34855508f48df92fd609a928a87d0c8026f54",
+    "src/jungle_nnue/pikafish_transfer/features.py": "8200c763cf54a17fefced86626a8257958e1a70b9fafecbf3628506a0ec397a3",
+    "src/jungle_nnue/pikafish_transfer/geometry.py": "35527e9f4d2fca9181a744c26758b7359ba49a3c8fe6a6a48476aad6ec7d0f26",
+    "src/jungle_nnue/pikafish_transfer/inference.py": "72aa5d9afd5e0ba2a19b2d1d8a4eb402db9535e928ef6fb66381ed01230e94e8",
+    "src/jungle_nnue/pikafish_transfer/model.py": "32753da042b655235c3fab29dbd2327e717d8cb28649d0c69e26a4c89f9a49c4",
+    "src/jungle_nnue/pikafish_transfer/vocabulary.py": "571f97051885e0c0071d43490ea2d8be2872256640081030c1aa67e8a602f27b",
+    "src/jungle_nnue/playground.py": "4bc6c74306582005a855660d388ff34f2e03101ec85cd17a0d193eb404dbb0e4",
+    "src/jungle_nnue/playground_agent.py": "b9218296ac3e99f9d8eb8e46e9000dc3a0283f1c509688b4f2c59a138ab4eff8",
+    "src/jungle_nnue/restart_matches.py": "91b3531e47e51a8c36b839e59da612c1f3caa19cd50341d5ac3ec2904ee82765",
+    "src/jungle_nnue/restart_training.py": "3e801c6ae9e2b89aae16033153c661d08ded31fff8c93abd116a1ab0f2126812",
+    "src/jungle_nnue/scale_preflight.py": "2d00c3c1fd291eb50d81d10f05c4d3e6fa365e8600361f5fb0352402bb59cd0e",
+    "src/jungle_nnue/scale_training.py": "e24d3db7d45bc373f3464f22ba21bc189311aefad4784a6a09b4b71457313d57",
+    "src/jungle_nnue/screening.py": "e6691508598217e6f91b95cf98c2c191cb5d90c2a3bc3b838061c8c800ce824c",
+    "src/jungle_nnue/signal_diagnostics.py": "e813fa1edc005d29d051c8eee5a7df3d9b6b3b3d5d993bf3066f7e0efa3779ff",
+    "src/jungle_nnue/signal_training.py": "c0aed868b9065ee9d35f83b97105a9520834ff9e429d13e9feefe3a1493775c4",
+    "src/jungle_nnue/stability_diagnostics.py": "bd70fb41b7fed81b9978922adf6a346dcd3f4e4e0a9394ce2b469230693aeac6",
+    "src/jungle_nnue/stability_inference.py": "24390795db1577e6c76ed437907f13dfaa8085b0e44eb7366d0f1d5b2da126a1",
+    "src/jungle_nnue/stability_model.py": "a26154fd89a70781f5431ceae9017b51c3a7f14557b041eadf62aea3880653cd",
+    "src/jungle_nnue/stability_spec.py": "4ef721f1dcdc33a0114032f9d563074db770fbfefa359453630fe7019347ee7e",
+    "src/jungle_nnue/stability_training.py": "1c93db28a34b2553c7157b3dc3a7abcd4008c4f4c9d7fef23219116a6677ed76",
+    "src/jungle_nnue/standard_confirmation.py": "e14213499e0fa085d270641732af6996af0658528026732074f4668480f496a1",
+    "src/jungle_nnue/standard_confirmation_recovery.py": "b0faac9e3347c879667554b23ebf08649249dd2d62a65fa9f8dd30c90abe3f31",
+    "src/jungle_nnue/standard_evaluation.py": "5d9be2cf37bd47b7b75a23f479eb41471698ff5ec413b3bb9f41ef5e6c7c50d9",
+    "src/jungle_nnue/standard_matches.py": "06041aefb4badf29bae4d72bd8cd2b79b4570e40448910f5d0ab6a8ffeb2f6d9",
+    "src/jungle_nnue/standard_training.py": "c066e71566dc5c7d8622449b15395f34ae69017551cb412ba80a0431048ff176",
+    "src/jungle_nnue/standard_training_verification.py": "9b561bc891ea197e511e7f24868527b161a01e7588df5cb76ae5cbb10aab11fe",
+    "src/jungle_nnue/supervision_training.py": "8c1e555df370eefb6ab21165301e852284483847d93092172ecb3f7bab34d481",
+    "src/jungle_nnue/training.py": "fdfb6c1135f5360c010c27969a38ab1ecbf04ae4976f1c5951c3a18159effaf6",
+    "src/jungle_nnue/transfer_analysis.py": "b53e65e9cfce7bfcaab563c4d9c5ff000eaaaef1c5a6aad5e77283a60c2221a0",
+    "src/jungle_nnue/transfer_depth_plan.py": "0f8ab08c48fcc2ab31c20bf5cc8e28607855e1612854c1213f490fc88086507f",
+    "src/jungle_nnue/transfer_domains.py": "3d8a1c807d5623846345ad1c8447eeb0fa93263499a4fb941b3fed4fd8b1ae26",
+    "src/jungle_nnue/transfer_evaluation.py": "6f825731577a0836984eee8862c6182899daa63dd511f584adb62e3d12af4eb9",
+    "src/jungle_nnue/transfer_plan.py": "59cd06d92e6084a5655c718e1246fc8ca20aa572badf4a70537e8cb2de2ed060"
+  },
+  "cases": [
+    {
+      "id": "pair2-opening1-swap0-ply28",
+      "position_sha256": "78aea564ca05637cfdbadb310794e7f413410cc3b5ea4e49794eb06569d63ebe",
+      "source": {
+        "id": "pair2-opening1-swap0",
+        "pair": [
+          "P-time",
+          "hand-time"
+        ],
+        "opening_index": 1,
+        "swap": 0,
+        "black": "P-time",
+        "white": "hand-time",
+        "complete": true,
+        "result": {
+          "winner": -1,
+          "reason": "den"
+        },
+        "turns": 20,
+        "path": "artifacts/runs/search-optimization/v1/pair2-opening1-swap0.json",
+        "sha256": "b628d7ee167b0e17d66989e30fac19fb0211faf14c52104cf0d38226b468496b"
+      },
+      "source_search": {
+        "move": [
+          51,
+          58
+        ],
+        "value": 0.23699740675306372,
+        "completed_depth": 2,
+        "pv": [
+          [
+            51,
+            58
+          ],
+          [
+            16,
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pair2-opening1-swap0-ply30",
+      "position_sha256": "e7a9eeb47abfb4934873ce12036e0cdf157910b8daac3e1f265952d4dda6fc2c",
+      "source": {
+        "id": "pair2-opening1-swap0",
+        "pair": [
+          "P-time",
+          "hand-time"
+        ],
+        "opening_index": 1,
+        "swap": 0,
+        "black": "P-time",
+        "white": "hand-time",
+        "complete": true,
+        "result": {
+          "winner": -1,
+          "reason": "den"
+        },
+        "turns": 20,
+        "path": "artifacts/runs/search-optimization/v1/pair2-opening1-swap0.json",
+        "sha256": "b628d7ee167b0e17d66989e30fac19fb0211faf14c52104cf0d38226b468496b"
+      },
+      "source_search": {
+        "move": [
+          56,
+          49
+        ],
+        "value": 0.16990815267829182,
+        "completed_depth": 2,
+        "pv": [
+          [
+            56,
+            49
+          ],
+          [
+            10,
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pair2-opening1-swap1-ply47",
+      "position_sha256": "d91d5ae2b9797cb26b52025c253d9dd0ab32d9e1f83f71ec468adf27ae08ff2c",
+      "source": {
+        "id": "pair2-opening1-swap1",
+        "pair": [
+          "P-time",
+          "hand-time"
+        ],
+        "opening_index": 1,
+        "swap": 1,
+        "black": "hand-time",
+        "white": "P-time",
+        "complete": true,
+        "result": {
+          "winner": 1,
+          "reason": "den"
+        },
+        "turns": 35,
+        "path": "artifacts/runs/search-optimization/v1/pair2-opening1-swap1.json",
+        "sha256": "32e43613d520a62f1ff49bb51f7698b519a17d9b5d5ccf08a05f3c69f478f839"
+      },
+      "source_search": {
+        "move": [
+          9,
+          8
+        ],
+        "value": 0.7147703680752349,
+        "completed_depth": 2,
+        "pv": [
+          [
+            9,
+            8
+          ],
+          [
+            17,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pair2-opening1-swap1-ply49",
+      "position_sha256": "4c5876b9f30f93570ff7c189b85d76dd2769ab80dc8cf4517fe3e7bd973ee28b",
+      "source": {
+        "id": "pair2-opening1-swap1",
+        "pair": [
+          "P-time",
+          "hand-time"
+        ],
+        "opening_index": 1,
+        "swap": 1,
+        "black": "hand-time",
+        "white": "P-time",
+        "complete": true,
+        "result": {
+          "winner": 1,
+          "reason": "den"
+        },
+        "turns": 35,
+        "path": "artifacts/runs/search-optimization/v1/pair2-opening1-swap1.json",
+        "sha256": "32e43613d520a62f1ff49bb51f7698b519a17d9b5d5ccf08a05f3c69f478f839"
+      },
+      "source_search": {
+        "move": [
+          2,
+          9
+        ],
+        "value": -9998.0,
+        "completed_depth": 2,
+        "pv": [
+          [
+            2,
+            9
+          ],
+          [
+            10,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pair2-opening2-swap0-ply62",
+      "position_sha256": "45795557162179acc46d654edcc724edec8f4ae26b86be91fd2644929f705adf",
+      "source": {
+        "id": "pair2-opening2-swap0",
+        "pair": [
+          "P-time",
+          "hand-time"
+        ],
+        "opening_index": 2,
+        "swap": 0,
+        "black": "P-time",
+        "white": "hand-time",
+        "complete": true,
+        "result": {
+          "winner": -1,
+          "reason": "den"
+        },
+        "turns": 56,
+        "path": "artifacts/runs/search-optimization/v1/pair2-opening2-swap0.json",
+        "sha256": "f07cf64c889098254f6fac52300bcc45633ba149e83fb256a97c954f61e040f7"
+      },
+      "source_search": {
+        "move": [
+          43,
+          50
+        ],
+        "value": 0.9889424383045019,
+        "completed_depth": 3,
+        "pv": [
+          [
+            43,
+            50
+          ],
+          [
+            31,
+            24
+          ],
+          [
+            11,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pair2-opening2-swap0-ply64",
+      "position_sha256": "b96d7cceb92cf4632ddc76b64d022ab85abd07f798eff582c0d949133ce5b785",
+      "source": {
+        "id": "pair2-opening2-swap0",
+        "pair": [
+          "P-time",
+          "hand-time"
+        ],
+        "opening_index": 2,
+        "swap": 0,
+        "black": "P-time",
+        "white": "hand-time",
+        "complete": true,
+        "result": {
+          "winner": -1,
+          "reason": "den"
+        },
+        "turns": 56,
+        "path": "artifacts/runs/search-optimization/v1/pair2-opening2-swap0.json",
+        "sha256": "f07cf64c889098254f6fac52300bcc45633ba149e83fb256a97c954f61e040f7"
+      },
+      "source_search": {
+        "move": [
+          35,
+          28
+        ],
+        "value": 0.9646169147271246,
+        "completed_depth": 3,
+        "pv": [
+          [
+            35,
+            28
+          ],
+          [
+            50,
+            51
+          ],
+          [
+            11,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pair2-opening3-swap0-ply34",
+      "position_sha256": "9ffc32a42aa88fb9b397e66dffa778b8690d1b764e117422797449aa4e092779",
+      "source": {
+        "id": "pair2-opening3-swap0",
+        "pair": [
+          "P-time",
+          "hand-time"
+        ],
+        "opening_index": 3,
+        "swap": 0,
+        "black": "P-time",
+        "white": "hand-time",
+        "complete": true,
+        "result": {
+          "winner": -1,
+          "reason": "den"
+        },
+        "turns": 28,
+        "path": "artifacts/runs/search-optimization/v1/pair2-opening3-swap0.json",
+        "sha256": "e0e52026329419e1d95260b03e057ed1062ba461e2a501aac2a14ee9405fb76c"
+      },
+      "source_search": {
+        "move": [
+          46,
+          18
+        ],
+        "value": 0.11165000170907359,
+        "completed_depth": 2,
+        "pv": [
+          [
+            46,
+            18
+          ],
+          [
+            19,
+            18
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pair2-opening3-swap0-ply36",
+      "position_sha256": "b611ee725ce385e767c5ec6c3f0e5096dd7aa7b347173502db0364a227f1ad21",
+      "source": {
+        "id": "pair2-opening3-swap0",
+        "pair": [
+          "P-time",
+          "hand-time"
+        ],
+        "opening_index": 3,
+        "swap": 0,
+        "black": "P-time",
+        "white": "hand-time",
+        "complete": true,
+        "result": {
+          "winner": -1,
+          "reason": "den"
+        },
+        "turns": 28,
+        "path": "artifacts/runs/search-optimization/v1/pair2-opening3-swap0.json",
+        "sha256": "e0e52026329419e1d95260b03e057ed1062ba461e2a501aac2a14ee9405fb76c"
+      },
+      "source_search": {
+        "move": [
+          62,
+          55
+        ],
+        "value": 0.0021155621488277015,
+        "completed_depth": 2,
+        "pv": [
+          [
+            62,
+            55
+          ],
+          [
+            16,
+            44
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pair2-opening3-swap1-ply63",
+      "position_sha256": "11af70fb5a4aa83044ff74f536f231b9369d37b88e6bbf101bef35220a473343",
+      "source": {
+        "id": "pair2-opening3-swap1",
+        "pair": [
+          "P-time",
+          "hand-time"
+        ],
+        "opening_index": 3,
+        "swap": 1,
+        "black": "hand-time",
+        "white": "P-time",
+        "complete": true,
+        "result": {
+          "winner": 1,
+          "reason": "den"
+        },
+        "turns": 57,
+        "path": "artifacts/runs/search-optimization/v1/pair2-opening3-swap1.json",
+        "sha256": "970240c2d806dc50d2486d0d87b7eaf79719f9ad94665aff784b2c33002fc522"
+      },
+      "source_search": {
+        "move": [
+          51,
+          58
+        ],
+        "value": 0.9657754981679206,
+        "completed_depth": 2,
+        "pv": [
+          [
+            51,
+            58
+          ],
+          [
+            57,
+            58
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pair2-opening3-swap1-ply65",
+      "position_sha256": "395bd7e21b39f5025edc81a812151b5d8860af994dcefd1ee9b57e49660cf2a4",
+      "source": {
+        "id": "pair2-opening3-swap1",
+        "pair": [
+          "P-time",
+          "hand-time"
+        ],
+        "opening_index": 3,
+        "swap": 1,
+        "black": "hand-time",
+        "white": "P-time",
+        "complete": true,
+        "result": {
+          "winner": 1,
+          "reason": "den"
+        },
+        "turns": 57,
+        "path": "artifacts/runs/search-optimization/v1/pair2-opening3-swap1.json",
+        "sha256": "970240c2d806dc50d2486d0d87b7eaf79719f9ad94665aff784b2c33002fc522"
+      },
+      "source_search": {
+        "move": [
+          43,
+          42
+        ],
+        "value": -0.9782768064186078,
+        "completed_depth": 2,
+        "pv": [
+          [
+            43,
+            42
+          ],
+          [
+            17,
+            10
+          ]
+        ]
+      }
+    }
+  ],
+  "rows": [
+    {
+      "case": "pair2-opening1-swap0-ply28",
+      "setting": {
+        "id": "P-time1000",
+        "model": "P-H128-R10-seed1729",
+        "depth": 64,
+        "seconds": 1.0
+      },
+      "search": {
+        "move": [
+          31,
+          24
+        ],
+        "value": 0.14228116277299,
+        "completed_depth": 4,
+        "nodes": 13260,
+        "seconds": 1.0000852919765748,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            31,
+            24
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            51,
+            52
+          ],
+          [
+            16,
+            9
+          ]
+        ]
+      },
+      "pv_score_error": 5.551115123125783e-17,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 218
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 222
+      }
+    },
+    {
+      "case": "pair2-opening1-swap0-ply28",
+      "setting": {
+        "id": "P-depth4",
+        "model": "P-H128-R10-seed1729",
+        "depth": 4,
+        "seconds": 5.0
+      },
+      "search": {
+        "move": [
+          31,
+          24
+        ],
+        "value": 0.14228116277299,
+        "completed_depth": 4,
+        "nodes": 9010,
+        "seconds": 0.681979083979968,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            31,
+            24
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            51,
+            52
+          ],
+          [
+            16,
+            9
+          ]
+        ]
+      },
+      "pv_score_error": 5.551115123125783e-17,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 218
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 222
+      }
+    },
+    {
+      "case": "pair2-opening1-swap0-ply28",
+      "setting": {
+        "id": "hand-depth4",
+        "model": "handcrafted",
+        "depth": 4,
+        "seconds": 2.0
+      },
+      "search": {
+        "move": [
+          42,
+          43
+        ],
+        "value": 0.013332543266059059,
+        "completed_depth": 4,
+        "nodes": 4792,
+        "seconds": 0.09740104200318456,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            42,
+            43
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            4,
+            11
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 218
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 217
+      }
+    },
+    {
+      "case": "pair2-opening1-swap0-ply30",
+      "setting": {
+        "id": "P-time1000",
+        "model": "P-H128-R10-seed1729",
+        "depth": 64,
+        "seconds": 1.0
+      },
+      "search": {
+        "move": [
+          61,
+          60
+        ],
+        "value": -0.5879327756028805,
+        "completed_depth": 4,
+        "nodes": 12598,
+        "seconds": 1.000096166972071,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            61,
+            60
+          ],
+          [
+            44,
+            51
+          ],
+          [
+            60,
+            53
+          ],
+          [
+            51,
+            58
+          ]
+        ]
+      },
+      "pv_score_error": 1.1102230246251565e-16,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 263
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 263
+      }
+    },
+    {
+      "case": "pair2-opening1-swap0-ply30",
+      "setting": {
+        "id": "P-depth4",
+        "model": "P-H128-R10-seed1729",
+        "depth": 4,
+        "seconds": 5.0
+      },
+      "search": {
+        "move": [
+          61,
+          60
+        ],
+        "value": -0.5879327756028805,
+        "completed_depth": 4,
+        "nodes": 11538,
+        "seconds": 0.8738934170105495,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            61,
+            60
+          ],
+          [
+            44,
+            51
+          ],
+          [
+            60,
+            53
+          ],
+          [
+            51,
+            58
+          ]
+        ]
+      },
+      "pv_score_error": 1.1102230246251565e-16,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 263
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 263
+      }
+    },
+    {
+      "case": "pair2-opening1-swap0-ply30",
+      "setting": {
+        "id": "hand-depth4",
+        "model": "handcrafted",
+        "depth": 4,
+        "seconds": 2.0
+      },
+      "search": {
+        "move": [
+          50,
+          43
+        ],
+        "value": -0.03332099313882286,
+        "completed_depth": 4,
+        "nodes": 8363,
+        "seconds": 0.1648372079944238,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            50,
+            43
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            43,
+            50
+          ],
+          [
+            4,
+            11
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 263
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 283
+      }
+    },
+    {
+      "case": "pair2-opening1-swap1-ply47",
+      "setting": {
+        "id": "P-time1000",
+        "model": "P-H128-R10-seed1729",
+        "depth": 64,
+        "seconds": 1.0
+      },
+      "search": {
+        "move": [
+          12,
+          11
+        ],
+        "value": 0.9052892036631638,
+        "completed_depth": 5,
+        "nodes": 15594,
+        "seconds": 1.0000303750275634,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            12,
+            11
+          ],
+          [
+            26,
+            27
+          ],
+          [
+            9,
+            16
+          ],
+          [
+            17,
+            16
+          ],
+          [
+            11,
+            12
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": true,
+        "states": 40
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 258
+      }
+    },
+    {
+      "case": "pair2-opening1-swap1-ply47",
+      "setting": {
+        "id": "P-depth4",
+        "model": "P-H128-R10-seed1729",
+        "depth": 4,
+        "seconds": 5.0
+      },
+      "search": {
+        "move": [
+          4,
+          11
+        ],
+        "value": 0.8176213831491779,
+        "completed_depth": 4,
+        "nodes": 3566,
+        "seconds": 0.22727149998536333,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            4,
+            11
+          ],
+          [
+            54,
+            53
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            62,
+            55
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": true,
+        "states": 40
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 255
+      }
+    },
+    {
+      "case": "pair2-opening1-swap1-ply47",
+      "setting": {
+        "id": "hand-depth4",
+        "model": "handcrafted",
+        "depth": 4,
+        "seconds": 2.0
+      },
+      "search": {
+        "move": [
+          4,
+          11
+        ],
+        "value": -0.3627074675780511,
+        "completed_depth": 4,
+        "nodes": 1941,
+        "seconds": 0.050709416973404586,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            4,
+            11
+          ],
+          [
+            26,
+            25
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            25,
+            18
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": true,
+        "states": 40
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 255
+      }
+    },
+    {
+      "case": "pair2-opening1-swap1-ply49",
+      "setting": {
+        "id": "P-time1000",
+        "model": "P-H128-R10-seed1729",
+        "depth": 64,
+        "seconds": 1.0
+      },
+      "search": {
+        "move": [
+          2,
+          9
+        ],
+        "value": -9998.0,
+        "completed_depth": 2,
+        "nodes": 79,
+        "seconds": 0.004808707977645099,
+        "stop_reason": "proven_loss",
+        "pv": [
+          [
+            2,
+            9
+          ],
+          [
+            10,
+            3
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": true,
+        "states": 2
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": true,
+        "states": 2
+      }
+    },
+    {
+      "case": "pair2-opening1-swap1-ply49",
+      "setting": {
+        "id": "P-depth4",
+        "model": "P-H128-R10-seed1729",
+        "depth": 4,
+        "seconds": 5.0
+      },
+      "search": {
+        "move": [
+          2,
+          9
+        ],
+        "value": -9998.0,
+        "completed_depth": 4,
+        "nodes": 583,
+        "seconds": 0.029812499997206032,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            2,
+            9
+          ],
+          [
+            10,
+            3
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": true,
+        "states": 2
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": true,
+        "states": 2
+      }
+    },
+    {
+      "case": "pair2-opening1-swap1-ply49",
+      "setting": {
+        "id": "hand-depth4",
+        "model": "handcrafted",
+        "depth": 4,
+        "seconds": 2.0
+      },
+      "search": {
+        "move": [
+          2,
+          9
+        ],
+        "value": -9998.0,
+        "completed_depth": 4,
+        "nodes": 583,
+        "seconds": 0.01043779100291431,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            2,
+            9
+          ],
+          [
+            10,
+            3
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": true,
+        "states": 2
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": true,
+        "states": 2
+      }
+    },
+    {
+      "case": "pair2-opening2-swap0-ply62",
+      "setting": {
+        "id": "P-time1000",
+        "model": "P-H128-R10-seed1729",
+        "depth": 64,
+        "seconds": 1.0
+      },
+      "search": {
+        "move": [
+          43,
+          44
+        ],
+        "value": 0.9575040589141746,
+        "completed_depth": 5,
+        "nodes": 15566,
+        "seconds": 1.0000556250452064,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            43,
+            44
+          ],
+          [
+            31,
+            24
+          ],
+          [
+            44,
+            51
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            11,
+            4
+          ]
+        ]
+      },
+      "pv_score_error": 1.1102230246251565e-16,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 161
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 148
+      }
+    },
+    {
+      "case": "pair2-opening2-swap0-ply62",
+      "setting": {
+        "id": "P-depth4",
+        "model": "P-H128-R10-seed1729",
+        "depth": 4,
+        "seconds": 5.0
+      },
+      "search": {
+        "move": [
+          43,
+          44
+        ],
+        "value": 0.6418035690709074,
+        "completed_depth": 4,
+        "nodes": 4377,
+        "seconds": 0.2994872499839403,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            43,
+            44
+          ],
+          [
+            16,
+            9
+          ],
+          [
+            44,
+            16
+          ],
+          [
+            17,
+            18
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 161
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 148
+      }
+    },
+    {
+      "case": "pair2-opening2-swap0-ply62",
+      "setting": {
+        "id": "hand-depth4",
+        "model": "handcrafted",
+        "depth": 4,
+        "seconds": 2.0
+      },
+      "search": {
+        "move": [
+          43,
+          15
+        ],
+        "value": -0.19096002056749656,
+        "completed_depth": 4,
+        "nodes": 920,
+        "seconds": 0.015960417047608644,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            43,
+            15
+          ],
+          [
+            16,
+            9
+          ],
+          [
+            15,
+            8
+          ],
+          [
+            5,
+            4
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 161
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 131
+      }
+    },
+    {
+      "case": "pair2-opening2-swap0-ply64",
+      "setting": {
+        "id": "P-time1000",
+        "model": "P-H128-R10-seed1729",
+        "depth": 64,
+        "seconds": 1.0
+      },
+      "search": {
+        "move": [
+          47,
+          46
+        ],
+        "value": -0.9346346288100827,
+        "completed_depth": 6,
+        "nodes": 20827,
+        "seconds": 1.0000134999863803,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            47,
+            46
+          ],
+          [
+            50,
+            51
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            17,
+            10
+          ],
+          [
+            46,
+            45
+          ],
+          [
+            51,
+            58
+          ]
+        ]
+      },
+      "pv_score_error": 2.220446049250313e-16,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 183
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 165
+      }
+    },
+    {
+      "case": "pair2-opening2-swap0-ply64",
+      "setting": {
+        "id": "P-depth4",
+        "model": "P-H128-R10-seed1729",
+        "depth": 4,
+        "seconds": 5.0
+      },
+      "search": {
+        "move": [
+          11,
+          10
+        ],
+        "value": -0.7815902564107771,
+        "completed_depth": 4,
+        "nodes": 3603,
+        "seconds": 0.23940087499795482,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            11,
+            10
+          ],
+          [
+            17,
+            10
+          ],
+          [
+            35,
+            42
+          ],
+          [
+            38,
+            45
+          ]
+        ]
+      },
+      "pv_score_error": 2.220446049250313e-16,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 183
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 48
+      }
+    },
+    {
+      "case": "pair2-opening2-swap0-ply64",
+      "setting": {
+        "id": "hand-depth4",
+        "model": "handcrafted",
+        "depth": 4,
+        "seconds": 2.0
+      },
+      "search": {
+        "move": [
+          35,
+          28
+        ],
+        "value": -0.5739096680550211,
+        "completed_depth": 4,
+        "nodes": 770,
+        "seconds": 0.012201083009131253,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            35,
+            28
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            28,
+            21
+          ],
+          [
+            5,
+            4
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 183
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 183
+      }
+    },
+    {
+      "case": "pair2-opening3-swap0-ply34",
+      "setting": {
+        "id": "P-time1000",
+        "model": "P-H128-R10-seed1729",
+        "depth": 64,
+        "seconds": 1.0
+      },
+      "search": {
+        "move": [
+          50,
+          43
+        ],
+        "value": 0.1272668266385739,
+        "completed_depth": 4,
+        "nodes": 14103,
+        "seconds": 1.0000923330080695,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            50,
+            43
+          ],
+          [
+            15,
+            22
+          ],
+          [
+            46,
+            18
+          ],
+          [
+            19,
+            18
+          ]
+        ]
+      },
+      "pv_score_error": 5.551115123125783e-17,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 171
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 160
+      }
+    },
+    {
+      "case": "pair2-opening3-swap0-ply34",
+      "setting": {
+        "id": "P-depth4",
+        "model": "P-H128-R10-seed1729",
+        "depth": 4,
+        "seconds": 5.0
+      },
+      "search": {
+        "move": [
+          50,
+          43
+        ],
+        "value": 0.1272668266385739,
+        "completed_depth": 4,
+        "nodes": 2518,
+        "seconds": 0.1803886250127107,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            50,
+            43
+          ],
+          [
+            15,
+            22
+          ],
+          [
+            46,
+            18
+          ],
+          [
+            19,
+            18
+          ]
+        ]
+      },
+      "pv_score_error": 5.551115123125783e-17,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 171
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 160
+      }
+    },
+    {
+      "case": "pair2-opening3-swap0-ply34",
+      "setting": {
+        "id": "hand-depth4",
+        "model": "handcrafted",
+        "depth": 4,
+        "seconds": 2.0
+      },
+      "search": {
+        "move": [
+          42,
+          43
+        ],
+        "value": -0.05328282290096793,
+        "completed_depth": 4,
+        "nodes": 4371,
+        "seconds": 0.08908591599902138,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            42,
+            43
+          ],
+          [
+            18,
+            17
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            11,
+            18
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 171
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 159
+      }
+    },
+    {
+      "case": "pair2-opening3-swap0-ply36",
+      "setting": {
+        "id": "P-time1000",
+        "model": "P-H128-R10-seed1729",
+        "depth": 64,
+        "seconds": 1.0
+      },
+      "search": {
+        "move": [
+          42,
+          43
+        ],
+        "value": 0.00193216559175643,
+        "completed_depth": 4,
+        "nodes": 14813,
+        "seconds": 1.0000208750134334,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            42,
+            43
+          ],
+          [
+            16,
+            9
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            15,
+            16
+          ]
+        ]
+      },
+      "pv_score_error": 1.734723475976807e-18,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 169
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 168
+      }
+    },
+    {
+      "case": "pair2-opening3-swap0-ply36",
+      "setting": {
+        "id": "P-depth4",
+        "model": "P-H128-R10-seed1729",
+        "depth": 4,
+        "seconds": 5.0
+      },
+      "search": {
+        "move": [
+          42,
+          43
+        ],
+        "value": 0.00193216559175643,
+        "completed_depth": 4,
+        "nodes": 3550,
+        "seconds": 0.2588634160347283,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            42,
+            43
+          ],
+          [
+            16,
+            9
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            15,
+            16
+          ]
+        ]
+      },
+      "pv_score_error": 1.734723475976807e-18,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 169
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 168
+      }
+    },
+    {
+      "case": "pair2-opening3-swap0-ply36",
+      "setting": {
+        "id": "hand-depth4",
+        "model": "handcrafted",
+        "depth": 4,
+        "seconds": 2.0
+      },
+      "search": {
+        "move": [
+          42,
+          43
+        ],
+        "value": -0.25429553262639115,
+        "completed_depth": 4,
+        "nodes": 2004,
+        "seconds": 0.03595558402594179,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            42,
+            43
+          ],
+          [
+            10,
+            17
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            11,
+            10
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 169
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 168
+      }
+    },
+    {
+      "case": "pair2-opening3-swap1-ply63",
+      "setting": {
+        "id": "P-time1000",
+        "model": "P-H128-R10-seed1729",
+        "depth": 64,
+        "seconds": 1.0
+      },
+      "search": {
+        "move": [
+          6,
+          13
+        ],
+        "value": 0.9296368098396817,
+        "completed_depth": 4,
+        "nodes": 13399,
+        "seconds": 1.0001627909950912,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            6,
+            13
+          ],
+          [
+            61,
+            60
+          ],
+          [
+            51,
+            58
+          ],
+          [
+            57,
+            58
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 202
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 182
+      }
+    },
+    {
+      "case": "pair2-opening3-swap1-ply63",
+      "setting": {
+        "id": "P-depth4",
+        "model": "P-H128-R10-seed1729",
+        "depth": 4,
+        "seconds": 5.0
+      },
+      "search": {
+        "move": [
+          6,
+          13
+        ],
+        "value": 0.9296368098396817,
+        "completed_depth": 4,
+        "nodes": 7189,
+        "seconds": 0.509779125044588,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            6,
+            13
+          ],
+          [
+            61,
+            60
+          ],
+          [
+            51,
+            58
+          ],
+          [
+            57,
+            58
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 202
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 182
+      }
+    },
+    {
+      "case": "pair2-opening3-swap1-ply63",
+      "setting": {
+        "id": "hand-depth4",
+        "model": "handcrafted",
+        "depth": 4,
+        "seconds": 2.0
+      },
+      "search": {
+        "move": [
+          15,
+          8
+        ],
+        "value": -0.32151273753163434,
+        "completed_depth": 4,
+        "nodes": 3511,
+        "seconds": 0.07701054197968915,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            15,
+            8
+          ],
+          [
+            41,
+            34
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            34,
+            27
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 202
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 190
+      }
+    },
+    {
+      "case": "pair2-opening3-swap1-ply65",
+      "setting": {
+        "id": "P-time1000",
+        "model": "P-H128-R10-seed1729",
+        "depth": 64,
+        "seconds": 1.0
+      },
+      "search": {
+        "move": [
+          43,
+          50
+        ],
+        "value": -0.9473147531155538,
+        "completed_depth": 4,
+        "nodes": 14463,
+        "seconds": 1.0000800419948064,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            43,
+            50
+          ],
+          [
+            58,
+            51
+          ],
+          [
+            50,
+            57
+          ],
+          [
+            17,
+            10
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 173
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 173
+      }
+    },
+    {
+      "case": "pair2-opening3-swap1-ply65",
+      "setting": {
+        "id": "P-depth4",
+        "model": "P-H128-R10-seed1729",
+        "depth": 4,
+        "seconds": 5.0
+      },
+      "search": {
+        "move": [
+          43,
+          50
+        ],
+        "value": -0.9473147531155538,
+        "completed_depth": 4,
+        "nodes": 3275,
+        "seconds": 0.2122014170163311,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            43,
+            50
+          ],
+          [
+            58,
+            51
+          ],
+          [
+            50,
+            57
+          ],
+          [
+            17,
+            10
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 173
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 173
+      }
+    },
+    {
+      "case": "pair2-opening3-swap1-ply65",
+      "setting": {
+        "id": "hand-depth4",
+        "model": "handcrafted",
+        "depth": 4,
+        "seconds": 2.0
+      },
+      "search": {
+        "move": [
+          15,
+          8
+        ],
+        "value": -0.6996765874203054,
+        "completed_depth": 4,
+        "nodes": 2636,
+        "seconds": 0.0501384999952279,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            15,
+            8
+          ],
+          [
+            41,
+            34
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            34,
+            27
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "saved_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 173
+      },
+      "chosen_move": {
+        "opponent_can_force_win_within_three_more_plies": false,
+        "states": 177
+      }
+    }
+  ]
+}

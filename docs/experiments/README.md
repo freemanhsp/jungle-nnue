@@ -2,6 +2,8 @@
 
 更新日期：2026-12-05。
 
+2026-12-05完成[五盘手工败局与30次定点搜索](hand-loss-probe/results.md)：十状态固定权重，一处原着四半步强制败被加深避开，但陷阱失狮／狮象交换仍能移到新叶子。完整[只读复盘](hand-loss-probe/observations.md)、[事前方案](hand-loss-probe/plan.md)、[证据](hand-loss-probe/evidence.json)与[独立复核](hand-loss-probe/verification.json)可查；没有新教师／训练／完整对局。[精简棋盘接口](../playground-agent.md)另通过真实CLI／网页验收，人机试下不作为正式实验。
+
 2026-12-05完成[搜索优化与互补对手验收](search-optimization/results.md)：63次新搜索、27四层同分、32完整新开局比赛及全部保存记录核验。P新按时对同P旧两层7胜1负、宽F1为4胜4和；P对同时间手工2胜1和5负、对小F1为5胜3负。新增按时人机入口，不改权重或调用教师。[计划](search-optimization/plan.md)、[轻量证据](search-optimization/evidence.json)、[32盘速查](search-optimization/games.md)及[对手选择](search-optimization/opponents.md)可独立阅读；更深搜索／更多预算有用，但不足证明静态评价或普通人棋力。
 
 2026-12-05完成[搜索策略调研](../references/2026-12-05-search-strategy-review.md)与[时间预算诊断](timed-search-probe/results.md)：9模型×状态、54真实搜索，固定权重／规则，四层／3秒避开4个已知四半步入穴败着，低时间各3个；3秒完成4～7半步。仅旧局面开发测量，无新教师／训练／完整比赛，生产搜索未改；下一候选按时入口＋PV／有界TT，再独立补搜／实战。
