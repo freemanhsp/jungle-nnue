@@ -285,10 +285,15 @@ def verify(root, protocol, output, seconds):
                 and item['teacher_measured_seconds'] == sum(t for t in local_teacher_times if t is not None)
                 and item['teacher_unknown_timing_requests'] == local_teacher_times.count(None), 'saved resources differ')
         winner = outcome['winner']; student_side = 1 if assignment['black'] == assignment['student'] else -1
+        repeats = Counter((tuple(p['board']), p['side']) for p in states[16:])
         rows.append({**assignment, 'result': outcome,
             'student_result': 'draw' if winner == 0 else 'win' if winner == student_side else 'loss',
             'student_color': 'black' if student_side == 1 else 'white',
             'final_ply': states[-1]['ply'], 'played_plies': len(record['turns']),
+            'final_no_capture': states[-1]['no_capture'],
+            'captures_after_opening': sum(bool(x) for x in states[16]['board']) - sum(bool(x) for x in states[-1]['board']),
+            'board_side_repeat_occurrences': sum(n-1 for n in repeats.values()),
+            'max_board_side_occurrences': max(repeats.values()),
             'student_turns': len(local_student_times), 'teacher_decisions': len(local_teacher_times),
             'student_nodes': nodes, 'student_seconds': sum(local_student_times),
             'teacher_measured_seconds': item['teacher_measured_seconds'],
