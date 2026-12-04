@@ -2,6 +2,8 @@
 
 更新日期：2026-12-05。
 
+2026-12-05完成[Misty四档96局](misty-ladder/results.md)：同P旧两层1胜4和27负，优化100毫秒9胜3和20负；宽F1为10胜2和20负。低中档有胜局，最高档三设置各8负；T100大部分先触20万节点保险，实际中位8层。77合法着集合／32探针、全部保存记录及独立算术复核通过。[事前方案](misty-ladder/plan.md)、[证据](misty-ladder/evidence.json)、[96盘速查](misty-ladder/games.md)可查；四开局／单种子、不等计算预算，无新训练或人类认证。
+
 2026-12-05完成[五盘手工败局与30次定点搜索](hand-loss-probe/results.md)：十状态固定权重，一处原着四半步强制败被加深避开，但陷阱失狮／狮象交换仍能移到新叶子。完整[只读复盘](hand-loss-probe/observations.md)、[事前方案](hand-loss-probe/plan.md)、[证据](hand-loss-probe/evidence.json)与[独立复核](hand-loss-probe/verification.json)可查；没有新教师／训练／完整对局。[精简棋盘接口](../playground-agent.md)另通过真实CLI／网页验收，人机试下不作为正式实验。
 
 2026-12-05完成[搜索优化与互补对手验收](search-optimization/results.md)：63次新搜索、27四层同分、32完整新开局比赛及全部保存记录核验。P新按时对同P旧两层7胜1负、宽F1为4胜4和；P对同时间手工2胜1和5负、对小F1为5胜3负。新增按时人机入口，不改权重或调用教师。[计划](search-optimization/plan.md)、[轻量证据](search-optimization/evidence.json)、[32盘速查](search-optimization/games.md)及[对手选择](search-optimization/opponents.md)可独立阅读；更深搜索／更多预算有用，但不足证明静态评价或普通人棋力。

@@ -1,0 +1,413 @@
+{
+  "record_date": "2026-12-05",
+  "matches_sha256": "61648cf07b4a88c6da7d2a46be504dcdc8bea36b226e13bc9ec0c8276fdfb273",
+  "verification_sha256": "7474504a0c2d5c8bbe97111517976d17bd5cdcf90104f81f95836e971a988e43",
+  "all_saved_arithmetic_checks_passed": true,
+  "summary": {
+    "P-time / Misty-D1": {
+      "games": 8,
+      "wins": 4,
+      "draws": 1,
+      "losses": 3,
+      "score_fraction": 0.5625,
+      "mean_played_plies": 89.5,
+      "terminal_reasons": {
+        "no_capture": 1,
+        "den": 7
+      }
+    },
+    "F1-time / Misty-D1": {
+      "games": 8,
+      "wins": 6,
+      "draws": 1,
+      "losses": 1,
+      "score_fraction": 0.8125,
+      "mean_played_plies": 109.875,
+      "terminal_reasons": {
+        "den": 7,
+        "no_capture": 1
+      }
+    },
+    "P-depth2 / Misty-D1": {
+      "games": 8,
+      "wins": 1,
+      "draws": 1,
+      "losses": 6,
+      "score_fraction": 0.1875,
+      "mean_played_plies": 127.625,
+      "terminal_reasons": {
+        "den": 7,
+        "no_capture": 1
+      }
+    },
+    "P-time / Misty-D2": {
+      "games": 8,
+      "wins": 3,
+      "draws": 2,
+      "losses": 3,
+      "score_fraction": 0.5,
+      "mean_played_plies": 112.375,
+      "terminal_reasons": {
+        "den": 6,
+        "no_capture": 2
+      }
+    },
+    "F1-time / Misty-D2": {
+      "games": 8,
+      "wins": 1,
+      "draws": 1,
+      "losses": 6,
+      "score_fraction": 0.1875,
+      "mean_played_plies": 79.75,
+      "terminal_reasons": {
+        "den": 7,
+        "no_capture": 1
+      }
+    },
+    "P-depth2 / Misty-D2": {
+      "games": 8,
+      "wins": 0,
+      "draws": 2,
+      "losses": 6,
+      "score_fraction": 0.125,
+      "mean_played_plies": 135.25,
+      "terminal_reasons": {
+        "den": 6,
+        "no_capture": 2
+      }
+    },
+    "P-time / Misty-D4": {
+      "games": 8,
+      "wins": 2,
+      "draws": 0,
+      "losses": 6,
+      "score_fraction": 0.25,
+      "mean_played_plies": 90.25,
+      "terminal_reasons": {
+        "den": 8
+      }
+    },
+    "F1-time / Misty-D4": {
+      "games": 8,
+      "wins": 3,
+      "draws": 0,
+      "losses": 5,
+      "score_fraction": 0.375,
+      "mean_played_plies": 71.375,
+      "terminal_reasons": {
+        "den": 8
+      }
+    },
+    "P-depth2 / Misty-D4": {
+      "games": 8,
+      "wins": 0,
+      "draws": 1,
+      "losses": 7,
+      "score_fraction": 0.0625,
+      "mean_played_plies": 78.0,
+      "terminal_reasons": {
+        "den": 7,
+        "no_capture": 1
+      }
+    },
+    "P-time / Misty-T100": {
+      "games": 8,
+      "wins": 0,
+      "draws": 0,
+      "losses": 8,
+      "score_fraction": 0.0,
+      "mean_played_plies": 46.75,
+      "terminal_reasons": {
+        "den": 8
+      }
+    },
+    "F1-time / Misty-T100": {
+      "games": 8,
+      "wins": 0,
+      "draws": 0,
+      "losses": 8,
+      "score_fraction": 0.0,
+      "mean_played_plies": 44.25,
+      "terminal_reasons": {
+        "den": 8
+      }
+    },
+    "P-depth2 / Misty-T100": {
+      "games": 8,
+      "wins": 0,
+      "draws": 0,
+      "losses": 8,
+      "score_fraction": 0.0,
+      "mean_played_plies": 66.0,
+      "terminal_reasons": {
+        "den": 8
+      }
+    }
+  },
+  "paired_P_time_minus_P_depth2": {
+    "Misty-D1": {
+      "mean_score_difference": 0.375,
+      "individual_differences": [
+        0.5,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.5,
+        0.0
+      ],
+      "improved": 4,
+      "worse": 0,
+      "same": 4,
+      "per_opening_difference": [
+        0.75,
+        0.0,
+        0.5,
+        0.25
+      ]
+    },
+    "Misty-D2": {
+      "mean_score_difference": 0.375,
+      "individual_differences": [
+        1.0,
+        0.0,
+        0.0,
+        -0.5,
+        0.5,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "improved": 4,
+      "worse": 1,
+      "same": 3,
+      "per_opening_difference": [
+        0.5,
+        -0.25,
+        0.75,
+        0.5
+      ]
+    },
+    "Misty-D4": {
+      "mean_score_difference": 0.1875,
+      "individual_differences": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        -0.5,
+        1.0
+      ],
+      "improved": 2,
+      "worse": 1,
+      "same": 5,
+      "per_opening_difference": [
+        0.0,
+        0.0,
+        0.5,
+        0.25
+      ]
+    },
+    "Misty-T100": {
+      "mean_score_difference": 0.0,
+      "individual_differences": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "improved": 0,
+      "worse": 0,
+      "same": 8,
+      "per_opening_difference": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "stats": {
+    "P-time": {
+      "moves": 1352,
+      "nodes": 1803294,
+      "seconds": 131.1910847866675,
+      "depths": {
+        "4": 98,
+        "3": 1086,
+        "2": 155,
+        "6": 1,
+        "1": 9,
+        "5": 2,
+        "7": 1
+      },
+      "median_seconds": 0.10005229149828665,
+      "max_seconds": 0.11761754198232666,
+      "median_depth": 3.0,
+      "median_nodes": 1364.0,
+      "stop_reasons": {
+        "time_budget": 1301,
+        "proven_win": 19,
+        "proven_loss": 32
+      },
+      "overshoot_calls": 0,
+      "max_overshoot": 0,
+      "cap_reached_calls": 0
+    },
+    "Misty-D1": {
+      "moves": 1308,
+      "nodes": 42920,
+      "seconds": 0.23086641053669155,
+      "depths": {
+        "1": 1308
+      },
+      "median_seconds": 0.00016891700215637684,
+      "max_seconds": 0.0010820410097949207,
+      "median_depth": 1.0,
+      "median_nodes": 32.0,
+      "stop_reasons": {
+        "native": 1308
+      },
+      "overshoot_calls": 0,
+      "max_overshoot": 0,
+      "cap_reached_calls": 0
+    },
+    "F1-time": {
+      "moves": 1219,
+      "nodes": 3628833,
+      "seconds": 117.17239095142577,
+      "depths": {
+        "3": 510,
+        "4": 583,
+        "6": 5,
+        "2": 23,
+        "1": 10,
+        "5": 85,
+        "9": 1,
+        "7": 1,
+        "64": 1
+      },
+      "median_seconds": 0.10002512496430427,
+      "max_seconds": 0.11775375000433996,
+      "median_depth": 4,
+      "median_nodes": 3017,
+      "stop_reasons": {
+        "time_budget": 1158,
+        "proven_loss": 38,
+        "proven_win": 22,
+        "max_depth": 1
+      },
+      "overshoot_calls": 0,
+      "max_overshoot": 0,
+      "cap_reached_calls": 0
+    },
+    "P-depth2": {
+      "moves": 1620,
+      "nodes": 223578,
+      "seconds": 19.553914642892778,
+      "depths": {
+        "2": 1619,
+        "1": 1
+      },
+      "median_seconds": 0.011666416481602937,
+      "max_seconds": 0.03312270896276459,
+      "median_depth": 2.0,
+      "median_nodes": 134.0,
+      "stop_reasons": {
+        "max_depth": 1619,
+        "proven_win": 1
+      },
+      "overshoot_calls": 0,
+      "max_overshoot": 0,
+      "cap_reached_calls": 0
+    },
+    "Misty-D2": {
+      "moves": 1313,
+      "nodes": 186062,
+      "seconds": 0.2883579163462855,
+      "depths": {
+        "2": 1298,
+        "1": 15
+      },
+      "median_seconds": 0.00021062500309199095,
+      "max_seconds": 0.0011731249978765845,
+      "median_depth": 2,
+      "median_nodes": 131,
+      "stop_reasons": {
+        "native": 1313
+      },
+      "overshoot_calls": 0,
+      "max_overshoot": 0,
+      "cap_reached_calls": 0
+    },
+    "Misty-D4": {
+      "moves": 962,
+      "nodes": 1751933,
+      "seconds": 0.7430245318100788,
+      "depths": {
+        "4": 926,
+        "2": 18,
+        "1": 18
+      },
+      "median_seconds": 0.0007368954829871655,
+      "max_seconds": 0.002726125007029623,
+      "median_depth": 4.0,
+      "median_nodes": 1789.5,
+      "stop_reasons": {
+        "native": 962
+      },
+      "overshoot_calls": 0,
+      "max_overshoot": 0,
+      "cap_reached_calls": 0
+    },
+    "Misty-T100": {
+      "moves": 634,
+      "nodes": 112155883,
+      "seconds": 43.420963539974764,
+      "depths": {
+        "9": 166,
+        "8": 305,
+        "2": 24,
+        "1": 24,
+        "7": 87,
+        "6": 7,
+        "4": 17,
+        "10": 4
+      },
+      "median_seconds": 0.07654004101641476,
+      "max_seconds": 0.10092579200863838,
+      "median_depth": 8.0,
+      "median_nodes": 200001.0,
+      "stop_reasons": {
+        "native": 634
+      },
+      "overshoot_calls": 556,
+      "max_overshoot": 4,
+      "cap_reached_calls": 556
+    }
+  },
+  "terminal_reasons": {
+    "no_capture": 9,
+    "den": 87
+  },
+  "actual_nodes": 119792503,
+  "match_seconds": 317.92919787496794,
+  "artifact_bytes_at_review": 15877914,
+  "actual_moves": 8408,
+  "native_searches": 4217,
+  "student_searches": 4191,
+  "student_saved_pv_steps": 11591,
+  "resource_limits": {
+    "max_nodes": 500000000,
+    "match_seconds": 2340,
+    "artifact_bytes": 200000000
+  },
+  "note": "Standard-library arithmetic and saved replay hashes only; no new search, match, inference, teacher, training, or confirmation."
+}
