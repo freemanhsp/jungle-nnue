@@ -1,0 +1,319 @@
+"""Local human play and saved-game replay using frozen rules and model exports."""
+from dataclasses import dataclass, field
+import copy
+from datetime import datetime, timezone
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+import json
+from pathlib import Path
+import threading
+from urllib.parse import parse_qs, urlsplit
+import uuid
+
+from .capacity_restart_matches import WideF1Evaluator
+from .engine.game import Game
+from .engine.depth_match import deep_accepted
+from .engine.rules import Move, adjudicate, initial_position, legal_moves
+from .engine.search import search
+from .engine.verification import replay, independent_play
+from .leaf_transfer_matches import FastEvaluator
+from .restart_matches import _binding, _write
+
+LABELS = {'P-H128-R10-seed1729': 'P 模型 · H128',
+          'F1-H512-R10-seed1729': '宽 F1 · H512'}
+
+
+class Conflict(ValueError):
+    pass
+
+
+class CandidateModels:
+    def __init__(self, root):
+        self.root = root
+        self.cfg = json.loads((root / 'configs/experiments/dandelion-matches-v1.json').read_text())
+        self.cache = {}
+
+    def __call__(self, name):
+        if name not in LABELS:
+            raise ValueError('请选择列表中的模型')
+        if name not in self.cache:
+            item = self.cfg['players'][name]
+            source = json.loads(_binding(self.root, self.cfg['training_result']).read_text())
+            trials = [t for t in source['trials'] if t['condition'] == item['binding']['condition']
+                      and t['seed'] == item['binding']['seed']]
+            if len(trials) != 1 or any(trials[0][k] != item[k] for k in ('path', 'sha256', 'binding', 'spec')):
+                raise ValueError('模型与冻结训练记录不一致')
+            doc = json.loads(_binding(self.root, item).read_text())
+            cls = WideF1Evaluator if item['spec']['kind'] == 'f1' else FastEvaluator
+            self.cache[name] = cls(doc, item['spec'], item['binding'])
+        return self.cache[name]
+
+
+@dataclass
+class Session:
+    id: str
+    model: str
+    human_side: int
+    depth: int
+    game: Game
+    base_plies: int = 0
+    revision: int = 0
+    last_search: dict | None = None
+    decisions: list = field(default_factory=list)
+    origin: dict | None = None
+
+
+class Playground:
+    def __init__(self, root, loader=None, archive=None):
+        self.root = Path(root)
+        self.loader = loader or CandidateModels(self.root)
+        self.archive = archive or self.root / 'artifacts/runs/playground'
+        self.sessions = {}
+        self.lock = threading.RLock()
+
+    def options(self):
+        return {'models': [{'id': k, 'label': v} for k, v in LABELS.items()],
+                'search_depths': [2, 4], 'rules': {'max_plies': 400, 'max_no_capture': 200}}
+
+    def replay_index(self):
+        base = self.root / 'artifacts/runs/dandelion-matches/v1'
+        source = base / 'result.json'
+        if not source.exists():
+            source = base / 'partial.json'
+        if not source.exists():
+            return {}
+        rows = json.loads(source.read_text())['games']
+        return {r['id']: r for r in rows if r['complete']}
+
+    @staticmethod
+    def replay_label(row):
+        return (f"{row['condition'].replace('-R10', '')} · 种子 {row['seed']} · "
+                f"开局 {row['opening_index'] + 1} · 模型{'先' if row['swap'] == 0 else '后'}手")
+
+    def replays(self):
+        rows = self.replay_index()
+        return {'games': [{'id': r['id'], 'label': self.replay_label(r), 'result': r['result'],
+                          'student': r['student'], 'opening_index': r['opening_index'],
+                          'seed': r['seed'], 'final_ply': r['turns'] + 16} for r in rows.values()],
+                'total': len(rows)}
+
+    def replay(self, identifier):
+        row = self.replay_index().get(identifier)
+        if row is None:
+            raise ValueError('棋谱不存在或尚未完成')
+        record = json.loads(_binding(self.root, row).read_text())
+        states = replay(record['log'])
+        return {'id': identifier, 'label': self.replay_label(row), 'positions': states,
+                'moves': record['log']['moves'], 'result': record['result'], 'opening_plies': 16,
+                'players': {'black': record['black'], 'white': record['white']}}
+
+    def new(self, payload):
+        name = payload.get('model'); side = payload.get('human_side', 1); depth = payload.get('depth', 2)
+        if name not in LABELS or type(side) is not int or side not in (1, -1):
+            raise ValueError('模型或执子方无效')
+        if type(depth) is not int or depth not in (2, 4):
+            raise ValueError('请选择两层或四层搜索')
+        self.loader(name)  # Validate frozen assets before creating a session.
+        game = Game(initial_position()); origin = None
+        if payload.get('replay_id') is not None:
+            source = self.replay(payload['replay_id']); index = payload.get('replay_index')
+            if type(index) is not int or not 0 <= index < len(source['positions']):
+                raise ValueError('回放步数无效')
+            for row in source['moves'][:index]:
+                game.push(Move(*row['move']))
+            if adjudicate(game.position) is not None:
+                raise ValueError('终局无法接手，请退回前一步')
+            side = game.position.side
+            origin = {'replay': source['id'], 'index': index}
+        identifier = uuid.uuid4().hex
+        session = Session(identifier, name, side, depth, game, len(game.moves), origin=origin)
+        # Archive all games; retain only a bounded number of active browser sessions.
+        if len(self.sessions) >= 32:
+            self.sessions.pop(next(iter(self.sessions)))
+        self.sessions[identifier] = session
+        self.save(session)
+        return self.state(session)
+
+    def checked(self, payload):
+        session = self.sessions.get(payload.get('id'))
+        if session is None:
+            raise ValueError('对局已失效，请重新开局')
+        if type(payload.get('revision')) is not int or payload['revision'] != session.revision:
+            raise Conflict('棋盘已更新，请勿重复提交同一步')
+        return session
+
+    def move(self, payload):
+        session = self.checked(payload); p = session.game.position
+        if p.side != session.human_side or adjudicate(p) is not None:
+            raise ValueError('现在不是你的回合，或对局已经结束')
+        pair = payload.get('move')
+        if not isinstance(pair, list) or len(pair) != 2:
+            raise ValueError('请选择起点和终点')
+        move = Move(*pair)
+        if move not in legal_moves(p):
+            raise ValueError('这一步不符合当前规则')
+        expected = independent_play(p.to_dict(), pair)
+        session.game.push(move)
+        if session.game.position.to_dict() != expected:
+            raise RuntimeError('independent human transition differs')
+        session.revision += 1; session.last_search = None
+        session.decisions.append({'actor': 'human', 'ply_before': p.ply, 'move': pair})
+        self.save(session)
+        return self.state(session)
+
+    def ai(self, payload):
+        session = self.checked(payload); p = session.game.position
+        if p.side == session.human_side or adjudicate(p) is not None:
+            raise ValueError('现在无需模型落子')
+        # Depth two matches the experiment; depth four is explicitly casual play.
+        limits = {'max_depth': session.depth, 'max_nodes': 250000,
+                  'time_limit': 10 if session.depth == 2 else 1}
+        result = search(p, self.loader(session.model), **limits)
+        if result.completed_depth == 0 or result.move is None:
+            raise ValueError('本次思考未完成一层搜索，请重试')
+        if session.depth == 2 and not deep_accepted(result, 2):
+            raise ValueError('本次未完成两层搜索，请重试')
+        expected = independent_play(p.to_dict(), result.move.to_list())
+        session.game.push(result.move)
+        if session.game.position.to_dict() != expected:
+            raise RuntimeError('independent AI transition differs')
+        session.revision += 1; session.last_search = result.to_dict()
+        session.decisions.append({'actor': 'model', 'ply_before': p.ply,
+                                  'limits': limits, 'search': result.to_dict()})
+        self.save(session)
+        return self.state(session)
+
+    def undo(self, payload):
+        session = self.checked(payload)
+        floor = session.base_plies + (1 if session.human_side == -1 and not session.origin else 0)
+        if len(session.game.moves) <= floor:
+            raise ValueError('已经回到本次开局位置')
+        session.game.pop()
+        if session.decisions:
+            session.decisions.pop()
+        if len(session.game.moves) > session.base_plies and session.game.position.side != session.human_side:
+            session.game.pop()
+            if session.decisions:
+                session.decisions.pop()
+        session.revision += 1; session.last_search = None
+        self.save(session)
+        return self.state(session)
+
+    def export(self, identifier):
+        session = self.sessions.get(identifier)
+        if session is None:
+            raise ValueError('对局已失效')
+        source = getattr(self.loader, 'cfg', {}).get('players', {}).get(session.model)
+        return {'schema': 'jungle-human-play-v1', 'id': session.id, 'model': session.model,
+                'frozen_player': source, 'human_side': session.human_side, 'depth': session.depth,
+                'revision': session.revision, 'origin': session.origin,
+                'log': session.game.to_dict(), 'decisions': copy.deepcopy(session.decisions),
+                'formal_experiment': False}
+
+    def save(self, session):
+        self.archive.mkdir(parents=True, exist_ok=True)
+        _write(self.archive / (session.id + '.json'), self.export(session.id))
+
+    def state(self, session):
+        game = session.game; p = game.position; outcome = adjudicate(p)
+        result = outcome.to_dict() if outcome else None
+        if result:
+            wld = ([0., 0., 1.] if result['winner'] == 0 else
+                   [1., 0., 0.] if result['winner'] == session.human_side else [0., 1., 0.])
+        else:
+            values = self.loader(session.model).probabilities(p)
+            wld = list(values if p.side == session.human_side else (values[1], values[0], values[2]))
+        history = [{'ply': before.ply + 1, 'move': move.to_list(), 'piece': before.board[move.source]}
+                   for before, move in zip(game.positions, game.moves)]
+        return {'id': session.id, 'revision': session.revision, 'model': session.model,
+                'human_side': session.human_side, 'depth': session.depth, 'position': p.to_dict(),
+                'legal_moves': [m.to_list() for m in legal_moves(p)], 'result': result,
+                'needs_ai': result is None and p.side != session.human_side,
+                'can_undo': len(game.moves) > session.base_plies + (1 if session.human_side == -1 and not session.origin else 0),
+                'last_move': game.moves[-1].to_list() if game.moves else None,
+                'last_search': session.last_search, 'history': history, 'human_wld': wld}
+
+
+def handler_for(service, html):
+    class Handler(BaseHTTPRequestHandler):
+        def reply(self, status, value, content_type='application/json; charset=utf-8'):
+            body = value.encode() if isinstance(value, str) else json.dumps(value, ensure_ascii=False, allow_nan=False).encode()
+            self.send_response(status)
+            self.send_header('Content-Type', content_type); self.send_header('Content-Length', str(len(body)))
+            self.send_header('Cache-Control', 'no-store'); self.send_header('X-Content-Type-Options', 'nosniff')
+            self.end_headers(); self.wfile.write(body)
+
+        def trusted_origin(self):
+            hosts = {f'127.0.0.1:{self.server.server_port}', f'localhost:{self.server.server_port}'}
+            origin = self.headers.get('Origin')
+            return self.headers.get('Host') in hosts and (origin is None or origin in {'http://' + h for h in hosts})
+
+        def do_GET(self):
+            if not self.trusted_origin():
+                self.reply(403, {'error': '仅供本机页面访问'}); return
+            parsed = urlsplit(self.path); query = parse_qs(parsed.query)
+            try:
+                with service.lock:
+                    if parsed.path == '/':
+                        self.reply(200, html.read_text(), 'text/html; charset=utf-8'); return
+                    if parsed.path == '/api/options':
+                        value = service.options()
+                    elif parsed.path == '/api/replays':
+                        value = service.replays()
+                    elif parsed.path == '/api/replay':
+                        value = service.replay(query.get('id', [''])[0])
+                    elif parsed.path == '/api/export':
+                        value = service.export(query.get('id', [''])[0])
+                    else:
+                        self.reply(404, {'error': '页面不存在'}); return
+                self.reply(200, value)
+            except (ValueError, KeyError) as error:
+                self.reply(400, {'error': str(error)})
+            except OSError:
+                self.reply(503, {'error': '所需本地模型或棋谱文件不可用，请检查启动终端'})
+                raise
+
+        def do_POST(self):
+            if not self.trusted_origin() or self.headers.get_content_type() != 'application/json':
+                self.reply(403, {'error': '仅接受本机页面的 JSON 请求'}); return
+            try:
+                length = int(self.headers.get('Content-Length', '0'))
+                if not 0 < length <= 16384:
+                    raise ValueError('请求长度无效')
+                payload = json.loads(self.rfile.read(length))
+                if not isinstance(payload, dict):
+                    raise ValueError('请求格式无效')
+                actions = {'/api/new': service.new, '/api/move': service.move,
+                           '/api/ai': service.ai, '/api/undo': service.undo}
+                action = actions.get(self.path)
+                if action is None:
+                    self.reply(404, {'error': '操作不存在'}); return
+                with service.lock:
+                    value = action(payload)
+                self.reply(200, value)
+            except Conflict as error:
+                self.reply(409, {'error': str(error)})
+            except (ValueError, TypeError, KeyError) as error:
+                self.reply(400, {'error': str(error)})
+            except OSError:
+                self.reply(503, {'error': '本地模型或存档文件不可用，请检查启动终端'})
+                raise
+
+        def log_message(self, fmt, *args):
+            print(datetime.now(timezone.utc).isoformat(), fmt % args, flush=True)
+    return Handler
+
+
+def serve(root, port=8765):
+    root = Path(root); service = Playground(root)
+    html = root / 'web/playground/index.html'
+    if not html.is_file():
+        raise ValueError('棋盘页面尚未安装')
+    server = ThreadingHTTPServer(('127.0.0.1', port), handler_for(service, html))
+    print(f'斗兽棋 · 本地试下：http://127.0.0.1:{server.server_port}', flush=True)
+    print('关闭此终端或按 Ctrl+C 停止。棋谱保存在 artifacts/runs/playground/。', flush=True)
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        pass
+    finally:
+        server.server_close()

@@ -2,6 +2,8 @@
 
 更新日期：2026-12-04。
 
+人机棋盘接口：`PYTHONPATH=src .venv/bin/python -B -m unittest discover -s tests -p 'test_playground.py' -v`，四项小检查覆盖非法／重复落子、概率换方、AI 后悔棋及接手完整历史，使用合成评价器，不调用真实教师。浏览器交互与冻结模型的少量落子另行验收，见[使用说明](../docs/playground.md)。
+
 Dandelion 混合对弈：`PYTHONPATH=src:tests .venv/bin/python -B -m unittest test_dandelion_matches test_capacity_restart_matches test_teacher_v2 -v`，检查完整历史、换色计分、认输语义、回答缓存恢复、未完成深度拒绝与冻结权重。真实 48 盘按[协议](../docs/experiments/dandelion-matches/protocol.md)独立执行，不进入默认测试。
 
 容量与既有关系模型新标签对照：`PYTHONPATH=src:tests .venv/bin/python -B -m unittest test_capacity_restart_training test_capacity_restart_matches -v`，六项针对性检查覆盖H64初值复现、H512独立导出、变长稀疏输入补零的前向/梯度不变、复用契约及宽度不同的冻结对弈身份；真实18条新训练与160盘比赛按[冻结协议](../docs/experiments/capacity-restart/protocol.md)独立执行，不进入默认测试。

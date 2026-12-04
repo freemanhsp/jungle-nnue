@@ -30,6 +30,7 @@
 
 ## 从这里开始
 
+- [本地棋盘：人机对弈、教师棋谱回放与接手试下](docs/playground.md)
 - [从最小基线到皮卡鱼：已训练模型、逐层参数与特征详解](docs/2026-12-04-model-architecture-guide.md)
 - [0028本轮验收：完整特征、采样、确认、128盘与下一步](docs/experiments/search-leaf-transfer/results.md)
 - [0022～0024历史验收：12次训练、独立确认、32盘](docs/experiments/standard-training/round-summary.md)
