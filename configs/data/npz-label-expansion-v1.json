@@ -1,0 +1,25 @@
+{
+  "schema": "jungle-npz-label-expansion-plan-v1",
+  "record_date": "2026-12-04",
+  "run_code_commit": "08058ceda2d31b0063104fdbabaef7874d786249",
+  "recovery_config": "configs/data/npz-recovery-v1.json",
+  "teacher_config": "configs/experiments/teacher-v2-v1.json",
+  "registry": "artifacts/data/npz-recovery/v1/registry.sqlite3",
+  "labels_db": "artifacts/data/npz-recovery/v1/labels.sqlite3",
+  "output": "artifacts/runs/npz-recovery/v1/pipeline-03",
+  "label_target": 10000,
+  "previous_completed_labels": 2000,
+  "expected_new_labels": 8000,
+  "scan_seconds": 300,
+  "teacher_seconds": 28800,
+  "selection": "same sealed registry, stable direct-board hash prefix, per-component limit 256",
+  "sealed_registry_sha256": "0c1987382c959034592d3cb40ba04b4a48444069ba8f83309c2e1542ab769253",
+  "previous_export": {
+    "path": "artifacts/runs/npz-recovery/v1/pipeline-02/train-labeled.jsonl",
+    "rows": 2000,
+    "sha256": "a2fa5ffa49a17bbf2350d6971c76f715f25efc18e877208a2ce5a115df329f74"
+  },
+  "expected_additional_storage_bytes_upper_estimate": 1073741824,
+  "training_performed": false,
+  "scope": "Expand TRAIN-only restart-board labels; preserve teacher, task, source protection and prior results. Stop at target, budget, requested STOP or unresolved correctness error."
+}
