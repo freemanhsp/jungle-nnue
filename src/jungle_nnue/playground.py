@@ -14,12 +14,14 @@ from .engine.game import Game
 from .engine.depth_match import deep_accepted
 from .engine.rules import Move, adjudicate, initial_position, legal_moves
 from .engine.search import search
+from .engine.optimized_search import ALGORITHM as OPTIMIZED_ALGORITHM, search as optimized_search
 from .engine.verification import replay, independent_play
 from .leaf_transfer_matches import FastEvaluator
 from .restart_matches import _binding, _write
 
 LABELS = {'P-H128-R10-seed1729': 'P 模型 · H128',
           'F1-H512-R10-seed1729': '宽 F1 · H512'}
+THINK_TIMES_MS = (100, 500, 1000, 3000)
 
 
 class Conflict(ValueError):
@@ -55,6 +57,8 @@ class Session:
     human_side: int
     depth: int
     game: Game
+    search_mode: str = 'depth'
+    think_time_ms: int | None = None
     base_plies: int = 0
     revision: int = 0
     last_search: dict | None = None
@@ -72,7 +76,21 @@ class Playground:
 
     def options(self):
         return {'models': [{'id': k, 'label': v} for k, v in LABELS.items()],
-                'search_depths': [2, 4], 'rules': {'max_plies': 400, 'max_no_capture': 200}}
+                'search_depths': [2, 4], 'think_times_ms': list(THINK_TIMES_MS),
+                'rules': {'max_plies': 400, 'max_no_capture': 200}}
+
+    @staticmethod
+    def search_settings(session):
+        if session.search_mode == 'time':
+            limits = {'max_depth': 64, 'max_nodes': 2000000,
+                      'time_limit': session.think_time_ms / 1000}
+            algorithm = OPTIMIZED_ALGORITHM
+        else:
+            limits = {'max_depth': session.depth, 'max_nodes': 250000,
+                      'time_limit': 10 if session.depth == 2 else 1}
+            algorithm = 'legacy_iterative_alpha_beta_v1'
+        return {'search_mode': session.search_mode, 'think_time_ms': session.think_time_ms,
+                'search_algorithm': algorithm, 'limits': limits}
 
     def replay_index(self):
         base = self.root / 'artifacts/runs/dandelion-matches/v1'
@@ -108,10 +126,20 @@ class Playground:
 
     def new(self, payload):
         name = payload.get('model'); side = payload.get('human_side', 1); depth = payload.get('depth', 2)
+        mode = payload.get('search_mode', 'depth'); think_time = payload.get('think_time_ms')
         if name not in LABELS or type(side) is not int or side not in (1, -1):
             raise ValueError('模型或执子方无效')
-        if type(depth) is not int or depth not in (2, 4):
-            raise ValueError('请选择两层或四层搜索')
+        if mode not in ('depth', 'time'):
+            raise ValueError('请选择固定层数或按时思考')
+        if mode == 'time':
+            if type(think_time) is not int or think_time not in THINK_TIMES_MS:
+                raise ValueError('思考时间请选择100、500、1000或3000毫秒')
+            depth = 64  # The time budget controls play; this is only the safety depth cap.
+        else:
+            if type(depth) is not int or depth not in (2, 4):
+                raise ValueError('请选择两层或四层搜索')
+            if think_time is not None:
+                raise ValueError('固定层数模式无需思考时间')
         self.loader(name)  # Validate frozen assets before creating a session.
         game = Game(initial_position()); origin = None
         if payload.get('replay_id') is not None:
@@ -125,7 +153,8 @@ class Playground:
             side = game.position.side
             origin = {'replay': source['id'], 'index': index}
         identifier = uuid.uuid4().hex
-        session = Session(identifier, name, side, depth, game, len(game.moves), origin=origin)
+        session = Session(identifier, name, side, depth, game, search_mode=mode,
+                          think_time_ms=think_time, base_plies=len(game.moves), origin=origin)
         # Archive all games; retain only a bounded number of active browser sessions.
         if len(self.sessions) >= 32:
             self.sessions.pop(next(iter(self.sessions)))
@@ -164,21 +193,23 @@ class Playground:
         session = self.checked(payload); p = session.game.position
         if p.side == session.human_side or adjudicate(p) is not None:
             raise ValueError('现在无需模型落子')
-        # Depth two matches the experiment; depth four is explicitly casual play.
-        limits = {'max_depth': session.depth, 'max_nodes': 250000,
-                  'time_limit': 10 if session.depth == 2 else 1}
-        result = search(p, self.loader(session.model), **limits)
+        # Preserve historical depth modes; optimized search has a separate identity.
+        settings = self.search_settings(session)
+        search_fn = optimized_search if session.search_mode == 'time' else search
+        result = search_fn(p, self.loader(session.model), **settings['limits'])
         if result.completed_depth == 0 or result.move is None:
             raise ValueError('本次思考未完成一层搜索，请重试')
-        if session.depth == 2 and not deep_accepted(result, 2):
+        if session.search_mode == 'depth' and session.depth == 2 and not deep_accepted(result, 2):
             raise ValueError('本次未完成两层搜索，请重试')
+        if result.move not in legal_moves(p):
+            raise RuntimeError('AI search returned an illegal move')
         expected = independent_play(p.to_dict(), result.move.to_list())
         session.game.push(result.move)
         if session.game.position.to_dict() != expected:
             raise RuntimeError('independent AI transition differs')
-        session.revision += 1; session.last_search = result.to_dict()
+        session.revision += 1; session.last_search = {**result.to_dict(), **settings}
         session.decisions.append({'actor': 'model', 'ply_before': p.ply,
-                                  'limits': limits, 'search': result.to_dict()})
+                                  **settings, 'search': result.to_dict()})
         self.save(session)
         return self.state(session)
 
@@ -205,6 +236,7 @@ class Playground:
         source = getattr(self.loader, 'cfg', {}).get('players', {}).get(session.model)
         return {'schema': 'jungle-human-play-v1', 'id': session.id, 'model': session.model,
                 'frozen_player': source, 'human_side': session.human_side, 'depth': session.depth,
+                **self.search_settings(session),
                 'revision': session.revision, 'origin': session.origin,
                 'log': session.game.to_dict(), 'decisions': copy.deepcopy(session.decisions),
                 'formal_experiment': False}
@@ -226,6 +258,7 @@ class Playground:
                    for before, move in zip(game.positions, game.moves)]
         return {'id': session.id, 'revision': session.revision, 'model': session.model,
                 'human_side': session.human_side, 'depth': session.depth, 'position': p.to_dict(),
+                **self.search_settings(session),
                 'legal_moves': [m.to_list() for m in legal_moves(p)], 'result': result,
                 'needs_ai': result is None and p.side != session.human_side,
                 'can_undo': len(game.moves) > session.base_plies + (1 if session.human_side == -1 and not session.origin else 0),
