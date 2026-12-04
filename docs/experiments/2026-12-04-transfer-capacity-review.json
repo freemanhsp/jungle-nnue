@@ -1,0 +1,247 @@
+{
+  "record_date": "2026-12-04",
+  "schema": "jungle-transfer-capacity-review-v1",
+  "spec_for_coverage": {
+    "hidden": 512,
+    "relations": "both",
+    "mirror": true
+  },
+  "input_bindings": {
+    "natural": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/dataset/labels/prepared/O.jsonl",
+      "sha256": "10ad7b6d34945f11b6c3147dfb7461f9b972fa45c5f04bcbd34f1044a6ae7e30",
+      "bytes": 9036059,
+      "rows": 6134
+    },
+    "r10000": {
+      "path": "artifacts/runs/npz-recovery/v1/pipeline-03/train-labeled.jsonl",
+      "sha256": "715d1a5c268ac488d5509c9a123b08e06acbb859ffeb67d534ca4444166c28f4",
+      "bytes": 50260742,
+      "rows": 10000
+    },
+    "dev": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/dataset/labels/prepared/dev.jsonl",
+      "sha256": "d3d802a09f7f313a93be304b2c45cebf1d93c33ceea9a1328b1c4a98ff7b7301",
+      "bytes": 1086856,
+      "rows": 730
+    }
+  },
+  "scope": "metadata-only union of both canonical perspectives per observation; frequency counts distinct rows, not independent games; no labels used or confirmation opened",
+  "coverage": {
+    "natural": {
+      "P": {
+        "supported_ids": 775,
+        "static_ids": 1008,
+        "supported_in_at_most_5_rows": 47,
+        "dev_rows_with_unseen_id": 0,
+        "dev_rows_with_any_id": 730
+      },
+      "enemy": {
+        "supported_ids": 1691,
+        "static_ids": 11264,
+        "supported_in_at_most_5_rows": 1447,
+        "dev_rows_with_unseen_id": 81,
+        "dev_rows_with_any_id": 226
+      },
+      "friendly": {
+        "supported_ids": 5638,
+        "static_ids": 16912,
+        "supported_in_at_most_5_rows": 2833,
+        "dev_rows_with_unseen_id": 148,
+        "dev_rows_with_any_id": 709
+      },
+      "all_T": {
+        "supported_ids": 7329,
+        "static_ids": 28176,
+        "supported_in_at_most_5_rows": 4280,
+        "dev_rows_with_unseen_id": 206,
+        "dev_rows_with_any_id": 713
+      }
+    },
+    "r10000": {
+      "P": {
+        "supported_ids": 754,
+        "static_ids": 1008,
+        "supported_in_at_most_5_rows": 56,
+        "dev_rows_with_unseen_id": 36,
+        "dev_rows_with_any_id": 730
+      },
+      "enemy": {
+        "supported_ids": 2436,
+        "static_ids": 11264,
+        "supported_in_at_most_5_rows": 2244,
+        "dev_rows_with_unseen_id": 125,
+        "dev_rows_with_any_id": 226
+      },
+      "friendly": {
+        "supported_ids": 6761,
+        "static_ids": 16912,
+        "supported_in_at_most_5_rows": 3922,
+        "dev_rows_with_unseen_id": 303,
+        "dev_rows_with_any_id": 709
+      },
+      "all_T": {
+        "supported_ids": 9197,
+        "static_ids": 28176,
+        "supported_in_at_most_5_rows": 6166,
+        "dev_rows_with_unseen_id": 366,
+        "dev_rows_with_any_id": 713
+      }
+    },
+    "combined": {
+      "P": {
+        "supported_ids": 781,
+        "static_ids": 1008,
+        "supported_in_at_most_5_rows": 12,
+        "dev_rows_with_unseen_id": 0,
+        "dev_rows_with_any_id": 730
+      },
+      "enemy": {
+        "supported_ids": 3396,
+        "static_ids": 11264,
+        "supported_in_at_most_5_rows": 2872,
+        "dev_rows_with_unseen_id": 62,
+        "dev_rows_with_any_id": 226
+      },
+      "friendly": {
+        "supported_ids": 8406,
+        "static_ids": 16912,
+        "supported_in_at_most_5_rows": 3722,
+        "dev_rows_with_unseen_id": 58,
+        "dev_rows_with_any_id": 709
+      },
+      "all_T": {
+        "supported_ids": 11802,
+        "static_ids": 28176,
+        "supported_in_at_most_5_rows": 6594,
+        "dev_rows_with_unseen_id": 117,
+        "dev_rows_with_any_id": 713
+      }
+    }
+  },
+  "parameters": [
+    {
+      "architecture": "F1",
+      "hidden": 64,
+      "parameters": 65859
+    },
+    {
+      "architecture": "F1",
+      "hidden": 128,
+      "parameters": 131715
+    },
+    {
+      "architecture": "F1",
+      "hidden": 256,
+      "parameters": 263427
+    },
+    {
+      "architecture": "F1",
+      "hidden": 512,
+      "parameters": 526851
+    },
+    {
+      "architecture": "F1",
+      "hidden": 1024,
+      "parameters": 1053699
+    },
+    {
+      "architecture": "transfer",
+      "relations": "none",
+      "hidden": 128,
+      "parameters": 136291,
+      "fp32_weights_MB": 0.545164,
+      "weights_grad_adam_MB": 2.180656
+    },
+    {
+      "architecture": "transfer",
+      "relations": "none",
+      "hidden": 256,
+      "parameters": 269539,
+      "fp32_weights_MB": 1.078156,
+      "weights_grad_adam_MB": 4.312624
+    },
+    {
+      "architecture": "transfer",
+      "relations": "none",
+      "hidden": 512,
+      "parameters": 536035,
+      "fp32_weights_MB": 2.14414,
+      "weights_grad_adam_MB": 8.57656
+    },
+    {
+      "architecture": "transfer",
+      "relations": "none",
+      "hidden": 1024,
+      "parameters": 1069027,
+      "fp32_weights_MB": 4.276108,
+      "weights_grad_adam_MB": 17.104432
+    },
+    {
+      "architecture": "transfer",
+      "relations": "enemy",
+      "hidden": 128,
+      "parameters": 1578083,
+      "fp32_weights_MB": 6.312332,
+      "weights_grad_adam_MB": 25.249328
+    },
+    {
+      "architecture": "transfer",
+      "relations": "enemy",
+      "hidden": 256,
+      "parameters": 3153123,
+      "fp32_weights_MB": 12.612492,
+      "weights_grad_adam_MB": 50.449968
+    },
+    {
+      "architecture": "transfer",
+      "relations": "enemy",
+      "hidden": 512,
+      "parameters": 6303203,
+      "fp32_weights_MB": 25.212812,
+      "weights_grad_adam_MB": 100.851248
+    },
+    {
+      "architecture": "transfer",
+      "relations": "enemy",
+      "hidden": 1024,
+      "parameters": 12603363,
+      "fp32_weights_MB": 50.413452,
+      "weights_grad_adam_MB": 201.653808
+    },
+    {
+      "architecture": "transfer",
+      "relations": "both",
+      "hidden": 128,
+      "parameters": 3742819,
+      "fp32_weights_MB": 14.971276,
+      "weights_grad_adam_MB": 59.885104
+    },
+    {
+      "architecture": "transfer",
+      "relations": "both",
+      "hidden": 256,
+      "parameters": 7482595,
+      "fp32_weights_MB": 29.93038,
+      "weights_grad_adam_MB": 119.72152
+    },
+    {
+      "architecture": "transfer",
+      "relations": "both",
+      "hidden": 512,
+      "parameters": 14962147,
+      "fp32_weights_MB": 59.848588,
+      "weights_grad_adam_MB": 239.394352
+    },
+    {
+      "architecture": "transfer",
+      "relations": "both",
+      "hidden": 1024,
+      "parameters": 29921251,
+      "fp32_weights_MB": 119.685004,
+      "weights_grad_adam_MB": 478.740016
+    }
+  ],
+  "elapsed_seconds": 1.7006479580304585,
+  "training_performed": false
+}
