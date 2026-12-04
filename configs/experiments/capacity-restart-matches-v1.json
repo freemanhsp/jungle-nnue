@@ -1,0 +1,189 @@
+{
+  "schema": "jungle-capacity-restart-matches-v1",
+  "record_date": "2026-12-04",
+  "training_result": {
+    "path": "artifacts/runs/capacity-restart/v1/training/result.json",
+    "sha256": "754f02181a8895ff34662f55bf18c55923498e06282e3974ae5bd2a1de2406d4"
+  },
+  "data_protocol": {
+    "path": "configs/experiments/capacity-restart-v1.json",
+    "sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34"
+  },
+  "players": {
+    "F1-H64-N": {
+      "path": "artifacts/runs/f1-restart/v1/training/N-seed1729/model.json",
+      "sha256": "45bcddf4a8d017e38de08fb5b548bec10c8749372aa8504cafcae49251fdfcf3",
+      "spec": {
+        "kind": "f1",
+        "hidden": 64
+      },
+      "binding": {
+        "protocol_sha256": "302d5cf41f3331af446d881d52302ae57589bca34e3439181bafd8d3a77962a0",
+        "condition": "N",
+        "seed": 1729,
+        "step": 384
+      }
+    },
+    "F1-H64-R10": {
+      "path": "artifacts/runs/f1-restart/v1/training/R10-seed1729/model.json",
+      "sha256": "acab8673bd9c743c95d861034593fc557d0f8396d39245db67292bb29e51759b",
+      "spec": {
+        "kind": "f1",
+        "hidden": 64
+      },
+      "binding": {
+        "protocol_sha256": "302d5cf41f3331af446d881d52302ae57589bca34e3439181bafd8d3a77962a0",
+        "condition": "R10",
+        "seed": 1729,
+        "step": 1152
+      }
+    },
+    "F1-H512-N": {
+      "path": "artifacts/runs/capacity-restart/v1/training/F1-H512-N-seed1729/model.json",
+      "sha256": "e9da1902784871908d178f947171bdd1256e7d2297932264ca6bef65a4adb83b",
+      "spec": {
+        "kind": "f1",
+        "hidden": 512
+      },
+      "binding": {
+        "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+        "condition": "F1-H512-N",
+        "seed": 1729,
+        "step": 192
+      }
+    },
+    "F1-H512-R10": {
+      "path": "artifacts/runs/capacity-restart/v1/training/F1-H512-R10-seed1729/model.json",
+      "sha256": "8b2afb4af1c29a1bad624702101c868c855a5d3d6c4359df75ab631425d865a3",
+      "spec": {
+        "kind": "f1",
+        "hidden": 512
+      },
+      "binding": {
+        "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+        "condition": "F1-H512-R10",
+        "seed": 1729,
+        "step": 384
+      }
+    },
+    "P-H128-N": {
+      "path": "artifacts/runs/capacity-restart/v1/training/P-H128-N-seed1729/model.json",
+      "sha256": "ec50c11a9198b423a4c0a4527fb8eb5f6da6bf86cb29620599b86cf42af1793e",
+      "spec": {
+        "kind": "transfer",
+        "hidden": 128,
+        "relations": "none",
+        "mirror": true
+      },
+      "binding": {
+        "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+        "condition": "P-H128-N",
+        "seed": 1729,
+        "step": 384
+      }
+    },
+    "P-H128-R10": {
+      "path": "artifacts/runs/capacity-restart/v1/training/P-H128-R10-seed1729/model.json",
+      "sha256": "1393c26923c764988e2e77a86d30e0fe942c1d48fcd63739026107a8522cd4d4",
+      "spec": {
+        "kind": "transfer",
+        "hidden": 128,
+        "relations": "none",
+        "mirror": true
+      },
+      "binding": {
+        "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+        "condition": "P-H128-R10",
+        "seed": 1729,
+        "step": 768
+      }
+    },
+    "PT-H128-N": {
+      "path": "artifacts/runs/capacity-restart/v1/training/PT-H128-N-seed1729/model.json",
+      "sha256": "ace1d85acc0def59bcd1d0020e9394d1fa416db24f328dc2debd613df197704d",
+      "spec": {
+        "kind": "transfer",
+        "hidden": 128,
+        "relations": "both",
+        "mirror": true
+      },
+      "binding": {
+        "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+        "condition": "PT-H128-N",
+        "seed": 1729,
+        "step": 96
+      }
+    },
+    "PT-H128-R10": {
+      "path": "artifacts/runs/capacity-restart/v1/training/PT-H128-R10-seed1729/model.json",
+      "sha256": "268ec7ff3ca14040c3454202d0a80d7748c399a69dfb35fe79d32ce569e89e35",
+      "spec": {
+        "kind": "transfer",
+        "hidden": 128,
+        "relations": "both",
+        "mirror": true
+      },
+      "binding": {
+        "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+        "condition": "PT-H128-R10",
+        "seed": 1729,
+        "step": 96
+      }
+    }
+  },
+  "output": "artifacts/runs/capacity-restart/v1/matches",
+  "matches": {
+    "seed": 73140600,
+    "count": 8,
+    "plies": 16,
+    "model_seed": 1729,
+    "max_depth": 2,
+    "max_nodes": 250000,
+    "time_limit": 10,
+    "seconds": 3600,
+    "nodes": 40000000,
+    "artifact_bytes": 600000000,
+    "pairs": [
+      [
+        "F1-H64-R10",
+        "handcrafted"
+      ],
+      [
+        "F1-H512-R10",
+        "handcrafted"
+      ],
+      [
+        "P-H128-R10",
+        "handcrafted"
+      ],
+      [
+        "PT-H128-R10",
+        "handcrafted"
+      ],
+      [
+        "F1-H64-R10",
+        "F1-H64-N"
+      ],
+      [
+        "F1-H512-R10",
+        "F1-H512-N"
+      ],
+      [
+        "P-H128-R10",
+        "P-H128-N"
+      ],
+      [
+        "PT-H128-R10",
+        "PT-H128-N"
+      ],
+      [
+        "F1-H512-R10",
+        "F1-H64-R10"
+      ],
+      [
+        "PT-H128-R10",
+        "P-H128-R10"
+      ]
+    ]
+  }
+}

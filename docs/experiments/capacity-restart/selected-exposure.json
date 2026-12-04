@@ -1,0 +1,581 @@
+{
+  "record_date": "2026-12-04",
+  "trials": [
+    {
+      "condition": "F1-H64-N",
+      "seed": 1729,
+      "step": 384,
+      "at_selected": {
+        "natural": {
+          "samples": 24576,
+          "unique_rows_seen": 5829,
+          "order_sha256": "ca588190241cec2a0ca480c0863c66ce698641d30122526b2728d257e3c50464"
+        }
+      },
+      "at_budget_end": {
+        "natural": {
+          "samples": 393216,
+          "unique_rows_seen": 6134,
+          "order_sha256": "f9102dbda1418445a48c69fc6af50d6dcd45559784c97db1cbc6455e6aea040c"
+        }
+      }
+    },
+    {
+      "condition": "F1-H64-R10",
+      "seed": 1729,
+      "step": 1152,
+      "at_selected": {
+        "natural": {
+          "samples": 55296,
+          "unique_rows_seen": 6116,
+          "order_sha256": "eb5fcfece0e12f59dc5aa66f5230b40d09a8a7878f95ff3cc35834a51911672f"
+        },
+        "restart": {
+          "samples": 18432,
+          "unique_rows_seen": 8347,
+          "order_sha256": "cf549cbb608d0a5d1ef69b9b55a6bdffd7bae91cb76ffa31964a407569df9e33"
+        }
+      },
+      "at_budget_end": {
+        "natural": {
+          "samples": 294912,
+          "unique_rows_seen": 6134,
+          "order_sha256": "cfcf0f3ce8506da147ed26f65ca5d0358f60edec8a58948969cf3d5a726b2286"
+        },
+        "restart": {
+          "samples": 98304,
+          "unique_rows_seen": 9988,
+          "order_sha256": "75d2925e18fbf5f4c4fd3049e6a170b699e5341a1caab39e0ddd6cc5378e2883"
+        }
+      }
+    },
+    {
+      "condition": "F1-H64-N",
+      "seed": 1730,
+      "step": 384,
+      "at_selected": {
+        "natural": {
+          "samples": 24576,
+          "unique_rows_seen": 5824,
+          "order_sha256": "a4a15941309a2d9b152302af64dd79fe700b706110b15f6f46ef044ad0c0cf02"
+        }
+      },
+      "at_budget_end": {
+        "natural": {
+          "samples": 393216,
+          "unique_rows_seen": 6134,
+          "order_sha256": "76dd01f82ffd7ed0080d1f61681e9e81cf3042e8f3d75a9eeb0ab75d4baccd23"
+        }
+      }
+    },
+    {
+      "condition": "F1-H64-R10",
+      "seed": 1730,
+      "step": 768,
+      "at_selected": {
+        "natural": {
+          "samples": 36864,
+          "unique_rows_seen": 6055,
+          "order_sha256": "0618f7027f4a6a6e0c5e58a05f64658f0e8ae5a131ad5f26c884deffbd113dc6"
+        },
+        "restart": {
+          "samples": 12288,
+          "unique_rows_seen": 7035,
+          "order_sha256": "f37eb4727da7a97857c1d11c475fd6ea7373f163da075e6d7ea30f14dc3fd08e"
+        }
+      },
+      "at_budget_end": {
+        "natural": {
+          "samples": 294912,
+          "unique_rows_seen": 6134,
+          "order_sha256": "4b363e6a2ecb834b66080ff9990e9ae96960d532c9ce2f75a1eff4f06a64aa72"
+        },
+        "restart": {
+          "samples": 98304,
+          "unique_rows_seen": 9990,
+          "order_sha256": "3418663ec9a910162d1589d0212e40c0be73e2157b3f4cfc683c7f2a20a8ae7b"
+        }
+      }
+    },
+    {
+      "condition": "F1-H64-N",
+      "seed": 1731,
+      "step": 384,
+      "at_selected": {
+        "natural": {
+          "samples": 24576,
+          "unique_rows_seen": 5786,
+          "order_sha256": "36f6d86b58260934fb04688bcc152dcda407ffb091f5e098aa352846341b6769"
+        }
+      },
+      "at_budget_end": {
+        "natural": {
+          "samples": 393216,
+          "unique_rows_seen": 6134,
+          "order_sha256": "7cc01374f80bd856f23d0b581daf45a6a619a2d934ccca53b19a7c091336f8da"
+        }
+      }
+    },
+    {
+      "condition": "F1-H64-R10",
+      "seed": 1731,
+      "step": 768,
+      "at_selected": {
+        "natural": {
+          "samples": 36864,
+          "unique_rows_seen": 6032,
+          "order_sha256": "2929b6124659529f5887b8f2c13523d754810b5f1bc48113e1ed72befbc796a9"
+        },
+        "restart": {
+          "samples": 12288,
+          "unique_rows_seen": 7058,
+          "order_sha256": "dd6306b0a84cf5b02f3c7f19998598b24900753e97c11ff246fc7f5ea4b5393d"
+        }
+      },
+      "at_budget_end": {
+        "natural": {
+          "samples": 294912,
+          "unique_rows_seen": 6134,
+          "order_sha256": "1c36525f4d41d385285d31002840cf46d37abc18d8af2b989221ec36585fdb0b"
+        },
+        "restart": {
+          "samples": 98304,
+          "unique_rows_seen": 9984,
+          "order_sha256": "d80c5bb4d1840274f66d76577ad13761bfc3638853e342af73f0a6b44126495b"
+        }
+      }
+    },
+    {
+      "condition": "F1-H512-N",
+      "seed": 1729,
+      "step": 192,
+      "at_selected": {
+        "natural": {
+          "samples": 12288,
+          "unique_rows_seen": 4889,
+          "order_sha256": "2d3f29498250148010c1f7eaeb6da613e406130dc9b3376f91526cba31bfc8ac"
+        }
+      },
+      "at_budget_end": {
+        "natural": {
+          "samples": 393216,
+          "unique_rows_seen": 6134,
+          "order_sha256": "f9102dbda1418445a48c69fc6af50d6dcd45559784c97db1cbc6455e6aea040c"
+        }
+      }
+    },
+    {
+      "condition": "F1-H512-R10",
+      "seed": 1729,
+      "step": 384,
+      "at_selected": {
+        "natural": {
+          "samples": 18432,
+          "unique_rows_seen": 5520,
+          "order_sha256": "ec0221c37cc59e1423afce0c27bbf061f9b4d914830675520da1e375bca37009"
+        },
+        "restart": {
+          "samples": 6144,
+          "unique_rows_seen": 4586,
+          "order_sha256": "025f29283b3b7412a5b8a700786c8fda62f51b1144a89b19105aa6f69d188633"
+        }
+      },
+      "at_budget_end": {
+        "natural": {
+          "samples": 294912,
+          "unique_rows_seen": 6134,
+          "order_sha256": "cfcf0f3ce8506da147ed26f65ca5d0358f60edec8a58948969cf3d5a726b2286"
+        },
+        "restart": {
+          "samples": 98304,
+          "unique_rows_seen": 9988,
+          "order_sha256": "75d2925e18fbf5f4c4fd3049e6a170b699e5341a1caab39e0ddd6cc5378e2883"
+        }
+      }
+    },
+    {
+      "condition": "F1-H512-N",
+      "seed": 1730,
+      "step": 96,
+      "at_selected": {
+        "natural": {
+          "samples": 6144,
+          "unique_rows_seen": 3610,
+          "order_sha256": "7ef60bd3b7f93a6234a00a029fbeee24e176dfb2e1b8e0f62ff4601ce43f1d29"
+        }
+      },
+      "at_budget_end": {
+        "natural": {
+          "samples": 393216,
+          "unique_rows_seen": 6134,
+          "order_sha256": "76dd01f82ffd7ed0080d1f61681e9e81cf3042e8f3d75a9eeb0ab75d4baccd23"
+        }
+      }
+    },
+    {
+      "condition": "F1-H512-R10",
+      "seed": 1730,
+      "step": 384,
+      "at_selected": {
+        "natural": {
+          "samples": 18432,
+          "unique_rows_seen": 5523,
+          "order_sha256": "f487ad0f05164600fdac40caa73e1e926f54a530bc4d02315050be3eef4aab83"
+        },
+        "restart": {
+          "samples": 6144,
+          "unique_rows_seen": 4631,
+          "order_sha256": "cf34d0bb8175c36dca4e94215c01bcd0a65f2ac83db40f3b219ad74548ce468d"
+        }
+      },
+      "at_budget_end": {
+        "natural": {
+          "samples": 294912,
+          "unique_rows_seen": 6134,
+          "order_sha256": "4b363e6a2ecb834b66080ff9990e9ae96960d532c9ce2f75a1eff4f06a64aa72"
+        },
+        "restart": {
+          "samples": 98304,
+          "unique_rows_seen": 9990,
+          "order_sha256": "3418663ec9a910162d1589d0212e40c0be73e2157b3f4cfc683c7f2a20a8ae7b"
+        }
+      }
+    },
+    {
+      "condition": "F1-H512-N",
+      "seed": 1731,
+      "step": 192,
+      "at_selected": {
+        "natural": {
+          "samples": 12288,
+          "unique_rows_seen": 4911,
+          "order_sha256": "ee289189ffda0baa86fa057cb01fc88de9883b35646f3b4999ad43ee70ab7374"
+        }
+      },
+      "at_budget_end": {
+        "natural": {
+          "samples": 393216,
+          "unique_rows_seen": 6134,
+          "order_sha256": "7cc01374f80bd856f23d0b581daf45a6a619a2d934ccca53b19a7c091336f8da"
+        }
+      }
+    },
+    {
+      "condition": "F1-H512-R10",
+      "seed": 1731,
+      "step": 384,
+      "at_selected": {
+        "natural": {
+          "samples": 18432,
+          "unique_rows_seen": 5472,
+          "order_sha256": "0b195569f660e6b3415cfcd5f026cab120398717300a24f81fa61beb7bda1043"
+        },
+        "restart": {
+          "samples": 6144,
+          "unique_rows_seen": 4627,
+          "order_sha256": "97e8a2d1b589d7528e3b734fe7cec5700b4680edcda5d5b3745e96ae5446cb6f"
+        }
+      },
+      "at_budget_end": {
+        "natural": {
+          "samples": 294912,
+          "unique_rows_seen": 6134,
+          "order_sha256": "1c36525f4d41d385285d31002840cf46d37abc18d8af2b989221ec36585fdb0b"
+        },
+        "restart": {
+          "samples": 98304,
+          "unique_rows_seen": 9984,
+          "order_sha256": "d80c5bb4d1840274f66d76577ad13761bfc3638853e342af73f0a6b44126495b"
+        }
+      }
+    },
+    {
+      "condition": "P-H128-N",
+      "seed": 1729,
+      "step": 384,
+      "at_selected": {
+        "natural": {
+          "samples": 24576,
+          "unique_rows_seen": 5829,
+          "order_sha256": "ca588190241cec2a0ca480c0863c66ce698641d30122526b2728d257e3c50464"
+        }
+      },
+      "at_budget_end": {
+        "natural": {
+          "samples": 393216,
+          "unique_rows_seen": 6134,
+          "order_sha256": "f9102dbda1418445a48c69fc6af50d6dcd45559784c97db1cbc6455e6aea040c"
+        }
+      }
+    },
+    {
+      "condition": "P-H128-R10",
+      "seed": 1729,
+      "step": 768,
+      "at_selected": {
+        "natural": {
+          "samples": 36864,
+          "unique_rows_seen": 6037,
+          "order_sha256": "179d1a3787179acdc873c32945bf04ea464c1845b7fb8c83e5cff5522a716748"
+        },
+        "restart": {
+          "samples": 12288,
+          "unique_rows_seen": 7048,
+          "order_sha256": "9d1e8fc73955af4b71a2d4576e702692d81ed3cf3580860669a231d8b9b48113"
+        }
+      },
+      "at_budget_end": {
+        "natural": {
+          "samples": 294912,
+          "unique_rows_seen": 6134,
+          "order_sha256": "cfcf0f3ce8506da147ed26f65ca5d0358f60edec8a58948969cf3d5a726b2286"
+        },
+        "restart": {
+          "samples": 98304,
+          "unique_rows_seen": 9988,
+          "order_sha256": "75d2925e18fbf5f4c4fd3049e6a170b699e5341a1caab39e0ddd6cc5378e2883"
+        }
+      }
+    },
+    {
+      "condition": "P-H128-N",
+      "seed": 1730,
+      "step": 384,
+      "at_selected": {
+        "natural": {
+          "samples": 24576,
+          "unique_rows_seen": 5824,
+          "order_sha256": "a4a15941309a2d9b152302af64dd79fe700b706110b15f6f46ef044ad0c0cf02"
+        }
+      },
+      "at_budget_end": {
+        "natural": {
+          "samples": 393216,
+          "unique_rows_seen": 6134,
+          "order_sha256": "76dd01f82ffd7ed0080d1f61681e9e81cf3042e8f3d75a9eeb0ab75d4baccd23"
+        }
+      }
+    },
+    {
+      "condition": "P-H128-R10",
+      "seed": 1730,
+      "step": 768,
+      "at_selected": {
+        "natural": {
+          "samples": 36864,
+          "unique_rows_seen": 6055,
+          "order_sha256": "0618f7027f4a6a6e0c5e58a05f64658f0e8ae5a131ad5f26c884deffbd113dc6"
+        },
+        "restart": {
+          "samples": 12288,
+          "unique_rows_seen": 7035,
+          "order_sha256": "f37eb4727da7a97857c1d11c475fd6ea7373f163da075e6d7ea30f14dc3fd08e"
+        }
+      },
+      "at_budget_end": {
+        "natural": {
+          "samples": 294912,
+          "unique_rows_seen": 6134,
+          "order_sha256": "4b363e6a2ecb834b66080ff9990e9ae96960d532c9ce2f75a1eff4f06a64aa72"
+        },
+        "restart": {
+          "samples": 98304,
+          "unique_rows_seen": 9990,
+          "order_sha256": "3418663ec9a910162d1589d0212e40c0be73e2157b3f4cfc683c7f2a20a8ae7b"
+        }
+      }
+    },
+    {
+      "condition": "P-H128-N",
+      "seed": 1731,
+      "step": 192,
+      "at_selected": {
+        "natural": {
+          "samples": 12288,
+          "unique_rows_seen": 4911,
+          "order_sha256": "ee289189ffda0baa86fa057cb01fc88de9883b35646f3b4999ad43ee70ab7374"
+        }
+      },
+      "at_budget_end": {
+        "natural": {
+          "samples": 393216,
+          "unique_rows_seen": 6134,
+          "order_sha256": "7cc01374f80bd856f23d0b581daf45a6a619a2d934ccca53b19a7c091336f8da"
+        }
+      }
+    },
+    {
+      "condition": "P-H128-R10",
+      "seed": 1731,
+      "step": 384,
+      "at_selected": {
+        "natural": {
+          "samples": 18432,
+          "unique_rows_seen": 5472,
+          "order_sha256": "0b195569f660e6b3415cfcd5f026cab120398717300a24f81fa61beb7bda1043"
+        },
+        "restart": {
+          "samples": 6144,
+          "unique_rows_seen": 4627,
+          "order_sha256": "97e8a2d1b589d7528e3b734fe7cec5700b4680edcda5d5b3745e96ae5446cb6f"
+        }
+      },
+      "at_budget_end": {
+        "natural": {
+          "samples": 294912,
+          "unique_rows_seen": 6134,
+          "order_sha256": "1c36525f4d41d385285d31002840cf46d37abc18d8af2b989221ec36585fdb0b"
+        },
+        "restart": {
+          "samples": 98304,
+          "unique_rows_seen": 9984,
+          "order_sha256": "d80c5bb4d1840274f66d76577ad13761bfc3638853e342af73f0a6b44126495b"
+        }
+      }
+    },
+    {
+      "condition": "PT-H128-N",
+      "seed": 1729,
+      "step": 96,
+      "at_selected": {
+        "natural": {
+          "samples": 6144,
+          "unique_rows_seen": 3552,
+          "order_sha256": "aee1e804eabf92209a8795c275fa625555e20344aa8485dfced9c1f42fbb1147"
+        }
+      },
+      "at_budget_end": {
+        "natural": {
+          "samples": 393216,
+          "unique_rows_seen": 6134,
+          "order_sha256": "f9102dbda1418445a48c69fc6af50d6dcd45559784c97db1cbc6455e6aea040c"
+        }
+      }
+    },
+    {
+      "condition": "PT-H128-R10",
+      "seed": 1729,
+      "step": 96,
+      "at_selected": {
+        "natural": {
+          "samples": 4608,
+          "unique_rows_seen": 2991,
+          "order_sha256": "a5bb6b58e8c2c3f3f7a907e25d68a3c6768fc7dbc4b494941412fa9370c047f8"
+        },
+        "restart": {
+          "samples": 1536,
+          "unique_rows_seen": 1423,
+          "order_sha256": "6ddbc838e0254befe64f25d318c587926c6376f6f6964152b88d866162431b89"
+        }
+      },
+      "at_budget_end": {
+        "natural": {
+          "samples": 294912,
+          "unique_rows_seen": 6134,
+          "order_sha256": "cfcf0f3ce8506da147ed26f65ca5d0358f60edec8a58948969cf3d5a726b2286"
+        },
+        "restart": {
+          "samples": 98304,
+          "unique_rows_seen": 9988,
+          "order_sha256": "75d2925e18fbf5f4c4fd3049e6a170b699e5341a1caab39e0ddd6cc5378e2883"
+        }
+      }
+    },
+    {
+      "condition": "PT-H128-N",
+      "seed": 1730,
+      "step": 192,
+      "at_selected": {
+        "natural": {
+          "samples": 12288,
+          "unique_rows_seen": 4897,
+          "order_sha256": "ad494a22b7c56e8cf6e4800cc41c3e8cec6aeb3f9f072cde3a6b3828453fe4e6"
+        }
+      },
+      "at_budget_end": {
+        "natural": {
+          "samples": 393216,
+          "unique_rows_seen": 6134,
+          "order_sha256": "76dd01f82ffd7ed0080d1f61681e9e81cf3042e8f3d75a9eeb0ab75d4baccd23"
+        }
+      }
+    },
+    {
+      "condition": "PT-H128-R10",
+      "seed": 1730,
+      "step": 192,
+      "at_selected": {
+        "natural": {
+          "samples": 9216,
+          "unique_rows_seen": 4388,
+          "order_sha256": "9fb707112105754a1c65fc1a00d106fe028c79657abbf49d8c30df0d3ef23f12"
+        },
+        "restart": {
+          "samples": 3072,
+          "unique_rows_seen": 2660,
+          "order_sha256": "5ccc6d5484c1264132d2f0e0504528f8b0df9f68a4fe04819e82c9c5832853e3"
+        }
+      },
+      "at_budget_end": {
+        "natural": {
+          "samples": 294912,
+          "unique_rows_seen": 6134,
+          "order_sha256": "4b363e6a2ecb834b66080ff9990e9ae96960d532c9ce2f75a1eff4f06a64aa72"
+        },
+        "restart": {
+          "samples": 98304,
+          "unique_rows_seen": 9990,
+          "order_sha256": "3418663ec9a910162d1589d0212e40c0be73e2157b3f4cfc683c7f2a20a8ae7b"
+        }
+      }
+    },
+    {
+      "condition": "PT-H128-N",
+      "seed": 1731,
+      "step": 96,
+      "at_selected": {
+        "natural": {
+          "samples": 6144,
+          "unique_rows_seen": 3594,
+          "order_sha256": "57f0aad048b4734bc05edc3ed35b138e0b0ff2b8bbf3a85c1428c56aa89fec1c"
+        }
+      },
+      "at_budget_end": {
+        "natural": {
+          "samples": 393216,
+          "unique_rows_seen": 6134,
+          "order_sha256": "7cc01374f80bd856f23d0b581daf45a6a619a2d934ccca53b19a7c091336f8da"
+        }
+      }
+    },
+    {
+      "condition": "PT-H128-R10",
+      "seed": 1731,
+      "step": 192,
+      "at_selected": {
+        "natural": {
+          "samples": 9216,
+          "unique_rows_seen": 4361,
+          "order_sha256": "4a325da57445e73a77a99e28c7912b843f0812be7fb4c69a89a1b825a339e46a"
+        },
+        "restart": {
+          "samples": 3072,
+          "unique_rows_seen": 2639,
+          "order_sha256": "905c0e7cd473e18d04a2daab9445097a36a0fde5fe481ca101f908d2c1fa6c30"
+        }
+      },
+      "at_budget_end": {
+        "natural": {
+          "samples": 294912,
+          "unique_rows_seen": 6134,
+          "order_sha256": "1c36525f4d41d385285d31002840cf46d37abc18d8af2b989221ec36585fdb0b"
+        },
+        "restart": {
+          "samples": 98304,
+          "unique_rows_seen": 9984,
+          "order_sha256": "d80c5bb4d1840274f66d76577ad13761bfc3638853e342af73f0a6b44126495b"
+        }
+      }
+    }
+  ]
+}

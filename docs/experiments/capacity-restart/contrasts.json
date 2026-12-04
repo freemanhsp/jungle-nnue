@@ -1,0 +1,42 @@
+{
+  "record_date": "2026-12-04",
+  "development_only": true,
+  "data_effects": {
+    "F1-H64": {
+      "kl_difference_R10_minus_N": -0.0479969411711435,
+      "kl_relative_reduction": 0.07831263643423148,
+      "regret_difference_R10_minus_N": 0.02905208046152525,
+      "R10_dev_kl_range": [
+        0.5614066300868178,
+        0.5705828985741591
+      ]
+    },
+    "F1-H512": {
+      "kl_difference_R10_minus_N": -0.031292202986424544,
+      "kl_relative_reduction": 0.05021387799012855,
+      "regret_difference_R10_minus_N": -0.01778248552708464,
+      "R10_dev_kl_range": [
+        0.5791767225678723,
+        0.6035186314093295
+      ]
+    },
+    "P-H128": {
+      "kl_difference_R10_minus_N": -0.05728836862976938,
+      "kl_relative_reduction": 0.10112173218075393,
+      "regret_difference_R10_minus_N": 0.023773321787719348,
+      "R10_dev_kl_range": [
+        0.4934612897837835,
+        0.5177820028577218
+      ]
+    },
+    "PT-H128": {
+      "kl_difference_R10_minus_N": -0.04486637345576694,
+      "kl_relative_reduction": 0.06240982862281841,
+      "regret_difference_R10_minus_N": 0.005042847746856122,
+      "R10_dev_kl_range": [
+        0.6545649702060783,
+        0.6889879559465787
+      ]
+    }
+  }
+}

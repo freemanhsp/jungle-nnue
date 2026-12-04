@@ -1,0 +1,187 @@
+{
+  "schema": "jungle-capacity-restart-saved-verification-v1",
+  "record_date": "2026-12-04",
+  "training_result_sha256": "754f02181a8895ff34662f55bf18c55923498e06282e3974ae5bd2a1de2406d4",
+  "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+  "verifier_sha256": "dabc3d8251f2ba2113c6cb641505f30f71ac91d3bf51648b076bdf46e07cce54",
+  "passed": true,
+  "files_hashed": 804,
+  "prediction_files_recomputed": 720,
+  "maximum_metric_difference": 8.881784197001252e-16,
+  "checkpoints_restored": [
+    {
+      "condition": "F1-H64-N",
+      "seed": 1729,
+      "step": 384,
+      "parameters": 65859,
+      "restored_sha256": "170722eeb7f66c30fdb847174db7caad60c356129a01878b3bede1f55323cc33"
+    },
+    {
+      "condition": "F1-H64-R10",
+      "seed": 1729,
+      "step": 1152,
+      "parameters": 65859,
+      "restored_sha256": "728940dda8cce7961942e052232feb4dc0e0706fb5c730a6e51490125f90ca1e"
+    },
+    {
+      "condition": "F1-H64-N",
+      "seed": 1730,
+      "step": 384,
+      "parameters": 65859,
+      "restored_sha256": "509872c6fd63ae800ed3db0e0142a307a7509fc5022156f9a4ebe41db2bbd8c6"
+    },
+    {
+      "condition": "F1-H64-R10",
+      "seed": 1730,
+      "step": 768,
+      "parameters": 65859,
+      "restored_sha256": "3071d4b9d6d4b8eb7ff8d7122f0686052c9ce2582343941da9ed4c33dc8cd9e4"
+    },
+    {
+      "condition": "F1-H64-N",
+      "seed": 1731,
+      "step": 384,
+      "parameters": 65859,
+      "restored_sha256": "9db8be84234a63815820852e7390e8d5643a86b76cfd40caf63d6ddc6326b611"
+    },
+    {
+      "condition": "F1-H64-R10",
+      "seed": 1731,
+      "step": 768,
+      "parameters": 65859,
+      "restored_sha256": "3a328fd593bd3fc8a2eae4d3e92e5ba1c147819b2624716520478bbba35de56b"
+    },
+    {
+      "condition": "F1-H512-N",
+      "seed": 1729,
+      "step": 192,
+      "parameters": 526851,
+      "restored_sha256": "cb8b3f10f28beca382f6dce1209b5849cc12ff49c275140b61b82568f9eb39ef"
+    },
+    {
+      "condition": "F1-H512-R10",
+      "seed": 1729,
+      "step": 384,
+      "parameters": 526851,
+      "restored_sha256": "67eddd7ab61dc153eeece924370dc94d798758a91d69f1750ab1b0b79bd76b83"
+    },
+    {
+      "condition": "F1-H512-N",
+      "seed": 1730,
+      "step": 96,
+      "parameters": 526851,
+      "restored_sha256": "8ed2edac89553d5d048b6a908edd9c65d5cb0526a20f732a1a4975acec35765b"
+    },
+    {
+      "condition": "F1-H512-R10",
+      "seed": 1730,
+      "step": 384,
+      "parameters": 526851,
+      "restored_sha256": "42bc0ff6a7d522090cbd34721712450f1245ea0e29418d4a72492b627d7f5607"
+    },
+    {
+      "condition": "F1-H512-N",
+      "seed": 1731,
+      "step": 192,
+      "parameters": 526851,
+      "restored_sha256": "e166200818c2268c28d1a0ae2d6116e78b90d0c98044f86e57b063ed5bbdf796"
+    },
+    {
+      "condition": "F1-H512-R10",
+      "seed": 1731,
+      "step": 384,
+      "parameters": 526851,
+      "restored_sha256": "61957e51d7fa888f8c16b77b944e75b5ae2af96e9b3b5cd3710f075d2c940a22"
+    },
+    {
+      "condition": "P-H128-N",
+      "seed": 1729,
+      "step": 384,
+      "parameters": 136291,
+      "restored_sha256": "a32c8f60768dde1a6cf7a8ac62a38489a730cfdc65d1f520704c1b9f6fa13573"
+    },
+    {
+      "condition": "P-H128-R10",
+      "seed": 1729,
+      "step": 768,
+      "parameters": 136291,
+      "restored_sha256": "ad3782845e7d31fae2d58569efe9da1a8e5a6514b89d34160cf5e9a98c22e868"
+    },
+    {
+      "condition": "P-H128-N",
+      "seed": 1730,
+      "step": 384,
+      "parameters": 136291,
+      "restored_sha256": "8f40187df7834a1f9a1b1ae5bf826f77af19a4e6f078bd977bb7660db41ac0a0"
+    },
+    {
+      "condition": "P-H128-R10",
+      "seed": 1730,
+      "step": 768,
+      "parameters": 136291,
+      "restored_sha256": "b22a3137dd26afc77c9f9b74365bbcfbb43f80e71c7d56cf2bfce0f632f78630"
+    },
+    {
+      "condition": "P-H128-N",
+      "seed": 1731,
+      "step": 192,
+      "parameters": 136291,
+      "restored_sha256": "5529ef63d4bdb37551df880ff557c24cc8c63021521255c25015340c840c5e89"
+    },
+    {
+      "condition": "P-H128-R10",
+      "seed": 1731,
+      "step": 384,
+      "parameters": 136291,
+      "restored_sha256": "66d0dfc5d997b57ce21ff9aaea910cf90efcb3e5d48dbb2335e019072729df34"
+    },
+    {
+      "condition": "PT-H128-N",
+      "seed": 1729,
+      "step": 96,
+      "parameters": 3742819,
+      "restored_sha256": "e9612044ab5b1650bbfce1d3c29e1945e4652703cfb528b041e2ead2b95f4e92"
+    },
+    {
+      "condition": "PT-H128-R10",
+      "seed": 1729,
+      "step": 96,
+      "parameters": 3742819,
+      "restored_sha256": "8ad96463920010045e2592dc7dbdc804745933c4b35aa7d792a5311a3a580c44"
+    },
+    {
+      "condition": "PT-H128-N",
+      "seed": 1730,
+      "step": 192,
+      "parameters": 3742819,
+      "restored_sha256": "dd6944edbb43c2a89a205aa6daf8f7ee4deb568d93a4d09ce6de3809f6f0f4d1"
+    },
+    {
+      "condition": "PT-H128-R10",
+      "seed": 1730,
+      "step": 192,
+      "parameters": 3742819,
+      "restored_sha256": "4f548d2e04fbb7b58bc533ee126d4d23af9ef5f4f75349614f518ad99a483c1a"
+    },
+    {
+      "condition": "PT-H128-N",
+      "seed": 1731,
+      "step": 96,
+      "parameters": 3742819,
+      "restored_sha256": "26d79b6e0febabe693b503655be3c413df1fd7b3f1555a94e48d9ef73fab2101"
+    },
+    {
+      "condition": "PT-H128-R10",
+      "seed": 1731,
+      "step": 192,
+      "parameters": 3742819,
+      "restored_sha256": "b3c86c89364922c9ffdccad419cef6ed5a6364f272db86bef0f722ebdbf7f5e5"
+    }
+  ],
+  "learning_curves_sha256": "d6d3ed650a784a35f905f16a2410d1d3c2eae70d6651710fbfbd49ec499a49b9",
+  "learning_curve_rows": 660,
+  "confirmation_opened": false,
+  "new_inference_calls": 0,
+  "new_training_steps": 0,
+  "elapsed_seconds": 13.257098417030647
+}
