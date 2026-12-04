@@ -2,6 +2,8 @@
 
 更新日期：2026-12-05。
 
+run_misty_matches.py的probe／matches／verify三阶段执行[固定Misty搜索档位协议](../docs/experiments/misty-ladder/plan.md)，要求干净已提交代码及冻结本机引擎／学生资产。probe可用--rustc指定已安装编译器，只离线编译合法着对照入口；完整结果禁止覆盖，STOP文件停止比赛。原生接口当前适用于Mac／Linux／WSL，输出是独立棋力参照，不生成训练标签。
+
 play_jungle_agent.py为[精简棋盘CLI](../docs/playground-agent.md)：复用play_jungle.py本机服务，直接开局／落子／AI／悔棋／回放／文件导出，日常无需浏览器快照；网页同局查看和刷新已实际验收。diagnose_hand_losses.py运行[五败局有界诊断](../docs/experiments/hand-loss-probe/plan.md)，要求干净已提交代码、冻结资产与新输出；v1已完成且禁止覆盖，30次新搜索结果见[报告](../docs/experiments/hand-loss-probe/results.md)。
 
 `adapt_supplementary_data.py --output artifacts/data/jungle-extra-adaptation/v4 --mistboard-only`只重建Mistboard棋谱和候选，对独立证明入穴胜且仅有尾部行棋方差异的记录保留原文／差异并恢复前面非终局候选；其他冲突仍隔离。省略--mistboard-only同时解析OpenML残局和SUSTech测试棋盘。保留未知历史／计数，不调用教师或训练；输出仍未分配角色，接口见[适配规范](../docs/specs/supplementary-data-adaptation.md)。
