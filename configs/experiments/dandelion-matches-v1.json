@@ -1,0 +1,141 @@
+{
+  "schema": "jungle-dandelion-matches-v1",
+  "record_date": "2026-12-04",
+  "conditions": [
+    "P-H128-R10",
+    "F1-H512-R10"
+  ],
+  "seeds": [
+    1729,
+    1730,
+    1731
+  ],
+  "players": {
+    "F1-H512-R10-seed1729": {
+      "path": "artifacts/runs/capacity-restart/v1/training/F1-H512-R10-seed1729/model.json",
+      "sha256": "8b2afb4af1c29a1bad624702101c868c855a5d3d6c4359df75ab631425d865a3",
+      "spec": {
+        "kind": "f1",
+        "hidden": 512
+      },
+      "binding": {
+        "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+        "condition": "F1-H512-R10",
+        "seed": 1729,
+        "step": 384
+      }
+    },
+    "F1-H512-R10-seed1730": {
+      "path": "artifacts/runs/capacity-restart/v1/training/F1-H512-R10-seed1730/model.json",
+      "sha256": "3aa9f7ae38b83ac4b8e9b812a3699bc77e1d92f3426474677beb613a694fc2d1",
+      "spec": {
+        "kind": "f1",
+        "hidden": 512
+      },
+      "binding": {
+        "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+        "condition": "F1-H512-R10",
+        "seed": 1730,
+        "step": 384
+      }
+    },
+    "F1-H512-R10-seed1731": {
+      "path": "artifacts/runs/capacity-restart/v1/training/F1-H512-R10-seed1731/model.json",
+      "sha256": "cad72dbacbc7681c4bc5365f102f9aae5cc656f2ab72ed6d9c9aeb149ab57ce4",
+      "spec": {
+        "kind": "f1",
+        "hidden": 512
+      },
+      "binding": {
+        "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+        "condition": "F1-H512-R10",
+        "seed": 1731,
+        "step": 384
+      }
+    },
+    "P-H128-R10-seed1729": {
+      "path": "artifacts/runs/capacity-restart/v1/training/P-H128-R10-seed1729/model.json",
+      "sha256": "1393c26923c764988e2e77a86d30e0fe942c1d48fcd63739026107a8522cd4d4",
+      "spec": {
+        "kind": "transfer",
+        "hidden": 128,
+        "relations": "none",
+        "mirror": true
+      },
+      "binding": {
+        "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+        "condition": "P-H128-R10",
+        "seed": 1729,
+        "step": 768
+      }
+    },
+    "P-H128-R10-seed1730": {
+      "path": "artifacts/runs/capacity-restart/v1/training/P-H128-R10-seed1730/model.json",
+      "sha256": "0930cd974fa5f153a5b75e8bd680cafc39b45c3043e3ceaebea4f96eba7fb1cb",
+      "spec": {
+        "kind": "transfer",
+        "hidden": 128,
+        "relations": "none",
+        "mirror": true
+      },
+      "binding": {
+        "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+        "condition": "P-H128-R10",
+        "seed": 1730,
+        "step": 768
+      }
+    },
+    "P-H128-R10-seed1731": {
+      "path": "artifacts/runs/capacity-restart/v1/training/P-H128-R10-seed1731/model.json",
+      "sha256": "3bc65e08f14eac717855600d855d68dc6411465ae303e23016749f6fe172ecc7",
+      "spec": {
+        "kind": "transfer",
+        "hidden": 128,
+        "relations": "none",
+        "mirror": true
+      },
+      "binding": {
+        "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+        "condition": "P-H128-R10",
+        "seed": 1731,
+        "step": 384
+      }
+    }
+  },
+  "training_result": {
+    "path": "artifacts/runs/capacity-restart/v1/training/result.json",
+    "sha256": "754f02181a8895ff34662f55bf18c55923498e06282e3974ae5bd2a1de2406d4"
+  },
+  "data_protocol": {
+    "path": "configs/experiments/capacity-restart-v1.json",
+    "sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34"
+  },
+  "teacher_protocol": {
+    "path": "configs/experiments/teacher-v2-v1.json",
+    "sha256": "c2b2761d50e4bfa3f47fe7086c87739b0968ed792b6e8658f37c0c6cfe007329"
+  },
+  "teacher_build": {
+    "path": "artifacts/runs/teacher-v2/v1/build.json",
+    "sha256": "35e882466db887322cf2ae49b287d1ac72345ffa3a7df16ebc28d39f5d1c2946"
+  },
+  "previous_openings": {
+    "path": "artifacts/runs/capacity-restart/v1/matches/openings.json",
+    "sha256": "8af4a974d4579aff9ba00f2b37a6adf7105449dec7627918b3b21b59bf854773"
+  },
+  "opening_seed": 73140700,
+  "opening_count": 4,
+  "opening_plies": 16,
+  "teacher_visits": 64,
+  "search": {
+    "max_depth": 2,
+    "max_nodes": 250000,
+    "time_limit": 10
+  },
+  "limits": {
+    "seconds": 7200,
+    "teacher_requests": 10000,
+    "nodes": 40000000,
+    "artifact_bytes": 2000000000
+  },
+  "output": "artifacts/runs/dandelion-matches/v1"
+}

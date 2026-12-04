@@ -2,6 +2,8 @@
 
 更新日期：2026-12-04。
 
+Dandelion 混合对弈：`PYTHONPATH=src:tests .venv/bin/python -B -m unittest test_dandelion_matches test_capacity_restart_matches test_teacher_v2 -v`，检查完整历史、换色计分、认输语义、回答缓存恢复、未完成深度拒绝与冻结权重。真实 48 盘按[协议](../docs/experiments/dandelion-matches/protocol.md)独立执行，不进入默认测试。
+
 容量与既有关系模型新标签对照：`PYTHONPATH=src:tests .venv/bin/python -B -m unittest test_capacity_restart_training test_capacity_restart_matches -v`，六项针对性检查覆盖H64初值复现、H512独立导出、变长稀疏输入补零的前向/梯度不变、复用契约及宽度不同的冻结对弈身份；真实18条新训练与160盘比赛按[冻结协议](../docs/experiments/capacity-restart/protocol.md)独立执行，不进入默认测试。
 
 新增F1重启对照的6项风险检查：`PYTHONPATH=src:tests .venv/bin/python -B -m unittest test_restart_training test_restart_matches -v`，覆盖域内质量与48／16配对采样、请求嵌套与标签变化、镜像隔离、开局碰撞跳过、换色与续尾合并。真实九次训练／80盘比赛单独执行；scripts/verify_restart_training.py复算保存预测和恢复checkpoint，不重训，见[验收](../docs/experiments/f1-restart/results.md)。
