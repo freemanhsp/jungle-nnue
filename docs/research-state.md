@@ -2,6 +2,8 @@
 
 更新日期：2026-12-05。事实截点：原包、10,000标准标签及新容量／关系模型训练对照已完成；教师实战在预算内36完整＋1中断＋11未开始，保存记录全部核验并完成事后诊断。模型冻结，0028旧确认不再用于选点。
 
+最新[搜索策略调研](references/2026-12-05-search-strategy-review.md)及[时间诊断](experiments/timed-search-probe/results.md)完成54次旧局面搜索：完整四层／3秒均避开4个已知四半步入穴败着，0.1／0.5／1秒各3个；无救状态由正分转−9996，送子例换着但未认证战略收益。下一建议按时入口＋PV／有界TT先验证完整同深度等价，再考虑防穴补搜、新独立对局。生产搜索／权重未改，本轮无教师／训练／新完整比赛。
+
 最新[教师实战复盘](experiments/dandelion-matches/results.md)：P／宽F1各0胜5和13负；78末段四半步证明找到4盘可避短期入穴着，65次失子中32次已在上一手主变、15次仍正分，10和局均零吃子循环。下一建议固定这些新已诊断状态，核对深度与叶子估值的分工，不立即扩训练或特征。它们已作为开发诊断阅读，不能再叫独立确认材料。
 
 本文件是简短交接入口，配合[项目目标](project.md)、[项目状态](status.md)及[实验索引](experiments/README.md)阅读。真实结果和冻结证据优先于旧计划；外部账本原文见[归档](external-reviews/2026-12-03-ai-review-research-state-ledger.md)，本地意见见[审查](experiments/2026-12-03-research-ledger-assessment.md)。不根据本文件直接启动未冻结的训练。
@@ -34,7 +36,7 @@
 | 只换选点是否有效 | 指定11点和KL护栏内三个种子都选epoch8，权重相同 | [0027](experiments/decision-selection/results.md) |
 | 排序辅助是否已试 | 32稳定对的一套原型无稳定开发收益，不是所有排序目标无效 | [0027](experiments/decision-selection/results.md) |
 | 是否全部由未见位置ID导致 | 21实际PV叶子ID全见过，仍有5个两步必败误估；组合／分布／表达仍未知 | [0027](experiments/decision-selection/results.md) |
-| 搜索加深是否能解决全部 | 排除部分短期败着，但共同四层没有普遍补救 | [0017](experiments/search-depth-matches/results.md)、[0027](experiments/decision-selection/results.md) |
+| 搜索加深是否能解决全部 | 旧共同四层没有普遍补救；最新54次诊断四层／3秒修正4个已知短期防穴着，仍无新棋力证据 | [旧0017](experiments/search-depth-matches/results.md)、[最新时间诊断](experiments/timed-search-probe/results.md) |
 | 新叶子目标是否与短期证明一致 | 旧5个必败叶子直接教师主类正确；新确认87个两步证明局面主类矛盾0，不代表更深／全域教师资格 | [0028](experiments/search-leaf-transfer/results.md) |
 | 普通／叶子采样是否带来收益 | 新增优化质量16%的成对配方，L−O叶子KL和同子力regret主区间均含零；没有可靠收益 | [0028](experiments/search-leaf-transfer/results.md) |
 | 新标签下扩大容量／完整T是否有益 | F1-H512整体KL未超过小F1但有限实战为4胜10和2负；PT-R10仍落后P；P对手工8胜5和3负，是待独立重复的候选 | [新容量对照](experiments/capacity-restart/results.md) |

@@ -1,6 +1,8 @@
 # 本地参考资料索引
 
-更新日期：2026-12-03。
+更新日期：2026-12-05。
+
+新增[搜索与时间预算对照](2026-12-05-search-strategy-review.md)：定向核对Pikafish、原版KataGo和斗兽棋fork，说明α–β／PVS／TT／静态搜索、PUCT／访问限额、软硬时钟和NNUE增量；明确当前教师64的两阶段语义及实际桥接／发布配置差异。配套[54次冻结模型诊断](../experiments/timed-search-probe/results.md)已完成，生产搜索改造尚未实施。
 
 后续[Mistboard终局尾部恢复](../experiments/2026-12-03-mistboard-terminal-recovery.md)完成32份独立入穴终局的行棋方归一化，保留原FEN／差异并新增3,080非终局候选，总5,810；原始33处差异仍记录，只有1份非终局冲突继续隔离。未生产标签或训练。
 
