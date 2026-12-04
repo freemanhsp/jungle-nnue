@@ -1,0 +1,48 @@
+{
+  "schema": "jungle-npz-label-expansion-completion-evidence-v1",
+  "record_date": "2026-12-04",
+  "recorded_utc": "2026-12-04T11:20:10.120963+00:00",
+  "source_result_path": "artifacts/runs/npz-recovery/v1/pipeline-03/result.json",
+  "source_result_sha256": "1f441cd20f37a0b1eeef555389f5b03447de91f28991138b6a870f7ae56da299",
+  "run_code_commit": "08058ceda2d31b0063104fdbabaef7874d786249",
+  "status": "complete",
+  "previous_completed_labels": 2000,
+  "new_completed_labels": 8000,
+  "label_stats": {
+    "pending": 0,
+    "running": 0,
+    "done": 10000,
+    "failed": 0,
+    "total": 10000,
+    "provenances": 10000,
+    "committed_labels": 10000,
+    "attempts": 10088
+  },
+  "pipeline_elapsed_seconds": 21518.22791495797,
+  "teacher_calls_logged_in_expansion": 8070,
+  "teacher_seconds_budget": 28800.0,
+  "verification": {
+    "passed": true,
+    "verified_labels": 10000,
+    "stats": {
+      "pending": 0,
+      "running": 0,
+      "done": 10000,
+      "failed": 0,
+      "total": 10000,
+      "provenances": 10000,
+      "committed_labels": 10000,
+      "attempts": 10088
+    },
+    "teacher_called": false
+  },
+  "export": {
+    "path": "artifacts/runs/npz-recovery/v1/pipeline-03/train-labeled.jsonl",
+    "sha256": "715d1a5c268ac488d5509c9a123b08e06acbb859ffeb67d534ca4444166c28f4",
+    "bytes": 50260742,
+    "rows": 10000
+  },
+  "verification_repeated_in_this_check": false,
+  "new_teacher_calls_in_this_check": 0,
+  "training_performed": false
+}
