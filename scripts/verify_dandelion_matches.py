@@ -12,7 +12,11 @@ import subprocess
 import sys
 import time
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+_root_parser = argparse.ArgumentParser(add_help=False, allow_abbrev=False)
+_root_parser.add_argument('--root', type=Path, default=Path(__file__).resolve().parents[1])
+_root_args, _ = _root_parser.parse_known_args()
+PROJECT_ROOT = _root_args.root.expanduser().resolve()
+sys.path.insert(0, str(PROJECT_ROOT / 'src'))
 from jungle_nnue.capacity_restart_matches import WideF1Evaluator
 from jungle_nnue.data.development import sha256_file
 from jungle_nnue.data.katago_v201 import board_family
@@ -347,11 +351,12 @@ def verify(root, protocol, output, seconds):
 
 
 if __name__ == '__main__':
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
+    parser.add_argument('--root', type=Path, default=PROJECT_ROOT, help='project checkout whose frozen code and artifacts are audited')
     parser.add_argument('--protocol', default='configs/experiments/dandelion-matches-v1.json')
     parser.add_argument('--output', default='artifacts/runs/dandelion-matches/v1/verification.json')
     parser.add_argument('--seconds', type=float, default=600)
-    args = parser.parse_args(); root = Path(__file__).resolve().parents[1]
+    args = parser.parse_args(); root = args.root.expanduser().resolve()
     require(math.isfinite(args.seconds) and 0 < args.seconds <= 1800, 'verification budget must be within 1800 seconds')
     verified = verify(root, project_path(root, args.protocol), project_path(root, args.output), args.seconds)
     print(json.dumps({'games': verified['games'], 'summary': verified['summary'],

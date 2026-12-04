@@ -5,7 +5,11 @@ from pathlib import Path
 import sys
 import time
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+_root_parser = argparse.ArgumentParser(add_help=False, allow_abbrev=False)
+_root_parser.add_argument('--root', type=Path, default=Path(__file__).resolve().parents[1])
+_root_args, _ = _root_parser.parse_known_args()
+PROJECT_ROOT = _root_args.root.expanduser().resolve()
+sys.path.insert(0, str(PROJECT_ROOT / 'src'))
 from jungle_nnue.data.development import sha256_file
 from jungle_nnue.engine.decision_verification import TerminalProof
 from jungle_nnue.engine.search import MATE
@@ -76,9 +80,10 @@ def diagnose(root, base):
 
 
 if __name__ == '__main__':
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
+    parser.add_argument('--root', type=Path, default=PROJECT_ROOT, help='project checkout whose frozen rules and artifacts are used')
     parser.add_argument('--run', default='artifacts/runs/dandelion-matches/v1')
-    args = parser.parse_args(); root = Path(__file__).resolve().parents[1]
+    args = parser.parse_args(); root = args.root.expanduser().resolve()
     path = Path(args.run)
     if path.is_absolute() or '..' in path.parts:
         raise ValueError('project-relative run path required')
