@@ -7,7 +7,7 @@
   },
   "search_protocol": {
     "path": "configs/experiments/search-optimization-v1.json",
-    "sha256": "PLACEHOLDER"
+    "sha256": "66a5b962e61035934d69d1d305ba3add3c97bc133cf759deef55cb9edd17060c"
   },
   "unchanged_code": [
     "src/jungle_nnue/engine/rules.py",
@@ -15,21 +15,66 @@
     "src/jungle_nnue/engine/optimized_search.py"
   ],
   "cases": [
-    {"game": "pair2-opening1-swap0", "ply": 28},
-    {"game": "pair2-opening1-swap0", "ply": 30},
-    {"game": "pair2-opening1-swap1", "ply": 47},
-    {"game": "pair2-opening1-swap1", "ply": 49},
-    {"game": "pair2-opening2-swap0", "ply": 62},
-    {"game": "pair2-opening2-swap0", "ply": 64},
-    {"game": "pair2-opening3-swap0", "ply": 34},
-    {"game": "pair2-opening3-swap0", "ply": 36},
-    {"game": "pair2-opening3-swap1", "ply": 63},
-    {"game": "pair2-opening3-swap1", "ply": 65}
+    {
+      "game": "pair2-opening1-swap0",
+      "ply": 28
+    },
+    {
+      "game": "pair2-opening1-swap0",
+      "ply": 30
+    },
+    {
+      "game": "pair2-opening1-swap1",
+      "ply": 47
+    },
+    {
+      "game": "pair2-opening1-swap1",
+      "ply": 49
+    },
+    {
+      "game": "pair2-opening2-swap0",
+      "ply": 62
+    },
+    {
+      "game": "pair2-opening2-swap0",
+      "ply": 64
+    },
+    {
+      "game": "pair2-opening3-swap0",
+      "ply": 34
+    },
+    {
+      "game": "pair2-opening3-swap0",
+      "ply": 36
+    },
+    {
+      "game": "pair2-opening3-swap1",
+      "ply": 63
+    },
+    {
+      "game": "pair2-opening3-swap1",
+      "ply": 65
+    }
   ],
   "settings": [
-    {"id": "P-time1000", "model": "P-H128-R10-seed1729", "depth": 64, "seconds": 1.0},
-    {"id": "P-depth4", "model": "P-H128-R10-seed1729", "depth": 4, "seconds": 5.0},
-    {"id": "hand-depth4", "model": "handcrafted", "depth": 4, "seconds": 2.0}
+    {
+      "id": "P-time1000",
+      "model": "P-H128-R10-seed1729",
+      "depth": 64,
+      "seconds": 1.0
+    },
+    {
+      "id": "P-depth4",
+      "model": "P-H128-R10-seed1729",
+      "depth": 4,
+      "seconds": 5.0
+    },
+    {
+      "id": "hand-depth4",
+      "model": "handcrafted",
+      "depth": 4,
+      "seconds": 2.0
+    }
   ],
   "total_seconds": 150,
   "proof_seconds": 1.0,
