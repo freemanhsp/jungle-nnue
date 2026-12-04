@@ -69,7 +69,10 @@ def analyze(root, output, seconds):
     if (verification['result_sha256'] != sha256_file(source)
             or not verification.get('verified_saved_records', verification['complete'])):
         raise ValueError('require matching saved-result verification')
-    cfg = json.loads((root / 'configs/experiments/dandelion-matches-v1.json').read_text())
+    protocol = root / 'configs/experiments/dandelion-matches-v1.json'
+    cfg = json.loads(protocol.read_text())
+    if sha256_file(protocol) != report['protocol_sha256'] or verification['protocol_sha256'] != report['protocol_sha256']:
+        raise ValueError('analysis protocol differs from frozen match verification')
     models = {}; counts = {}; games = []; captures = []; escapes = []; den_cases = []; special = []; max_error = 0.
     def model_for(name):
         if name not in models:
@@ -136,7 +139,7 @@ def analyze(root, output, seconds):
                                       'same_victim_capture_in_saved_pv': victim_in_pv,
                                       'same_piece_locally_safe_alternatives': safe,
                                       'actual_reply_student_utility': utility(model, q, side),
-                                      'actual_reply_human_wld': list(model.probabilities(Position.from_dict(q))) if independent_outcome(q) is None else None})
+                                      'actual_reply_student_wld': list(model.probabilities(Position.from_dict(q))) if independent_outcome(q) is None else None})
                 captures.append(entry)
             if abs(piece) == 1 and (source_square in RIVER) != (dest in RIVER):
                 c[actor + ('_rat_water_entries' if dest in RIVER else '_rat_water_exits')] += 1
@@ -177,7 +180,8 @@ def analyze(root, output, seconds):
                       'last_student_search_value': final_student[1]['search']['value']})
     result = {'schema': 'jungle-dandelion-tactical-events-v1', 'record_date': '2026-12-05',
               'created_utc': datetime.now(timezone.utc).isoformat(), 'post_hoc': True,
-              'source_result_sha256': sha256_file(source), 'verification_sha256': sha256_file(base/'verification.json'),
+              'source_result_sha256': sha256_file(source), 'source_protocol_sha256': sha256_file(protocol),
+              'verification_sha256': sha256_file(base/'verification.json'),
               'script_sha256': sha256_file(Path(__file__)), 'completed_games': len(games), 'expected_games': report['expected_games'],
               'excluded_incomplete_games': sum(not r['complete'] for r in report['games']),
               'counts': {k:dict(v) for k,v in counts.items()}, 'games': games, 'capture_events': captures,
