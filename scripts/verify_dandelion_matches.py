@@ -147,6 +147,22 @@ def result_scope(report, inventory, allow_budget_stop):
     return inventory[:len(games)]
 
 
+def unanswered_budget_request(record, assignment, native_success, native_requests):
+    if record['stop_reason'] == 'time_budget':
+        require(record.get('unanswered_request') is None, 'time-budget stop unexpectedly contains pending request')
+        return None
+    require(record['stop_reason'] == 'teacher_deadline', 'unsupported unfinished stop reason')
+    log = record['log']; p = log['final']
+    who = assignment['black'] if p['side'] == 1 else assignment['white']
+    identifier = assignment['id'] + f"-ply{p['ply']}"
+    request = {'id': identifier, 'initial': log['initial'],
+               'moves': [r['move'] for r in log['moves']], 'mode': 'recommend', 'visits': 64}
+    require(who == 'Dandelion' and record.get('unanswered_request') == identifier
+            and identifier not in native_success and native_requests.get(identifier) == canonical(request),
+            'unanswered teacher request does not match partial final history/side')
+    return request
+
+
 def verify(root, protocol, output, seconds, allow_budget_stop=False):
     started = time.perf_counter(); deadline = started + seconds
     cfg = load(protocol); base = project_path(root, cfg['output'])
@@ -231,7 +247,7 @@ def verify(root, protocol, output, seconds, allow_budget_stop=False):
             'saved forward audit differs')
     del portable
     native_success, native_requests, physical_requests, sessions = verify_transport(base, deadline)
-    used_answers = set(); rows = []; totals = Counter(); stage_visits = Counter(); stage_seconds = []
+    used_answers = set(); unanswered_requests = {}; rows = []; totals = Counter(); stage_visits = Counter(); stage_seconds = []
     teacher_times = []; student_times = []; teacher_nn_rows = 0; max_leaf_error = 0.
     for assignment, item in zip(assignments, report['games']):
         require(time.perf_counter() < deadline, 'verification time budget exceeded')
@@ -244,7 +260,8 @@ def verify(root, protocol, output, seconds, allow_budget_stop=False):
                 and states[16] == opening['final'] and len(record['turns']) == len(states) - 17, 'game opening/turn boundaries differ')
         require(record['schema'] == cfg['schema'] and record['rejected_search'] is None
                 and record['complete'] == item['complete']
-                and record['stop_reason'] == (None if item['complete'] else 'time_budget'),
+                and (record['stop_reason'] is None if item['complete']
+                     else record['stop_reason'] in ('time_budget', 'teacher_deadline')),
                 'game completeness/stop reason or rejected search differs')
         counts = Counter(); proof = TerminalProof(deadline); local_teacher_times = []; local_student_times = []; nodes = 0
         student_diagnostics = []
@@ -302,6 +319,12 @@ def verify(root, protocol, output, seconds, allow_budget_stop=False):
             outcome = {'winner': -p['side'], 'reason': 'teacher_resignation'}
         require((outcome is not None) == item['complete'] and item['result'] == record['result'] == outcome,
                 'independent outcome/completeness differs')
+        if not item['complete']:
+            pending = unanswered_budget_request(record, assignment, native_success, native_requests)
+            if pending:
+                require(not (base / 'responses' / (pending['id'] + '.json')).exists(),
+                        'unanswered request has a cached successful response')
+                unanswered_requests[pending['id']] = pending
         require(item['turns'] == len(record['turns']) and item['audit'] == dict(counts), 'saved game counts differ')
         receipt = load(path.with_name(path.stem + '-audit.json'))
         require(receipt == {'game_sha256': item['sha256'], 'counts': dict(counts)}, 'game audit receipt differs')
@@ -330,7 +353,8 @@ def verify(root, protocol, output, seconds, allow_budget_stop=False):
         print('verified', assignment['id'], outcome, flush=True)
     require(set(native_success) == used_answers == {p.stem for p in (base / 'responses').glob('*.json')},
             'extra/missing native successes or cached answers')
-    require(set(native_requests) == used_answers, 'native request has no final game decision')
+    require(set(native_requests) == used_answers | set(unanswered_requests),
+            'native request has neither a verified game decision nor a verified budget-stopped request')
     grouped = {}
     for field in ('condition', 'student'):
         for name in sorted({r[field] for r in rows}):
@@ -360,7 +384,10 @@ def verify(root, protocol, output, seconds, allow_budget_stop=False):
         'generated_opening_clusters': 4, 'allow_budget_stop': allow_budget_stop, 'equal_compute': False,
         'summary': grouped, 'breakdown': breakdown, 'game_metrics': rows, 'audit_totals': dict(totals),
         'maximum_student_pv_score_error': max_leaf_error, 'maximum_forward_error': report['maximum_forward_error'],
-        'final_plies': distribution([r['final_ply'] for r in rows]),
+        'final_plies': distribution([r['final_ply'] for r in rows if r['complete']]),
+        'unanswered_teacher_requests': [{'id': identifier, 'request_sha256': canonical(request),
+                                        'history_plies': len(request['moves']), 'status': 'unanswered_at_budget_stop'}
+                                       for identifier, request in unanswered_requests.items()],
         'teacher_measured_seconds_per_request': distribution([t for t in teacher_times if t is not None]),
         'teacher_unknown_timing_requests': teacher_times.count(None),
         'student_search_seconds_per_turn': distribution(student_times),

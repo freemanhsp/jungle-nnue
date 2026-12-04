@@ -44,6 +44,22 @@ class AuditScopeTests(unittest.TestCase):
         result = audit.wdl(rows)
         self.assertEqual((result['games'], result['draws'], result['score_fraction']), (1, 1, .5))
 
+    def test_pending_request_must_bind_exact_unanswered_teacher_history(self):
+        assignment = self.inventory[0]
+        initial = audit.initial_position().to_dict()
+        move = list(audit.independent_moves(initial)[0])
+        final = audit.independent_play(initial, move)
+        identifier = assignment['id'] + '-ply1'
+        record = {'stop_reason': 'teacher_deadline', 'unanswered_request': identifier,
+                  'log': {'initial': initial, 'moves': [{'move': move}], 'final': final}}
+        request = {'id': identifier, 'initial': initial, 'moves': [move], 'mode': 'recommend', 'visits': 64}
+        pending = {identifier: audit.canonical(request)}
+        self.assertEqual(audit.unanswered_budget_request(record, assignment, {}, pending), request)
+        for answers, requests in (({identifier: 'already_answered'}, pending), ({}, {}),
+                                  ({}, {identifier: audit.canonical({**request, 'moves': []})})):
+            with self.assertRaisesRegex(ValueError, 'history/side'):
+                audit.unanswered_budget_request(record, assignment, answers, requests)
+
 
 if __name__ == '__main__':
     unittest.main()
