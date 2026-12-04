@@ -16,15 +16,21 @@ from jungle_nnue.engine.search import MATE
 from jungle_nnue.engine.verification import independent_moves, independent_play, replay
 
 
-def diagnose(root, base):
+def diagnose(root, base, allow_budget_stop=False):
     output = base / 'loss-horizon-diagnostic.json'
     if output.exists():
         raise ValueError('preserve previous diagnostic')
     source = base / 'result.json'; report = json.loads(source.read_text())
-    if (base / 'RUNNING').exists() or not report['complete']:
-        raise ValueError('wait for completed fixed match batch')
+    if (base / 'RUNNING').exists():
+        raise ValueError('wait for stopped fixed match batch')
+    verified = json.loads((base / 'verification.json').read_text())
+    if (verified['result_sha256'] != sha256_file(source) or not verified.get('verified_saved_records', verified['complete'])
+            or not report['complete'] and not (allow_budget_stop and verified.get('allow_budget_stop'))):
+        raise ValueError('require saved-result verification and explicit scope for budget stop')
     start = time.perf_counter(); deadline = start + 120; rows = []; skipped = []
     for item in report['games']:
+        if not item['complete']:
+            continue
         winner = item['result']['winner']
         if winner == 0 or (item['black'] if winner == 1 else item['white']) != 'Dandelion':
             continue
@@ -68,7 +74,9 @@ def diagnose(root, base):
             'avoidable_within_horizon': sum(r['avoidable_within_horizon'] for r in cases),
             'games_with_avoidable_case': len({r['game'] for r in cases if r['avoidable_within_horizon']})}
     result = {'schema': 'jungle-dandelion-loss-horizon-diagnostic-v1', 'record_date': '2026-12-04',
-        'post_hoc': True, 'selection': 'last_three_nonmate_student_turns_in_each_teacher_won_game',
+        'post_hoc': True, 'batch_complete': report['complete'],
+        'completed_games': sum(r['complete'] for r in report['games']),
+        'selection': 'last_three_nonmate_student_turns_in_each_teacher_won_game',
         'result_sha256': sha256_file(source), 'script_sha256': sha256_file(Path(__file__)),
         'horizon': 4, 'batch_limit_seconds': 120, 'case_limit_seconds': 5,
         'rows': rows, 'skipped': skipped, 'summary': summary,
@@ -83,8 +91,9 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
     parser.add_argument('--root', type=Path, default=PROJECT_ROOT, help='project checkout whose frozen rules and artifacts are used')
     parser.add_argument('--run', default='artifacts/runs/dandelion-matches/v1')
+    parser.add_argument('--allow-budget-stop', action='store_true')
     args = parser.parse_args(); root = args.root.expanduser().resolve()
     path = Path(args.run)
     if path.is_absolute() or '..' in path.parts:
         raise ValueError('project-relative run path required')
-    diagnose(root, root / path)
+    diagnose(root, root / path, args.allow_budget_stop)

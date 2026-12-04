@@ -77,6 +77,7 @@ def expected_inventory():
 
 
 def wdl(rows):
+    rows = [r for r in rows if r['student_result'] != 'unfinished']
     counts = Counter(r['student_result'] for r in rows)
     return {'games': len(rows), 'wins': counts['win'], 'draws': counts['draw'],
         'losses': counts['loss'],
@@ -131,14 +132,31 @@ def verify_transport(base, deadline):
     return successful, request_hashes, total_requests, sessions
 
 
-def verify(root, protocol, output, seconds):
+def result_scope(report, inventory, allow_budget_stop):
+    require(report['expected_games'] == len(inventory) == 48, 'expected schedule differs')
+    games = report['games']
+    require(0 < len(games) <= len(inventory) and
+            [r['id'] for r in games] == [r['id'] for r in inventory[:len(games)]],
+            'saved games must be an ordered schedule prefix')
+    complete = len(games) == len(inventory) and all(r['complete'] for r in games)
+    require(report['complete'] is complete, 'reported batch completeness differs')
+    if not complete:
+        require(allow_budget_stop, 'verification requires all 48 games or explicit --allow-budget-stop')
+        require(all(r['complete'] for r in games[:-1]) and not games[-1]['complete']
+                and games[-1]['result'] is None, 'only the last budget-stopped game may be unfinished')
+    return inventory[:len(games)]
+
+
+def verify(root, protocol, output, seconds, allow_budget_stop=False):
     started = time.perf_counter(); deadline = started + seconds
     cfg = load(protocol); base = project_path(root, cfg['output'])
     require(not output.exists(), 'preserve previous verification output')
     require(not (base / 'RUNNING').exists(), 'match process is still running or lock requires inspection')
     result_path = base / 'result.json'; report = load(result_path)
-    require(report['complete'] and report['expected_games'] == 48 and len(report['games']) == 48,
-            'verification requires all 48 completed games')
+    assignments = result_scope(report, expected_inventory(), allow_budget_stop)
+    if not report['complete']:
+        require(cfg['limits']['seconds'] - 60 <= report['elapsed_seconds'] <= cfg['limits']['seconds'],
+                'incomplete batch did not reach its frozen time budget')
     require(cfg['schema'] == report['schema'] == 'jungle-dandelion-matches-v1', 'schema differs')
     require(cfg['conditions'] == ['P-H128-R10', 'F1-H512-R10'] and cfg['seeds'] == [1729, 1730, 1731]
             and cfg['opening_count'] == 4 and cfg['opening_plies'] == 16 and cfg['teacher_visits'] == 64
@@ -171,7 +189,6 @@ def verify(root, protocol, output, seconds):
         portable[name] = (CPUModel if f1 else TransferCPU)(document)
     inventory = expected_inventory()
     require(set(models) == {r['student'] for r in inventory}, 'six frozen players required')
-    require([r['id'] for r in report['games']] == [r['id'] for r in inventory], 'game inventory/order differs')
     data_cfg = load(bound(root, cfg['data_protocol'])); forbidden = set()
     for key in ('natural', 'r10000', 'dev'):
         with bound(root, data_cfg['inputs'][key]).open() as stream:
@@ -216,7 +233,7 @@ def verify(root, protocol, output, seconds):
     native_success, native_requests, physical_requests, sessions = verify_transport(base, deadline)
     used_answers = set(); rows = []; totals = Counter(); stage_visits = Counter(); stage_seconds = []
     teacher_times = []; student_times = []; teacher_nn_rows = 0; max_leaf_error = 0.
-    for assignment, item in zip(inventory, report['games']):
+    for assignment, item in zip(assignments, report['games']):
         require(time.perf_counter() < deadline, 'verification time budget exceeded')
         require(all(item[k] == v for k, v in assignment.items()), 'summary assignment differs')
         path = bound(root, item); record = load(path); states = replay(record['log']); log = record['log']
@@ -225,8 +242,10 @@ def verify(root, protocol, output, seconds):
         opening = opening_doc['games'][assignment['opening_index']]['log']
         require(log['initial'] == opening['initial'] and log['moves'][:16] == opening['moves']
                 and states[16] == opening['final'] and len(record['turns']) == len(states) - 17, 'game opening/turn boundaries differ')
-        require(record['schema'] == cfg['schema'] and record['complete'] and record['rejected_search'] is None
-                and record['stop_reason'] is None, 'incomplete/rejected game in final results')
+        require(record['schema'] == cfg['schema'] and record['rejected_search'] is None
+                and record['complete'] == item['complete']
+                and record['stop_reason'] == (None if item['complete'] else 'time_budget'),
+                'game completeness/stop reason or rejected search differs')
         counts = Counter(); proof = TerminalProof(deadline); local_teacher_times = []; local_student_times = []; nodes = 0
         student_diagnostics = []
         def check_answer(reference, state_index, move, surrender=False):
@@ -281,17 +300,20 @@ def verify(root, protocol, output, seconds):
             require(outcome is None and who == 'Dandelion' and resignation['side'] == p['side'], 'invalid resignation side/state')
             check_answer(resignation['answer'], len(states)-1, None, True)
             outcome = {'winner': -p['side'], 'reason': 'teacher_resignation'}
-        require(outcome is not None and item['result'] == record['result'] == outcome, 'independent outcome differs')
-        require(item['complete'] and item['turns'] == len(record['turns']) and item['audit'] == dict(counts), 'saved game counts differ')
+        require((outcome is not None) == item['complete'] and item['result'] == record['result'] == outcome,
+                'independent outcome/completeness differs')
+        require(item['turns'] == len(record['turns']) and item['audit'] == dict(counts), 'saved game counts differ')
         receipt = load(path.with_name(path.stem + '-audit.json'))
         require(receipt == {'game_sha256': item['sha256'], 'counts': dict(counts)}, 'game audit receipt differs')
         require(item['student_nodes'] == nodes and item['student_seconds'] == sum(local_student_times)
                 and item['teacher_measured_seconds'] == sum(t for t in local_teacher_times if t is not None)
                 and item['teacher_unknown_timing_requests'] == local_teacher_times.count(None), 'saved resources differ')
-        winner = outcome['winner']; student_side = 1 if assignment['black'] == assignment['student'] else -1
+        winner = outcome['winner'] if outcome else None
+        student_side = 1 if assignment['black'] == assignment['student'] else -1
         repeats = Counter((tuple(p['board']), p['side']) for p in states[16:])
         rows.append({**assignment, 'result': outcome,
-            'student_result': 'draw' if winner == 0 else 'win' if winner == student_side else 'loss',
+            'complete': item['complete'], 'stop_reason': record['stop_reason'],
+            'student_result': 'unfinished' if outcome is None else 'draw' if winner == 0 else 'win' if winner == student_side else 'loss',
             'student_color': 'black' if student_side == 1 else 'white',
             'final_ply': states[-1]['ply'], 'played_plies': len(record['turns']),
             'final_no_capture': states[-1]['no_capture'],
@@ -330,7 +352,12 @@ def verify(root, protocol, output, seconds):
     result = {'schema': 'jungle-dandelion-matches-verification-v1', 'verified_utc': datetime.now(timezone.utc).isoformat(),
         'result_sha256': sha256_file(result_path), 'protocol_sha256': report['protocol_sha256'],
         'run_git_head': report['git_head'], 'verifier_sha256': sha256_file(Path(__file__)),
-        'complete': True, 'games': len(rows), 'opening_clusters': 4, 'equal_compute': False,
+        'verified_saved_records': True, 'complete': report['complete'],
+        'expected_games': 48, 'games': sum(r['complete'] for r in rows),
+        'saved_records': len(rows), 'unfinished_games': sum(not r['complete'] for r in rows),
+        'unstarted_games': 48 - len(rows),
+        'opening_clusters': len({r['opening_index'] for r in rows if r['complete']}),
+        'generated_opening_clusters': 4, 'allow_budget_stop': allow_budget_stop, 'equal_compute': False,
         'summary': grouped, 'breakdown': breakdown, 'game_metrics': rows, 'audit_totals': dict(totals),
         'maximum_student_pv_score_error': max_leaf_error, 'maximum_forward_error': report['maximum_forward_error'],
         'final_plies': distribution([r['final_ply'] for r in rows]),
@@ -356,8 +383,10 @@ if __name__ == '__main__':
     parser.add_argument('--protocol', default='configs/experiments/dandelion-matches-v1.json')
     parser.add_argument('--output', default='artifacts/runs/dandelion-matches/v1/verification.json')
     parser.add_argument('--seconds', type=float, default=600)
+    parser.add_argument('--allow-budget-stop', action='store_true',
+                        help='audit a frozen time-budget stop without counting the unfinished game as a result')
     args = parser.parse_args(); root = args.root.expanduser().resolve()
     require(math.isfinite(args.seconds) and 0 < args.seconds <= 1800, 'verification budget must be within 1800 seconds')
-    verified = verify(root, project_path(root, args.protocol), project_path(root, args.output), args.seconds)
+    verified = verify(root, project_path(root, args.protocol), project_path(root, args.output), args.seconds, args.allow_budget_stop)
     print(json.dumps({'games': verified['games'], 'summary': verified['summary'],
                       'seconds': verified['verification_seconds']}, ensure_ascii=False, indent=2))

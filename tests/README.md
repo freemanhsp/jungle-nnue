@@ -1,6 +1,8 @@
 # 测试约定与入口
 
-更新日期：2026-12-04。
+更新日期：2026-12-05。
+
+Dandelion 预算停止核验边界：`.venv/bin/python -B -m unittest discover -s tests -p 'test_dandelion_audit_scope.py' -v`，四项小检查覆盖完整赛程／显式前缀、缺盘乱序、伪造完成／中断胜负，以及中断盘不进入胜负分母。真实保存记录独立核验见[范围说明](../docs/experiments/dandelion-matches/scope-and-analysis.md)，不重跑比赛。
 
 人机棋盘接口：`PYTHONPATH=src .venv/bin/python -B -m unittest discover -s tests -p 'test_playground.py' -v`，四项小检查覆盖非法／重复落子、概率换方、AI 后悔棋及接手完整历史，使用合成评价器，不调用真实教师。浏览器交互与冻结模型的少量落子另行验收，见[使用说明](../docs/playground.md)。
 
