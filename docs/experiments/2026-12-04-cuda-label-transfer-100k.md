@@ -54,3 +54,26 @@ GPU可访问环境的进程核对确认控制器仍在运行，工作树干净�
 进程检查和恢复锁必须在与GPU进程相同的PID环境操作。
 
 完整操作和续跑边界见[规范](../specs/cuda-label-transfer.md)。
+
+## 2026-12-04 中断审查与续跑
+
+run-01在完成并核验导出33,804条后退出，最终状态为
+`interrupted_review_or_resume_required`。worker-66的原生stderr记录
+`cudaMemcpyDeviceToHost`返回CUDA `unknown error`，教师未返回响应，
+唯一请求因此标记failed；具体设备错误成因尚未确定。用户要求停止时
+已写入STOP，随后又明确要求继续运行。
+
+在控制器锁保护下核对来源绑定、请求摘要、无既存标签及剩余重试次数，
+仅将该失败请求恢复pending，保留attempts=1/max_attempts=3及原错误。
+操作前状态保存在`artifacts/runs/cuda-label-transfer/100k-2026-12-04/resume-02-retry.json`，
+run-01原始日志保留。代码、教师、完整任务及累计预算沿用原版本。
+
+北京时间21:41:55启动run-02，PID13702，清除STOP并按既有规则检查旧锁。
+续跑先检查SQLite完整性及已有导出哈希；唯一失败请求第二次执行已完成，
+随后继续处理队列。21:43:08快照done=33,863、pending=66,136、running=1、
+failed=0；33,804条已独立核验导出，新批次待批末核验。
+启动参数和实际状态见[续跑证据](2026-12-04-cuda-label-transfer-100k-resume.json)。
+
+新日志为同运行目录`run-02.log`，阶段状态为`run-02/result.json`。
+累计teacher_seconds_used快照14,943.377秒包含当前段预留600秒，
+不能直接当作实际已耗时；原累计16小时上限继续有效。

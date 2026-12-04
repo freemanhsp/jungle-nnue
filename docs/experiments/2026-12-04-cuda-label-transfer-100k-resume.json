@@ -1,0 +1,47 @@
+{
+  "schema": "jungle-cuda-label-transfer-resume-v1",
+  "observed_at": "2026-12-04T21:43:08.504824+08:00",
+  "launch": {
+    "pid": 13702,
+    "command": [
+      "/home/freeman/Animal-Chess/jungle-nnue/.venv/bin/python",
+      "-B",
+      "/home/freeman/Animal-Chess/jungle-nnue/artifacts/worktrees/cuda-transfer-100k/scripts/run_cuda_label_transfer.py",
+      "--plan",
+      "/home/freeman/Animal-Chess/jungle-nnue/artifacts/worktrees/cuda-transfer-100k/configs/data/cuda-label-transfer-100k-v1.json",
+      "run",
+      "--output",
+      "/home/freeman/Animal-Chess/jungle-nnue/artifacts/runs/cuda-label-transfer/100k-2026-12-04/run-02",
+      "--recover-lock",
+      "--clear-stop"
+    ],
+    "log": "/home/freeman/Animal-Chess/jungle-nnue/artifacts/runs/cuda-label-transfer/100k-2026-12-04/run-02.log",
+    "cwd": "/home/freeman/Animal-Chess/jungle-nnue/artifacts/worktrees/cuda-transfer-100k",
+    "started_utc": "2026-12-04T13:41:55.275044+00:00"
+  },
+  "retry": {
+    "request_key": "aadf04b7f7349824e7603141268233a542a8da9ebc67f55f6200310f37b803ed",
+    "status": "done",
+    "attempts": 2,
+    "max_attempts": 3,
+    "last_error": null
+  },
+  "retry_receipt": "artifacts/runs/cuda-label-transfer/100k-2026-12-04/resume-02-retry.json",
+  "progress": {
+    "stats": {
+      "pending": 66136,
+      "running": 1,
+      "done": 33863,
+      "failed": 0,
+      "total": 100000,
+      "provenances": 100000,
+      "committed_labels": 33863,
+      "attempts": 33865
+    },
+    "expected_rows": 100000,
+    "independently_verified_exported": 33804,
+    "teacher_seconds_used": 14943.377142320018,
+    "controller_lock": true,
+    "stop_requested": false
+  }
+}
