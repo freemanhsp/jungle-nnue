@@ -1,0 +1,56 @@
+{
+  "schema": "jungle-misty-snapshot-smoke-v1",
+  "record_date": "2026-12-05",
+  "snapshot_commit": "3b2babb5439104ad991016abf12c1e6edb689dcb",
+  "scope": "native snapshot build and two bounded protocol/legal-move checks; not release reproduction or complete rule parity",
+  "source_sha256": {
+    "jungle-engine/src/main.rs": "fbab2549553f707daea8225917f9c25d4c37ff867598dd43a3d77950ec7fc939",
+    "jungle_rust/src/engine.rs": "c48399eff618403f795c00de9dd630b78af9aa4fb42561b86aef0c299f266e4f",
+    "LICENSE": "3019a951b219438e6f5cc996d37b7653e59184fe46df9ec89497ebdc9566c491",
+    ".reference-provenance.json": "e8538c52c69c4c986f77a40be10b46076c9992bb0d9daf88cd55d0ceb68738ba"
+  },
+  "copied_source_sha256": {
+    "jungle-engine/src/main.rs": "fbab2549553f707daea8225917f9c25d4c37ff867598dd43a3d77950ec7fc939",
+    "jungle_rust/src/engine.rs": "c48399eff618403f795c00de9dd630b78af9aa4fb42561b86aef0c299f266e4f",
+    "LICENSE": "3019a951b219438e6f5cc996d37b7653e59184fe46df9ec89497ebdc9566c491",
+    ".reference-provenance.json": "e8538c52c69c4c986f77a40be10b46076c9992bb0d9daf88cd55d0ceb68738ba"
+  },
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "machine": "arm64",
+  "provenance_sha256": "8e7860412a1b143c7383a23759cd72c8f684ad3d2eeebc2c9e81616a5994cc63",
+  "binary_sha256": "61e8b8201e5430c5ff1a1a7d6c2e7fe36ef3c7777214d7760ba1c39bc1461bcf",
+  "binary_bytes": 590384,
+  "smoke": [
+    {
+      "index": 0,
+      "input_fen": "t5l/1c3d1/e1w1p1r/7/7/7/R1P1W1E/1D3C1/L5T b 0 1",
+      "uci": "a7a6",
+      "move": [
+        42,
+        35
+      ],
+      "legal": true,
+      "legal_move_count": 24,
+      "returncode": 0,
+      "wall_seconds": 0.40694950002944097,
+      "stdout": "id name MistyJungle 0.0.7\nid author Mistboard\ninfo string progress_limit 200\ninfo string draw_contempt 80\ninfo string classical_skill 1\nuciok\nreadyok\ninfo depth 2 nodes 166 time 0 score cp 0 pv a7a6\nbestmove a7a6\n",
+      "stderr": ""
+    },
+    {
+      "index": 1,
+      "input_fen": "t5l/1c3d1/2w1p1r/e6/7/7/R1P1W1E/1D3C1/L5T r 1 1",
+      "uci": "a1b1",
+      "move": [
+        0,
+        1
+      ],
+      "legal": true,
+      "legal_move_count": 24,
+      "returncode": 0,
+      "wall_seconds": 0.004120416997466236,
+      "stdout": "id name MistyJungle 0.0.7\nid author Mistboard\ninfo string progress_limit 200\ninfo string draw_contempt 80\ninfo string classical_skill 1\nuciok\nreadyok\ninfo depth 2 nodes 175 time 0 score cp -3 pv a1b1\nbestmove a1b1\n",
+      "stderr": ""
+    }
+  ],
+  "compiler_version": "rustc 1.99.1 (58cf8f9c3 2026-10-13)\nbinary: rustc\ncommit-hash: 58cf8f9c35b355199727627d07ae34a4e2846d67\ncommit-date: 2026-10-13\nhost: aarch64-apple-darwin\nrelease: 1.99.1\nLLVM version: 23.1.1\n"
+}
