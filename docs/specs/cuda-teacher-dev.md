@@ -2,6 +2,9 @@
 
 更新日期：2026-12-04。
 
+本机64条root64/FP32真实评分、独立核验及续跑已完成；教师计算较同样本Mac保存结果快6.48倍。
+具体速度口径、数值差异和生产交接边界见[实际运行记录](../experiments/2026-12-04-wsl-cuda-label-dev.md)。
+
 ## 范围与身份
 
 入口为 `scripts/run_cuda_label_dev.py`，原生构建为 `engine/cuda/CMakeLists.txt`，

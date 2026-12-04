@@ -1,0 +1,100 @@
+{
+  "schema": "jungle-wsl-cuda-label-dev-speed-v1",
+  "record_date": "2026-12-04",
+  "run_code_commit": "538bce5ed0151ed4caac244bf1e6c0aee2363298",
+  "git_tree_clean_at_run": true,
+  "backend": "cuda",
+  "precision": "fp32",
+  "root_visits": 64,
+  "fixture_rows": 64,
+  "teacher_calls": 64,
+  "verified_labels": 64,
+  "failed_jobs": 0,
+  "mac_compute_seconds": 165.283493288,
+  "cuda_compute_seconds": 25.498417256,
+  "compute_speedup": 6.482107953155694,
+  "mac_compute_seconds_per_label": 2.582554582625,
+  "cuda_compute_seconds_per_label": 0.398412769625,
+  "cuda_compute_labels_per_second": 2.509959710732251,
+  "second_batch_new_labels": 60,
+  "second_batch_worker_seconds": 25.874249696000334,
+  "second_batch_worker_labels_per_second": 2.31890782167395,
+  "second_batch_worker_labels_per_hour": 8348.06815802622,
+  "estimated_10000_labels_minutes_at_second_batch_rate": 71.87291582222315,
+  "estimate_scope": "64 completed TRAIN fixtures; same task/model/root64; larger batch mix and sustained throughput unmeasured",
+  "two_batch_cli_wall_seconds": 31.95,
+  "cli_timings": {
+    "dev-01": {
+      "wall_seconds": 4.39,
+      "user_seconds": 2.66,
+      "system_seconds": 1.3,
+      "max_rss_kib": 616220.0
+    },
+    "dev-02": {
+      "wall_seconds": 27.56,
+      "user_seconds": 18.41,
+      "system_seconds": 8.53,
+      "max_rss_kib": 617204.0
+    },
+    "dev-resume": {
+      "wall_seconds": 1.52,
+      "user_seconds": 1.41,
+      "system_seconds": 0.11,
+      "max_rss_kib": 40784.0
+    }
+  },
+  "cuda_compute_median_seconds": 0.40051119550000003,
+  "cuda_compute_p95_seconds": 0.50248759985,
+  "main_class_disagreements": 0,
+  "root_max_absolute_difference": 0.0001237695604134892,
+  "root_mean_l1_difference": 3.9124520111605694e-05,
+  "neural_max_absolute_difference": 0.0009712576866149902,
+  "resume_existing_jobs": 64,
+  "resume_teacher_calls": 0,
+  "resume_verified_labels": 64,
+  "resume_export_byte_identical": true,
+  "export_sha256": "8d165b9aa34ddb6801e3d3c490fbd8a21ba581e0c48fe4271c026f6f3945623b",
+  "gpu_single_snapshot": {
+    "utilization_percent": 53,
+    "power_watts": 31.64,
+    "temperature_celsius": 56,
+    "whole_gpu_memory_used_mib": 2790
+  },
+  "teacher_spec": {
+    "schema": "jungle-standard-teacher-spec-v1",
+    "protocol_path": "configs/experiments/teacher-cuda-dev-v1.json",
+    "protocol_sha256": "6183f2a5ba632bcb15a6d76c3b0a0b1a5974aa50f790e5d3ab392921f998ee61",
+    "build_sha256": "c22603d3f55bc43bababb4bff95aa15b41874ce53248eacb7c8fdd1108fb9abc",
+    "binary_sha256": "9e25c7d41b5e0dc9083ce151de6a2ad799bad0ceaa60b6a8d6951432c69c1d5e",
+    "model_sha256": "8cb07eff56893f1d93115cbbc7925a0f97c80343af5bd6022812f07eee6b2b20",
+    "tuner_sha256": null,
+    "source_revision": "f7743af9e29bdc27c1dcef17e42086edf07cb076",
+    "target": "source-root-search-wld-stm",
+    "order": [
+      "W",
+      "L",
+      "D"
+    ],
+    "rules": "scoring0-DRAW-NONE-400-200",
+    "pv_auditor_sha256": "3333985afbd25b048805de4d484bd5ed2b4f60d884a9cb8ee0d5c0904b927374",
+    "backend": "cuda",
+    "precision": "fp32",
+    "device_index": 0,
+    "cuda_architectures": "89",
+    "nvcc_version": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2025 NVIDIA Corporation\nBuilt on Fri_Feb_21_20:23:50_PST_2025\nCuda compilation tools, release 12.8, V12.8.93\nBuild cuda_12.8.r12.8/compiler.35583870_0\n",
+    "cudnn_version": "8.9.7",
+    "cudnn_library_sha256": "463fd6d5dd754a874d785b0cea3e06b7a9ddd7576b9c3d9df13aca0af18fb2f4"
+  },
+  "development_only": true,
+  "new_production_labels": 0,
+  "training_performed": false,
+  "input_sha256": {
+    "dev-01/result.json": "5645edc7ec48708c224be000b2c46a0e79b7385b332da1b91e3d15d54977109a",
+    "dev-02/result.json": "c076682c5e230642a24dd0ad87c96be0292fd181138549d088c0c28cb4efc109",
+    "dev-02/comparison.json": "145b5cc3e16c708f5ff9bf4275c8297bfe2dc22063c4905afa12888559ece9ff",
+    "dev-resume/result.json": "0014e21c60856a0dbac00586b3288f83ae970de0210d4300eff0be79deea8337",
+    "dev-01/teacher/transport/responses.jsonl": "8a62793b9f2ed63777f0e8b5706c9fd4219c624015b2aa368dcd977f92f5bbd6",
+    "dev-02/teacher/transport/responses.jsonl": "45f761f7442c481865158e9796876979a93220e3dd01478294dc5cf9ff86e401",
+    "dev-02/cuda-development-labels.jsonl": "8d165b9aa34ddb6801e3d3c490fbd8a21ba581e0c48fe4271c026f6f3945623b"
+  }
+}

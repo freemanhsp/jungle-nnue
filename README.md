@@ -2,7 +2,7 @@
 
 更新日期：2026-12-04。
 
-新增[WSL/CUDA教师开发入口](docs/specs/cuda-teacher-dev.md)：同权重FP32构建、完成TRAIN样本的独立标注库与跨后端对照；编译、64状态检查和20项快速回归已通过，用户已授权本地提交及GPU速度验证。见[运行记录](docs/experiments/2026-12-04-wsl-cuda-label-dev.md)。
+新增[WSL/CUDA教师开发入口](docs/specs/cuda-teacher-dev.md)：64条同权重root64/FP32样本真实评分与续跑核验通过；教师计算25.50秒，对同样本Mac165.28秒约快6.48倍，实际评分/审查/写库约2.32条/秒。见[速度与差异记录](docs/experiments/2026-12-04-wsl-cuda-label-dev.md)。
 
 新增[12.63GB原包回收接入审查](docs/experiments/2026-12-03-npz-recovery-integration-assessment.md)：复用六片统计，明确状态恢复、来源隔离与标注请求转换的缺口；18行字段核对未产生新TRAIN，正式NPZ接入仍待实现。
 
