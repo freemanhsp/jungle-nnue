@@ -33,7 +33,7 @@ def diagnose(root, base):
         for index, turn in selected:
             identifier = item['id'] + f'-ply{states[index]["ply"]}'
             if time.perf_counter() >= deadline:
-                skipped.append({'case': identifier, 'reason': 'batch_deadline'}); continue
+                skipped.append({'case': identifier, 'condition': item['condition'], 'reason': 'batch_deadline'}); continue
             tick = time.perf_counter(); proof = TerminalProof(min(deadline, tick + 5))
             p = states[index]; chosen = turn['search']['move']
             try:
@@ -53,11 +53,13 @@ def diagnose(root, base):
             except ValueError as error:
                 if str(error) != 'independent verification time budget exceeded':
                     raise
-                skipped.append({'case': identifier, 'reason': 'case_deadline', 'seconds': time.perf_counter()-tick})
+                skipped.append({'case': identifier, 'condition': item['condition'],
+                                'reason': 'case_deadline', 'seconds': time.perf_counter()-tick})
     summary = {}
     for condition in sorted({r['condition'] for r in report['games']}):
         cases = [r for r in rows if r['condition'] == condition]
         summary[condition] = {'checked': len(cases),
+            'skipped': sum(r['condition'] == condition for r in skipped),
             'chosen_forced_loss': sum(r['chosen_allows_forced_loss_within_four_plies'] for r in cases),
             'avoidable_within_horizon': sum(r['avoidable_within_horizon'] for r in cases),
             'games_with_avoidable_case': len({r['game'] for r in cases if r['avoidable_within_horizon']})}
