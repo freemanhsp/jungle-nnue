@@ -63,5 +63,7 @@ transfer_manifest_sha256和原任务序号。TRAIN接口weight=1仍是暂存口�
 
 后台启动会保存PID、命令、日志和启动时间；每批result.json记录完成量/错误/耗时。
 status直接查询SQLite，能看到当前段内逐条提交的最新数量。
+本机实测沙箱进程列表看不到在GPU可访问环境启动的PID；进程核对及`--recover-lock`
+必须在与后台进程相同的PID环境执行，不能据沙箱中的ProcessLookupError清理外部活跃进程的锁。
 当前正式输入、数据库和导出在 `artifacts/data/cuda-label-transfer/100k-2026-12-04/`，
 运行记录在 `artifacts/runs/cuda-label-transfer/100k-2026-12-04/`。
