@@ -1,0 +1,668 @@
+{
+  "record_date": "2026-12-05",
+  "experiment_start_date": "2026-12-04",
+  "scope": "36 completed games,1 interrupted,11unstarted; original48schedule unchanged",
+  "artifacts": {
+    "result.json": {
+      "path": "artifacts/runs/dandelion-matches/v1/result.json",
+      "sha256": "065a2931760a056fb7e199b453810fda5c8820cca4e5eaf91ca79f9a0e875b2b"
+    },
+    "verification.json": {
+      "path": "artifacts/runs/dandelion-matches/v1/verification.json",
+      "sha256": "33a787ba875c23115f40aa666d42b3d809dad39f21d7c3fff3f8989c44bf6f6c"
+    },
+    "loss-horizon-diagnostic.json": {
+      "path": "artifacts/runs/dandelion-matches/v1/loss-horizon-diagnostic.json",
+      "sha256": "6d96ebef62f14a79217474edca36a889a479f21d1c8495bac9fb75148cafb56c"
+    },
+    "tactical-events-verified.json": {
+      "path": "artifacts/runs/dandelion-matches/v1/tactical-events-verified.json",
+      "sha256": "d2ba20ffb68cb26cb7b9f76acd879374bef3c17a23dc3e331d31894d18ec9cfe"
+    }
+  },
+  "run_git_head": "151f1b6091f077e2d0346380e07a590fb280ca0a",
+  "expected_games": 48,
+  "completed_games": 36,
+  "saved_records": 37,
+  "unfinished_games": 1,
+  "unstarted_games": 11,
+  "complete": false,
+  "verified_saved_records": true,
+  "opening_clusters": 3,
+  "summary": {
+    "F1-H512-R10": {
+      "games": 18,
+      "wins": 0,
+      "draws": 5,
+      "losses": 13,
+      "score_fraction": 0.1388888888888889,
+      "terminal_reasons": {
+        "no_capture": 5,
+        "den": 13
+      }
+    },
+    "P-H128-R10": {
+      "games": 18,
+      "wins": 0,
+      "draws": 5,
+      "losses": 13,
+      "score_fraction": 0.1388888888888889,
+      "terminal_reasons": {
+        "den": 13,
+        "no_capture": 5
+      }
+    },
+    "F1-H512-R10-seed1729": {
+      "games": 6,
+      "wins": 0,
+      "draws": 3,
+      "losses": 3,
+      "score_fraction": 0.25,
+      "terminal_reasons": {
+        "no_capture": 3,
+        "den": 3
+      }
+    },
+    "F1-H512-R10-seed1730": {
+      "games": 6,
+      "wins": 0,
+      "draws": 1,
+      "losses": 5,
+      "score_fraction": 0.08333333333333333,
+      "terminal_reasons": {
+        "den": 5,
+        "no_capture": 1
+      }
+    },
+    "F1-H512-R10-seed1731": {
+      "games": 6,
+      "wins": 0,
+      "draws": 1,
+      "losses": 5,
+      "score_fraction": 0.08333333333333333,
+      "terminal_reasons": {
+        "den": 5,
+        "no_capture": 1
+      }
+    },
+    "P-H128-R10-seed1729": {
+      "games": 6,
+      "wins": 0,
+      "draws": 2,
+      "losses": 4,
+      "score_fraction": 0.16666666666666666,
+      "terminal_reasons": {
+        "den": 4,
+        "no_capture": 2
+      }
+    },
+    "P-H128-R10-seed1730": {
+      "games": 6,
+      "wins": 0,
+      "draws": 2,
+      "losses": 4,
+      "score_fraction": 0.16666666666666666,
+      "terminal_reasons": {
+        "den": 4,
+        "no_capture": 2
+      }
+    },
+    "P-H128-R10-seed1731": {
+      "games": 6,
+      "wins": 0,
+      "draws": 1,
+      "losses": 5,
+      "score_fraction": 0.08333333333333333,
+      "terminal_reasons": {
+        "den": 5,
+        "no_capture": 1
+      }
+    }
+  },
+  "breakdown": {
+    "student_color": {
+      "P-H128-R10": {
+        "black": {
+          "games": 9,
+          "wins": 0,
+          "draws": 0,
+          "losses": 9,
+          "score_fraction": 0.0,
+          "terminal_reasons": {
+            "den": 9
+          }
+        },
+        "white": {
+          "games": 9,
+          "wins": 0,
+          "draws": 5,
+          "losses": 4,
+          "score_fraction": 0.2777777777777778,
+          "terminal_reasons": {
+            "den": 4,
+            "no_capture": 5
+          }
+        }
+      },
+      "F1-H512-R10": {
+        "black": {
+          "games": 9,
+          "wins": 0,
+          "draws": 3,
+          "losses": 6,
+          "score_fraction": 0.16666666666666666,
+          "terminal_reasons": {
+            "no_capture": 3,
+            "den": 6
+          }
+        },
+        "white": {
+          "games": 9,
+          "wins": 0,
+          "draws": 2,
+          "losses": 7,
+          "score_fraction": 0.1111111111111111,
+          "terminal_reasons": {
+            "den": 7,
+            "no_capture": 2
+          }
+        }
+      }
+    },
+    "opening_index": {
+      "P-H128-R10": {
+        "0": {
+          "games": 6,
+          "wins": 0,
+          "draws": 0,
+          "losses": 6,
+          "score_fraction": 0.0,
+          "terminal_reasons": {
+            "den": 6
+          }
+        },
+        "1": {
+          "games": 6,
+          "wins": 0,
+          "draws": 2,
+          "losses": 4,
+          "score_fraction": 0.16666666666666666,
+          "terminal_reasons": {
+            "den": 4,
+            "no_capture": 2
+          }
+        },
+        "2": {
+          "games": 6,
+          "wins": 0,
+          "draws": 3,
+          "losses": 3,
+          "score_fraction": 0.25,
+          "terminal_reasons": {
+            "den": 3,
+            "no_capture": 3
+          }
+        },
+        "3": {
+          "games": 0,
+          "wins": 0,
+          "draws": 0,
+          "losses": 0,
+          "score_fraction": null,
+          "terminal_reasons": {}
+        }
+      },
+      "F1-H512-R10": {
+        "0": {
+          "games": 6,
+          "wins": 0,
+          "draws": 1,
+          "losses": 5,
+          "score_fraction": 0.08333333333333333,
+          "terminal_reasons": {
+            "no_capture": 1,
+            "den": 5
+          }
+        },
+        "1": {
+          "games": 6,
+          "wins": 0,
+          "draws": 2,
+          "losses": 4,
+          "score_fraction": 0.16666666666666666,
+          "terminal_reasons": {
+            "no_capture": 2,
+            "den": 4
+          }
+        },
+        "2": {
+          "games": 6,
+          "wins": 0,
+          "draws": 2,
+          "losses": 4,
+          "score_fraction": 0.16666666666666666,
+          "terminal_reasons": {
+            "den": 4,
+            "no_capture": 2
+          }
+        },
+        "3": {
+          "games": 0,
+          "wins": 0,
+          "draws": 0,
+          "losses": 0,
+          "score_fraction": null,
+          "terminal_reasons": {}
+        }
+      }
+    }
+  },
+  "audit_totals": {
+    "student_turns": 2215,
+    "student_pv_moves": 4423,
+    "terminal_proofs": 26,
+    "teacher_turns": 2225,
+    "teacher_pv_halfmoves": 69304,
+    "student_nodes": 434999
+  },
+  "maximum_student_pv_score_error": 0.0,
+  "maximum_forward_error": 1.1102230246251565e-16,
+  "run_elapsed_seconds": 7140.6947102704435,
+  "native_physical_requests": 2227,
+  "native_nn_rows": 165801,
+  "unanswered_teacher_requests": [
+    {
+      "id": "P-H128-R10-seed1729-opening3-swap0-ply105",
+      "request_sha256": "6bb65dc62fb9e04e529b27cf1dcc6dc7b4801ee34ad0b2046126610bb0bc75ad",
+      "history_plies": 105,
+      "status": "unanswered_at_budget_stop"
+    }
+  ],
+  "artifacts_bytes_before_verification": 799044887,
+  "verification_seconds": 62.52792308299104,
+  "student_search_seconds_per_turn": {
+    "count": 2215,
+    "sum": 29.867878615681548,
+    "mean": 0.0134843695781858,
+    "median": 0.011296749988105148,
+    "min": 0.00019037502352148294,
+    "max": 0.0479617080418393
+  },
+  "teacher_measured_seconds_per_request": {
+    "count": 2225,
+    "sum": 6999.138885607012,
+    "mean": 3.145680398025623,
+    "median": 3.258251541003119,
+    "min": 0.09203025000169873,
+    "max": 4.905933625006583
+  },
+  "tactical_counts": {
+    "P-H128-R10": {
+      "games": 18,
+      "student_turns": 1003,
+      "teacher_turns": 1007,
+      "teacher_captures": 30,
+      "student_pieces_lost": 30,
+      "student_major_pieces_lost": 11,
+      "lost_piece_just_moved": 11,
+      "actual_immediate_recaptures": 2,
+      "student_lost_victim_captured_in_saved_pv": 15,
+      "student_losses_already_in_saved_pv": 14,
+      "student_losses_in_pv_with_positive_ordinary_value": 9,
+      "just_moved_losses_already_in_saved_pv": 3,
+      "just_moved_losses_with_same_piece_safe_alternative": 11,
+      "teacher_river_jumps": 9,
+      "teacher_enemy_trap_entries": 13,
+      "student_turns_facing_direct_den_threat": 13,
+      "direct_den_threat_with_available_defense": 0,
+      "direct_den_threat_available_defense_used": 0,
+      "student_moved_directly_threatened_piece": 12,
+      "student_threatened_piece_moved_out_of_direct_capture": 11,
+      "teacher_rat_water_entries": 5,
+      "student_captures": 7,
+      "student_rat_water_entries": 2,
+      "student_river_jumps": 6,
+      "teacher_rat_water_exits": 2,
+      "student_enemy_trap_entries": 1
+    },
+    "F1-H512-R10": {
+      "games": 18,
+      "student_turns": 1167,
+      "teacher_turns": 1174,
+      "student_moved_directly_threatened_piece": 95,
+      "student_threatened_piece_moved_out_of_direct_capture": 92,
+      "student_rat_water_entries": 13,
+      "teacher_captures": 35,
+      "student_pieces_lost": 35,
+      "student_major_pieces_lost": 14,
+      "lost_piece_just_moved": 11,
+      "actual_immediate_recaptures": 2,
+      "student_lost_victim_captured_in_saved_pv": 18,
+      "student_losses_already_in_saved_pv": 18,
+      "student_losses_in_pv_with_positive_ordinary_value": 6,
+      "just_moved_losses_already_in_saved_pv": 3,
+      "just_moved_losses_with_same_piece_safe_alternative": 10,
+      "teacher_enemy_trap_entries": 13,
+      "student_turns_facing_direct_den_threat": 13,
+      "direct_den_threat_with_available_defense": 0,
+      "direct_den_threat_available_defense_used": 0,
+      "teacher_rat_water_entries": 4,
+      "teacher_river_jumps": 11,
+      "student_rat_water_exits": 9,
+      "student_captures": 4,
+      "student_enemy_trap_entries": 1,
+      "student_river_jumps": 3
+    }
+  },
+  "tactical_analysis_seconds": 1.5772067500511184,
+  "loss_horizon_summary": {
+    "F1-H512-R10": {
+      "checked": 39,
+      "skipped": 0,
+      "chosen_forced_loss": 14,
+      "avoidable_within_horizon": 3,
+      "games_with_avoidable_case": 3
+    },
+    "P-H128-R10": {
+      "checked": 39,
+      "skipped": 0,
+      "chosen_forced_loss": 13,
+      "avoidable_within_horizon": 1,
+      "games_with_avoidable_case": 1
+    }
+  },
+  "loss_horizon_seconds": 21.118955541984178,
+  "loss_horizon_skipped": 0,
+  "bounded_avoidable_cases": [
+    {
+      "case": "F1-H512-R10-seed1731-opening0-swap0-ply44",
+      "game": "F1-H512-R10-seed1731-opening0-swap0",
+      "condition": "F1-H512-R10",
+      "seed": 1731,
+      "opening_index": 0,
+      "ply_before": 44,
+      "student_value": 0.20284435563221528,
+      "chosen": [
+        48,
+        41
+      ],
+      "chosen_allows_forced_loss_within_four_plies": true,
+      "alternatives_without_forced_loss_within_four_plies": [
+        [
+          50,
+          57
+        ]
+      ],
+      "avoidable_within_horizon": true,
+      "proof_states": 10789,
+      "seconds": 1.6880653749685735
+    },
+    {
+      "case": "F1-H512-R10-seed1731-opening0-swap1-ply137",
+      "game": "F1-H512-R10-seed1731-opening0-swap1",
+      "condition": "F1-H512-R10",
+      "seed": 1731,
+      "opening_index": 0,
+      "ply_before": 137,
+      "student_value": -0.6288309510598522,
+      "chosen": [
+        5,
+        12
+      ],
+      "chosen_allows_forced_loss_within_four_plies": true,
+      "alternatives_without_forced_loss_within_four_plies": [
+        [
+          2,
+          1
+        ]
+      ],
+      "avoidable_within_horizon": true,
+      "proof_states": 736,
+      "seconds": 0.11774708400480449
+    },
+    {
+      "case": "F1-H512-R10-seed1731-opening1-swap0-ply232",
+      "game": "F1-H512-R10-seed1731-opening1-swap0",
+      "condition": "F1-H512-R10",
+      "seed": 1731,
+      "opening_index": 1,
+      "ply_before": 232,
+      "student_value": -0.5659953696723545,
+      "chosen": [
+        35,
+        42
+      ],
+      "chosen_allows_forced_loss_within_four_plies": true,
+      "alternatives_without_forced_loss_within_four_plies": [
+        [
+          60,
+          61
+        ]
+      ],
+      "avoidable_within_horizon": true,
+      "proof_states": 5157,
+      "seconds": 0.7663847090443596
+    },
+    {
+      "case": "P-H128-R10-seed1731-opening2-swap0-ply224",
+      "game": "P-H128-R10-seed1731-opening2-swap0",
+      "condition": "P-H128-R10",
+      "seed": 1731,
+      "opening_index": 2,
+      "ply_before": 224,
+      "student_value": -0.6716749294675735,
+      "chosen": [
+        51,
+        44
+      ],
+      "chosen_allows_forced_loss_within_four_plies": true,
+      "alternatives_without_forced_loss_within_four_plies": [
+        [
+          47,
+          46
+        ],
+        [
+          47,
+          48
+        ],
+        [
+          51,
+          52
+        ],
+        [
+          54,
+          53
+        ],
+        [
+          54,
+          61
+        ],
+        [
+          55,
+          48
+        ],
+        [
+          55,
+          62
+        ],
+        [
+          56,
+          49
+        ],
+        [
+          56,
+          57
+        ]
+      ],
+      "avoidable_within_horizon": true,
+      "proof_states": 4553,
+      "seconds": 0.7823290840024129
+    }
+  ],
+  "selected_capture_cases": [
+    {
+      "game": "P-H128-R10-seed1729-opening2-swap0",
+      "condition": "P-H128-R10",
+      "seed": 1729,
+      "opening_index": 2,
+      "student_side": 1,
+      "ply_before": 39,
+      "actor": "teacher",
+      "piece_rank": 8,
+      "move": [
+        19,
+        18
+      ],
+      "coordinate_move": [
+        "F7",
+        "E7"
+      ],
+      "victim_rank": 7,
+      "victim_in_capturers_trap": false,
+      "trap_overrank_capture": false,
+      "student_piece_was_just_moved": true,
+      "actual_next_turn_recapture": false,
+      "student_decision_ply": 38,
+      "saved_search_value": 0.6005244549314747,
+      "saved_pv": [
+        [
+          46,
+          18
+        ],
+        [
+          19,
+          18
+        ]
+      ],
+      "capture_already_in_saved_pv": true,
+      "same_victim_capture_in_saved_pv": true,
+      "same_piece_locally_safe_alternatives": [
+        [
+          46,
+          45
+        ],
+        [
+          46,
+          47
+        ],
+        [
+          46,
+          53
+        ]
+      ],
+      "actual_reply_student_utility": 0.6005244549314747,
+      "actual_reply_student_wld": [
+        0.6110845992596602,
+        0.010560144328185566,
+        0.37835525641215423
+      ]
+    },
+    {
+      "game": "F1-H512-R10-seed1729-opening2-swap0",
+      "condition": "F1-H512-R10",
+      "seed": 1729,
+      "opening_index": 2,
+      "student_side": 1,
+      "ply_before": 37,
+      "actor": "teacher",
+      "piece_rank": 5,
+      "move": [
+        9,
+        10
+      ],
+      "coordinate_move": [
+        "C8",
+        "D8"
+      ],
+      "victim_rank": 8,
+      "victim_in_capturers_trap": true,
+      "trap_overrank_capture": true,
+      "student_piece_was_just_moved": true,
+      "actual_next_turn_recapture": false,
+      "student_decision_ply": 36,
+      "saved_search_value": 0.09457928771523796,
+      "saved_pv": [
+        [
+          17,
+          10
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "capture_already_in_saved_pv": true,
+      "same_victim_capture_in_saved_pv": true,
+      "same_piece_locally_safe_alternatives": [
+        [
+          17,
+          24
+        ]
+      ],
+      "actual_reply_student_utility": 0.09457928771523796,
+      "actual_reply_student_wld": [
+        0.10261593261951271,
+        0.008036644904274744,
+        0.8893474224762125
+      ]
+    },
+    {
+      "game": "P-H128-R10-seed1730-opening2-swap0",
+      "condition": "P-H128-R10",
+      "seed": 1730,
+      "opening_index": 2,
+      "student_side": 1,
+      "ply_before": 213,
+      "actor": "teacher",
+      "piece_rank": 4,
+      "move": [
+        11,
+        10
+      ],
+      "coordinate_move": [
+        "E8",
+        "D8"
+      ],
+      "victim_rank": 8,
+      "victim_in_capturers_trap": true,
+      "trap_overrank_capture": true,
+      "student_piece_was_just_moved": true,
+      "actual_next_turn_recapture": false,
+      "student_decision_ply": 212,
+      "saved_search_value": 0.08575850572660679,
+      "saved_pv": [
+        [
+          17,
+          10
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "capture_already_in_saved_pv": false,
+      "same_victim_capture_in_saved_pv": true,
+      "same_piece_locally_safe_alternatives": [
+        [
+          17,
+          16
+        ],
+        [
+          17,
+          24
+        ]
+      ],
+      "actual_reply_student_utility": 0.251894976931384,
+      "actual_reply_student_wld": [
+        0.4146290363637788,
+        0.16273405943239477,
+        0.42263690420382644
+      ]
+    }
+  ],
+  "new_teacher_calls_in_analysis": 0,
+  "new_student_searches_in_analysis": 0,
+  "training_performed": false,
+  "confirmation_opened": false,
+  "equal_compute": false
+}
