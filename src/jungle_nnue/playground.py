@@ -12,12 +12,13 @@ import uuid
 from .capacity_restart_matches import WideF1Evaluator
 from .engine.game import Game
 from .engine.depth_match import deep_accepted
-from .engine.rules import Move, adjudicate, initial_position, legal_moves
+from .engine.rules import Move, Position, adjudicate, initial_position, legal_moves
 from .engine.search import search
 from .engine.optimized_search import ALGORITHM as OPTIMIZED_ALGORITHM, search as optimized_search
 from .engine.verification import replay, independent_play
 from .leaf_transfer_matches import FastEvaluator
 from .restart_matches import _binding, _write
+from .playground_agent import ANIMALS, compact_position, compact_state, move_text
 
 LABELS = {'P-H128-R10-seed1729': 'P 模型 · H128',
           'F1-H512-R10-seed1729': '宽 F1 · H512'}
@@ -170,6 +171,25 @@ class Playground:
             raise Conflict('棋盘已更新，请勿重复提交同一步')
         return session
 
+    def state_by_id(self, identifier):
+        session = self.sessions.get(identifier)
+        if session is None:
+            raise ValueError('对局已失效，请重新开局')
+        return self.state(session)
+
+    def agent_replay(self, identifier, index):
+        source = self.replay(identifier)
+        if type(index) is not int or not 0 <= index < len(source['positions']):
+            raise ValueError('回放步数无效')
+        p = Position.from_dict(source['positions'][index]); outcome = adjudicate(p)
+        return {'schema':'jungle-agent-replay-v1','id':identifier,'index':index,
+                'final_ply':len(source['moves']),'players':source['players'],
+                **compact_position(p.to_dict()),
+                'legal_moves':[move_text(m.to_list()) for m in legal_moves(p)],
+                'last_move':None if index==0 else move_text(source['moves'][index-1]['move']),
+                'result':None if outcome is None else outcome.to_dict(),
+                'final_result':source['result']}
+
     def move(self, payload):
         session = self.checked(payload); p = session.game.position
         if p.side != session.human_side or adjudicate(p) is not None:
@@ -296,6 +316,23 @@ def handler_for(service, html):
                         value = service.replay(query.get('id', [''])[0])
                     elif parsed.path == '/api/export':
                         value = service.export(query.get('id', [''])[0])
+                    elif parsed.path in ('/api/state', '/api/agent/state'):
+                        value = service.state_by_id(query.get('id', [''])[0])
+                        if parsed.path.startswith('/api/agent/'):
+                            value = compact_state(value)
+                    elif parsed.path == '/api/agent/options':
+                        value = {**service.options(),'schema':'jungle-agent-options-v1',
+                                 'coordinates':'A9=0; D9=white den; D1=black den; black=1, white=-1',
+                                 'animals':list(ANIMALS)}
+                    elif parsed.path == '/api/agent/replays':
+                        offset = int(query.get('offset',['0'])[0]); limit = int(query.get('limit',['8'])[0])
+                        if offset < 0 or not 1 <= limit <= 32:
+                            raise ValueError('offset须非负，limit须在1～32之间')
+                        source = service.replays()
+                        value = {'total':source['total'],'offset':offset,'limit':limit,
+                                 'games':[{k:r[k] for k in ('id','label','result')} for r in source['games'][offset:offset+limit]]}
+                    elif parsed.path == '/api/agent/replay':
+                        value = service.agent_replay(query.get('id',[''])[0],int(query.get('ply',['16'])[0]))
                     else:
                         self.reply(404, {'error': '页面不存在'}); return
                 self.reply(200, value)
@@ -317,11 +354,14 @@ def handler_for(service, html):
                     raise ValueError('请求格式无效')
                 actions = {'/api/new': service.new, '/api/move': service.move,
                            '/api/ai': service.ai, '/api/undo': service.undo}
+                actions.update({'/api/agent/'+key.rsplit('/',1)[1]:value for key,value in list(actions.items())})
                 action = actions.get(self.path)
                 if action is None:
                     self.reply(404, {'error': '操作不存在'}); return
                 with service.lock:
                     value = action(payload)
+                    if self.path.startswith('/api/agent/'):
+                        value = compact_state(value)
                 self.reply(200, value)
             except Conflict as error:
                 self.reply(409, {'error': str(error)})

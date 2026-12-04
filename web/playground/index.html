@@ -105,7 +105,7 @@
       if(expected && (app.session?.id!==expected.id || app.session?.revision!==expected.revision))return false;
       if(!state || !Array.isArray(state.position?.board) || state.position.board.length!==63 || !Number.isInteger(state.revision) || !Array.isArray(state.legal_moves))throw new Error('服务返回的棋局不完整，请重新开局。');
       if(expected && (state.id!==expected.id || state.revision<expected.revision))throw new Error('棋局已更新，此次返回已忽略，请重新开局。');
-      app.session=state;app.selected=null;render();return true;
+      app.session=state;app.selected=null;const url=new URL(location.href);url.searchParams.set('session',state.id);history.replaceState(null,'',url);render();return true;
     }
     async function continueAI(serial) {
       if(!app.session?.needs_ai || app.session.result || serial!==app.serial)return;
@@ -261,7 +261,18 @@
         if(results[1].status==='fulfilled'){app.games=results[1].value.games || [];populateSelect($('replay-select'),app.games,'暂无已完成对局');if(!app.games.length)$('replay-summary').textContent='当前还没有可回放的完整对局。';}
         else{populateSelect($('replay-select'),[],'棋谱读取失败');app.error+=(app.error?'\n':'')+'棋谱列表：'+results[1].reason.message;}
       });
-      if(app.options?.models.length && !app.error)await newGame();
+      if(app.options?.models.length && !app.error){
+        const identifier=new URLSearchParams(location.search).get('session');
+        if(!identifier)await newGame();
+        else await exclusive('正在载入棋局',async serial=>{
+          const state=await api('/api/state?id='+encodeURIComponent(identifier));
+          if(!acceptState(state,serial))return;
+          app.flipped=state.human_side===-1;$('model').value=state.model;$('human-side').value=String(state.human_side);
+          $('depth').value=state.search_mode==='time'?'time'+state.think_time_ms:String(state.depth);
+          if(state.needs_ai)app.error='当前轮到 AI，可以点击下方按钮继续落子。';
+          render();
+        });
+      }
     }
     $('new-game').addEventListener('click',()=>void newGame());$('branch').addEventListener('click',()=>void newGame(true));
     $('undo').addEventListener('click',()=>void sessionAction('/api/undo'));
