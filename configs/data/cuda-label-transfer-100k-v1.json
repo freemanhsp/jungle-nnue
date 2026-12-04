@@ -1,0 +1,17 @@
+{
+  "schema": "jungle-cuda-label-transfer-plan-v1",
+  "record_date": "2026-12-04",
+  "bundle": "artifacts/data/cuda-label-transfer/100k-2026-12-04/input",
+  "db": "artifacts/data/cuda-label-transfer/100k-2026-12-04/labels.sqlite3",
+  "exports": "artifacts/data/cuda-label-transfer/100k-2026-12-04/exports",
+  "runs": "artifacts/runs/cuda-label-transfer/100k-2026-12-04",
+  "teacher": "configs/experiments/teacher-cuda-production-v1.json",
+  "expected_rows": 100000,
+  "gate_labels": 256,
+  "batch_labels": 512,
+  "segment_seconds": 600,
+  "total_teacher_seconds": 57600,
+  "max_artifact_bytes": 17179869184,
+  "reserve_free_bytes": 8589934592,
+  "scope": "Complete this disjoint 100k TRAIN transfer; durable batches, independent audits, exact source preservation, no student training."
+}

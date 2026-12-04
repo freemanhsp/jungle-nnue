@@ -2,6 +2,8 @@
 
 更新日期：2026-12-04。
 
+正式CUDA交接新增3项风险检查：`test_label_transfer.py`验证完整状态/封存/重复状态拒绝、选择性审查不会宣称未选中的坏标签已核验、控制器中断后保留已提交标签并仅续待办。入口：`PYTHONPATH=src:tests .venv/bin/python -B -m unittest test_label_transfer test_cuda_label_dev test_label_production test_label_store test_teacher_interface test_teacher_v2 test_teacher_pv_prefix -v`，23项检查通过。
+
 WSL/CUDA新增3项风险检查：`test_cuda_label_dev.py`验证坏ZIP不会发布或越界写入、CUDA启动不引用Mac tuner且旧启动参数保持一致、开发库拒绝正式任务/不同包/不同教师。入口：`PYTHONPATH=src:tests .venv/bin/python -B -m unittest test_cuda_label_dev test_teacher_interface test_teacher_v2 test_teacher_pv_prefix test_label_store test_label_production -v`。20项快速回归通过；原生编译、64真实完整状态与GPU对照独立记录，见[WSL开发记录](../docs/experiments/2026-12-04-wsl-cuda-label-dev.md)。
 
 连续控制器新增4项边界／接口检查：`PYTHONPATH=src:tests .venv/bin/python -B -m unittest test_npz_recovery_pipeline -v`，验证未封存预算停止不会调用教师、专用队列拒绝篡改／其他封存、教师正确性错误阻止大批入队与导出、标准行可接入现有F1张量加载器。均使用小型合成NPZ与替身，不代替真实教师验收。

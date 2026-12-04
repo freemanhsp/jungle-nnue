@@ -200,12 +200,25 @@ def reuse_bundle(store, bundle, spec):
     return {'reused': completed, 'already_done': skipped}
 
 
-def verify_store(store, root):
-    if store.connection.execute('PRAGMA integrity_check').fetchone()[0] != 'ok' or list(store.connection.execute('PRAGMA foreign_key_check')):
+def completed_jobs(store, request_keys=None):
+    if request_keys is None:
+        yield from store.iter_completed()
+        return
+    if len(request_keys) != len(set(request_keys)):
+        raise ValueError('duplicate keys in selected label scope')
+    for key in request_keys:
+        job = store.get(key)
+        if job is None or job['status'] != 'done':
+            raise ValueError('selected label is missing or incomplete')
+        yield job
+
+
+def verify_store(store, root, *, request_keys=None, check_integrity=True):
+    if check_integrity and (store.connection.execute('PRAGMA integrity_check').fetchone()[0] != 'ok' or list(store.connection.execute('PRAGMA foreign_key_check'))):
         raise ValueError('SQLite integrity/foreign-key check failed')
     count = 0
     specs = {}
-    for job in store.iter_completed():
+    for job in completed_jobs(store, request_keys):
         spec = job['teacher_spec']
         protocol = spec['protocol_path']
         if protocol not in specs:
@@ -234,13 +247,16 @@ def verify_store(store, root):
                           'position_sha256': proof['position_sha256'], 'provenance': proof, 'role': p['role']})
         count += 1
     stats = store.stats()
-    if stats['done'] != count or stats['committed_labels'] != count:
+    if request_keys is None and (stats['done'] != count or stats['committed_labels'] != count):
         raise ValueError('job/completion count mismatch')
-    return {'passed': True, 'verified_labels': count, 'stats': stats, 'teacher_called': False}
+    return {'passed': True, 'verified_labels': count, 'stats': stats, 'teacher_called': False,
+            'scope': 'all-completed' if request_keys is None else 'selected-completed'}
 
 
-def export_rows(store, visits=64, mode='root'):
-    for job in store.iter_completed(role='train'):
+def export_rows(store, visits=64, mode='root', *, request_keys=None):
+    for job in completed_jobs(store, request_keys):
+        if job['role'] != 'train':
+            continue
         if job['request']['visits'] != visits or job['request']['mode'] != mode:
             continue
         complete = job['completion']

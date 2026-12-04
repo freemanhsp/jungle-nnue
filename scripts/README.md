@@ -2,6 +2,8 @@
 
 更新日期：2026-12-04。
 
+`run_cuda_label_transfer.py import|check|prepare|run|launch|status|stop`消费正式完整TRAIN交接包，流式检查来源与状态、原子入队、分段生产/审查/导出并支持中断续跑。后台启动保存PID和日志，操作边界见[规范](../docs/specs/cuda-label-transfer.md)。
+
 `run_cuda_label_dev.py import|check|build|inspect|run|compare`用于WSL/CUDA教师开发：导入并核验完整开发包、编译固定V201教师、原生状态检查、独立完成TRAIN样本重评分与保存结果对照。依赖、参数、运行预算及独立缓存边界见[规范](../docs/specs/cuda-teacher-dev.md)，本次状态见[记录](../docs/experiments/2026-12-04-wsl-cuda-label-dev.md)。
 
 `adapt_supplementary_data.py --output artifacts/data/jungle-extra-adaptation/v4 --mistboard-only`只重建Mistboard棋谱和候选，对独立证明入穴胜且仅有尾部行棋方差异的记录保留原文／差异并恢复前面非终局候选；其他冲突仍隔离。省略--mistboard-only同时解析OpenML残局和SUSTech测试棋盘。保留未知历史／计数，不调用教师或训练；输出仍未分配角色，接口见[适配规范](../docs/specs/supplementary-data-adaptation.md)。

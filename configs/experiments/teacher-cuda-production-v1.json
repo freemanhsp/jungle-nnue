@@ -1,0 +1,19 @@
+{
+  "schema": "jungle-teacher-cuda-protocol-v1",
+  "record_date": "2026-12-04",
+  "backend": "cuda",
+  "precision": "fp32",
+  "source": {
+    "path": "reference-sources/katago-animalchess",
+    "revision": "f7743af9e29bdc27c1dcef17e42086edf07cb076",
+    "provenance_sha256": "99944b8e1a421c6647e8f51cacb86a814d2daf7d44dfd34cbd8c8dd45d2d2a20"
+  },
+  "inputs": {},
+  "model": {
+    "path": "artifacts/data/label-dev/2026-12-04/teacher/b10c384nbt.bin.gz",
+    "sha256": "8cb07eff56893f1d93115cbbc7925a0f97c80343af5bd6022812f07eee6b2b20"
+  },
+  "output": "artifacts/runs/teacher-cuda-production/v1",
+  "build_seconds": 600,
+  "scope": "Independent CUDA FP32 production teacher for verified complete TRAIN request transfers."
+}
