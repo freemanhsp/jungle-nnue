@@ -2,6 +2,8 @@
 
 更新日期：2026-12-05。
 
+2026-12-05完成[搜索优化与互补对手验收](search-optimization/results.md)：63次新搜索、27四层同分、32完整新开局比赛及全部保存记录核验。P新按时对同P旧两层7胜1负、宽F1为4胜4和；P对同时间手工2胜1和5负、对小F1为5胜3负。新增按时人机入口，不改权重或调用教师。[计划](search-optimization/plan.md)、[轻量证据](search-optimization/evidence.json)、[32盘速查](search-optimization/games.md)及[对手选择](search-optimization/opponents.md)可独立阅读；更深搜索／更多预算有用，但不足证明静态评价或普通人棋力。
+
 2026-12-05完成[搜索策略调研](../references/2026-12-05-search-strategy-review.md)与[时间预算诊断](timed-search-probe/results.md)：9模型×状态、54真实搜索，固定权重／规则，四层／3秒避开4个已知四半步入穴败着，低时间各3个；3秒完成4～7半步。仅旧局面开发测量，无新教师／训练／完整比赛，生产搜索未改；下一候选按时入口＋PV／有界TT，再独立补搜／实战。
 
 2026-12-05完成[教师实战复盘](dandelion-matches/results.md)：预算内36完整＋1中断＋11未开始，P／宽F1各0胜5和13负，37份记录与最后未回答请求全部核验。78例末段证明找到4盘可避短期入穴着；65次失子中32次已在保存主变，10和局均零吃子循环。[36盘速查](dandelion-matches/games.md)、[轻量证据](dandelion-matches/evidence.json)与[预算范围](dandelion-matches/scope-and-analysis.md)可独立阅读。下一建议先固定这些局面诊断搜索与叶子，再决定干预；本轮无新教师／学生搜索／训练。
