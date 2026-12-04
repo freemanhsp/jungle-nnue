@@ -45,6 +45,31 @@ def main():
     with (out / 'selected-models.csv').open('w', newline='') as stream:
         writer = csv.DictWriter(stream, fieldnames=list(records[0])); writer.writeheader(); writer.writerows(records)
     cfg = json.loads((root / 'configs/experiments/capacity-restart-v1.json').read_text())
+    # Distinguish pool size, exposure and unique rows seen before early selection.
+    from jungle_nnue.restart_training import sample_schedule
+    from jungle_nnue.capacity_restart_training import exposure
+    metadata = {}
+    for domain in ('natural', 'r10000'):
+        item = cfg['inputs'][domain]; source = root / item['path']
+        if digest(source) != item['sha256']:
+            raise ValueError('sampling source changed')
+        metadata[domain] = []
+        with source.open() as stream:
+            for line in stream:
+                row = json.loads(line)
+                metadata[domain].append({k: row[k] for k in ('group_id', 'weight')})
+    streams = {}; seen = []
+    for t in report['trials']:
+        key = (t['data_condition'], t['seed'])
+        if key not in streams:
+            streams[key] = sample_schedule(metadata['natural'], metadata['r10000'] if key[0] == 'R10' else None, key[1], 6144)
+        schedule = streams[key]
+        if exposure(schedule) != t['exposure']:
+            raise ValueError('recomputed optimizer exposure differs')
+        selected = tuple(x[:t['selected_step']] if x is not None else None for x in schedule)
+        seen.append({'condition': t['condition'], 'seed': t['seed'], 'step': t['selected_step'],
+                     'at_selected': exposure(selected), 'at_budget_end': exposure(schedule)})
+    write('selected-exposure.json', {'record_date': '2026-12-04', 'trials': seen})
     contrasts = {}
     for a in cfg['architectures']:
         n = report['summary'][a + '-N']; r = report['summary'][a + '-R10']
