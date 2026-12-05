@@ -2,7 +2,7 @@
 
 更新日期：2026-12-05。
 
-新增[三档PT关系粒度协议](pt-relation-optimization/protocol.md)：用户授权五表示×原始／加一万／加十万×三种子共45轨迹，计算CE／KL与支持，另48盘同深度PT／P；新v3编码及接口验证通过，正式运行须先通过冻结的折叠／覆盖／成本门。原文审查与正式结果分别维护。
+2026-12-05完成[三档PT关系粒度实验](pt-relation-optimization/results.md)：五表示×原始／加一万／加十万×三种子45新轨迹、675曲线点及48盘共同两层全部核验。原始／一万P平均CE最低，十万地形共享0.616610／相对0.643889低于P0.657697，完整PT0.777727；地形十万对P3胜1和，完整PT也3胜1负，拟合与实战分开解释。附[协议](pt-relation-optimization/protocol.md)、[675点CSV](pt-relation-optimization/learning-curves.csv)、[曝光与末点诊断](pt-relation-optimization/training-diagnostics.csv)、[48盘CSV](pt-relation-optimization/games.csv)及[比赛核验](pt-relation-optimization/matches.json)。旧dev／两开局／单比赛种子，互反有效Adam尺度仍待单独隔离，无新教师或确认。
 
 新增[PT关系优化方案本地审查](2026-12-05-pt-relation-optimization-assessment.md)：外部原件归档，复算去重／相对／地形T18,380／896／2,676，10,180互反／阻跳组合及512合成棋盘、八份旧实战1,145状态通过。补清去重的推理无损与重训差异、最新十万及192盘背景、低／高数据研究与版本接入；[审计脚本](pt-relation-optimization-review/audit.py)和[JSON证据](pt-relation-optimization-review/audit.json)可查。只有审查，尚无新编码、训练、教师或对局。
 
