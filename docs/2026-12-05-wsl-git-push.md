@@ -17,4 +17,6 @@
 
 日常在本项目目录运行git pull获取主仓库更新，git push保存到fork。不要用git push origin main，否则仍会触及主仓库写权限限制。主仓库通过[比较与创建PR页面](https://github.com/freemanhsp/jungle-nnue/compare/main...ziyouren55:main)合入fork更新，当前本地ahead计数是相对主仓库，不表示fork推送失败。
 
+用户随后明确允许推送到ziyouren55 fork，实际普通推送成功，fork/main从ad84a37快进到881acc3；本地CUDA实现、完成记录、BrainKing审查及主分支合并均已保存到该fork。主仓库尚未合入这些提交，仍须通过PR更新。本条完成记录随后另行提交并正常推送，不强推。
+
 BrainKing注册表交接与新标注暂缓，本轮只处理Git同步和推送。
