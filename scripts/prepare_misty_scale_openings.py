@@ -17,6 +17,7 @@ def main():
     output = ROOT / 'artifacts/runs/misty-scale/v1/preparation/opening-exclusion.json'
     if output.exists():
         raise ValueError('preserve existing scale opening exclusions')
+    output.parent.mkdir(parents=True, exist_ok=True)
     previous = json.loads(_binding(ROOT, cfg['forbidden']).read_text())
     if previous['schema'] != 'jungle-large-data-opening-exclusion-v1':
         raise ValueError('base exclusion schema differs')
