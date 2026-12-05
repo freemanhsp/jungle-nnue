@@ -4,7 +4,7 @@
 
 ## 2026-12-05 三档PT关系研究授权与实现
 
-用户已授权按原始／加一万／加十万三档训练并算交叉熵、做少量对弈。[v3编码](specs/pikafish-relations-v3.md)已实现，旧接口14项回归与新表示4项风险验证通过；[协议](experiments/pt-relation-optimization/protocol.md)固定五组×三档×三种子45轨迹、共同24,576更新及48盘直接PT／P两层对弈，训练90分钟／3GB、核验及对弈各15分钟。正式启动前先核对旧检查点折叠、三档支持和成本；尚无本轮正式训练结果，不把原文审查当作实验收益。
+用户已授权按原始／加一万／加十万三档训练并算交叉熵、做少量对弈。[v3编码](specs/pikafish-relations-v3.md)已实现，旧接口14项回归、新表示4项风险及指标／支持2项检查通过；[协议](experiments/pt-relation-optimization/protocol.md)固定五组×三档×三种子45轨迹、共同24,576更新及48盘直接PT／P两层对弈，训练90分钟／3GB、核验及对弈各15分钟。[成本与覆盖门](experiments/pt-relation-optimization/preflight.md)已通过：旧检查点64行折叠误差1.46e−7，更新成本估计45.28分钟，共享开发未见率低于完整PT。正式训练已在73c3dda干净独立worktree启动，尚未收束，不把覆盖或临时曲线写成正式收益。
 
 ## 2026-12-05 PT关系优化外部方案审查
 
