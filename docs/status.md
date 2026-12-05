@@ -2,6 +2,10 @@
 
 更新日期：2026-12-05。
 
+## 2026-12-05 WSL推送通道与fork配置
+
+用户反馈push失败，实际HTTPS连接返回GnuTLS (-110)；已有SSH身份为ziyouren55，对freemanhsp主仓库无写权限。配置origin使用SSH读取主仓库、fork使用当前账号的ziyouren55/jungle-nnue，main.pushRemote=fork使普通git push指向fork；主仓库合入仍经PR。待推送对象约1.12MB，无数据库或训练原文进入Git；见[通道说明](2026-12-05-wsl-git-push.md)。用户暂缓BrainKing注册表交接及新标注，本轮先完成推送处理。
+
 ## 2026-12-05 WSL主分支同步
 
 按用户要求合并已取得的origin/main 1db92e5与本地8f4b986，两侧71/7个独有提交均保留。仅三个文档索引冲突，解决时保留Mac/Windows新进展与WSL CUDA完成/BrainKing审查；30项相关标注/教师/跨设备导入回归通过。原冻结代码与标签保留，仓库本地pull默认merge，未推送；见[同步记录](2026-12-05-wsl-main-integration.md)。下一继续已授权的BrainKing适配、隔离和首批有界标注。
