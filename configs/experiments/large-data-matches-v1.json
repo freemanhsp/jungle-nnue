@@ -1,0 +1,457 @@
+{
+  "schema": "jungle-large-data-matches-v1",
+  "record_date": "2026-12-05",
+  "training_result": {
+    "path": "artifacts/runs/large-data/v1/training/result.json",
+    "sha256": "6b3fd5f12bab415d885bebe33921cc822975d68f978c84b5a46bf4a9c2198428"
+  },
+  "training_verification": {
+    "path": "artifacts/runs/large-data/v1/training/verification.json",
+    "sha256": "cee509043dc67cdbd17fdf60877892703e640779481d22466a3e3b116c656a77"
+  },
+  "forbidden": {
+    "path": "artifacts/runs/large-data/v1/preparation/opening-exclusion.json",
+    "sha256": "e4b65e781f347969931a2af13e77d048259b1f653b4cee70f367977c9a8d6f05"
+  },
+  "architectures": {
+    "F1-H64": {
+      "kind": "f1",
+      "hidden": 64
+    },
+    "F1-H512": {
+      "kind": "f1",
+      "hidden": 512
+    },
+    "P-H128": {
+      "kind": "transfer",
+      "hidden": 128,
+      "relations": "none",
+      "mirror": true
+    },
+    "PT-H128": {
+      "kind": "transfer",
+      "hidden": 128,
+      "relations": "both",
+      "mirror": true
+    }
+  },
+  "players": {
+    "F1-H64-C10-S": {
+      "path": "artifacts/runs/large-data/v1/training/F1-H64-C10-seed1729/S/model.json",
+      "sha256": "633ab9bb83f8a99ebbcff6bd2a54c34fea388abbf58f6977efaf5e531c3a344a",
+      "binding": {
+        "protocol_sha256": "5f4f691d840a4038f0448aae27099379437feff25f3890cd1f9b3985c488aa6a",
+        "condition": "F1-H64-C10-S",
+        "seed": 1729,
+        "step": 1152
+      },
+      "spec": {
+        "kind": "f1",
+        "hidden": 64
+      },
+      "state_sha256": "1a86ea51eb0136cd9fa8ce9ddd1854dcc788f47e537e1d92858294e6f3a8210b"
+    },
+    "F1-H64-C10-L": {
+      "path": "artifacts/runs/large-data/v1/training/F1-H64-C10-seed1729/L/model.json",
+      "sha256": "40b49a719a3dd8be05a65ab38a856e59f96db1b1c680542f0fa4680d7770cd1c",
+      "binding": {
+        "protocol_sha256": "5f4f691d840a4038f0448aae27099379437feff25f3890cd1f9b3985c488aa6a",
+        "condition": "F1-H64-C10-L",
+        "seed": 1729,
+        "step": 1152
+      },
+      "spec": {
+        "kind": "f1",
+        "hidden": 64
+      },
+      "state_sha256": "1a86ea51eb0136cd9fa8ce9ddd1854dcc788f47e537e1d92858294e6f3a8210b"
+    },
+    "F1-H64-C100-S": {
+      "path": "artifacts/runs/large-data/v1/training/F1-H64-C100-seed1729/S/model.json",
+      "sha256": "79d6e43afdc19b62609b445377701271f47692094b007dae79f8be6791de473c",
+      "binding": {
+        "protocol_sha256": "5f4f691d840a4038f0448aae27099379437feff25f3890cd1f9b3985c488aa6a",
+        "condition": "F1-H64-C100-S",
+        "seed": 1729,
+        "step": 1152
+      },
+      "spec": {
+        "kind": "f1",
+        "hidden": 64
+      },
+      "state_sha256": "f366f83d52944f31ec8dd78fd2c491e6daedd193db06452bbfd40b21038e10c4"
+    },
+    "F1-H64-C100-L": {
+      "path": "artifacts/runs/large-data/v1/training/F1-H64-C100-seed1729/L/model.json",
+      "sha256": "2cfa2fd156c9a74e62a0a5290daec78e7858ab9c0a525287cb96aecca08a62a2",
+      "binding": {
+        "protocol_sha256": "5f4f691d840a4038f0448aae27099379437feff25f3890cd1f9b3985c488aa6a",
+        "condition": "F1-H64-C100-L",
+        "seed": 1729,
+        "step": 1152
+      },
+      "spec": {
+        "kind": "f1",
+        "hidden": 64
+      },
+      "state_sha256": "f366f83d52944f31ec8dd78fd2c491e6daedd193db06452bbfd40b21038e10c4"
+    },
+    "F1-H512-C10-S": {
+      "path": "artifacts/runs/large-data/v1/training/F1-H512-C10-seed1729/S/model.json",
+      "sha256": "ed0fc128937005c2f23da22692e0f2f42483d27e6571287dc47d3811e332c0df",
+      "binding": {
+        "protocol_sha256": "5f4f691d840a4038f0448aae27099379437feff25f3890cd1f9b3985c488aa6a",
+        "condition": "F1-H512-C10-S",
+        "seed": 1729,
+        "step": 384
+      },
+      "spec": {
+        "kind": "f1",
+        "hidden": 512
+      },
+      "state_sha256": "dbc3bb7620a172ebef175be9363c3b432da1ac6c0fc87bc4e18b863dd622fef5"
+    },
+    "F1-H512-C10-L": {
+      "path": "artifacts/runs/large-data/v1/training/F1-H512-C10-seed1729/L/model.json",
+      "sha256": "746b8928371cdbaa4fd975df2f950037741dec3b98dab7054938673c56b60b5e",
+      "binding": {
+        "protocol_sha256": "5f4f691d840a4038f0448aae27099379437feff25f3890cd1f9b3985c488aa6a",
+        "condition": "F1-H512-C10-L",
+        "seed": 1729,
+        "step": 384
+      },
+      "spec": {
+        "kind": "f1",
+        "hidden": 512
+      },
+      "state_sha256": "dbc3bb7620a172ebef175be9363c3b432da1ac6c0fc87bc4e18b863dd622fef5"
+    },
+    "F1-H512-C100-S": {
+      "path": "artifacts/runs/large-data/v1/training/F1-H512-C100-seed1729/S/model.json",
+      "sha256": "ccd68a78407bed3eb1a1c2fea1149b2568f3bedb62a30923f29a17a6ff50dccc",
+      "binding": {
+        "protocol_sha256": "5f4f691d840a4038f0448aae27099379437feff25f3890cd1f9b3985c488aa6a",
+        "condition": "F1-H512-C100-S",
+        "seed": 1729,
+        "step": 384
+      },
+      "spec": {
+        "kind": "f1",
+        "hidden": 512
+      },
+      "state_sha256": "faabff6d27b23791e44356a8de7907ad79a3e79e7f4112f700179cf1278c5afa"
+    },
+    "F1-H512-C100-L": {
+      "path": "artifacts/runs/large-data/v1/training/F1-H512-C100-seed1729/L/model.json",
+      "sha256": "47f2559ec306c08dac7d3641376663bfd3834fa6ed3bf800694c206431cb568f",
+      "binding": {
+        "protocol_sha256": "5f4f691d840a4038f0448aae27099379437feff25f3890cd1f9b3985c488aa6a",
+        "condition": "F1-H512-C100-L",
+        "seed": 1729,
+        "step": 24576
+      },
+      "spec": {
+        "kind": "f1",
+        "hidden": 512
+      },
+      "state_sha256": "2f798f9087b34aceebfc0bc66a2f556ce6aa2f96ae77c1832291e096b33633f9"
+    },
+    "P-H128-C10-S": {
+      "path": "artifacts/runs/large-data/v1/training/P-H128-C10-seed1729/S/model.json",
+      "sha256": "ff48c85b37ae151eef303341bdac4a5b4ecf9b3370c3e8721f8d93c505662d2e",
+      "binding": {
+        "protocol_sha256": "5f4f691d840a4038f0448aae27099379437feff25f3890cd1f9b3985c488aa6a",
+        "condition": "P-H128-C10-S",
+        "seed": 1729,
+        "step": 768
+      },
+      "spec": {
+        "kind": "transfer",
+        "hidden": 128,
+        "relations": "none",
+        "mirror": true
+      },
+      "state_sha256": "85bc9a47c36504612e8bc6a06862d91959f8fabd2533c4dd81698c3202813784"
+    },
+    "P-H128-C10-L": {
+      "path": "artifacts/runs/large-data/v1/training/P-H128-C10-seed1729/L/model.json",
+      "sha256": "194e171e4b2bc5853248ff41a6ed4047a64fc25a27ec16579bdb66dc7e07cac8",
+      "binding": {
+        "protocol_sha256": "5f4f691d840a4038f0448aae27099379437feff25f3890cd1f9b3985c488aa6a",
+        "condition": "P-H128-C10-L",
+        "seed": 1729,
+        "step": 768
+      },
+      "spec": {
+        "kind": "transfer",
+        "hidden": 128,
+        "relations": "none",
+        "mirror": true
+      },
+      "state_sha256": "85bc9a47c36504612e8bc6a06862d91959f8fabd2533c4dd81698c3202813784"
+    },
+    "P-H128-C100-S": {
+      "path": "artifacts/runs/large-data/v1/training/P-H128-C100-seed1729/S/model.json",
+      "sha256": "f46fab58bf55eb3472c8a58c5996c0edaa11b1b9fad3eeb20695ca3409fc8998",
+      "binding": {
+        "protocol_sha256": "5f4f691d840a4038f0448aae27099379437feff25f3890cd1f9b3985c488aa6a",
+        "condition": "P-H128-C100-S",
+        "seed": 1729,
+        "step": 768
+      },
+      "spec": {
+        "kind": "transfer",
+        "hidden": 128,
+        "relations": "none",
+        "mirror": true
+      },
+      "state_sha256": "42cded2a3aa7acf0dbde8ba64f60f2c37df5e4f7bb268e1ce946803e47e380b1"
+    },
+    "P-H128-C100-L": {
+      "path": "artifacts/runs/large-data/v1/training/P-H128-C100-seed1729/L/model.json",
+      "sha256": "01c7874a61e8cbcef91433570050f795997b11f04763e87a1e0fa6a124aa627a",
+      "binding": {
+        "protocol_sha256": "5f4f691d840a4038f0448aae27099379437feff25f3890cd1f9b3985c488aa6a",
+        "condition": "P-H128-C100-L",
+        "seed": 1729,
+        "step": 768
+      },
+      "spec": {
+        "kind": "transfer",
+        "hidden": 128,
+        "relations": "none",
+        "mirror": true
+      },
+      "state_sha256": "42cded2a3aa7acf0dbde8ba64f60f2c37df5e4f7bb268e1ce946803e47e380b1"
+    },
+    "PT-H128-C10-S": {
+      "path": "artifacts/runs/large-data/v1/training/PT-H128-C10-seed1729/S/model.json",
+      "sha256": "7ac79cd3390745670f8c45d96aaae5812bd7722a800023ddd310efdcfff25ab3",
+      "binding": {
+        "protocol_sha256": "5f4f691d840a4038f0448aae27099379437feff25f3890cd1f9b3985c488aa6a",
+        "condition": "PT-H128-C10-S",
+        "seed": 1729,
+        "step": 192
+      },
+      "spec": {
+        "kind": "transfer",
+        "hidden": 128,
+        "relations": "both",
+        "mirror": true
+      },
+      "state_sha256": "a5f0abb9919d81c4e742122c086e4b57a55ae60025bc3685b84fa8ecb50df8c2"
+    },
+    "PT-H128-C10-L": {
+      "path": "artifacts/runs/large-data/v1/training/PT-H128-C10-seed1729/L/model.json",
+      "sha256": "6046c24029c22dd4b74b9d94443d255b67caa76203a1c17b53f40d46ec1addef",
+      "binding": {
+        "protocol_sha256": "5f4f691d840a4038f0448aae27099379437feff25f3890cd1f9b3985c488aa6a",
+        "condition": "PT-H128-C10-L",
+        "seed": 1729,
+        "step": 192
+      },
+      "spec": {
+        "kind": "transfer",
+        "hidden": 128,
+        "relations": "both",
+        "mirror": true
+      },
+      "state_sha256": "a5f0abb9919d81c4e742122c086e4b57a55ae60025bc3685b84fa8ecb50df8c2"
+    },
+    "PT-H128-C100-S": {
+      "path": "artifacts/runs/large-data/v1/training/PT-H128-C100-seed1729/S/model.json",
+      "sha256": "34d229a625b85a88e621ded57f7fd0889fe847ad5a3118f8297ad76d587239ec",
+      "binding": {
+        "protocol_sha256": "5f4f691d840a4038f0448aae27099379437feff25f3890cd1f9b3985c488aa6a",
+        "condition": "PT-H128-C100-S",
+        "seed": 1729,
+        "step": 96
+      },
+      "spec": {
+        "kind": "transfer",
+        "hidden": 128,
+        "relations": "both",
+        "mirror": true
+      },
+      "state_sha256": "fae06fe635814a407c499f40b70119e02295c5dd730b3ab9c45146004eb8c8df"
+    },
+    "PT-H128-C100-L": {
+      "path": "artifacts/runs/large-data/v1/training/PT-H128-C100-seed1729/L/model.json",
+      "sha256": "487767fe02d84bf6e827691fcff712be16d7f1f3c8530957456e5c239b47ccb3",
+      "binding": {
+        "protocol_sha256": "5f4f691d840a4038f0448aae27099379437feff25f3890cd1f9b3985c488aa6a",
+        "condition": "PT-H128-C100-L",
+        "seed": 1729,
+        "step": 18432
+      },
+      "spec": {
+        "kind": "transfer",
+        "hidden": 128,
+        "relations": "both",
+        "mirror": true
+      },
+      "state_sha256": "d2008faa26f9581ad42385a1e9b64c1ca9eac9577040626ca64b169100358feb"
+    },
+    "F1-H64-R10": {
+      "path": "artifacts/runs/f1-restart/v1/training/R10-seed1729/model.json",
+      "sha256": "acab8673bd9c743c95d861034593fc557d0f8396d39245db67292bb29e51759b",
+      "binding": {
+        "protocol_sha256": "302d5cf41f3331af446d881d52302ae57589bca34e3439181bafd8d3a77962a0",
+        "condition": "R10",
+        "seed": 1729,
+        "step": 1152
+      },
+      "spec": {
+        "kind": "f1",
+        "hidden": 64
+      },
+      "state_sha256": "728940dda8cce7961942e052232feb4dc0e0706fb5c730a6e51490125f90ca1e"
+    },
+    "F1-H512-R10": {
+      "path": "artifacts/runs/capacity-restart/v1/training/F1-H512-R10-seed1729/model.json",
+      "sha256": "8b2afb4af1c29a1bad624702101c868c855a5d3d6c4359df75ab631425d865a3",
+      "binding": {
+        "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+        "condition": "F1-H512-R10",
+        "seed": 1729,
+        "step": 384
+      },
+      "spec": {
+        "kind": "f1",
+        "hidden": 512
+      },
+      "state_sha256": "67eddd7ab61dc153eeece924370dc94d798758a91d69f1750ab1b0b79bd76b83"
+    },
+    "P-H128-R10": {
+      "path": "artifacts/runs/capacity-restart/v1/training/P-H128-R10-seed1729/model.json",
+      "sha256": "1393c26923c764988e2e77a86d30e0fe942c1d48fcd63739026107a8522cd4d4",
+      "binding": {
+        "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+        "condition": "P-H128-R10",
+        "seed": 1729,
+        "step": 768
+      },
+      "spec": {
+        "kind": "transfer",
+        "hidden": 128,
+        "relations": "none",
+        "mirror": true
+      },
+      "state_sha256": "ad3782845e7d31fae2d58569efe9da1a8e5a6514b89d34160cf5e9a98c22e868"
+    },
+    "PT-H128-R10": {
+      "path": "artifacts/runs/capacity-restart/v1/training/PT-H128-R10-seed1729/model.json",
+      "sha256": "268ec7ff3ca14040c3454202d0a80d7748c399a69dfb35fe79d32ce569e89e35",
+      "binding": {
+        "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+        "condition": "PT-H128-R10",
+        "seed": 1729,
+        "step": 96
+      },
+      "spec": {
+        "kind": "transfer",
+        "hidden": 128,
+        "relations": "both",
+        "mirror": true
+      },
+      "state_sha256": "8ad96463920010045e2592dc7dbdc804745933c4b35aa7d792a5311a3a580c44"
+    }
+  },
+  "pairs": [
+    [
+      "F1-H64-C100-S",
+      "F1-H64-C10-S"
+    ],
+    [
+      "F1-H64-C100-S",
+      "F1-H64-R10"
+    ],
+    [
+      "F1-H64-C100-L",
+      "F1-H64-C10-L"
+    ],
+    [
+      "F1-H64-C100-L",
+      "handcrafted"
+    ],
+    [
+      "F1-H64-R10",
+      "handcrafted"
+    ],
+    [
+      "F1-H512-C100-S",
+      "F1-H512-C10-S"
+    ],
+    [
+      "F1-H512-C100-S",
+      "F1-H512-R10"
+    ],
+    [
+      "F1-H512-C100-L",
+      "F1-H512-C10-L"
+    ],
+    [
+      "F1-H512-C100-L",
+      "handcrafted"
+    ],
+    [
+      "F1-H512-R10",
+      "handcrafted"
+    ],
+    [
+      "P-H128-C100-S",
+      "P-H128-C10-S"
+    ],
+    [
+      "P-H128-C100-S",
+      "P-H128-R10"
+    ],
+    [
+      "P-H128-C100-L",
+      "P-H128-C10-L"
+    ],
+    [
+      "P-H128-C100-L",
+      "handcrafted"
+    ],
+    [
+      "P-H128-R10",
+      "handcrafted"
+    ],
+    [
+      "PT-H128-C100-S",
+      "PT-H128-C10-S"
+    ],
+    [
+      "PT-H128-C100-S",
+      "PT-H128-R10"
+    ],
+    [
+      "PT-H128-C100-L",
+      "PT-H128-C10-L"
+    ],
+    [
+      "PT-H128-C100-L",
+      "handcrafted"
+    ],
+    [
+      "PT-H128-R10",
+      "handcrafted"
+    ]
+  ],
+  "model_seed": 1729,
+  "opening_seed": 73151205,
+  "opening_count": 8,
+  "opening_plies": 16,
+  "search": {
+    "max_depth": 2,
+    "max_nodes": 250000,
+    "time_limit": 10
+  },
+  "limits": {
+    "seconds": 3600,
+    "nodes": 40000000,
+    "artifact_bytes": 600000000
+  },
+  "output": "artifacts/runs/large-data/v1/matches"
+}
