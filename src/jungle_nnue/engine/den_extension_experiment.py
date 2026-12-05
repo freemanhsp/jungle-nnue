@@ -116,7 +116,7 @@ def probe(root, protocol, cfg):
         old_config = json.loads(_binding(root, cfg['probe_resume']['protocol']).read_text())
         if old_config['probe_settings'] != cfg['probe_settings']:
             raise ValueError('resume changed diagnostic conditions')
-        rows = partial['rows']; reused = len(rows)
+        rows = list(partial['rows']); reused = len(rows)
         for index, row in enumerate(rows):
             case = previous['cases'][index//len(cfg['probe_settings'])]
             setting = cfg['probe_settings'][index % len(cfg['probe_settings'])]
