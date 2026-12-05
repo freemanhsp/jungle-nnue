@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'src'))
 from jungle_nnue.data.development import sha256_file
 from jungle_nnue.engine.verification import replay
-from jungle_nnue.restart_matches import _binding, _write, make_openings
+from jungle_nnue.restart_matches import _binding, _write
 from jungle_nnue.engine.misty_match_experiment import load_openings
 
 
@@ -128,6 +128,8 @@ def main():
         if t['architecture'] != architecture:
             continue
         s = t['selections']['L'] if 'selections' in t else t; name = f"{s['condition']}-seed{t['seed']}"
+        if name not in cfg['students']:
+            continue
         model_rows.append({'model': name, 'seed': t['seed'], 'selected_step': s['binding']['step'],
             'dev_kl': s['scores']['dev']['metrics']['teacher_kl'],
             'selected_restart_unique_rows': s['exposure']['restart']['unique_rows_seen'] if 'selections' in t else None,

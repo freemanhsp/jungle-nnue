@@ -2,6 +2,8 @@
 
 更新日期：2026-12-05。
 
+2026-12-05完成[PT三种子一万／十万Misty192盘](misty-pt-scale/results.md)：得分10.42%→18.23%，主要D2改善，D4相同；两个种子改善、1730略降，T100十万0胜2和22负。77合法着集合／32探针／48前向及全部14,265实际步／19,374学生PV核验通过，冻结权重与搜索、无新训练或教师标注。[协议](misty-pt-scale/protocol.md)、[配对证据](misty-pt-scale/evidence.json)、[192盘CSV](misty-pt-scale/games.csv)、[六模型CSV](misty-pt-scale/models.csv)及[独立核验](misty-pt-scale/verification.json)已归档。四开局只支持有限改善，不认证普通人水平；棋牌室15个对手的[交互验收](2026-12-05-playground-opponents-verification.json)另存。
+
 新增 [BrainKing短局和结束类型抽查](2026-12-05-brainking-sample-inspection.md)：冻结4,178份导出、20份原文／记谱／网页棋盘核对，确认早认输／超时和短入穴局并存；现行提示遗漏和棋／吃光棋子，两个长局与项目计步规则冲突。只作来源诊断，无新教师或训练；原文证据与角色边界保留。
 
 2026-12-05完成[宽F1三种子Misty同期复核](misty-scale/results.md)：288局全部完成并核验。CUDA十万对同包一万的四档总得分率31.77%／21.88%，D2／D4主要改善；种子1729／1731提升、1730持平。旧Mac一万27.08%，只有1729更好；T100十万为0胜1和23负。[事前方案](misty-scale/plan.md)、[配对与事件证据](misty-scale/evidence.json)、[288盘CSV](misty-scale/games.csv)和[九模型CSV](misty-scale/models.csv)可查。模型／搜索／特征冻结，无新训练或教师；下一定位高档早期穴败及早选点，不把KL或四开局成绩当作人类认证。

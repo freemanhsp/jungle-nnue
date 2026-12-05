@@ -2,6 +2,8 @@
 
 更新日期：2026-12-05。
 
+[PT低／高数据外部对弈](docs/experiments/misty-pt-scale/results.md)已完成192盘及独立核验，三种子同100毫秒搜索得分10.42%→18.23%，主要在Misty D2改善，高档仍弱；没有新训练。[棋牌室](docs/playground.md)已支持Dandelion、Misty四档和四种主要结构的一万／十万模型，15个选项均通过本机真实落子验收。
+
 [10万条CUDA正式标注](docs/experiments/2026-12-04-cuda-label-transfer-100k.md)已全部完成、独立核验并导出，failed=0；累计标注工作约11.52小时，约2.411条/秒。逐条持久化、分批导出和中断续跑已验收，[完成证据](docs/experiments/2026-12-05-cuda-label-transfer-100k-complete.json)保留实际结果。
 
 新增[WSL/CUDA教师开发入口](docs/specs/cuda-teacher-dev.md)：64条同权重root64/FP32样本真实评分与续跑核验通过；教师计算25.50秒，对同样本Mac165.28秒约快6.48倍，实际评分/审查/写库约2.32条/秒。见[速度与差异记录](docs/experiments/2026-12-04-wsl-cuda-label-dev.md)。
