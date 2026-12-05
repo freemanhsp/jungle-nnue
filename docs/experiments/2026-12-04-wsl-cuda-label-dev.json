@@ -1,0 +1,39 @@
+{
+  "schema": "jungle-wsl-cuda-label-dev-preparation-v1",
+  "record_date": "2026-12-04",
+  "git_base": "ce22b34921741641326f89223e2ba61694676cf6",
+  "implementation_committed": false,
+  "development_only": true,
+  "bundle_rows": 64,
+  "model_sha256": "8cb07eff56893f1d93115cbbc7925a0f97c80343af5bd6022812f07eee6b2b20",
+  "mac_pv_halfmoves_audited": 1319,
+  "build": {
+    "backend": "cuda",
+    "precision": "fp32",
+    "binary_sha256": "9e25c7d41b5e0dc9083ce151de6a2ad799bad0ceaa60b6a8d6951432c69c1d5e",
+    "source_revision": "f7743af9e29bdc27c1dcef17e42086edf07cb076",
+    "cuda_architectures": "89",
+    "cudnn_version": "8.9.7"
+  },
+  "inspect": {
+    "requested": 64,
+    "returned": 64,
+    "status_counts": {
+      "ok": 64,
+      "not_returned": 0
+    },
+    "complete": true,
+    "elapsed_seconds": 0.7259089150011278,
+    "transport_sha256": {
+      "requests.jsonl": "f896e00ec7b1c556c4718f79f1985667f2b6b59639122251fd2921571f30245c",
+      "responses.jsonl": "8f8fb70ce8fe97e526c7949b0fc3b7ef3d414168111b36501f4c4405900dead3",
+      "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "common_max_error": 0.0,
+  "quick_regression_tests_passed": 20,
+  "cuda_probability_calls": 0,
+  "new_production_labels": 0,
+  "training_performed": false,
+  "next_run_budget_seconds": 750
+}

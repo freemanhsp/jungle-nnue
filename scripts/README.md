@@ -2,6 +2,11 @@
 
 更新日期：2026-12-05。
 
+`run_cuda_label_transfer.py import|check|prepare|run|launch|status|stop`消费正式完整TRAIN交接包，流式检查来源与状态、原子入队、分段生产/审查/导出并支持中断续跑。后台启动保存PID和日志，操作边界见[规范](../docs/specs/cuda-label-transfer.md)。
+
+`run_cuda_label_dev.py import|check|build|inspect|run|compare`用于WSL/CUDA教师开发：导入并核验完整开发包、编译固定V201教师、原生状态检查、独立完成TRAIN样本重评分与保存结果对照。依赖、参数、运行预算及独立缓存边界见[规范](../docs/specs/cuda-teacher-dev.md)，本次状态见[记录](../docs/experiments/2026-12-04-wsl-cuda-label-dev.md)。
+
+
 `collect_brainking.py` 是 [BrainKing 候选采集器](../docs/brainking-collector.md)的项目维护入口，保留已有断线重试与索引延后功能；显式传入原 `--output` 目录可沿用采集 SQLite 续跑。原始外部附件保持冻结，候选仍须规则重放与标准标注后才能训练。
 
 run_misty_matches.py的probe／matches／verify三阶段执行[固定Misty搜索档位协议](../docs/experiments/misty-ladder/plan.md)，要求干净已提交代码及冻结本机引擎／学生资产。probe可用--rustc指定已安装编译器，只离线编译合法着对照入口；完整结果禁止覆盖，STOP文件停止比赛。原生接口当前适用于Mac／Linux／WSL，输出是独立棋力参照，不生成训练标签。

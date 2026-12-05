@@ -5,7 +5,7 @@ import subprocess
 import time
 
 from .development import sha256_file
-from .standard_teacher import assets
+from .standard_teacher import native_command
 from ..engine.teacher_v2 import audit
 
 
@@ -21,13 +21,12 @@ class TeacherSession:
         binary = root / built['binary']
         if sha256_file(binary) != built['binary_sha256']:
             raise ValueError('teacher binary changed')
-        _, base = assets(root, cfg)
+        command = native_command(root, cfg, binary, folder)
         self.requests = (folder / 'requests.jsonl').open('w')
         self.responses = (folder / 'responses.jsonl').open('w')
         self.errors = (folder / 'stderr.log').open('w')
         self.ids = set()
-        self.process = subprocess.Popen([str(binary), '--gpu', str(base / 'b10c384nbt.bin.gz'),
-            str(base / 'opencl-default-fp32.txt'), str(folder / 'local-cache')],
+        self.process = subprocess.Popen(command,
             stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=self.errors, text=True, bufsize=1)
         self.selector = selectors.DefaultSelector()
         self.selector.register(self.process.stdout, selectors.EVENT_READ)

@@ -147,6 +147,9 @@ def request(c,visits):
 
 
 def assets(root,cfg):
+    if cfg.get('backend') == 'cuda':
+        from ..engine.teacher_cuda import assets as cuda_assets
+        return cuda_assets(root, cfg)
     checked_sources(root,cfg)
     asset = cfg['assets']; path = root/asset['path']
     if sha256_file(path)!=asset['sha256']: raise ValueError('teacher asset manifest changed')
@@ -160,12 +163,18 @@ def assets(root,cfg):
     return manifest,base
 
 
+def native_command(root, cfg, binary, folder):
+    _, base = assets(root, cfg)
+    tuner = '' if cfg.get('backend') == 'cuda' else str(base / 'opencl-default-fp32.txt')
+    return [str(binary), '--gpu', str(base / 'b10c384nbt.bin.gz'),
+            tuner, str(folder / 'local-cache')]
+
+
 def run_native(root,cfg,folder,requests,seconds):
     """Preserve failing requests; restart remaining tail, never invent a board move."""
     manifest,base = assets(root,cfg)
     folder.mkdir(); write_json(folder/'requests.json',requests)
-    command = [str(root/manifest['build']['binary']),'--gpu',str(base/'b10c384nbt.bin.gz'),
-               str(base/'opencl-default-fp32.txt'),str(folder/'local-cache')]
+    command = native_command(root, cfg, root / manifest['build']['binary'], folder)
     start = time.perf_counter(); pending = list(requests); records = []; attempts = []
     while pending and len(attempts)<cfg['limits']['max_processes']:
         remain = seconds-(time.perf_counter()-start)

@@ -1,0 +1,156 @@
+{
+  "schema": "jungle-brainking-archive-inspection-v1",
+  "observed_utc": "2026-12-05T10:06:41.201310+00:00",
+  "input": "artifacts/data/brainking-win",
+  "candidate_sha256": "ce6b06114ac2eaa987bc7c52fe9f7c2d059d436a7619b8111f063b79ae877234",
+  "summary_sha256": "755088d8c864fa5c64d9a1d644c8c1612c198c0ffea7151c1736f823449805a4",
+  "inventory": {
+    ".": {
+      "files": 17,
+      "bytes": 13604796
+    },
+    "candidates": {
+      "files": 4946,
+      "bytes": 6708279
+    },
+    "raw": {
+      "files": 1,
+      "bytes": 5131
+    },
+    "raw/games": {
+      "files": 4946,
+      "bytes": 151744200
+    },
+    "raw/indexes": {
+      "files": 1085,
+      "bytes": 54195135
+    },
+    "raw/rating_pages": {
+      "files": 16,
+      "bytes": 576639
+    }
+  },
+  "rows": 4946,
+  "unique_ids": 4946,
+  "plies": 269724,
+  "length": {
+    "min": 1,
+    "median": 49.0,
+    "mean": 54.53376465830974,
+    "max": 703,
+    "under17_games": 785
+  },
+  "source_termination_hints": {
+    "den_entry": 2600,
+    "resignation": 1064,
+    "timeout": 1029,
+    "None": 253
+  },
+  "database_games": {
+    "done": 4946,
+    "failed": 445
+  },
+  "database_failed_errors": {
+    "Missing ID or notation; possibly private game or incomplete page": 202,
+    "No recognizable coordinate moves": 240,
+    "Not an identified standard Jungle (7x9) record": 3
+  },
+  "checks": {
+    "strict_notation_matches": 4946,
+    "explicit_final_board_decoded": 4946,
+    "replay_final_board_matches_raw": 4780
+  },
+  "issues": {},
+  "target_replay": {
+    "full_target_replay_legal": 4780,
+    "target_illegal_move": 157,
+    "target_ended_before_source": 9
+  },
+  "target_final_outcomes": {
+    "den": 2497,
+    "nonterminal": 2270,
+    "no_moves": 13
+  },
+  "target_failure_categories": {
+    "other_target_illegal_move": 6,
+    "rat_capture_across_water_boundary": 118,
+    "capture_disallowed_by_strength_or_trap_rule": 33,
+    "early_max_plies": 2,
+    "early_no_capture": 7
+  },
+  "post16_nonterminal_observations_in_clean_full_replays": 178392,
+  "independently_replayed_sample_ids": [
+    "471678",
+    "477479",
+    "489689",
+    "511959",
+    "531151",
+    "564588",
+    "601005",
+    "615276",
+    "670109",
+    "799349",
+    "868450",
+    "951587",
+    "1063696",
+    "1145876",
+    "1225661",
+    "1306365",
+    "1446652",
+    "1618523",
+    "1844506",
+    "1927179",
+    "2002205",
+    "2074139",
+    "2150385",
+    "2274895",
+    "2414432",
+    "2653340",
+    "2825089",
+    "3218580",
+    "3638316",
+    "3802374",
+    "3968744",
+    "4301650",
+    "4469493",
+    "4780236",
+    "4902189",
+    "5092161",
+    "5353511",
+    "5536912",
+    "5572845",
+    "5596686",
+    "5784984",
+    "6174762",
+    "6576867",
+    "7152337",
+    "7749540",
+    "7917819",
+    "7963324",
+    "8226199",
+    "9093042"
+  ],
+  "source_contract_hypothesis": {
+    "square": "(9-source_rank)*7 + source_file_a0_g6",
+    "source_white": 1,
+    "source_black": -1,
+    "initial": "project_standard_initial_position"
+  },
+  "limitations": "Initial-state source contract and full source rules remain unverified. No global role assignment, teacher calls or training.",
+  "elapsed_seconds": 45.11779915000079,
+  "inspection_code_sha256": "47a49f44d8f52c25bf8fee9679021a2ab1c36dea6a837630ea4e02976f395a87",
+  "replay_code_sha256": {
+    "src/jungle_nnue/engine/rules.py": "b179ee76f99bd20749524ec0c9b9381ebdc22391505c7d2060804ded26ac27f3",
+    "src/jungle_nnue/engine/game.py": "b4e34d075167578213f9947e50e7ee73de5bb6f4a17454143f1e011acdb4e29f",
+    "src/jungle_nnue/engine/verification.py": "f4e57f0f89f5834ac54542c73838b6acbe2c4999fde2642e655f393071c7f602",
+    "src/jungle_nnue/captures.py": "04b9effaa37cabd04f7405c12352a3c69a3dc1d5205ff0faa94fd4bb6f29c2c4"
+  },
+  "inspection_output": "artifacts/runs/brainking-inspection/2026-12-05/inspection-01/games.jsonl",
+  "inspection_output_sha256": "04d454f81662730ea10b398aad6757b6f5705c2212504492e43b56c9fa319740",
+  "target_failure_details": {
+    "rat_water_to_land_capture": 84,
+    "rat_land_to_water_capture": 34,
+    "dog_capturing_wolf": 33,
+    "lion_jump_landing_on_own_piece": 6
+  }
+}

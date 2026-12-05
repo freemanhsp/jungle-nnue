@@ -1,0 +1,32 @@
+{
+  "schema": "jungle-cuda-label-transfer-completion-v1",
+  "observed_at": "2026-12-05T06:31:23.995321+08:00",
+  "git_commit": "20a59c909d306f3f208ddfa61a6e390a74e931fd",
+  "progress": {
+    "stats": {
+      "pending": 0,
+      "running": 0,
+      "done": 100000,
+      "failed": 0,
+      "total": 100000,
+      "provenances": 100000,
+      "committed_labels": 100000,
+      "attempts": 100001
+    },
+    "expected_rows": 100000,
+    "independently_verified_exported": 100000,
+    "teacher_seconds_used": 41471.27407057297,
+    "controller_lock": false,
+    "stop_requested": false
+  },
+  "controller_status": "complete",
+  "export_complete": true,
+  "export_files": 197,
+  "manifest_sha256": "7da1801facac9fcd5cace294cd5923e21dd79224029467f110118ec5b7c2e8a4",
+  "result_sha256": "5ee4f7b58a64564da4707dfea2996c6c14ee6642290c7df1431d8284fdaafd1b",
+  "manifest": "artifacts/data/cuda-label-transfer/100k-2026-12-04/exports/manifest.json",
+  "result": "artifacts/runs/cuda-label-transfer/100k-2026-12-04/run-02/result.json",
+  "teacher_work_hours": 11.519798352936935,
+  "labels_per_teacher_work_second": 2.4113076398334634,
+  "training_performed": false
+}

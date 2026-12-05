@@ -2,7 +2,9 @@
 #include "game/boardhistory.h"
 #include "game/gamelogic.h"
 #include "neuralnet/nneval.h"
+#ifdef USE_OPENCL_BACKEND
 #include "neuralnet/opencltuner.h"
+#endif
 #include "search/search.h"
 #include <chrono>
 #include <iostream>
@@ -162,9 +164,11 @@ static json inspect(const json& request, NNEvaluator* nn, Logger& logger) {
 int main(int argc, char** argv) {
   try {
     Board::initHash();
+#ifdef USE_OPENCL_BACKEND
     if (argc == 3 && std::string(argv[1]) == "--write-tuner") {
       OpenCLTuneParams::save(argv[2], OpenCLTuneParams()); return 0;
     }
+#endif
     Logger logger(nullptr, false, true, false);
     std::unique_ptr<NNEvaluator> nn;
     if (argc == 5 && std::string(argv[1]) == "--gpu") {

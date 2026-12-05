@@ -1,0 +1,90 @@
+{
+  "schema": "jungle-cuda-label-transfer-startup-v1",
+  "record_date": "2026-12-04",
+  "snapshot_utc": "2026-12-04T07:39:57.586506+00:00",
+  "run_code_commit": "20a59c909d306f3f208ddfa61a6e390a74e931fd",
+  "input_verification": {
+    "schema": "jungle-label-transfer-verification-v1",
+    "passed": true,
+    "rows": 100000,
+    "source_games": 94737,
+    "components": 92813,
+    "source_members": 2326,
+    "maximum_rows_per_component": 117,
+    "source_stage_counts": {
+      "0": 59924,
+      "1": 40076
+    },
+    "first_state_key": "000bec2aaa64b515e7ac2d09b2fa6c3b164a0f5175957c52a13fd17bea969998",
+    "last_state_key": "00825897c31fafe4356ff529af5b673f74d55ba1011524ef466ffbb285995cd8",
+    "manifest_sha256": "eac9376d3b4240fc480dfde493742008e21d20bd9f1d964d963c639a8c3a4321",
+    "seal_sha256": "0c1987382c959034592d3cb40ba04b4a48444069ba8f83309c2e1542ab769253",
+    "tasks_sha256": "9bf73f39cfc5dd6a36047783edbadcc1bdc87adef6fc3a65bb93c60e93b29443",
+    "source_authority": "producer-verified registry proofs; local payload and complete-state verification",
+    "teacher_calls": 0,
+    "archive_sha256": "76086f626b97962f2721cd3c3cc0531e275124eb12dd5cfd0f129aca3964378b",
+    "destination": "artifacts/data/cuda-label-transfer/100k-2026-12-04/input"
+  },
+  "gate_completed": 256,
+  "gate_independently_verified_exported": 256,
+  "gate_errors": [],
+  "gate_worker_seconds": 115.52416681000068,
+  "gate_labels_per_second": 2.215986551290484,
+  "estimated_full_teacher_hours_at_gate_rate": 12.535174350043478,
+  "gate_cli_wall_seconds": 119.74,
+  "gate_export_files": [
+    {
+      "id": "batch-fb2e42199fa24cc7ab58d45211fc3584",
+      "file": "batch-fb2e42199fa24cc7ab58d45211fc3584.jsonl",
+      "sha256": "f3e50db3b89830e66bb3048cb3f1450f995a560c70a91b33af1d4a07dbc92461",
+      "rows": 256
+    }
+  ],
+  "gate_teacher_spec": {
+    "schema": "jungle-standard-teacher-spec-v1",
+    "protocol_path": "configs/experiments/teacher-cuda-production-v1.json",
+    "protocol_sha256": "317a0818d9cff9395127050e0a64d90c8315bfac5fd000d9129a5734da8b1147",
+    "build_sha256": "c05f7909bcb91859b054ef4424f9233008fcf4689a9f940717a2f77a9dc12a74",
+    "binary_sha256": "1f8e7e4eee57a019c30dd20f9f94e1be0b6d7c56eaa36632a4516a4d3e3bb3d0",
+    "model_sha256": "8cb07eff56893f1d93115cbbc7925a0f97c80343af5bd6022812f07eee6b2b20",
+    "tuner_sha256": null,
+    "source_revision": "f7743af9e29bdc27c1dcef17e42086edf07cb076",
+    "target": "source-root-search-wld-stm",
+    "order": [
+      "W",
+      "L",
+      "D"
+    ],
+    "rules": "scoring0-DRAW-NONE-400-200",
+    "pv_auditor_sha256": "3333985afbd25b048805de4d484bd5ed2b4f60d884a9cb8ee0d5c0904b927374",
+    "backend": "cuda",
+    "precision": "fp32",
+    "device_index": 0,
+    "cuda_architectures": "89",
+    "nvcc_version": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2025 NVIDIA Corporation\nBuilt on Fri_Feb_21_20:23:50_PST_2025\nCuda compilation tools, release 12.8, V12.8.93\nBuild cuda_12.8.r12.8/compiler.35583870_0\n",
+    "cudnn_version": "8.9.7",
+    "cudnn_library_sha256": "463fd6d5dd754a874d785b0cea3e06b7a9ddd7576b9c3d9df13aca0af18fb2f4"
+  },
+  "background_pid": 95497,
+  "background_started_utc": "2026-12-04T07:34:57.310610+00:00",
+  "background_log": "artifacts/runs/cuda-label-transfer/100k-2026-12-04/run-01.log",
+  "snapshot_stats": {
+    "pending": 99070,
+    "running": 1,
+    "done": 929,
+    "failed": 0,
+    "total": 100000,
+    "provenances": 100000,
+    "committed_labels": 929,
+    "attempts": 930
+  },
+  "snapshot_independently_verified_exported": 768,
+  "running": true,
+  "final_complete": false,
+  "teacher_budget_seconds": 57600,
+  "budget_accounting": "active segment reserved in full; normal return settles actual teacher time",
+  "data_and_run_storage_limit_bytes": 17179869184,
+  "reserve_free_bytes": 8589934592,
+  "tests_passed": 23,
+  "student_training_performed": false
+}
