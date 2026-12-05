@@ -1,0 +1,82 @@
+{
+  "schema": "jungle-label-request-transfer-evidence-v1",
+  "record_date": "2026-12-04",
+  "archive_path": "artifacts/transfers/label-requests/2026-12-04-100k-v1/jungle-label-requests-100000-2026-12-04.zip",
+  "archive_bytes": 38456949,
+  "archive_sha256": "76086f626b97962f2721cd3c3cc0531e275124eb12dd5cfd0f129aca3964378b",
+  "archive_crc_and_file_hashes_passed": true,
+  "prepare_elapsed_seconds": 146.46744479204062,
+  "verify_and_package_elapsed_seconds": 430.10027412499767,
+  "mac_job_counts_at_verification": {
+    "done": 7675,
+    "pending": 2324,
+    "running": 1
+  },
+  "teacher_calls": 0,
+  "training_performed": false,
+  "enqueued_on_mac": false,
+  "manifest": {
+    "schema": "jungle-label-request-transfer-bundle-v1",
+    "record_date": "2026-12-04",
+    "recorded_utc": "2026-12-04T06:58:02.609592+00:00",
+    "source_code_commit": "08058ceda2d31b0063104fdbabaef7874d786249",
+    "purpose": "100k real complete requests for cross-device transfer and labeling benchmark",
+    "rows": 100000,
+    "role": "train",
+    "label_status": "unlabeled",
+    "restart_policy": "standard-board-restart-400-200-v1",
+    "mode": "root",
+    "visits": 64,
+    "seal_sha256": "0c1987382c959034592d3cb40ba04b4a48444069ba8f83309c2e1542ab769253",
+    "protection_sha256": "f9859b0d0d0c815240905a9e4359c3f9273ae01ef2556ac09f4c7c4db05f069c",
+    "archive_sha256": "6dd2f24d4573ea60774b5e3b268bfa142d2a35f1a4a536e462a421de864494e1",
+    "source_games": 94737,
+    "source_members": 2326,
+    "components": 92813,
+    "maximum_rows_per_component": 117,
+    "per_component_limit_is_per_batch": 256,
+    "source_stage_counts": {
+      "0": 59924,
+      "1": 40076
+    },
+    "after_state_key": "000bebb961ab182effa73c822fbd0c3ccc3eb839f72d26525a5e99183b7285e1",
+    "first_state_key": "000bec2aaa64b515e7ac2d09b2fa6c3b164a0f5175957c52a13fd17bea969998",
+    "last_state_key": "00825897c31fafe4356ff529af5b673f74d55ba1011524ef466ffbb285995cd8",
+    "exclude_mac_batch": {
+      "path": "artifacts/runs/npz-recovery/v1/pipeline-03/tasks-target.jsonl",
+      "rows": 10000,
+      "sha256": "9a9be4d675e8a569995a16ac18b78cd43b32fa4c52ef4a4eef926f14e92f9601"
+    },
+    "candidate_overlap_with_mac_batch": 0,
+    "state_overlap_with_mac_batch": 0,
+    "request_overlap_with_mac_jobs": 0,
+    "all_registry_preparation_proofs_verified": true,
+    "prepared_proofs_in_registry": 110000,
+    "files": [
+      {
+        "path": "tasks.jsonl",
+        "bytes": 271766615,
+        "sha256": "9bf73f39cfc5dd6a36047783edbadcc1bdc87adef6fc3a65bb93c60e93b29443"
+      },
+      {
+        "path": "source-seal.json",
+        "bytes": 6348,
+        "sha256": "b920638959cb4c449502e34d107b06b19c52d67d447998f62986e1ca5436cfc1"
+      },
+      {
+        "path": "mac-teacher-spec.json",
+        "bytes": 828,
+        "sha256": "bc2f76a07a83c9d9176c5f912cb1a4bfb3a7f552fbc99bea83dcc090a8bab0f3"
+      },
+      {
+        "path": "README.md",
+        "bytes": 1559,
+        "sha256": "299668e3f832e65644998156289ce00d1860654d34d11f785148c0d3b0eb9c35"
+      }
+    ],
+    "teacher_calls": 0,
+    "enqueued_on_mac": false,
+    "training_performed": false,
+    "wsl_cuda_validated": false
+  }
+}

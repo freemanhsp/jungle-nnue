@@ -1,0 +1,91 @@
+{
+  "schema": "jungle-label-dev-transfer-evidence-v1",
+  "record_date": "2026-12-04",
+  "recorded_utc": "2026-12-04T06:13:08.757094+00:00",
+  "source_code_commit": "08058ceda2d31b0063104fdbabaef7874d786249",
+  "archive_path": "artifacts/transfers/label-dev/2026-12-04-v1/jungle-label-dev-2026-12-04.zip",
+  "archive_bytes": 54993653,
+  "archive_sha256": "3e7186144141e32c8fce77f1cd38c21a52e3347dd6f087efd8daba5ea687e9f8",
+  "rows": 64,
+  "verified_completed_train_rows": 64,
+  "files": 13,
+  "manifest": {
+    "schema": "jungle-label-dev-bundle-v1",
+    "record_date": "2026-12-04",
+    "recorded_utc": "2026-12-04T06:13:08.757094+00:00",
+    "source_code_commit": "08058ceda2d31b0063104fdbabaef7874d786249",
+    "purpose": "completed TRAIN development fixtures; not a production pending handoff",
+    "rows": 64,
+    "files": [
+      {
+        "path": "README.md",
+        "bytes": 1313,
+        "sha256": "7b07ae7ffe76a7fc65bf107062453a9874f0e0c17d94836ae6d6e75d0561e852"
+      },
+      {
+        "path": "evidence/mac-source-batch.json",
+        "bytes": 1522,
+        "sha256": "60cb9a8451376e49ab8f718ba924227fdc2fe6f9f2ae6e8c0e01e9fcc051559c"
+      },
+      {
+        "path": "evidence/sealed-batch-startup.json",
+        "bytes": 1395,
+        "sha256": "e92b1bca89e14d62b3a0a97408b5479f3b97bf43d2c737cb2f97bb80a41b7342"
+      },
+      {
+        "path": "fixtures/mac-baseline-labels.jsonl",
+        "bytes": 81272,
+        "sha256": "6233d737e6b0aced1ebad3a3126a83589fb0c6736375b0f9b61956e4595ff9dd"
+      },
+      {
+        "path": "fixtures/mac-transport-requests.jsonl",
+        "bytes": 25803,
+        "sha256": "f896e00ec7b1c556c4718f79f1985667f2b6b59639122251fd2921571f30245c"
+      },
+      {
+        "path": "fixtures/mac-transport-responses.jsonl",
+        "bytes": 1137422,
+        "sha256": "b927cd07593f3602f352587b8a4666b550792b5d45837577ed36d5c49f9591d0"
+      },
+      {
+        "path": "fixtures/tasks.jsonl",
+        "bytes": 174071,
+        "sha256": "f33d5d7a7a9919a4f46f3a0beaaa95616047f787ce68089ff16bd16653e4361f"
+      },
+      {
+        "path": "teacher/b10c384nbt.bin.gz",
+        "bytes": 54910859,
+        "sha256": "8cb07eff56893f1d93115cbbc7925a0f97c80343af5bd6022812f07eee6b2b20"
+      },
+      {
+        "path": "teacher/mac-assets.json",
+        "bytes": 3257,
+        "sha256": "42d99e6c61802c8eca679b73603d4d8680c81e68a0227775ef82d93967d43ec9"
+      },
+      {
+        "path": "teacher/mac-build.json",
+        "bytes": 8211,
+        "sha256": "35e882466db887322cf2ae49b287d1ac72345ffa3a7df16ebc28d39f5d1c2946"
+      },
+      {
+        "path": "teacher/mac-opencl-default-fp32.txt",
+        "bytes": 1070,
+        "sha256": "1ac3fb8f289f45c4e7c45ba059e1eb7c4dd6606449308b00cadc2abb8837b69c"
+      },
+      {
+        "path": "teacher/mac-teacher-spec.json",
+        "bytes": 828,
+        "sha256": "bc2f76a07a83c9d9176c5f912cb1a4bfb3a7f552fbc99bea83dcc090a8bab0f3"
+      }
+    ],
+    "teacher_model_sha256": "8cb07eff56893f1d93115cbbc7925a0f97c80343af5bd6022812f07eee6b2b20",
+    "native_baselines_recomputed": false,
+    "teacher_calls": 0,
+    "training_performed": false
+  },
+  "archive_crc_and_file_hashes_passed": true,
+  "teacher_calls": 0,
+  "training_performed": false,
+  "production_queue_changed": false,
+  "wsl_cuda_validated": false
+}

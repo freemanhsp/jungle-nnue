@@ -1,0 +1,207 @@
+{
+  "record_date": "2026-12-04",
+  "schema": "jungle-restart-summary-v1",
+  "training_commit": "436901f1f6bfb00bcbf365e12515d81c4999595e",
+  "match_commit": "b981434",
+  "training_result": {
+    "path": "artifacts/runs/f1-restart/v1/training/result.json",
+    "sha256": "2b1ba0ba8551fc6a1bb27db33970f1c00881beb18434433efe0f2a020a79e940"
+  },
+  "match_result": {
+    "path": "artifacts/runs/f1-restart/v1/matches/result.json",
+    "sha256": "711701e9c0751a10620a19cda5faa280e9ad2390982fe732580e801b80266c78"
+  },
+  "dev_selection_only": true,
+  "confirmation_opened": false,
+  "summary": {
+    "N": {
+      "selected_steps": [
+        384,
+        384,
+        384
+      ],
+      "train_rows": 6134,
+      "natural_components": 400,
+      "restart_components": 0,
+      "metrics": {
+        "teacher_kl": 0.6128888434429387,
+        "teacher_cross_entropy": 0.7648163052311777,
+        "teacher_entropy": 0.15192746178823907,
+        "utility_mse": 0.3455293982101156
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.028507926670545386,
+        "top_choice_accuracy": 0.7301587301587301,
+        "decision_groups": 20,
+        "components": 14
+      },
+      "strata": {
+        "O": {
+          "teacher_kl": 0.5719719715369023,
+          "utility_mse": 0.3447380334737145
+        },
+        "L": {
+          "teacher_kl": 0.723068500625133,
+          "utility_mse": 0.45839611684031245
+        }
+      },
+      "natural_train_kl": 0.28823528974431806
+    },
+    "R2": {
+      "selected_steps": [
+        1152,
+        768,
+        768
+      ],
+      "train_rows": 8134,
+      "natural_components": 400,
+      "restart_components": 1995,
+      "metrics": {
+        "teacher_kl": 0.5854286305419927,
+        "teacher_cross_entropy": 0.7373560923302318,
+        "teacher_entropy": 0.15192746178823907,
+        "utility_mse": 0.3065434557836609
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.04284460551564555,
+        "top_choice_accuracy": 0.7023809523809523,
+        "decision_groups": 20,
+        "components": 14
+      },
+      "strata": {
+        "O": {
+          "teacher_kl": 0.5014561024277177,
+          "utility_mse": 0.2767912402978098
+        },
+        "L": {
+          "teacher_kl": 0.7118009420642349,
+          "utility_mse": 0.41912197992597333
+        }
+      },
+      "natural_train_kl": 0.20509276440767832,
+      "restart_train_kl": 0.2816799645400871
+    },
+    "R10": {
+      "selected_steps": [
+        1152,
+        768,
+        768
+      ],
+      "train_rows": 16134,
+      "natural_components": 400,
+      "restart_components": 9872,
+      "metrics": {
+        "teacher_kl": 0.5648919022717952,
+        "teacher_cross_entropy": 0.7168193640600342,
+        "teacher_entropy": 0.15192746178823907,
+        "utility_mse": 0.29921827868864087
+      },
+      "same_inventory_decisions": {
+        "teacher_utility_regret": 0.057560007132070636,
+        "top_choice_accuracy": 0.6309523809523809,
+        "decision_groups": 20,
+        "components": 14
+      },
+      "strata": {
+        "O": {
+          "teacher_kl": 0.48630330648510295,
+          "utility_mse": 0.26662465646694244
+        },
+        "L": {
+          "teacher_kl": 0.6878468546483589,
+          "utility_mse": 0.41542911135331057
+        }
+      },
+      "natural_train_kl": 0.20734694939769827,
+      "restart_train_kl": 0.36853849912581665
+    }
+  },
+  "matches": {
+    "N / handcrafted": {
+      "games": 16,
+      "wins": 0,
+      "draws": 12,
+      "losses": 4,
+      "score_fraction": 0.375,
+      "mean_played_plies": 235.9375,
+      "terminal_reasons": {
+        "den": 4,
+        "no_capture": 10,
+        "max_plies": 2
+      }
+    },
+    "R2 / handcrafted": {
+      "games": 16,
+      "wins": 0,
+      "draws": 11,
+      "losses": 5,
+      "score_fraction": 0.34375,
+      "mean_played_plies": 273.25,
+      "terminal_reasons": {
+        "den": 5,
+        "no_capture": 7,
+        "max_plies": 4
+      }
+    },
+    "R10 / handcrafted": {
+      "games": 16,
+      "wins": 2,
+      "draws": 10,
+      "losses": 4,
+      "score_fraction": 0.4375,
+      "mean_played_plies": 248.375,
+      "terminal_reasons": {
+        "no_capture": 5,
+        "max_plies": 5,
+        "den": 6
+      }
+    },
+    "R2 / N": {
+      "games": 16,
+      "wins": 1,
+      "draws": 15,
+      "losses": 0,
+      "score_fraction": 0.53125,
+      "mean_played_plies": 261.3125,
+      "terminal_reasons": {
+        "no_capture": 11,
+        "max_plies": 4,
+        "den": 1
+      }
+    },
+    "R10 / N": {
+      "games": 16,
+      "wins": 1,
+      "draws": 15,
+      "losses": 0,
+      "score_fraction": 0.53125,
+      "mean_played_plies": 297.4375,
+      "terminal_reasons": {
+        "no_capture": 9,
+        "den": 1,
+        "max_plies": 6
+      }
+    }
+  },
+  "verification": {
+    "complete_games": 80,
+    "checks": {
+      "turns": 21061,
+      "pv_moves": 42042,
+      "terminal_proofs": 34
+    },
+    "proof_states": 159,
+    "maximum_score_error": 0.0,
+    "maximum_fast_portable_difference": 2.220446049250313e-16,
+    "maximum_training_forward_error": 1.9191957484343547e-07
+  },
+  "resources": {
+    "training_seconds": 50.892198999994434,
+    "match_seconds_including_audit": 98.55361145897768,
+    "new_teacher_calls": 0,
+    "training_updates": 55296,
+    "match_nodes": 2553466,
+    "training_bytes": 98201777,
+    "match_bytes": 19391412
+  }
+}

@@ -1,0 +1,5150 @@
+{
+  "schema": "jungle-misty-scale-analysis-v1",
+  "record_date": "2026-12-05",
+  "complete": true,
+  "result_sha256": "b5afd9f4edcb46874e9ca4da7ea90601581bd5c611c11917ee0340dd6494dbb0",
+  "verification_sha256": "300efce249147233fba26ffefcdf8863590ff870dbc6fa44dfce20397fb00d1a",
+  "analyzer_sha256": "f30ca5794a4599306e8b7d9f09adf7cdf8c6a3c500a726d8dc16d76e9a5a5903",
+  "run_git_head": "6f61ff2eba79fd132f314c20310bb4e28308e40e",
+  "opening_seeds": [
+    73151213,
+    73151214,
+    73151215,
+    73151216
+  ],
+  "exclusion_families": 172992,
+  "independent_opening_recipe_verified": true,
+  "groups": {
+    "C100-L": {
+      "overall": {
+        "games": 96,
+        "wins": 24,
+        "draws": 13,
+        "losses": 59,
+        "score_fraction": 0.3177083333333333
+      },
+      "tiers": {
+        "Misty-D1": {
+          "games": 24,
+          "wins": 14,
+          "draws": 2,
+          "losses": 8,
+          "score_fraction": 0.625
+        },
+        "Misty-D2": {
+          "games": 24,
+          "wins": 7,
+          "draws": 4,
+          "losses": 13,
+          "score_fraction": 0.375
+        },
+        "Misty-D4": {
+          "games": 24,
+          "wins": 3,
+          "draws": 6,
+          "losses": 15,
+          "score_fraction": 0.25
+        },
+        "Misty-T100": {
+          "games": 24,
+          "wins": 0,
+          "draws": 1,
+          "losses": 23,
+          "score_fraction": 0.020833333333333332
+        }
+      },
+      "seeds": {
+        "1729": {
+          "games": 32,
+          "wins": 10,
+          "draws": 3,
+          "losses": 19,
+          "score_fraction": 0.359375
+        },
+        "1730": {
+          "games": 32,
+          "wins": 6,
+          "draws": 4,
+          "losses": 22,
+          "score_fraction": 0.25
+        },
+        "1731": {
+          "games": 32,
+          "wins": 8,
+          "draws": 6,
+          "losses": 18,
+          "score_fraction": 0.34375
+        }
+      },
+      "openings": {
+        "0": {
+          "games": 24,
+          "wins": 8,
+          "draws": 4,
+          "losses": 12,
+          "score_fraction": 0.4166666666666667
+        },
+        "1": {
+          "games": 24,
+          "wins": 5,
+          "draws": 6,
+          "losses": 13,
+          "score_fraction": 0.3333333333333333
+        },
+        "2": {
+          "games": 24,
+          "wins": 4,
+          "draws": 3,
+          "losses": 17,
+          "score_fraction": 0.22916666666666666
+        },
+        "3": {
+          "games": 24,
+          "wins": 7,
+          "draws": 0,
+          "losses": 17,
+          "score_fraction": 0.2916666666666667
+        }
+      },
+      "terminal_reasons": {
+        "den": 83,
+        "max_plies": 3,
+        "no_capture": 10
+      }
+    },
+    "C10-L": {
+      "overall": {
+        "games": 96,
+        "wins": 15,
+        "draws": 12,
+        "losses": 69,
+        "score_fraction": 0.21875
+      },
+      "tiers": {
+        "Misty-D1": {
+          "games": 24,
+          "wins": 11,
+          "draws": 5,
+          "losses": 8,
+          "score_fraction": 0.5625
+        },
+        "Misty-D2": {
+          "games": 24,
+          "wins": 3,
+          "draws": 5,
+          "losses": 16,
+          "score_fraction": 0.22916666666666666
+        },
+        "Misty-D4": {
+          "games": 24,
+          "wins": 1,
+          "draws": 2,
+          "losses": 21,
+          "score_fraction": 0.08333333333333333
+        },
+        "Misty-T100": {
+          "games": 24,
+          "wins": 0,
+          "draws": 0,
+          "losses": 24,
+          "score_fraction": 0.0
+        }
+      },
+      "seeds": {
+        "1729": {
+          "games": 32,
+          "wins": 5,
+          "draws": 1,
+          "losses": 26,
+          "score_fraction": 0.171875
+        },
+        "1730": {
+          "games": 32,
+          "wins": 6,
+          "draws": 4,
+          "losses": 22,
+          "score_fraction": 0.25
+        },
+        "1731": {
+          "games": 32,
+          "wins": 4,
+          "draws": 7,
+          "losses": 21,
+          "score_fraction": 0.234375
+        }
+      },
+      "openings": {
+        "0": {
+          "games": 24,
+          "wins": 4,
+          "draws": 3,
+          "losses": 17,
+          "score_fraction": 0.22916666666666666
+        },
+        "1": {
+          "games": 24,
+          "wins": 5,
+          "draws": 5,
+          "losses": 14,
+          "score_fraction": 0.3125
+        },
+        "2": {
+          "games": 24,
+          "wins": 1,
+          "draws": 1,
+          "losses": 22,
+          "score_fraction": 0.0625
+        },
+        "3": {
+          "games": 24,
+          "wins": 5,
+          "draws": 3,
+          "losses": 16,
+          "score_fraction": 0.2708333333333333
+        }
+      },
+      "terminal_reasons": {
+        "den": 84,
+        "max_plies": 2,
+        "no_capture": 10
+      }
+    },
+    "R10": {
+      "overall": {
+        "games": 96,
+        "wins": 21,
+        "draws": 10,
+        "losses": 65,
+        "score_fraction": 0.2708333333333333
+      },
+      "tiers": {
+        "Misty-D1": {
+          "games": 24,
+          "wins": 13,
+          "draws": 2,
+          "losses": 9,
+          "score_fraction": 0.5833333333333334
+        },
+        "Misty-D2": {
+          "games": 24,
+          "wins": 6,
+          "draws": 5,
+          "losses": 13,
+          "score_fraction": 0.3541666666666667
+        },
+        "Misty-D4": {
+          "games": 24,
+          "wins": 2,
+          "draws": 3,
+          "losses": 19,
+          "score_fraction": 0.14583333333333334
+        },
+        "Misty-T100": {
+          "games": 24,
+          "wins": 0,
+          "draws": 0,
+          "losses": 24,
+          "score_fraction": 0.0
+        }
+      },
+      "seeds": {
+        "1729": {
+          "games": 32,
+          "wins": 4,
+          "draws": 1,
+          "losses": 27,
+          "score_fraction": 0.140625
+        },
+        "1730": {
+          "games": 32,
+          "wins": 8,
+          "draws": 4,
+          "losses": 20,
+          "score_fraction": 0.3125
+        },
+        "1731": {
+          "games": 32,
+          "wins": 9,
+          "draws": 5,
+          "losses": 18,
+          "score_fraction": 0.359375
+        }
+      },
+      "openings": {
+        "0": {
+          "games": 24,
+          "wins": 7,
+          "draws": 4,
+          "losses": 13,
+          "score_fraction": 0.375
+        },
+        "1": {
+          "games": 24,
+          "wins": 6,
+          "draws": 3,
+          "losses": 15,
+          "score_fraction": 0.3125
+        },
+        "2": {
+          "games": 24,
+          "wins": 2,
+          "draws": 3,
+          "losses": 19,
+          "score_fraction": 0.14583333333333334
+        },
+        "3": {
+          "games": 24,
+          "wins": 6,
+          "draws": 0,
+          "losses": 18,
+          "score_fraction": 0.25
+        }
+      },
+      "terminal_reasons": {
+        "den": 86,
+        "no_capture": 8,
+        "max_plies": 2
+      }
+    }
+  },
+  "paired": {
+    "C10-L": {
+      "control": "C10-L",
+      "comparisons": 96,
+      "improved": 24,
+      "same": 60,
+      "worse": 12,
+      "mean_score_delta": 0.09895833333333333,
+      "by_tier": {
+        "Misty-D1": {
+          "comparisons": 24,
+          "improved": 7,
+          "same": 12,
+          "worse": 5,
+          "mean_score_delta": 0.0625
+        },
+        "Misty-D2": {
+          "comparisons": 24,
+          "improved": 9,
+          "same": 10,
+          "worse": 5,
+          "mean_score_delta": 0.14583333333333334
+        },
+        "Misty-D4": {
+          "comparisons": 24,
+          "improved": 7,
+          "same": 15,
+          "worse": 2,
+          "mean_score_delta": 0.16666666666666666
+        },
+        "Misty-T100": {
+          "comparisons": 24,
+          "improved": 1,
+          "same": 23,
+          "worse": 0,
+          "mean_score_delta": 0.020833333333333332
+        }
+      },
+      "by_seed": {
+        "1729": {
+          "comparisons": 32,
+          "improved": 10,
+          "same": 20,
+          "worse": 2,
+          "mean_score_delta": 0.1875
+        },
+        "1730": {
+          "comparisons": 32,
+          "improved": 4,
+          "same": 23,
+          "worse": 5,
+          "mean_score_delta": 0.0
+        },
+        "1731": {
+          "comparisons": 32,
+          "improved": 10,
+          "same": 17,
+          "worse": 5,
+          "mean_score_delta": 0.109375
+        }
+      },
+      "by_opening": {
+        "0": {
+          "comparisons": 24,
+          "improved": 8,
+          "same": 14,
+          "worse": 2,
+          "mean_score_delta": 0.1875
+        },
+        "1": {
+          "comparisons": 24,
+          "improved": 6,
+          "same": 13,
+          "worse": 5,
+          "mean_score_delta": 0.020833333333333332
+        },
+        "2": {
+          "comparisons": 24,
+          "improved": 5,
+          "same": 19,
+          "worse": 0,
+          "mean_score_delta": 0.16666666666666666
+        },
+        "3": {
+          "comparisons": 24,
+          "improved": 5,
+          "same": 14,
+          "worse": 5,
+          "mean_score_delta": 0.020833333333333332
+        }
+      },
+      "rows": [
+        {
+          "opening": 0,
+          "tier": "Misty-D1",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o0-Misty-D1-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o0-Misty-D1-F1-H512-C10-L-seed1729-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D1",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o0-Misty-D1-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o0-Misty-D1-F1-H512-C10-L-seed1729-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D1",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o0-Misty-D1-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o0-Misty-D1-F1-H512-C10-L-seed1730-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D1",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o0-Misty-D1-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o0-Misty-D1-F1-H512-C10-L-seed1730-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D1",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o0-Misty-D1-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o0-Misty-D1-F1-H512-C10-L-seed1731-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D1",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o0-Misty-D1-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o0-Misty-D1-F1-H512-C10-L-seed1731-swap1",
+          "score_delta": 0.5
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D2",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o0-Misty-D2-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o0-Misty-D2-F1-H512-C10-L-seed1729-swap0",
+          "score_delta": 0.5
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D2",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o0-Misty-D2-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o0-Misty-D2-F1-H512-C10-L-seed1729-swap1",
+          "score_delta": 1.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D2",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o0-Misty-D2-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o0-Misty-D2-F1-H512-C10-L-seed1730-swap0",
+          "score_delta": -0.5
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D2",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o0-Misty-D2-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o0-Misty-D2-F1-H512-C10-L-seed1730-swap1",
+          "score_delta": 0.5
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D2",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o0-Misty-D2-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o0-Misty-D2-F1-H512-C10-L-seed1731-swap0",
+          "score_delta": 1.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D2",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o0-Misty-D2-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o0-Misty-D2-F1-H512-C10-L-seed1731-swap1",
+          "score_delta": 0.5
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D4",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o0-Misty-D4-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o0-Misty-D4-F1-H512-C10-L-seed1729-swap0",
+          "score_delta": 1.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D4",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o0-Misty-D4-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o0-Misty-D4-F1-H512-C10-L-seed1729-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D4",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o0-Misty-D4-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o0-Misty-D4-F1-H512-C10-L-seed1730-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D4",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o0-Misty-D4-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o0-Misty-D4-F1-H512-C10-L-seed1730-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D4",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o0-Misty-D4-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o0-Misty-D4-F1-H512-C10-L-seed1731-swap0",
+          "score_delta": -0.5
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D4",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o0-Misty-D4-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o0-Misty-D4-F1-H512-C10-L-seed1731-swap1",
+          "score_delta": 0.5
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-T100",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o0-Misty-T100-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o0-Misty-T100-F1-H512-C10-L-seed1729-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-T100",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o0-Misty-T100-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o0-Misty-T100-F1-H512-C10-L-seed1729-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-T100",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o0-Misty-T100-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o0-Misty-T100-F1-H512-C10-L-seed1730-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-T100",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o0-Misty-T100-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o0-Misty-T100-F1-H512-C10-L-seed1730-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-T100",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o0-Misty-T100-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o0-Misty-T100-F1-H512-C10-L-seed1731-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-T100",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o0-Misty-T100-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o0-Misty-T100-F1-H512-C10-L-seed1731-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D1",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o1-Misty-D1-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o1-Misty-D1-F1-H512-C10-L-seed1729-swap0",
+          "score_delta": 0.5
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D1",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o1-Misty-D1-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o1-Misty-D1-F1-H512-C10-L-seed1729-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D1",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o1-Misty-D1-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o1-Misty-D1-F1-H512-C10-L-seed1730-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D1",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o1-Misty-D1-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o1-Misty-D1-F1-H512-C10-L-seed1730-swap1",
+          "score_delta": 1.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D1",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o1-Misty-D1-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o1-Misty-D1-F1-H512-C10-L-seed1731-swap0",
+          "score_delta": -1.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D1",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o1-Misty-D1-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o1-Misty-D1-F1-H512-C10-L-seed1731-swap1",
+          "score_delta": -0.5
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D2",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o1-Misty-D2-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o1-Misty-D2-F1-H512-C10-L-seed1729-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D2",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o1-Misty-D2-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o1-Misty-D2-F1-H512-C10-L-seed1729-swap1",
+          "score_delta": -1.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D2",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o1-Misty-D2-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o1-Misty-D2-F1-H512-C10-L-seed1730-swap0",
+          "score_delta": -0.5
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D2",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o1-Misty-D2-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o1-Misty-D2-F1-H512-C10-L-seed1730-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D2",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o1-Misty-D2-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o1-Misty-D2-F1-H512-C10-L-seed1731-swap0",
+          "score_delta": 1.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D2",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o1-Misty-D2-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o1-Misty-D2-F1-H512-C10-L-seed1731-swap1",
+          "score_delta": -0.5
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D4",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o1-Misty-D4-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o1-Misty-D4-F1-H512-C10-L-seed1729-swap0",
+          "score_delta": 0.5
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D4",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o1-Misty-D4-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o1-Misty-D4-F1-H512-C10-L-seed1729-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D4",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o1-Misty-D4-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o1-Misty-D4-F1-H512-C10-L-seed1730-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D4",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o1-Misty-D4-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o1-Misty-D4-F1-H512-C10-L-seed1730-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D4",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o1-Misty-D4-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o1-Misty-D4-F1-H512-C10-L-seed1731-swap0",
+          "score_delta": 0.5
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D4",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o1-Misty-D4-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o1-Misty-D4-F1-H512-C10-L-seed1731-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-T100",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o1-Misty-T100-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o1-Misty-T100-F1-H512-C10-L-seed1729-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-T100",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o1-Misty-T100-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o1-Misty-T100-F1-H512-C10-L-seed1729-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-T100",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o1-Misty-T100-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o1-Misty-T100-F1-H512-C10-L-seed1730-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-T100",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o1-Misty-T100-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o1-Misty-T100-F1-H512-C10-L-seed1730-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-T100",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o1-Misty-T100-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o1-Misty-T100-F1-H512-C10-L-seed1731-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-T100",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o1-Misty-T100-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o1-Misty-T100-F1-H512-C10-L-seed1731-swap1",
+          "score_delta": 0.5
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D1",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o2-Misty-D1-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o2-Misty-D1-F1-H512-C10-L-seed1729-swap0",
+          "score_delta": 0.5
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D1",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o2-Misty-D1-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o2-Misty-D1-F1-H512-C10-L-seed1729-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D1",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o2-Misty-D1-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o2-Misty-D1-F1-H512-C10-L-seed1730-swap0",
+          "score_delta": 1.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D1",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o2-Misty-D1-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o2-Misty-D1-F1-H512-C10-L-seed1730-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D1",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o2-Misty-D1-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o2-Misty-D1-F1-H512-C10-L-seed1731-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D1",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o2-Misty-D1-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o2-Misty-D1-F1-H512-C10-L-seed1731-swap1",
+          "score_delta": 1.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D2",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o2-Misty-D2-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o2-Misty-D2-F1-H512-C10-L-seed1729-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D2",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o2-Misty-D2-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o2-Misty-D2-F1-H512-C10-L-seed1729-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D2",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o2-Misty-D2-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o2-Misty-D2-F1-H512-C10-L-seed1730-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D2",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o2-Misty-D2-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o2-Misty-D2-F1-H512-C10-L-seed1730-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D2",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o2-Misty-D2-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o2-Misty-D2-F1-H512-C10-L-seed1731-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D2",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o2-Misty-D2-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o2-Misty-D2-F1-H512-C10-L-seed1731-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D4",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o2-Misty-D4-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o2-Misty-D4-F1-H512-C10-L-seed1729-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D4",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o2-Misty-D4-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o2-Misty-D4-F1-H512-C10-L-seed1729-swap1",
+          "score_delta": 1.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D4",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o2-Misty-D4-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o2-Misty-D4-F1-H512-C10-L-seed1730-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D4",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o2-Misty-D4-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o2-Misty-D4-F1-H512-C10-L-seed1730-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D4",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o2-Misty-D4-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o2-Misty-D4-F1-H512-C10-L-seed1731-swap0",
+          "score_delta": 0.5
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D4",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o2-Misty-D4-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o2-Misty-D4-F1-H512-C10-L-seed1731-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-T100",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o2-Misty-T100-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o2-Misty-T100-F1-H512-C10-L-seed1729-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-T100",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o2-Misty-T100-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o2-Misty-T100-F1-H512-C10-L-seed1729-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-T100",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o2-Misty-T100-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o2-Misty-T100-F1-H512-C10-L-seed1730-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-T100",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o2-Misty-T100-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o2-Misty-T100-F1-H512-C10-L-seed1730-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-T100",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o2-Misty-T100-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o2-Misty-T100-F1-H512-C10-L-seed1731-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-T100",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o2-Misty-T100-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o2-Misty-T100-F1-H512-C10-L-seed1731-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D1",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o3-Misty-D1-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o3-Misty-D1-F1-H512-C10-L-seed1729-swap0",
+          "score_delta": -1.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D1",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o3-Misty-D1-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o3-Misty-D1-F1-H512-C10-L-seed1729-swap1",
+          "score_delta": 1.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D1",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o3-Misty-D1-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o3-Misty-D1-F1-H512-C10-L-seed1730-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D1",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o3-Misty-D1-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o3-Misty-D1-F1-H512-C10-L-seed1730-swap1",
+          "score_delta": -1.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D1",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o3-Misty-D1-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o3-Misty-D1-F1-H512-C10-L-seed1731-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D1",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o3-Misty-D1-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o3-Misty-D1-F1-H512-C10-L-seed1731-swap1",
+          "score_delta": -0.5
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D2",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o3-Misty-D2-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o3-Misty-D2-F1-H512-C10-L-seed1729-swap0",
+          "score_delta": 1.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D2",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o3-Misty-D2-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o3-Misty-D2-F1-H512-C10-L-seed1729-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D2",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o3-Misty-D2-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o3-Misty-D2-F1-H512-C10-L-seed1730-swap0",
+          "score_delta": -1.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D2",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o3-Misty-D2-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o3-Misty-D2-F1-H512-C10-L-seed1730-swap1",
+          "score_delta": 1.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D2",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o3-Misty-D2-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o3-Misty-D2-F1-H512-C10-L-seed1731-swap0",
+          "score_delta": 0.5
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D2",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o3-Misty-D2-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o3-Misty-D2-F1-H512-C10-L-seed1731-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D4",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o3-Misty-D4-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o3-Misty-D4-F1-H512-C10-L-seed1729-swap0",
+          "score_delta": 1.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D4",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o3-Misty-D4-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o3-Misty-D4-F1-H512-C10-L-seed1729-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D4",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o3-Misty-D4-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o3-Misty-D4-F1-H512-C10-L-seed1730-swap0",
+          "score_delta": -0.5
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D4",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o3-Misty-D4-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o3-Misty-D4-F1-H512-C10-L-seed1730-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D4",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o3-Misty-D4-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o3-Misty-D4-F1-H512-C10-L-seed1731-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D4",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o3-Misty-D4-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o3-Misty-D4-F1-H512-C10-L-seed1731-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-T100",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o3-Misty-T100-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o3-Misty-T100-F1-H512-C10-L-seed1729-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-T100",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o3-Misty-T100-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o3-Misty-T100-F1-H512-C10-L-seed1729-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-T100",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o3-Misty-T100-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o3-Misty-T100-F1-H512-C10-L-seed1730-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-T100",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o3-Misty-T100-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o3-Misty-T100-F1-H512-C10-L-seed1730-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-T100",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o3-Misty-T100-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o3-Misty-T100-F1-H512-C10-L-seed1731-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-T100",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o3-Misty-T100-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o3-Misty-T100-F1-H512-C10-L-seed1731-swap1",
+          "score_delta": 0.0
+        }
+      ]
+    },
+    "R10": {
+      "control": "R10",
+      "comparisons": 96,
+      "improved": 20,
+      "same": 61,
+      "worse": 15,
+      "mean_score_delta": 0.046875,
+      "by_tier": {
+        "Misty-D1": {
+          "comparisons": 24,
+          "improved": 7,
+          "same": 11,
+          "worse": 6,
+          "mean_score_delta": 0.041666666666666664
+        },
+        "Misty-D2": {
+          "comparisons": 24,
+          "improved": 6,
+          "same": 12,
+          "worse": 6,
+          "mean_score_delta": 0.020833333333333332
+        },
+        "Misty-D4": {
+          "comparisons": 24,
+          "improved": 6,
+          "same": 15,
+          "worse": 3,
+          "mean_score_delta": 0.10416666666666667
+        },
+        "Misty-T100": {
+          "comparisons": 24,
+          "improved": 1,
+          "same": 23,
+          "worse": 0,
+          "mean_score_delta": 0.020833333333333332
+        }
+      },
+      "by_seed": {
+        "1729": {
+          "comparisons": 32,
+          "improved": 11,
+          "same": 18,
+          "worse": 3,
+          "mean_score_delta": 0.21875
+        },
+        "1730": {
+          "comparisons": 32,
+          "improved": 3,
+          "same": 22,
+          "worse": 7,
+          "mean_score_delta": -0.0625
+        },
+        "1731": {
+          "comparisons": 32,
+          "improved": 6,
+          "same": 21,
+          "worse": 5,
+          "mean_score_delta": -0.015625
+        }
+      },
+      "by_opening": {
+        "0": {
+          "comparisons": 24,
+          "improved": 6,
+          "same": 14,
+          "worse": 4,
+          "mean_score_delta": 0.041666666666666664
+        },
+        "1": {
+          "comparisons": 24,
+          "improved": 5,
+          "same": 15,
+          "worse": 4,
+          "mean_score_delta": 0.020833333333333332
+        },
+        "2": {
+          "comparisons": 24,
+          "improved": 5,
+          "same": 15,
+          "worse": 4,
+          "mean_score_delta": 0.08333333333333333
+        },
+        "3": {
+          "comparisons": 24,
+          "improved": 4,
+          "same": 17,
+          "worse": 3,
+          "mean_score_delta": 0.041666666666666664
+        }
+      },
+      "rows": [
+        {
+          "opening": 0,
+          "tier": "Misty-D1",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o0-Misty-D1-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o0-Misty-D1-F1-H512-R10-seed1729-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D1",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o0-Misty-D1-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o0-Misty-D1-F1-H512-R10-seed1729-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D1",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o0-Misty-D1-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o0-Misty-D1-F1-H512-R10-seed1730-swap0",
+          "score_delta": -0.5
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D1",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o0-Misty-D1-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o0-Misty-D1-F1-H512-R10-seed1730-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D1",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o0-Misty-D1-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o0-Misty-D1-F1-H512-R10-seed1731-swap0",
+          "score_delta": 0.5
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D1",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o0-Misty-D1-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o0-Misty-D1-F1-H512-R10-seed1731-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D2",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o0-Misty-D2-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o0-Misty-D2-F1-H512-R10-seed1729-swap0",
+          "score_delta": 0.5
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D2",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o0-Misty-D2-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o0-Misty-D2-F1-H512-R10-seed1729-swap1",
+          "score_delta": 1.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D2",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o0-Misty-D2-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o0-Misty-D2-F1-H512-R10-seed1730-swap0",
+          "score_delta": -1.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D2",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o0-Misty-D2-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o0-Misty-D2-F1-H512-R10-seed1730-swap1",
+          "score_delta": -0.5
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D2",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o0-Misty-D2-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o0-Misty-D2-F1-H512-R10-seed1731-swap0",
+          "score_delta": 0.5
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D2",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o0-Misty-D2-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o0-Misty-D2-F1-H512-R10-seed1731-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D4",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o0-Misty-D4-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o0-Misty-D4-F1-H512-R10-seed1729-swap0",
+          "score_delta": 1.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D4",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o0-Misty-D4-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o0-Misty-D4-F1-H512-R10-seed1729-swap1",
+          "score_delta": -1.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D4",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o0-Misty-D4-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o0-Misty-D4-F1-H512-R10-seed1730-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D4",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o0-Misty-D4-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o0-Misty-D4-F1-H512-R10-seed1730-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D4",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o0-Misty-D4-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o0-Misty-D4-F1-H512-R10-seed1731-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-D4",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o0-Misty-D4-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o0-Misty-D4-F1-H512-R10-seed1731-swap1",
+          "score_delta": 0.5
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-T100",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o0-Misty-T100-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o0-Misty-T100-F1-H512-R10-seed1729-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-T100",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o0-Misty-T100-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o0-Misty-T100-F1-H512-R10-seed1729-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-T100",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o0-Misty-T100-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o0-Misty-T100-F1-H512-R10-seed1730-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-T100",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o0-Misty-T100-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o0-Misty-T100-F1-H512-R10-seed1730-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-T100",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o0-Misty-T100-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o0-Misty-T100-F1-H512-R10-seed1731-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 0,
+          "tier": "Misty-T100",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o0-Misty-T100-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o0-Misty-T100-F1-H512-R10-seed1731-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D1",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o1-Misty-D1-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o1-Misty-D1-F1-H512-R10-seed1729-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D1",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o1-Misty-D1-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o1-Misty-D1-F1-H512-R10-seed1729-swap1",
+          "score_delta": 1.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D1",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o1-Misty-D1-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o1-Misty-D1-F1-H512-R10-seed1730-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D1",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o1-Misty-D1-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o1-Misty-D1-F1-H512-R10-seed1730-swap1",
+          "score_delta": 1.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D1",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o1-Misty-D1-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o1-Misty-D1-F1-H512-R10-seed1731-swap0",
+          "score_delta": -1.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D1",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o1-Misty-D1-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o1-Misty-D1-F1-H512-R10-seed1731-swap1",
+          "score_delta": -1.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D2",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o1-Misty-D2-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o1-Misty-D2-F1-H512-R10-seed1729-swap0",
+          "score_delta": -0.5
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D2",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o1-Misty-D2-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o1-Misty-D2-F1-H512-R10-seed1729-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D2",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o1-Misty-D2-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o1-Misty-D2-F1-H512-R10-seed1730-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D2",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o1-Misty-D2-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o1-Misty-D2-F1-H512-R10-seed1730-swap1",
+          "score_delta": 0.5
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D2",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o1-Misty-D2-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o1-Misty-D2-F1-H512-R10-seed1731-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D2",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o1-Misty-D2-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o1-Misty-D2-F1-H512-R10-seed1731-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D4",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o1-Misty-D4-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o1-Misty-D4-F1-H512-R10-seed1729-swap0",
+          "score_delta": 0.5
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D4",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o1-Misty-D4-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o1-Misty-D4-F1-H512-R10-seed1729-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D4",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o1-Misty-D4-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o1-Misty-D4-F1-H512-R10-seed1730-swap0",
+          "score_delta": -0.5
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D4",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o1-Misty-D4-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o1-Misty-D4-F1-H512-R10-seed1730-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D4",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o1-Misty-D4-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o1-Misty-D4-F1-H512-R10-seed1731-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-D4",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o1-Misty-D4-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o1-Misty-D4-F1-H512-R10-seed1731-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-T100",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o1-Misty-T100-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o1-Misty-T100-F1-H512-R10-seed1729-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-T100",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o1-Misty-T100-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o1-Misty-T100-F1-H512-R10-seed1729-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-T100",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o1-Misty-T100-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o1-Misty-T100-F1-H512-R10-seed1730-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-T100",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o1-Misty-T100-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o1-Misty-T100-F1-H512-R10-seed1730-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-T100",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o1-Misty-T100-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o1-Misty-T100-F1-H512-R10-seed1731-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 1,
+          "tier": "Misty-T100",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o1-Misty-T100-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o1-Misty-T100-F1-H512-R10-seed1731-swap1",
+          "score_delta": 0.5
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D1",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o2-Misty-D1-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o2-Misty-D1-F1-H512-R10-seed1729-swap0",
+          "score_delta": 0.5
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D1",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o2-Misty-D1-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o2-Misty-D1-F1-H512-R10-seed1729-swap1",
+          "score_delta": 1.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D1",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o2-Misty-D1-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o2-Misty-D1-F1-H512-R10-seed1730-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D1",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o2-Misty-D1-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o2-Misty-D1-F1-H512-R10-seed1730-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D1",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o2-Misty-D1-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o2-Misty-D1-F1-H512-R10-seed1731-swap0",
+          "score_delta": -0.5
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D1",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o2-Misty-D1-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o2-Misty-D1-F1-H512-R10-seed1731-swap1",
+          "score_delta": 1.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D2",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o2-Misty-D2-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o2-Misty-D2-F1-H512-R10-seed1729-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D2",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o2-Misty-D2-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o2-Misty-D2-F1-H512-R10-seed1729-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D2",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o2-Misty-D2-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o2-Misty-D2-F1-H512-R10-seed1730-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D2",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o2-Misty-D2-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o2-Misty-D2-F1-H512-R10-seed1730-swap1",
+          "score_delta": -0.5
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D2",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o2-Misty-D2-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o2-Misty-D2-F1-H512-R10-seed1731-swap0",
+          "score_delta": -0.5
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D2",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o2-Misty-D2-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o2-Misty-D2-F1-H512-R10-seed1731-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D4",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o2-Misty-D4-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o2-Misty-D4-F1-H512-R10-seed1729-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D4",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o2-Misty-D4-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o2-Misty-D4-F1-H512-R10-seed1729-swap1",
+          "score_delta": 1.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D4",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o2-Misty-D4-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o2-Misty-D4-F1-H512-R10-seed1730-swap0",
+          "score_delta": -0.5
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D4",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o2-Misty-D4-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o2-Misty-D4-F1-H512-R10-seed1730-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D4",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o2-Misty-D4-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o2-Misty-D4-F1-H512-R10-seed1731-swap0",
+          "score_delta": 0.5
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-D4",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o2-Misty-D4-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o2-Misty-D4-F1-H512-R10-seed1731-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-T100",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o2-Misty-T100-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o2-Misty-T100-F1-H512-R10-seed1729-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-T100",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o2-Misty-T100-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o2-Misty-T100-F1-H512-R10-seed1729-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-T100",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o2-Misty-T100-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o2-Misty-T100-F1-H512-R10-seed1730-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-T100",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o2-Misty-T100-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o2-Misty-T100-F1-H512-R10-seed1730-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-T100",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o2-Misty-T100-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o2-Misty-T100-F1-H512-R10-seed1731-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 2,
+          "tier": "Misty-T100",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o2-Misty-T100-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o2-Misty-T100-F1-H512-R10-seed1731-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D1",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o3-Misty-D1-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o3-Misty-D1-F1-H512-R10-seed1729-swap0",
+          "score_delta": -1.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D1",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o3-Misty-D1-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o3-Misty-D1-F1-H512-R10-seed1729-swap1",
+          "score_delta": 1.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D1",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o3-Misty-D1-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o3-Misty-D1-F1-H512-R10-seed1730-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D1",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o3-Misty-D1-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o3-Misty-D1-F1-H512-R10-seed1730-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D1",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o3-Misty-D1-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o3-Misty-D1-F1-H512-R10-seed1731-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D1",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o3-Misty-D1-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o3-Misty-D1-F1-H512-R10-seed1731-swap1",
+          "score_delta": -1.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D2",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o3-Misty-D2-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o3-Misty-D2-F1-H512-R10-seed1729-swap0",
+          "score_delta": 1.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D2",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o3-Misty-D2-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o3-Misty-D2-F1-H512-R10-seed1729-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D2",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o3-Misty-D2-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o3-Misty-D2-F1-H512-R10-seed1730-swap0",
+          "score_delta": -1.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D2",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o3-Misty-D2-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o3-Misty-D2-F1-H512-R10-seed1730-swap1",
+          "score_delta": 1.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D2",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o3-Misty-D2-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o3-Misty-D2-F1-H512-R10-seed1731-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D2",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o3-Misty-D2-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o3-Misty-D2-F1-H512-R10-seed1731-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D4",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o3-Misty-D4-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o3-Misty-D4-F1-H512-R10-seed1729-swap0",
+          "score_delta": 1.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D4",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o3-Misty-D4-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o3-Misty-D4-F1-H512-R10-seed1729-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D4",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o3-Misty-D4-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o3-Misty-D4-F1-H512-R10-seed1730-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D4",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o3-Misty-D4-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o3-Misty-D4-F1-H512-R10-seed1730-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D4",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o3-Misty-D4-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o3-Misty-D4-F1-H512-R10-seed1731-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-D4",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o3-Misty-D4-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o3-Misty-D4-F1-H512-R10-seed1731-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-T100",
+          "seed": 1729,
+          "swap": 0,
+          "new_game": "o3-Misty-T100-F1-H512-C100-L-seed1729-swap0",
+          "control_game": "o3-Misty-T100-F1-H512-R10-seed1729-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-T100",
+          "seed": 1729,
+          "swap": 1,
+          "new_game": "o3-Misty-T100-F1-H512-C100-L-seed1729-swap1",
+          "control_game": "o3-Misty-T100-F1-H512-R10-seed1729-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-T100",
+          "seed": 1730,
+          "swap": 0,
+          "new_game": "o3-Misty-T100-F1-H512-C100-L-seed1730-swap0",
+          "control_game": "o3-Misty-T100-F1-H512-R10-seed1730-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-T100",
+          "seed": 1730,
+          "swap": 1,
+          "new_game": "o3-Misty-T100-F1-H512-C100-L-seed1730-swap1",
+          "control_game": "o3-Misty-T100-F1-H512-R10-seed1730-swap1",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-T100",
+          "seed": 1731,
+          "swap": 0,
+          "new_game": "o3-Misty-T100-F1-H512-C100-L-seed1731-swap0",
+          "control_game": "o3-Misty-T100-F1-H512-R10-seed1731-swap0",
+          "score_delta": 0.0
+        },
+        {
+          "opening": 3,
+          "tier": "Misty-T100",
+          "seed": 1731,
+          "swap": 1,
+          "new_game": "o3-Misty-T100-F1-H512-C100-L-seed1731-swap1",
+          "control_game": "o3-Misty-T100-F1-H512-R10-seed1731-swap1",
+          "score_delta": 0.0
+        }
+      ]
+    }
+  },
+  "search_stats": {
+    "C100-L": {
+      "moves": 5534,
+      "median_depth": 3.0,
+      "depth_distribution": {
+        "2": 142,
+        "3": 3273,
+        "4": 1954,
+        "5": 121,
+        "6": 8,
+        "1": 24,
+        "48": 1,
+        "64": 7,
+        "7": 2,
+        "58": 1,
+        "8": 1
+      },
+      "median_nodes": 2897.5,
+      "median_seconds": 0.10002687497762963,
+      "max_seconds": 0.12958675000118092,
+      "node_capped_calls": 0
+    },
+    "Misty-D1": {
+      "moves": 4891,
+      "median_depth": 1,
+      "depth_distribution": {
+        "1": 4891
+      },
+      "median_nodes": 35,
+      "median_seconds": 0.0001765000051818788,
+      "max_seconds": 0.008800041978247464,
+      "node_capped_calls": 0
+    },
+    "C10-L": {
+      "moves": 5197,
+      "median_depth": 3,
+      "depth_distribution": {
+        "3": 2749,
+        "2": 115,
+        "4": 2058,
+        "5": 183,
+        "6": 60,
+        "1": 15,
+        "9": 1,
+        "64": 7,
+        "8": 2,
+        "7": 3,
+        "17": 1,
+        "16": 1,
+        "25": 1,
+        "24": 1
+      },
+      "median_nodes": 2931,
+      "median_seconds": 0.10002670797985047,
+      "max_seconds": 0.13701745797879994,
+      "node_capped_calls": 0
+    },
+    "R10": {
+      "moves": 4939,
+      "median_depth": 3,
+      "depth_distribution": {
+        "3": 2804,
+        "4": 1830,
+        "5": 138,
+        "2": 92,
+        "1": 21,
+        "6": 44,
+        "7": 2,
+        "64": 4,
+        "15": 1,
+        "12": 2,
+        "8": 1
+      },
+      "median_nodes": 2934,
+      "median_seconds": 0.10002675000578165,
+      "max_seconds": 0.13394820800749585,
+      "node_capped_calls": 0
+    },
+    "Misty-D2": {
+      "moves": 5040,
+      "median_depth": 2.0,
+      "depth_distribution": {
+        "2": 4998,
+        "1": 42
+      },
+      "median_nodes": 131.0,
+      "median_seconds": 0.00021010451018810272,
+      "max_seconds": 0.00215908297104761,
+      "node_capped_calls": 0
+    },
+    "Misty-D4": {
+      "moves": 4101,
+      "median_depth": 4,
+      "depth_distribution": {
+        "4": 3990,
+        "2": 56,
+        "1": 55
+      },
+      "median_nodes": 1787,
+      "median_seconds": 0.0007089169812388718,
+      "max_seconds": 0.00418404204538092,
+      "node_capped_calls": 0
+    },
+    "Misty-T100": {
+      "moves": 1714,
+      "median_depth": 8.0,
+      "depth_distribution": {
+        "8": 811,
+        "9": 478,
+        "10": 109,
+        "4": 59,
+        "2": 71,
+        "1": 71,
+        "7": 85,
+        "6": 23,
+        "11": 4,
+        "15": 1,
+        "24": 1,
+        "14": 1
+      },
+      "median_nodes": 200001.0,
+      "median_seconds": 0.07335810401127674,
+      "max_seconds": 0.11511995800537989,
+      "node_capped_calls": 1470
+    }
+  },
+  "capture_events": {
+    "C100-L": {
+      "student_lost": 276,
+      "lost_after_positive_search": 131,
+      "actual_capture_was_in_previous_pv": 124,
+      "student_takes": 131
+    },
+    "C10-L": {
+      "student_lost": 306,
+      "lost_after_positive_search": 140,
+      "actual_capture_was_in_previous_pv": 128,
+      "student_takes": 116
+    },
+    "R10": {
+      "student_lost": 262,
+      "lost_after_positive_search": 129,
+      "actual_capture_was_in_previous_pv": 119,
+      "student_takes": 132
+    }
+  },
+  "losses": [
+    {
+      "id": "o0-Misty-D1-F1-H512-C100-L-seed1729-swap0",
+      "student": "F1-H512-C100-L-seed1729",
+      "tier": "Misty-D1",
+      "opening": 0,
+      "played_plies": 214,
+      "captures": {
+        "student_lost": 5,
+        "student_takes": 3
+      },
+      "reason": "den",
+      "last_student_ply": 228,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-D1-F1-H512-C10-L-seed1729-swap0",
+      "student": "F1-H512-C10-L-seed1729",
+      "tier": "Misty-D1",
+      "opening": 0,
+      "played_plies": 354,
+      "captures": {
+        "student_lost": 7,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 368,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-D1-F1-H512-R10-seed1729-swap0",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-D1",
+      "opening": 0,
+      "played_plies": 332,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 346,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-D1-F1-H512-C100-L-seed1730-swap0",
+      "student": "F1-H512-C100-L-seed1730",
+      "tier": "Misty-D1",
+      "opening": 0,
+      "played_plies": 68,
+      "captures": {
+        "student_lost": 5,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 82,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-D1-F1-H512-C10-L-seed1730-swap0",
+      "student": "F1-H512-C10-L-seed1730",
+      "tier": "Misty-D1",
+      "opening": 0,
+      "played_plies": 302,
+      "captures": {
+        "student_lost": 7,
+        "student_takes": 3
+      },
+      "reason": "den",
+      "last_student_ply": 316,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-D2-F1-H512-C10-L-seed1729-swap0",
+      "student": "F1-H512-C10-L-seed1729",
+      "tier": "Misty-D2",
+      "opening": 0,
+      "played_plies": 330,
+      "captures": {
+        "student_lost": 6,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 344,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-D2-F1-H512-C10-L-seed1729-swap1",
+      "student": "F1-H512-C10-L-seed1729",
+      "tier": "Misty-D2",
+      "opening": 0,
+      "played_plies": 41,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 55,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-D2-F1-H512-R10-seed1729-swap0",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-D2",
+      "opening": 0,
+      "played_plies": 332,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 346,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-D2-F1-H512-R10-seed1729-swap1",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-D2",
+      "opening": 0,
+      "played_plies": 71,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 3
+      },
+      "reason": "den",
+      "last_student_ply": 85,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-D2-F1-H512-C100-L-seed1730-swap0",
+      "student": "F1-H512-C100-L-seed1730",
+      "tier": "Misty-D2",
+      "opening": 0,
+      "played_plies": 108,
+      "captures": {
+        "student_lost": 7,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 122,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-D2-F1-H512-C10-L-seed1730-swap1",
+      "student": "F1-H512-C10-L-seed1730",
+      "tier": "Misty-D2",
+      "opening": 0,
+      "played_plies": 75,
+      "captures": {
+        "student_lost": 5,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 89,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-D2-F1-H512-C10-L-seed1731-swap0",
+      "student": "F1-H512-C10-L-seed1731",
+      "tier": "Misty-D2",
+      "opening": 0,
+      "played_plies": 228,
+      "captures": {
+        "student_lost": 5,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 242,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-D4-F1-H512-C100-L-seed1729-swap1",
+      "student": "F1-H512-C100-L-seed1729",
+      "tier": "Misty-D4",
+      "opening": 0,
+      "played_plies": 205,
+      "captures": {
+        "student_lost": 6,
+        "student_takes": 4
+      },
+      "reason": "den",
+      "last_student_ply": 219,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-D4-F1-H512-C10-L-seed1729-swap0",
+      "student": "F1-H512-C10-L-seed1729",
+      "tier": "Misty-D4",
+      "opening": 0,
+      "played_plies": 74,
+      "captures": {
+        "student_lost": 5,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 88,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-D4-F1-H512-C10-L-seed1729-swap1",
+      "student": "F1-H512-C10-L-seed1729",
+      "tier": "Misty-D4",
+      "opening": 0,
+      "played_plies": 37,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 3
+      },
+      "reason": "den",
+      "last_student_ply": 51,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-D4-F1-H512-R10-seed1729-swap0",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-D4",
+      "opening": 0,
+      "played_plies": 70,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 84,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-D4-F1-H512-C100-L-seed1730-swap0",
+      "student": "F1-H512-C100-L-seed1730",
+      "tier": "Misty-D4",
+      "opening": 0,
+      "played_plies": 78,
+      "captures": {
+        "student_lost": 6,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 92,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-D4-F1-H512-C100-L-seed1730-swap1",
+      "student": "F1-H512-C100-L-seed1730",
+      "tier": "Misty-D4",
+      "opening": 0,
+      "played_plies": 39,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 4
+      },
+      "reason": "den",
+      "last_student_ply": 53,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-D4-F1-H512-C10-L-seed1730-swap0",
+      "student": "F1-H512-C10-L-seed1730",
+      "tier": "Misty-D4",
+      "opening": 0,
+      "played_plies": 304,
+      "captures": {
+        "student_lost": 6,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 318,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-D4-F1-H512-C10-L-seed1730-swap1",
+      "student": "F1-H512-C10-L-seed1730",
+      "tier": "Misty-D4",
+      "opening": 0,
+      "played_plies": 37,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 51,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-D4-F1-H512-R10-seed1730-swap0",
+      "student": "F1-H512-R10-seed1730",
+      "tier": "Misty-D4",
+      "opening": 0,
+      "played_plies": 214,
+      "captures": {
+        "student_lost": 5,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 228,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-D4-F1-H512-R10-seed1730-swap1",
+      "student": "F1-H512-R10-seed1730",
+      "tier": "Misty-D4",
+      "opening": 0,
+      "played_plies": 81,
+      "captures": {
+        "student_lost": 5,
+        "student_takes": 4
+      },
+      "reason": "den",
+      "last_student_ply": 95,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-D4-F1-H512-C10-L-seed1731-swap1",
+      "student": "F1-H512-C10-L-seed1731",
+      "tier": "Misty-D4",
+      "opening": 0,
+      "played_plies": 67,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 81,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-D4-F1-H512-R10-seed1731-swap1",
+      "student": "F1-H512-R10-seed1731",
+      "tier": "Misty-D4",
+      "opening": 0,
+      "played_plies": 211,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 225,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-T100-F1-H512-C100-L-seed1729-swap0",
+      "student": "F1-H512-C100-L-seed1729",
+      "tier": "Misty-T100",
+      "opening": 0,
+      "played_plies": 42,
+      "captures": {
+        "student_lost": 3
+      },
+      "reason": "den",
+      "last_student_ply": 56,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-T100-F1-H512-C100-L-seed1729-swap1",
+      "student": "F1-H512-C100-L-seed1729",
+      "tier": "Misty-T100",
+      "opening": 0,
+      "played_plies": 41,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 55,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-T100-F1-H512-C10-L-seed1729-swap0",
+      "student": "F1-H512-C10-L-seed1729",
+      "tier": "Misty-T100",
+      "opening": 0,
+      "played_plies": 28,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 42,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-T100-F1-H512-C10-L-seed1729-swap1",
+      "student": "F1-H512-C10-L-seed1729",
+      "tier": "Misty-T100",
+      "opening": 0,
+      "played_plies": 25,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 39,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-T100-F1-H512-R10-seed1729-swap0",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-T100",
+      "opening": 0,
+      "played_plies": 26,
+      "captures": {
+        "student_lost": 2
+      },
+      "reason": "den",
+      "last_student_ply": 40,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-T100-F1-H512-R10-seed1729-swap1",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-T100",
+      "opening": 0,
+      "played_plies": 51,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 65,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-T100-F1-H512-C100-L-seed1730-swap0",
+      "student": "F1-H512-C100-L-seed1730",
+      "tier": "Misty-T100",
+      "opening": 0,
+      "played_plies": 70,
+      "captures": {
+        "student_lost": 5,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 84,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-T100-F1-H512-C100-L-seed1730-swap1",
+      "student": "F1-H512-C100-L-seed1730",
+      "tier": "Misty-T100",
+      "opening": 0,
+      "played_plies": 27,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 41,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-T100-F1-H512-C10-L-seed1730-swap0",
+      "student": "F1-H512-C10-L-seed1730",
+      "tier": "Misty-T100",
+      "opening": 0,
+      "played_plies": 58,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 72,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-T100-F1-H512-C10-L-seed1730-swap1",
+      "student": "F1-H512-C10-L-seed1730",
+      "tier": "Misty-T100",
+      "opening": 0,
+      "played_plies": 27,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 41,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-T100-F1-H512-R10-seed1730-swap0",
+      "student": "F1-H512-R10-seed1730",
+      "tier": "Misty-T100",
+      "opening": 0,
+      "played_plies": 50,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 64,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-T100-F1-H512-R10-seed1730-swap1",
+      "student": "F1-H512-R10-seed1730",
+      "tier": "Misty-T100",
+      "opening": 0,
+      "played_plies": 27,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 41,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-T100-F1-H512-C100-L-seed1731-swap0",
+      "student": "F1-H512-C100-L-seed1731",
+      "tier": "Misty-T100",
+      "opening": 0,
+      "played_plies": 38,
+      "captures": {
+        "student_lost": 3
+      },
+      "reason": "den",
+      "last_student_ply": 52,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-T100-F1-H512-C100-L-seed1731-swap1",
+      "student": "F1-H512-C100-L-seed1731",
+      "tier": "Misty-T100",
+      "opening": 0,
+      "played_plies": 29,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 43,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-T100-F1-H512-C10-L-seed1731-swap0",
+      "student": "F1-H512-C10-L-seed1731",
+      "tier": "Misty-T100",
+      "opening": 0,
+      "played_plies": 32,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 46,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-T100-F1-H512-C10-L-seed1731-swap1",
+      "student": "F1-H512-C10-L-seed1731",
+      "tier": "Misty-T100",
+      "opening": 0,
+      "played_plies": 65,
+      "captures": {
+        "student_lost": 6,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 79,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-T100-F1-H512-R10-seed1731-swap0",
+      "student": "F1-H512-R10-seed1731",
+      "tier": "Misty-T100",
+      "opening": 0,
+      "played_plies": 46,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 60,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o0-Misty-T100-F1-H512-R10-seed1731-swap1",
+      "student": "F1-H512-R10-seed1731",
+      "tier": "Misty-T100",
+      "opening": 0,
+      "played_plies": 53,
+      "captures": {
+        "student_lost": 6,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 67,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-D1-F1-H512-R10-seed1729-swap1",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-D1",
+      "opening": 1,
+      "played_plies": 67,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 81,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-D1-F1-H512-C10-L-seed1730-swap1",
+      "student": "F1-H512-C10-L-seed1730",
+      "tier": "Misty-D1",
+      "opening": 1,
+      "played_plies": 179,
+      "captures": {
+        "student_lost": 1,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 193,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-D1-F1-H512-R10-seed1730-swap1",
+      "student": "F1-H512-R10-seed1730",
+      "tier": "Misty-D1",
+      "opening": 1,
+      "played_plies": 23,
+      "captures": {
+        "student_lost": 1,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 37,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-D1-F1-H512-C100-L-seed1731-swap0",
+      "student": "F1-H512-C100-L-seed1731",
+      "tier": "Misty-D1",
+      "opening": 1,
+      "played_plies": 60,
+      "captures": {
+        "student_lost": 3
+      },
+      "reason": "den",
+      "last_student_ply": 74,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-D1-F1-H512-C100-L-seed1731-swap1",
+      "student": "F1-H512-C100-L-seed1731",
+      "tier": "Misty-D1",
+      "opening": 1,
+      "played_plies": 139,
+      "captures": {
+        "student_lost": 1
+      },
+      "reason": "den",
+      "last_student_ply": 153,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-D2-F1-H512-C100-L-seed1729-swap0",
+      "student": "F1-H512-C100-L-seed1729",
+      "tier": "Misty-D2",
+      "opening": 1,
+      "played_plies": 78,
+      "captures": {
+        "student_lost": 5,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 92,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-D2-F1-H512-C100-L-seed1729-swap1",
+      "student": "F1-H512-C100-L-seed1729",
+      "tier": "Misty-D2",
+      "opening": 1,
+      "played_plies": 55,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 3
+      },
+      "reason": "den",
+      "last_student_ply": 69,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-D2-F1-H512-C10-L-seed1729-swap0",
+      "student": "F1-H512-C10-L-seed1729",
+      "tier": "Misty-D2",
+      "opening": 1,
+      "played_plies": 64,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 78,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-D2-F1-H512-R10-seed1729-swap1",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-D2",
+      "opening": 1,
+      "played_plies": 73,
+      "captures": {
+        "student_lost": 6,
+        "student_takes": 4
+      },
+      "reason": "den",
+      "last_student_ply": 87,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-D2-F1-H512-R10-seed1730-swap1",
+      "student": "F1-H512-R10-seed1730",
+      "tier": "Misty-D2",
+      "opening": 1,
+      "played_plies": 25,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 39,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-D2-F1-H512-C100-L-seed1731-swap1",
+      "student": "F1-H512-C100-L-seed1731",
+      "tier": "Misty-D2",
+      "opening": 1,
+      "played_plies": 71,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 3
+      },
+      "reason": "den",
+      "last_student_ply": 85,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-D2-F1-H512-C10-L-seed1731-swap0",
+      "student": "F1-H512-C10-L-seed1731",
+      "tier": "Misty-D2",
+      "opening": 1,
+      "played_plies": 64,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 78,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-D2-F1-H512-R10-seed1731-swap1",
+      "student": "F1-H512-R10-seed1731",
+      "tier": "Misty-D2",
+      "opening": 1,
+      "played_plies": 41,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 55,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-D4-F1-H512-C100-L-seed1729-swap1",
+      "student": "F1-H512-C100-L-seed1729",
+      "tier": "Misty-D4",
+      "opening": 1,
+      "played_plies": 53,
+      "captures": {
+        "student_lost": 1,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 67,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-D4-F1-H512-C10-L-seed1729-swap0",
+      "student": "F1-H512-C10-L-seed1729",
+      "tier": "Misty-D4",
+      "opening": 1,
+      "played_plies": 24,
+      "captures": {
+        "student_lost": 1
+      },
+      "reason": "den",
+      "last_student_ply": 38,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-D4-F1-H512-C10-L-seed1729-swap1",
+      "student": "F1-H512-C10-L-seed1729",
+      "tier": "Misty-D4",
+      "opening": 1,
+      "played_plies": 37,
+      "captures": {
+        "student_lost": 5,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 51,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-D4-F1-H512-R10-seed1729-swap0",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-D4",
+      "opening": 1,
+      "played_plies": 174,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 188,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-D4-F1-H512-R10-seed1729-swap1",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-D4",
+      "opening": 1,
+      "played_plies": 41,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 55,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-D4-F1-H512-C100-L-seed1730-swap1",
+      "student": "F1-H512-C100-L-seed1730",
+      "tier": "Misty-D4",
+      "opening": 1,
+      "played_plies": 53,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 67,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-D4-F1-H512-C10-L-seed1730-swap1",
+      "student": "F1-H512-C10-L-seed1730",
+      "tier": "Misty-D4",
+      "opening": 1,
+      "played_plies": 31,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 45,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-D4-F1-H512-R10-seed1730-swap1",
+      "student": "F1-H512-R10-seed1730",
+      "tier": "Misty-D4",
+      "opening": 1,
+      "played_plies": 179,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 3
+      },
+      "reason": "den",
+      "last_student_ply": 193,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-D4-F1-H512-C100-L-seed1731-swap1",
+      "student": "F1-H512-C100-L-seed1731",
+      "tier": "Misty-D4",
+      "opening": 1,
+      "played_plies": 107,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 121,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-D4-F1-H512-C10-L-seed1731-swap0",
+      "student": "F1-H512-C10-L-seed1731",
+      "tier": "Misty-D4",
+      "opening": 1,
+      "played_plies": 104,
+      "captures": {
+        "student_lost": 5,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 118,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-D4-F1-H512-C10-L-seed1731-swap1",
+      "student": "F1-H512-C10-L-seed1731",
+      "tier": "Misty-D4",
+      "opening": 1,
+      "played_plies": 57,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 71,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-D4-F1-H512-R10-seed1731-swap1",
+      "student": "F1-H512-R10-seed1731",
+      "tier": "Misty-D4",
+      "opening": 1,
+      "played_plies": 53,
+      "captures": {
+        "student_lost": 6,
+        "student_takes": 3
+      },
+      "reason": "den",
+      "last_student_ply": 67,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-T100-F1-H512-C100-L-seed1729-swap0",
+      "student": "F1-H512-C100-L-seed1729",
+      "tier": "Misty-T100",
+      "opening": 1,
+      "played_plies": 34,
+      "captures": {
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 48,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-T100-F1-H512-C100-L-seed1729-swap1",
+      "student": "F1-H512-C100-L-seed1729",
+      "tier": "Misty-T100",
+      "opening": 1,
+      "played_plies": 21,
+      "captures": {
+        "student_lost": 1,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 35,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-T100-F1-H512-C10-L-seed1729-swap0",
+      "student": "F1-H512-C10-L-seed1729",
+      "tier": "Misty-T100",
+      "opening": 1,
+      "played_plies": 22,
+      "captures": {
+        "student_lost": 1
+      },
+      "reason": "den",
+      "last_student_ply": 36,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-T100-F1-H512-C10-L-seed1729-swap1",
+      "student": "F1-H512-C10-L-seed1729",
+      "tier": "Misty-T100",
+      "opening": 1,
+      "played_plies": 23,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 37,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-T100-F1-H512-R10-seed1729-swap0",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-T100",
+      "opening": 1,
+      "played_plies": 22,
+      "captures": {
+        "student_lost": 1
+      },
+      "reason": "den",
+      "last_student_ply": 36,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-T100-F1-H512-R10-seed1729-swap1",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-T100",
+      "opening": 1,
+      "played_plies": 29,
+      "captures": {
+        "student_lost": 5,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 43,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-T100-F1-H512-C100-L-seed1730-swap0",
+      "student": "F1-H512-C100-L-seed1730",
+      "tier": "Misty-T100",
+      "opening": 1,
+      "played_plies": 84,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 98,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-T100-F1-H512-C100-L-seed1730-swap1",
+      "student": "F1-H512-C100-L-seed1730",
+      "tier": "Misty-T100",
+      "opening": 1,
+      "played_plies": 21,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 35,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-T100-F1-H512-C10-L-seed1730-swap0",
+      "student": "F1-H512-C10-L-seed1730",
+      "tier": "Misty-T100",
+      "opening": 1,
+      "played_plies": 40,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 54,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-T100-F1-H512-C10-L-seed1730-swap1",
+      "student": "F1-H512-C10-L-seed1730",
+      "tier": "Misty-T100",
+      "opening": 1,
+      "played_plies": 35,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 49,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-T100-F1-H512-R10-seed1730-swap0",
+      "student": "F1-H512-R10-seed1730",
+      "tier": "Misty-T100",
+      "opening": 1,
+      "played_plies": 76,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 90,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-T100-F1-H512-R10-seed1730-swap1",
+      "student": "F1-H512-R10-seed1730",
+      "tier": "Misty-T100",
+      "opening": 1,
+      "played_plies": 21,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 35,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-T100-F1-H512-C100-L-seed1731-swap0",
+      "student": "F1-H512-C100-L-seed1731",
+      "tier": "Misty-T100",
+      "opening": 1,
+      "played_plies": 96,
+      "captures": {
+        "student_lost": 5,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 110,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-T100-F1-H512-C10-L-seed1731-swap0",
+      "student": "F1-H512-C10-L-seed1731",
+      "tier": "Misty-T100",
+      "opening": 1,
+      "played_plies": 22,
+      "captures": {
+        "student_lost": 2
+      },
+      "reason": "den",
+      "last_student_ply": 36,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-T100-F1-H512-C10-L-seed1731-swap1",
+      "student": "F1-H512-C10-L-seed1731",
+      "tier": "Misty-T100",
+      "opening": 1,
+      "played_plies": 41,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 55,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-T100-F1-H512-R10-seed1731-swap0",
+      "student": "F1-H512-R10-seed1731",
+      "tier": "Misty-T100",
+      "opening": 1,
+      "played_plies": 44,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 58,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o1-Misty-T100-F1-H512-R10-seed1731-swap1",
+      "student": "F1-H512-R10-seed1731",
+      "tier": "Misty-T100",
+      "opening": 1,
+      "played_plies": 23,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 37,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D1-F1-H512-C10-L-seed1729-swap0",
+      "student": "F1-H512-C10-L-seed1729",
+      "tier": "Misty-D1",
+      "opening": 2,
+      "played_plies": 30,
+      "captures": {
+        "student_lost": 2
+      },
+      "reason": "den",
+      "last_student_ply": 44,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D1-F1-H512-R10-seed1729-swap0",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-D1",
+      "opening": 2,
+      "played_plies": 34,
+      "captures": {
+        "student_lost": 2
+      },
+      "reason": "den",
+      "last_student_ply": 48,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D1-F1-H512-R10-seed1729-swap1",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-D1",
+      "opening": 2,
+      "played_plies": 33,
+      "captures": {
+        "student_lost": 1,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 47,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D1-F1-H512-C100-L-seed1730-swap1",
+      "student": "F1-H512-C100-L-seed1730",
+      "tier": "Misty-D1",
+      "opening": 2,
+      "played_plies": 89,
+      "captures": {
+        "student_takes": 3,
+        "student_lost": 6
+      },
+      "reason": "den",
+      "last_student_ply": 103,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D1-F1-H512-C10-L-seed1730-swap0",
+      "student": "F1-H512-C10-L-seed1730",
+      "tier": "Misty-D1",
+      "opening": 2,
+      "played_plies": 306,
+      "captures": {
+        "student_takes": 1,
+        "student_lost": 3
+      },
+      "reason": "den",
+      "last_student_ply": 320,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D1-F1-H512-C10-L-seed1730-swap1",
+      "student": "F1-H512-C10-L-seed1730",
+      "tier": "Misty-D1",
+      "opening": 2,
+      "played_plies": 67,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 81,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D1-F1-H512-R10-seed1730-swap1",
+      "student": "F1-H512-R10-seed1730",
+      "tier": "Misty-D1",
+      "opening": 2,
+      "played_plies": 45,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 59,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D1-F1-H512-C10-L-seed1731-swap1",
+      "student": "F1-H512-C10-L-seed1731",
+      "tier": "Misty-D1",
+      "opening": 2,
+      "played_plies": 87,
+      "captures": {
+        "student_lost": 6,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 101,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D1-F1-H512-R10-seed1731-swap1",
+      "student": "F1-H512-R10-seed1731",
+      "tier": "Misty-D1",
+      "opening": 2,
+      "played_plies": 265,
+      "captures": {
+        "student_lost": 2
+      },
+      "reason": "den",
+      "last_student_ply": 279,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D2-F1-H512-C100-L-seed1729-swap0",
+      "student": "F1-H512-C100-L-seed1729",
+      "tier": "Misty-D2",
+      "opening": 2,
+      "played_plies": 26,
+      "captures": {
+        "student_lost": 1
+      },
+      "reason": "den",
+      "last_student_ply": 40,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D2-F1-H512-C100-L-seed1729-swap1",
+      "student": "F1-H512-C100-L-seed1729",
+      "tier": "Misty-D2",
+      "opening": 2,
+      "played_plies": 65,
+      "captures": {
+        "student_lost": 3
+      },
+      "reason": "den",
+      "last_student_ply": 79,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D2-F1-H512-C10-L-seed1729-swap0",
+      "student": "F1-H512-C10-L-seed1729",
+      "tier": "Misty-D2",
+      "opening": 2,
+      "played_plies": 30,
+      "captures": {
+        "student_lost": 2
+      },
+      "reason": "den",
+      "last_student_ply": 44,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D2-F1-H512-C10-L-seed1729-swap1",
+      "student": "F1-H512-C10-L-seed1729",
+      "tier": "Misty-D2",
+      "opening": 2,
+      "played_plies": 73,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 87,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D2-F1-H512-R10-seed1729-swap0",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-D2",
+      "opening": 2,
+      "played_plies": 36,
+      "captures": {
+        "student_lost": 2
+      },
+      "reason": "den",
+      "last_student_ply": 50,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D2-F1-H512-R10-seed1729-swap1",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-D2",
+      "opening": 2,
+      "played_plies": 269,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 283,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D2-F1-H512-C100-L-seed1730-swap0",
+      "student": "F1-H512-C100-L-seed1730",
+      "tier": "Misty-D2",
+      "opening": 2,
+      "played_plies": 76,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 90,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D2-F1-H512-C100-L-seed1730-swap1",
+      "student": "F1-H512-C100-L-seed1730",
+      "tier": "Misty-D2",
+      "opening": 2,
+      "played_plies": 243,
+      "captures": {
+        "student_takes": 2,
+        "student_lost": 6
+      },
+      "reason": "den",
+      "last_student_ply": 257,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D2-F1-H512-C10-L-seed1730-swap0",
+      "student": "F1-H512-C10-L-seed1730",
+      "tier": "Misty-D2",
+      "opening": 2,
+      "played_plies": 306,
+      "captures": {
+        "student_takes": 1,
+        "student_lost": 3
+      },
+      "reason": "den",
+      "last_student_ply": 320,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D2-F1-H512-C10-L-seed1730-swap1",
+      "student": "F1-H512-C10-L-seed1730",
+      "tier": "Misty-D2",
+      "opening": 2,
+      "played_plies": 69,
+      "captures": {
+        "student_takes": 2,
+        "student_lost": 3
+      },
+      "reason": "den",
+      "last_student_ply": 83,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D2-F1-H512-R10-seed1730-swap0",
+      "student": "F1-H512-R10-seed1730",
+      "tier": "Misty-D2",
+      "opening": 2,
+      "played_plies": 106,
+      "captures": {
+        "student_lost": 5,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 120,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D2-F1-H512-C100-L-seed1731-swap0",
+      "student": "F1-H512-C100-L-seed1731",
+      "tier": "Misty-D2",
+      "opening": 2,
+      "played_plies": 26,
+      "captures": {
+        "student_lost": 2
+      },
+      "reason": "den",
+      "last_student_ply": 40,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D2-F1-H512-C100-L-seed1731-swap1",
+      "student": "F1-H512-C100-L-seed1731",
+      "tier": "Misty-D2",
+      "opening": 2,
+      "played_plies": 91,
+      "captures": {
+        "student_lost": 6,
+        "student_takes": 4
+      },
+      "reason": "den",
+      "last_student_ply": 105,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D2-F1-H512-C10-L-seed1731-swap0",
+      "student": "F1-H512-C10-L-seed1731",
+      "tier": "Misty-D2",
+      "opening": 2,
+      "played_plies": 98,
+      "captures": {
+        "student_lost": 7,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 112,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D2-F1-H512-C10-L-seed1731-swap1",
+      "student": "F1-H512-C10-L-seed1731",
+      "tier": "Misty-D2",
+      "opening": 2,
+      "played_plies": 73,
+      "captures": {
+        "student_takes": 2,
+        "student_lost": 4
+      },
+      "reason": "den",
+      "last_student_ply": 87,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D2-F1-H512-R10-seed1731-swap1",
+      "student": "F1-H512-R10-seed1731",
+      "tier": "Misty-D2",
+      "opening": 2,
+      "played_plies": 273,
+      "captures": {
+        "student_lost": 2
+      },
+      "reason": "den",
+      "last_student_ply": 287,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D4-F1-H512-C100-L-seed1729-swap0",
+      "student": "F1-H512-C100-L-seed1729",
+      "tier": "Misty-D4",
+      "opening": 2,
+      "played_plies": 26,
+      "captures": {
+        "student_lost": 1
+      },
+      "reason": "den",
+      "last_student_ply": 40,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D4-F1-H512-C10-L-seed1729-swap0",
+      "student": "F1-H512-C10-L-seed1729",
+      "tier": "Misty-D4",
+      "opening": 2,
+      "played_plies": 30,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 44,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D4-F1-H512-C10-L-seed1729-swap1",
+      "student": "F1-H512-C10-L-seed1729",
+      "tier": "Misty-D4",
+      "opening": 2,
+      "played_plies": 65,
+      "captures": {
+        "student_lost": 3
+      },
+      "reason": "den",
+      "last_student_ply": 79,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D4-F1-H512-R10-seed1729-swap0",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-D4",
+      "opening": 2,
+      "played_plies": 36,
+      "captures": {
+        "student_lost": 2
+      },
+      "reason": "den",
+      "last_student_ply": 50,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D4-F1-H512-R10-seed1729-swap1",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-D4",
+      "opening": 2,
+      "played_plies": 99,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 113,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D4-F1-H512-C100-L-seed1730-swap0",
+      "student": "F1-H512-C100-L-seed1730",
+      "tier": "Misty-D4",
+      "opening": 2,
+      "played_plies": 58,
+      "captures": {
+        "student_takes": 1,
+        "student_lost": 2
+      },
+      "reason": "den",
+      "last_student_ply": 72,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D4-F1-H512-C100-L-seed1730-swap1",
+      "student": "F1-H512-C100-L-seed1730",
+      "tier": "Misty-D4",
+      "opening": 2,
+      "played_plies": 93,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 107,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D4-F1-H512-C10-L-seed1730-swap0",
+      "student": "F1-H512-C10-L-seed1730",
+      "tier": "Misty-D4",
+      "opening": 2,
+      "played_plies": 52,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 66,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D4-F1-H512-C10-L-seed1730-swap1",
+      "student": "F1-H512-C10-L-seed1730",
+      "tier": "Misty-D4",
+      "opening": 2,
+      "played_plies": 155,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 169,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D4-F1-H512-R10-seed1730-swap1",
+      "student": "F1-H512-R10-seed1730",
+      "tier": "Misty-D4",
+      "opening": 2,
+      "played_plies": 49,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 63,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D4-F1-H512-C100-L-seed1731-swap1",
+      "student": "F1-H512-C100-L-seed1731",
+      "tier": "Misty-D4",
+      "opening": 2,
+      "played_plies": 49,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 63,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D4-F1-H512-C10-L-seed1731-swap0",
+      "student": "F1-H512-C10-L-seed1731",
+      "tier": "Misty-D4",
+      "opening": 2,
+      "played_plies": 46,
+      "captures": {
+        "student_lost": 3
+      },
+      "reason": "den",
+      "last_student_ply": 60,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D4-F1-H512-C10-L-seed1731-swap1",
+      "student": "F1-H512-C10-L-seed1731",
+      "tier": "Misty-D4",
+      "opening": 2,
+      "played_plies": 75,
+      "captures": {
+        "student_lost": 2
+      },
+      "reason": "den",
+      "last_student_ply": 89,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D4-F1-H512-R10-seed1731-swap0",
+      "student": "F1-H512-R10-seed1731",
+      "tier": "Misty-D4",
+      "opening": 2,
+      "played_plies": 52,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 66,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-D4-F1-H512-R10-seed1731-swap1",
+      "student": "F1-H512-R10-seed1731",
+      "tier": "Misty-D4",
+      "opening": 2,
+      "played_plies": 63,
+      "captures": {
+        "student_lost": 1
+      },
+      "reason": "den",
+      "last_student_ply": 77,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-T100-F1-H512-C100-L-seed1729-swap0",
+      "student": "F1-H512-C100-L-seed1729",
+      "tier": "Misty-T100",
+      "opening": 2,
+      "played_plies": 36,
+      "captures": {
+        "student_lost": 3
+      },
+      "reason": "den",
+      "last_student_ply": 50,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-T100-F1-H512-C100-L-seed1729-swap1",
+      "student": "F1-H512-C100-L-seed1729",
+      "tier": "Misty-T100",
+      "opening": 2,
+      "played_plies": 53,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 67,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-T100-F1-H512-C10-L-seed1729-swap0",
+      "student": "F1-H512-C10-L-seed1729",
+      "tier": "Misty-T100",
+      "opening": 2,
+      "played_plies": 38,
+      "captures": {
+        "student_lost": 4
+      },
+      "reason": "den",
+      "last_student_ply": 52,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-T100-F1-H512-C10-L-seed1729-swap1",
+      "student": "F1-H512-C10-L-seed1729",
+      "tier": "Misty-T100",
+      "opening": 2,
+      "played_plies": 21,
+      "captures": {},
+      "reason": "den",
+      "last_student_ply": 35,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-T100-F1-H512-R10-seed1729-swap0",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-T100",
+      "opening": 2,
+      "played_plies": 38,
+      "captures": {
+        "student_lost": 1
+      },
+      "reason": "den",
+      "last_student_ply": 52,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-T100-F1-H512-R10-seed1729-swap1",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-T100",
+      "opening": 2,
+      "played_plies": 23,
+      "captures": {},
+      "reason": "den",
+      "last_student_ply": 37,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-T100-F1-H512-C100-L-seed1730-swap0",
+      "student": "F1-H512-C100-L-seed1730",
+      "tier": "Misty-T100",
+      "opening": 2,
+      "played_plies": 70,
+      "captures": {
+        "student_lost": 3
+      },
+      "reason": "den",
+      "last_student_ply": 84,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-T100-F1-H512-C100-L-seed1730-swap1",
+      "student": "F1-H512-C100-L-seed1730",
+      "tier": "Misty-T100",
+      "opening": 2,
+      "played_plies": 25,
+      "captures": {},
+      "reason": "den",
+      "last_student_ply": 39,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-T100-F1-H512-C10-L-seed1730-swap0",
+      "student": "F1-H512-C10-L-seed1730",
+      "tier": "Misty-T100",
+      "opening": 2,
+      "played_plies": 46,
+      "captures": {
+        "student_lost": 3
+      },
+      "reason": "den",
+      "last_student_ply": 60,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-T100-F1-H512-C10-L-seed1730-swap1",
+      "student": "F1-H512-C10-L-seed1730",
+      "tier": "Misty-T100",
+      "opening": 2,
+      "played_plies": 21,
+      "captures": {},
+      "reason": "den",
+      "last_student_ply": 35,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-T100-F1-H512-R10-seed1730-swap0",
+      "student": "F1-H512-R10-seed1730",
+      "tier": "Misty-T100",
+      "opening": 2,
+      "played_plies": 42,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 56,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-T100-F1-H512-R10-seed1730-swap1",
+      "student": "F1-H512-R10-seed1730",
+      "tier": "Misty-T100",
+      "opening": 2,
+      "played_plies": 33,
+      "captures": {},
+      "reason": "den",
+      "last_student_ply": 47,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-T100-F1-H512-C100-L-seed1731-swap0",
+      "student": "F1-H512-C100-L-seed1731",
+      "tier": "Misty-T100",
+      "opening": 2,
+      "played_plies": 42,
+      "captures": {
+        "student_lost": 4
+      },
+      "reason": "den",
+      "last_student_ply": 56,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-T100-F1-H512-C100-L-seed1731-swap1",
+      "student": "F1-H512-C100-L-seed1731",
+      "tier": "Misty-T100",
+      "opening": 2,
+      "played_plies": 293,
+      "captures": {
+        "student_lost": 5,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 307,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-T100-F1-H512-C10-L-seed1731-swap0",
+      "student": "F1-H512-C10-L-seed1731",
+      "tier": "Misty-T100",
+      "opening": 2,
+      "played_plies": 24,
+      "captures": {
+        "student_lost": 2
+      },
+      "reason": "den",
+      "last_student_ply": 38,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-T100-F1-H512-C10-L-seed1731-swap1",
+      "student": "F1-H512-C10-L-seed1731",
+      "tier": "Misty-T100",
+      "opening": 2,
+      "played_plies": 25,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 39,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-T100-F1-H512-R10-seed1731-swap0",
+      "student": "F1-H512-R10-seed1731",
+      "tier": "Misty-T100",
+      "opening": 2,
+      "played_plies": 36,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 50,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o2-Misty-T100-F1-H512-R10-seed1731-swap1",
+      "student": "F1-H512-R10-seed1731",
+      "tier": "Misty-T100",
+      "opening": 2,
+      "played_plies": 165,
+      "captures": {
+        "student_lost": 1,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 179,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D1-F1-H512-C100-L-seed1729-swap0",
+      "student": "F1-H512-C100-L-seed1729",
+      "tier": "Misty-D1",
+      "opening": 3,
+      "played_plies": 374,
+      "captures": {
+        "student_takes": 6,
+        "student_lost": 4
+      },
+      "reason": "den",
+      "last_student_ply": 388,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D1-F1-H512-C10-L-seed1729-swap1",
+      "student": "F1-H512-C10-L-seed1729",
+      "tier": "Misty-D1",
+      "opening": 3,
+      "played_plies": 45,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 59,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D1-F1-H512-R10-seed1729-swap1",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-D1",
+      "opening": 3,
+      "played_plies": 213,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 3
+      },
+      "reason": "den",
+      "last_student_ply": 227,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D1-F1-H512-C100-L-seed1730-swap1",
+      "student": "F1-H512-C100-L-seed1730",
+      "tier": "Misty-D1",
+      "opening": 3,
+      "played_plies": 63,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 77,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D1-F1-H512-R10-seed1730-swap1",
+      "student": "F1-H512-R10-seed1730",
+      "tier": "Misty-D1",
+      "opening": 3,
+      "played_plies": 43,
+      "captures": {
+        "student_lost": 1,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 57,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D1-F1-H512-C100-L-seed1731-swap1",
+      "student": "F1-H512-C100-L-seed1731",
+      "tier": "Misty-D1",
+      "opening": 3,
+      "played_plies": 77,
+      "captures": {
+        "student_lost": 5,
+        "student_takes": 3
+      },
+      "reason": "den",
+      "last_student_ply": 91,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D2-F1-H512-C100-L-seed1729-swap1",
+      "student": "F1-H512-C100-L-seed1729",
+      "tier": "Misty-D2",
+      "opening": 3,
+      "played_plies": 45,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 59,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D2-F1-H512-C10-L-seed1729-swap0",
+      "student": "F1-H512-C10-L-seed1729",
+      "tier": "Misty-D2",
+      "opening": 3,
+      "played_plies": 82,
+      "captures": {
+        "student_lost": 6,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 96,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D2-F1-H512-C10-L-seed1729-swap1",
+      "student": "F1-H512-C10-L-seed1729",
+      "tier": "Misty-D2",
+      "opening": 3,
+      "played_plies": 89,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 103,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D2-F1-H512-R10-seed1729-swap0",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-D2",
+      "opening": 3,
+      "played_plies": 68,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 82,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D2-F1-H512-R10-seed1729-swap1",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-D2",
+      "opening": 3,
+      "played_plies": 45,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 59,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D2-F1-H512-C100-L-seed1730-swap0",
+      "student": "F1-H512-C100-L-seed1730",
+      "tier": "Misty-D2",
+      "opening": 3,
+      "played_plies": 58,
+      "captures": {
+        "student_takes": 1,
+        "student_lost": 2
+      },
+      "reason": "den",
+      "last_student_ply": 72,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D2-F1-H512-C10-L-seed1730-swap1",
+      "student": "F1-H512-C10-L-seed1730",
+      "tier": "Misty-D2",
+      "opening": 3,
+      "played_plies": 55,
+      "captures": {
+        "student_lost": 6,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 69,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D2-F1-H512-R10-seed1730-swap1",
+      "student": "F1-H512-R10-seed1730",
+      "tier": "Misty-D2",
+      "opening": 3,
+      "played_plies": 43,
+      "captures": {
+        "student_lost": 1,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 57,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D2-F1-H512-C100-L-seed1731-swap1",
+      "student": "F1-H512-C100-L-seed1731",
+      "tier": "Misty-D2",
+      "opening": 3,
+      "played_plies": 57,
+      "captures": {
+        "student_lost": 1
+      },
+      "reason": "den",
+      "last_student_ply": 71,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D2-F1-H512-C10-L-seed1731-swap1",
+      "student": "F1-H512-C10-L-seed1731",
+      "tier": "Misty-D2",
+      "opening": 3,
+      "played_plies": 67,
+      "captures": {
+        "student_lost": 5,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 81,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D2-F1-H512-R10-seed1731-swap1",
+      "student": "F1-H512-R10-seed1731",
+      "tier": "Misty-D2",
+      "opening": 3,
+      "played_plies": 75,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 89,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D4-F1-H512-C100-L-seed1729-swap1",
+      "student": "F1-H512-C100-L-seed1729",
+      "tier": "Misty-D4",
+      "opening": 3,
+      "played_plies": 115,
+      "captures": {
+        "student_lost": 2
+      },
+      "reason": "den",
+      "last_student_ply": 129,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D4-F1-H512-C10-L-seed1729-swap0",
+      "student": "F1-H512-C10-L-seed1729",
+      "tier": "Misty-D4",
+      "opening": 3,
+      "played_plies": 46,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 60,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D4-F1-H512-C10-L-seed1729-swap1",
+      "student": "F1-H512-C10-L-seed1729",
+      "tier": "Misty-D4",
+      "opening": 3,
+      "played_plies": 105,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 4
+      },
+      "reason": "den",
+      "last_student_ply": 119,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D4-F1-H512-R10-seed1729-swap0",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-D4",
+      "opening": 3,
+      "played_plies": 36,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 50,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D4-F1-H512-R10-seed1729-swap1",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-D4",
+      "opening": 3,
+      "played_plies": 41,
+      "captures": {
+        "student_lost": 1,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 55,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D4-F1-H512-C100-L-seed1730-swap0",
+      "student": "F1-H512-C100-L-seed1730",
+      "tier": "Misty-D4",
+      "opening": 3,
+      "played_plies": 34,
+      "captures": {
+        "student_takes": 1,
+        "student_lost": 3
+      },
+      "reason": "den",
+      "last_student_ply": 48,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D4-F1-H512-C100-L-seed1730-swap1",
+      "student": "F1-H512-C100-L-seed1730",
+      "tier": "Misty-D4",
+      "opening": 3,
+      "played_plies": 51,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 3
+      },
+      "reason": "den",
+      "last_student_ply": 65,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D4-F1-H512-C10-L-seed1730-swap1",
+      "student": "F1-H512-C10-L-seed1730",
+      "tier": "Misty-D4",
+      "opening": 3,
+      "played_plies": 55,
+      "captures": {
+        "student_lost": 6,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 69,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D4-F1-H512-R10-seed1730-swap0",
+      "student": "F1-H512-R10-seed1730",
+      "tier": "Misty-D4",
+      "opening": 3,
+      "played_plies": 78,
+      "captures": {
+        "student_takes": 2,
+        "student_lost": 4
+      },
+      "reason": "den",
+      "last_student_ply": 92,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D4-F1-H512-R10-seed1730-swap1",
+      "student": "F1-H512-R10-seed1730",
+      "tier": "Misty-D4",
+      "opening": 3,
+      "played_plies": 47,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 61,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D4-F1-H512-C100-L-seed1731-swap0",
+      "student": "F1-H512-C100-L-seed1731",
+      "tier": "Misty-D4",
+      "opening": 3,
+      "played_plies": 274,
+      "captures": {
+        "student_lost": 3
+      },
+      "reason": "den",
+      "last_student_ply": 288,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D4-F1-H512-C100-L-seed1731-swap1",
+      "student": "F1-H512-C100-L-seed1731",
+      "tier": "Misty-D4",
+      "opening": 3,
+      "played_plies": 43,
+      "captures": {
+        "student_lost": 2
+      },
+      "reason": "den",
+      "last_student_ply": 57,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D4-F1-H512-C10-L-seed1731-swap0",
+      "student": "F1-H512-C10-L-seed1731",
+      "tier": "Misty-D4",
+      "opening": 3,
+      "played_plies": 84,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 98,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D4-F1-H512-C10-L-seed1731-swap1",
+      "student": "F1-H512-C10-L-seed1731",
+      "tier": "Misty-D4",
+      "opening": 3,
+      "played_plies": 53,
+      "captures": {
+        "student_lost": 6,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 67,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D4-F1-H512-R10-seed1731-swap0",
+      "student": "F1-H512-R10-seed1731",
+      "tier": "Misty-D4",
+      "opening": 3,
+      "played_plies": 226,
+      "captures": {
+        "student_lost": 6,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 240,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-D4-F1-H512-R10-seed1731-swap1",
+      "student": "F1-H512-R10-seed1731",
+      "tier": "Misty-D4",
+      "opening": 3,
+      "played_plies": 67,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 81,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-T100-F1-H512-C100-L-seed1729-swap0",
+      "student": "F1-H512-C100-L-seed1729",
+      "tier": "Misty-T100",
+      "opening": 3,
+      "played_plies": 122,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 136,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-T100-F1-H512-C100-L-seed1729-swap1",
+      "student": "F1-H512-C100-L-seed1729",
+      "tier": "Misty-T100",
+      "opening": 3,
+      "played_plies": 25,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 39,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-T100-F1-H512-C10-L-seed1729-swap0",
+      "student": "F1-H512-C10-L-seed1729",
+      "tier": "Misty-T100",
+      "opening": 3,
+      "played_plies": 32,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 46,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-T100-F1-H512-C10-L-seed1729-swap1",
+      "student": "F1-H512-C10-L-seed1729",
+      "tier": "Misty-T100",
+      "opening": 3,
+      "played_plies": 25,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 39,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-T100-F1-H512-R10-seed1729-swap0",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-T100",
+      "opening": 3,
+      "played_plies": 36,
+      "captures": {
+        "student_lost": 3
+      },
+      "reason": "den",
+      "last_student_ply": 50,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-T100-F1-H512-R10-seed1729-swap1",
+      "student": "F1-H512-R10-seed1729",
+      "tier": "Misty-T100",
+      "opening": 3,
+      "played_plies": 37,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 51,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-T100-F1-H512-C100-L-seed1730-swap0",
+      "student": "F1-H512-C100-L-seed1730",
+      "tier": "Misty-T100",
+      "opening": 3,
+      "played_plies": 38,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 52,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-T100-F1-H512-C100-L-seed1730-swap1",
+      "student": "F1-H512-C100-L-seed1730",
+      "tier": "Misty-T100",
+      "opening": 3,
+      "played_plies": 27,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 41,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-T100-F1-H512-C10-L-seed1730-swap0",
+      "student": "F1-H512-C10-L-seed1730",
+      "tier": "Misty-T100",
+      "opening": 3,
+      "played_plies": 46,
+      "captures": {
+        "student_lost": 5,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 60,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-T100-F1-H512-C10-L-seed1730-swap1",
+      "student": "F1-H512-C10-L-seed1730",
+      "tier": "Misty-T100",
+      "opening": 3,
+      "played_plies": 25,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 39,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-T100-F1-H512-R10-seed1730-swap0",
+      "student": "F1-H512-R10-seed1730",
+      "tier": "Misty-T100",
+      "opening": 3,
+      "played_plies": 38,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 52,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-T100-F1-H512-R10-seed1730-swap1",
+      "student": "F1-H512-R10-seed1730",
+      "tier": "Misty-T100",
+      "opening": 3,
+      "played_plies": 49,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 63,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-T100-F1-H512-C100-L-seed1731-swap0",
+      "student": "F1-H512-C100-L-seed1731",
+      "tier": "Misty-T100",
+      "opening": 3,
+      "played_plies": 46,
+      "captures": {
+        "student_lost": 3
+      },
+      "reason": "den",
+      "last_student_ply": 60,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-T100-F1-H512-C100-L-seed1731-swap1",
+      "student": "F1-H512-C100-L-seed1731",
+      "tier": "Misty-T100",
+      "opening": 3,
+      "played_plies": 27,
+      "captures": {
+        "student_lost": 2
+      },
+      "reason": "den",
+      "last_student_ply": 41,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-T100-F1-H512-C10-L-seed1731-swap0",
+      "student": "F1-H512-C10-L-seed1731",
+      "tier": "Misty-T100",
+      "opening": 3,
+      "played_plies": 30,
+      "captures": {
+        "student_lost": 2,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 44,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-T100-F1-H512-C10-L-seed1731-swap1",
+      "student": "F1-H512-C10-L-seed1731",
+      "tier": "Misty-T100",
+      "opening": 3,
+      "played_plies": 41,
+      "captures": {
+        "student_lost": 4,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 55,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-T100-F1-H512-R10-seed1731-swap0",
+      "student": "F1-H512-R10-seed1731",
+      "tier": "Misty-T100",
+      "opening": 3,
+      "played_plies": 66,
+      "captures": {
+        "student_lost": 5,
+        "student_takes": 2
+      },
+      "reason": "den",
+      "last_student_ply": 80,
+      "last_student_value": -9998.0
+    },
+    {
+      "id": "o3-Misty-T100-F1-H512-R10-seed1731-swap1",
+      "student": "F1-H512-R10-seed1731",
+      "tier": "Misty-T100",
+      "opening": 3,
+      "played_plies": 31,
+      "captures": {
+        "student_lost": 3,
+        "student_takes": 1
+      },
+      "reason": "den",
+      "last_student_ply": 45,
+      "last_student_value": -9998.0
+    }
+  ],
+  "models": [
+    {
+      "model": "F1-H512-C10-L-seed1729",
+      "seed": 1729,
+      "selected_step": 384,
+      "dev_kl": 0.5798159228101418,
+      "selected_restart_unique_rows": 4572,
+      "historical_exposure_scope": null,
+      "games": 32,
+      "wins": 5,
+      "draws": 1,
+      "losses": 26,
+      "score_fraction": 0.171875
+    },
+    {
+      "model": "F1-H512-C100-L-seed1729",
+      "seed": 1729,
+      "selected_step": 24576,
+      "dev_kl": 0.5664061377890154,
+      "selected_restart_unique_rows": 96435,
+      "historical_exposure_scope": null,
+      "games": 32,
+      "wins": 10,
+      "draws": 3,
+      "losses": 19,
+      "score_fraction": 0.359375
+    },
+    {
+      "model": "F1-H512-C10-L-seed1730",
+      "seed": 1730,
+      "selected_step": 384,
+      "dev_kl": 0.5938592280465343,
+      "selected_restart_unique_rows": 4576,
+      "historical_exposure_scope": null,
+      "games": 32,
+      "wins": 6,
+      "draws": 4,
+      "losses": 22,
+      "score_fraction": 0.25
+    },
+    {
+      "model": "F1-H512-C100-L-seed1730",
+      "seed": 1730,
+      "selected_step": 384,
+      "dev_kl": 0.583223676239648,
+      "selected_restart_unique_rows": 5962,
+      "historical_exposure_scope": null,
+      "games": 32,
+      "wins": 6,
+      "draws": 4,
+      "losses": 22,
+      "score_fraction": 0.25
+    },
+    {
+      "model": "F1-H512-C10-L-seed1731",
+      "seed": 1731,
+      "selected_step": 12288,
+      "dev_kl": 0.58883847603404,
+      "selected_restart_unique_rows": 9994,
+      "historical_exposure_scope": null,
+      "games": 32,
+      "wins": 4,
+      "draws": 7,
+      "losses": 21,
+      "score_fraction": 0.234375
+    },
+    {
+      "model": "F1-H512-C100-L-seed1731",
+      "seed": 1731,
+      "selected_step": 24576,
+      "dev_kl": 0.5596800918003723,
+      "selected_restart_unique_rows": 96496,
+      "historical_exposure_scope": null,
+      "games": 32,
+      "wins": 8,
+      "draws": 6,
+      "losses": 18,
+      "score_fraction": 0.34375
+    },
+    {
+      "model": "F1-H512-R10-seed1729",
+      "seed": 1729,
+      "selected_step": 384,
+      "dev_kl": 0.6035186314093295,
+      "selected_restart_unique_rows": null,
+      "historical_exposure_scope": "full training trajectory; selected exposure unavailable",
+      "games": 32,
+      "wins": 4,
+      "draws": 1,
+      "losses": 27,
+      "score_fraction": 0.140625
+    },
+    {
+      "model": "F1-H512-R10-seed1730",
+      "seed": 1730,
+      "selected_step": 384,
+      "dev_kl": 0.5929631679237363,
+      "selected_restart_unique_rows": null,
+      "historical_exposure_scope": "full training trajectory; selected exposure unavailable",
+      "games": 32,
+      "wins": 8,
+      "draws": 4,
+      "losses": 20,
+      "score_fraction": 0.3125
+    },
+    {
+      "model": "F1-H512-R10-seed1731",
+      "seed": 1731,
+      "selected_step": 384,
+      "dev_kl": 0.5791767225678723,
+      "selected_restart_unique_rows": null,
+      "historical_exposure_scope": "full training trajectory; selected exposure unavailable",
+      "games": 32,
+      "wins": 9,
+      "draws": 5,
+      "losses": 18,
+      "score_fraction": 0.359375
+    }
+  ],
+  "played_moves": 31416,
+  "nodes": 350736760,
+  "match_seconds": 1668.9761890840018,
+  "probe_seconds": 4.062134790990967,
+  "verification_seconds": 21.26389033300802,
+  "artifact_bytes_before_analysis": 94578764,
+  "teacher_calls": 0,
+  "training_steps": 0,
+  "new_confirmation_labels_read": false
+}

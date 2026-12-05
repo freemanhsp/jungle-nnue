@@ -1,0 +1,824 @@
+{
+  "record_date": "2026-12-05",
+  "source_tactical_sha256": "d2ba20ffb68cb26cb7b9f76acd879374bef3c17a23dc3e331d31894d18ec9cfe",
+  "completed_games": 36,
+  "games": [
+    {
+      "id": "P-H128-R10-seed1729-opening0-swap0",
+      "condition": "P-H128-R10",
+      "seed": 1729,
+      "opening_index": 0,
+      "swap": 0,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "final_ply": 50,
+      "student_pieces_remaining": 6,
+      "teacher_pieces_remaining": 8,
+      "student_rank_sum_remaining": 29,
+      "teacher_rank_sum_remaining": 36,
+      "captures": {
+        "teacher_captures": 2
+      },
+      "repeated_board_side_occurrences": 0,
+      "max_board_side_occurrences": 1,
+      "last_student_decision_ply": 48,
+      "last_student_search_value": -9998.0
+    },
+    {
+      "id": "P-H128-R10-seed1729-opening0-swap1",
+      "condition": "P-H128-R10",
+      "seed": 1729,
+      "opening_index": 0,
+      "swap": 1,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "final_ply": 35,
+      "student_pieces_remaining": 7,
+      "teacher_pieces_remaining": 8,
+      "student_rank_sum_remaining": 31,
+      "teacher_rank_sum_remaining": 36,
+      "captures": {
+        "teacher_captures": 1
+      },
+      "repeated_board_side_occurrences": 0,
+      "max_board_side_occurrences": 1,
+      "last_student_decision_ply": 33,
+      "last_student_search_value": -9998.0
+    },
+    {
+      "id": "F1-H512-R10-seed1729-opening0-swap0",
+      "condition": "F1-H512-R10",
+      "seed": 1729,
+      "opening_index": 0,
+      "swap": 0,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "final_ply": 200,
+      "student_pieces_remaining": 8,
+      "teacher_pieces_remaining": 8,
+      "student_rank_sum_remaining": 36,
+      "teacher_rank_sum_remaining": 36,
+      "captures": {},
+      "repeated_board_side_occurrences": 161,
+      "max_board_side_occurrences": 42,
+      "last_student_decision_ply": 198,
+      "last_student_search_value": 0.0
+    },
+    {
+      "id": "F1-H512-R10-seed1729-opening0-swap1",
+      "condition": "F1-H512-R10",
+      "seed": 1729,
+      "opening_index": 0,
+      "swap": 1,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "final_ply": 59,
+      "student_pieces_remaining": 5,
+      "teacher_pieces_remaining": 8,
+      "student_rank_sum_remaining": 21,
+      "teacher_rank_sum_remaining": 36,
+      "captures": {
+        "teacher_captures": 3
+      },
+      "repeated_board_side_occurrences": 0,
+      "max_board_side_occurrences": 1,
+      "last_student_decision_ply": 57,
+      "last_student_search_value": -9998.0
+    },
+    {
+      "id": "P-H128-R10-seed1730-opening0-swap0",
+      "condition": "P-H128-R10",
+      "seed": 1730,
+      "opening_index": 0,
+      "swap": 0,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "final_ply": 44,
+      "student_pieces_remaining": 7,
+      "teacher_pieces_remaining": 7,
+      "student_rank_sum_remaining": 30,
+      "teacher_rank_sum_remaining": 28,
+      "captures": {
+        "teacher_captures": 1,
+        "student_captures": 1
+      },
+      "repeated_board_side_occurrences": 0,
+      "max_board_side_occurrences": 1,
+      "last_student_decision_ply": 42,
+      "last_student_search_value": -9998.0
+    },
+    {
+      "id": "P-H128-R10-seed1730-opening0-swap1",
+      "condition": "P-H128-R10",
+      "seed": 1730,
+      "opening_index": 0,
+      "swap": 1,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "final_ply": 35,
+      "student_pieces_remaining": 6,
+      "teacher_pieces_remaining": 8,
+      "student_rank_sum_remaining": 28,
+      "teacher_rank_sum_remaining": 36,
+      "captures": {
+        "teacher_captures": 2
+      },
+      "repeated_board_side_occurrences": 0,
+      "max_board_side_occurrences": 1,
+      "last_student_decision_ply": 33,
+      "last_student_search_value": -9998.0
+    },
+    {
+      "id": "F1-H512-R10-seed1730-opening0-swap0",
+      "condition": "F1-H512-R10",
+      "seed": 1730,
+      "opening_index": 0,
+      "swap": 0,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "final_ply": 194,
+      "student_pieces_remaining": 7,
+      "teacher_pieces_remaining": 8,
+      "student_rank_sum_remaining": 30,
+      "teacher_rank_sum_remaining": 36,
+      "captures": {
+        "teacher_captures": 1
+      },
+      "repeated_board_side_occurrences": 135,
+      "max_board_side_occurrences": 26,
+      "last_student_decision_ply": 192,
+      "last_student_search_value": -9998.0
+    },
+    {
+      "id": "F1-H512-R10-seed1730-opening0-swap1",
+      "condition": "F1-H512-R10",
+      "seed": 1730,
+      "opening_index": 0,
+      "swap": 1,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "final_ply": 41,
+      "student_pieces_remaining": 5,
+      "teacher_pieces_remaining": 8,
+      "student_rank_sum_remaining": 22,
+      "teacher_rank_sum_remaining": 36,
+      "captures": {
+        "teacher_captures": 3
+      },
+      "repeated_board_side_occurrences": 0,
+      "max_board_side_occurrences": 1,
+      "last_student_decision_ply": 39,
+      "last_student_search_value": -9998.0
+    },
+    {
+      "id": "P-H128-R10-seed1731-opening0-swap0",
+      "condition": "P-H128-R10",
+      "seed": 1731,
+      "opening_index": 0,
+      "swap": 0,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "final_ply": 40,
+      "student_pieces_remaining": 5,
+      "teacher_pieces_remaining": 7,
+      "student_rank_sum_remaining": 24,
+      "teacher_rank_sum_remaining": 28,
+      "captures": {
+        "teacher_captures": 3,
+        "student_captures": 1
+      },
+      "repeated_board_side_occurrences": 0,
+      "max_board_side_occurrences": 1,
+      "last_student_decision_ply": 38,
+      "last_student_search_value": -9998.0
+    },
+    {
+      "id": "P-H128-R10-seed1731-opening0-swap1",
+      "condition": "P-H128-R10",
+      "seed": 1731,
+      "opening_index": 0,
+      "swap": 1,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "final_ply": 37,
+      "student_pieces_remaining": 5,
+      "teacher_pieces_remaining": 8,
+      "student_rank_sum_remaining": 21,
+      "teacher_rank_sum_remaining": 36,
+      "captures": {
+        "teacher_captures": 3
+      },
+      "repeated_board_side_occurrences": 0,
+      "max_board_side_occurrences": 1,
+      "last_student_decision_ply": 35,
+      "last_student_search_value": -9998.0
+    },
+    {
+      "id": "F1-H512-R10-seed1731-opening0-swap0",
+      "condition": "F1-H512-R10",
+      "seed": 1731,
+      "opening_index": 0,
+      "swap": 0,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "final_ply": 48,
+      "student_pieces_remaining": 6,
+      "teacher_pieces_remaining": 8,
+      "student_rank_sum_remaining": 26,
+      "teacher_rank_sum_remaining": 36,
+      "captures": {
+        "teacher_captures": 2
+      },
+      "repeated_board_side_occurrences": 0,
+      "max_board_side_occurrences": 1,
+      "last_student_decision_ply": 46,
+      "last_student_search_value": -9998.0
+    },
+    {
+      "id": "F1-H512-R10-seed1731-opening0-swap1",
+      "condition": "F1-H512-R10",
+      "seed": 1731,
+      "opening_index": 0,
+      "swap": 1,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "final_ply": 141,
+      "student_pieces_remaining": 5,
+      "teacher_pieces_remaining": 8,
+      "student_rank_sum_remaining": 20,
+      "teacher_rank_sum_remaining": 36,
+      "captures": {
+        "teacher_captures": 3
+      },
+      "repeated_board_side_occurrences": 85,
+      "max_board_side_occurrences": 23,
+      "last_student_decision_ply": 139,
+      "last_student_search_value": -9998.0
+    },
+    {
+      "id": "P-H128-R10-seed1729-opening1-swap0",
+      "condition": "P-H128-R10",
+      "seed": 1729,
+      "opening_index": 1,
+      "swap": 0,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "final_ply": 216,
+      "student_pieces_remaining": 5,
+      "teacher_pieces_remaining": 8,
+      "student_rank_sum_remaining": 26,
+      "teacher_rank_sum_remaining": 36,
+      "captures": {
+        "teacher_captures": 3
+      },
+      "repeated_board_side_occurrences": 158,
+      "max_board_side_occurrences": 41,
+      "last_student_decision_ply": 214,
+      "last_student_search_value": -9998.0
+    },
+    {
+      "id": "P-H128-R10-seed1729-opening1-swap1",
+      "condition": "P-H128-R10",
+      "seed": 1729,
+      "opening_index": 1,
+      "swap": 1,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "final_ply": 200,
+      "student_pieces_remaining": 8,
+      "teacher_pieces_remaining": 8,
+      "student_rank_sum_remaining": 36,
+      "teacher_rank_sum_remaining": 36,
+      "captures": {},
+      "repeated_board_side_occurrences": 162,
+      "max_board_side_occurrences": 42,
+      "last_student_decision_ply": 199,
+      "last_student_search_value": -0.0
+    },
+    {
+      "id": "F1-H512-R10-seed1729-opening1-swap0",
+      "condition": "F1-H512-R10",
+      "seed": 1729,
+      "opening_index": 1,
+      "swap": 0,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "final_ply": 200,
+      "student_pieces_remaining": 8,
+      "teacher_pieces_remaining": 8,
+      "student_rank_sum_remaining": 36,
+      "teacher_rank_sum_remaining": 36,
+      "captures": {},
+      "repeated_board_side_occurrences": 165,
+      "max_board_side_occurrences": 31,
+      "last_student_decision_ply": 198,
+      "last_student_search_value": 0.0
+    },
+    {
+      "id": "F1-H512-R10-seed1729-opening1-swap1",
+      "condition": "F1-H512-R10",
+      "seed": 1729,
+      "opening_index": 1,
+      "swap": 1,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "final_ply": 31,
+      "student_pieces_remaining": 8,
+      "teacher_pieces_remaining": 7,
+      "student_rank_sum_remaining": 36,
+      "teacher_rank_sum_remaining": 28,
+      "captures": {
+        "student_captures": 1
+      },
+      "repeated_board_side_occurrences": 0,
+      "max_board_side_occurrences": 1,
+      "last_student_decision_ply": 29,
+      "last_student_search_value": -9998.0
+    },
+    {
+      "id": "P-H128-R10-seed1730-opening1-swap0",
+      "condition": "P-H128-R10",
+      "seed": 1730,
+      "opening_index": 1,
+      "swap": 0,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "final_ply": 216,
+      "student_pieces_remaining": 6,
+      "teacher_pieces_remaining": 8,
+      "student_rank_sum_remaining": 32,
+      "teacher_rank_sum_remaining": 36,
+      "captures": {
+        "teacher_captures": 2
+      },
+      "repeated_board_side_occurrences": 154,
+      "max_board_side_occurrences": 19,
+      "last_student_decision_ply": 214,
+      "last_student_search_value": -9998.0
+    },
+    {
+      "id": "P-H128-R10-seed1730-opening1-swap1",
+      "condition": "P-H128-R10",
+      "seed": 1730,
+      "opening_index": 1,
+      "swap": 1,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "final_ply": 200,
+      "student_pieces_remaining": 8,
+      "teacher_pieces_remaining": 8,
+      "student_rank_sum_remaining": 36,
+      "teacher_rank_sum_remaining": 36,
+      "captures": {},
+      "repeated_board_side_occurrences": 156,
+      "max_board_side_occurrences": 40,
+      "last_student_decision_ply": 199,
+      "last_student_search_value": -0.0
+    },
+    {
+      "id": "F1-H512-R10-seed1730-opening1-swap0",
+      "condition": "F1-H512-R10",
+      "seed": 1730,
+      "opening_index": 1,
+      "swap": 0,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "final_ply": 200,
+      "student_pieces_remaining": 8,
+      "teacher_pieces_remaining": 8,
+      "student_rank_sum_remaining": 36,
+      "teacher_rank_sum_remaining": 36,
+      "captures": {},
+      "repeated_board_side_occurrences": 130,
+      "max_board_side_occurrences": 19,
+      "last_student_decision_ply": 198,
+      "last_student_search_value": 0.0
+    },
+    {
+      "id": "F1-H512-R10-seed1730-opening1-swap1",
+      "condition": "F1-H512-R10",
+      "seed": 1730,
+      "opening_index": 1,
+      "swap": 1,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "final_ply": 215,
+      "student_pieces_remaining": 7,
+      "teacher_pieces_remaining": 7,
+      "student_rank_sum_remaining": 28,
+      "teacher_rank_sum_remaining": 35,
+      "captures": {
+        "teacher_captures": 1,
+        "student_captures": 1
+      },
+      "repeated_board_side_occurrences": 160,
+      "max_board_side_occurrences": 41,
+      "last_student_decision_ply": 213,
+      "last_student_search_value": -9998.0
+    },
+    {
+      "id": "P-H128-R10-seed1731-opening1-swap0",
+      "condition": "P-H128-R10",
+      "seed": 1731,
+      "opening_index": 1,
+      "swap": 0,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "final_ply": 44,
+      "student_pieces_remaining": 6,
+      "teacher_pieces_remaining": 7,
+      "student_rank_sum_remaining": 22,
+      "teacher_rank_sum_remaining": 35,
+      "captures": {
+        "teacher_captures": 2,
+        "student_captures": 1
+      },
+      "repeated_board_side_occurrences": 0,
+      "max_board_side_occurrences": 1,
+      "last_student_decision_ply": 42,
+      "last_student_search_value": -9998.0
+    },
+    {
+      "id": "P-H128-R10-seed1731-opening1-swap1",
+      "condition": "P-H128-R10",
+      "seed": 1731,
+      "opening_index": 1,
+      "swap": 1,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "final_ply": 51,
+      "student_pieces_remaining": 6,
+      "teacher_pieces_remaining": 7,
+      "student_rank_sum_remaining": 26,
+      "teacher_rank_sum_remaining": 35,
+      "captures": {
+        "teacher_captures": 2,
+        "student_captures": 1
+      },
+      "repeated_board_side_occurrences": 0,
+      "max_board_side_occurrences": 1,
+      "last_student_decision_ply": 49,
+      "last_student_search_value": -9998.0
+    },
+    {
+      "id": "F1-H512-R10-seed1731-opening1-swap0",
+      "condition": "F1-H512-R10",
+      "seed": 1731,
+      "opening_index": 1,
+      "swap": 0,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "final_ply": 236,
+      "student_pieces_remaining": 4,
+      "teacher_pieces_remaining": 8,
+      "student_rank_sum_remaining": 20,
+      "teacher_rank_sum_remaining": 36,
+      "captures": {
+        "teacher_captures": 4
+      },
+      "repeated_board_side_occurrences": 156,
+      "max_board_side_occurrences": 31,
+      "last_student_decision_ply": 234,
+      "last_student_search_value": -9998.0
+    },
+    {
+      "id": "F1-H512-R10-seed1731-opening1-swap1",
+      "condition": "F1-H512-R10",
+      "seed": 1731,
+      "opening_index": 1,
+      "swap": 1,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "final_ply": 197,
+      "student_pieces_remaining": 5,
+      "teacher_pieces_remaining": 7,
+      "student_rank_sum_remaining": 20,
+      "teacher_rank_sum_remaining": 35,
+      "captures": {
+        "teacher_captures": 3,
+        "student_captures": 1
+      },
+      "repeated_board_side_occurrences": 134,
+      "max_board_side_occurrences": 35,
+      "last_student_decision_ply": 195,
+      "last_student_search_value": -9998.0
+    },
+    {
+      "id": "P-H128-R10-seed1729-opening2-swap0",
+      "condition": "P-H128-R10",
+      "seed": 1729,
+      "opening_index": 2,
+      "swap": 0,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "final_ply": 84,
+      "student_pieces_remaining": 5,
+      "teacher_pieces_remaining": 6,
+      "student_rank_sum_remaining": 16,
+      "teacher_rank_sum_remaining": 31,
+      "captures": {
+        "student_captures": 2,
+        "teacher_captures": 3
+      },
+      "repeated_board_side_occurrences": 0,
+      "max_board_side_occurrences": 1,
+      "last_student_decision_ply": 82,
+      "last_student_search_value": -9998.0
+    },
+    {
+      "id": "P-H128-R10-seed1729-opening2-swap1",
+      "condition": "P-H128-R10",
+      "seed": 1729,
+      "opening_index": 2,
+      "swap": 1,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "final_ply": 200,
+      "student_pieces_remaining": 8,
+      "teacher_pieces_remaining": 8,
+      "student_rank_sum_remaining": 36,
+      "teacher_rank_sum_remaining": 36,
+      "captures": {},
+      "repeated_board_side_occurrences": 156,
+      "max_board_side_occurrences": 40,
+      "last_student_decision_ply": 199,
+      "last_student_search_value": -0.0
+    },
+    {
+      "id": "F1-H512-R10-seed1729-opening2-swap0",
+      "condition": "F1-H512-R10",
+      "seed": 1729,
+      "opening_index": 2,
+      "swap": 0,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "final_ply": 54,
+      "student_pieces_remaining": 4,
+      "teacher_pieces_remaining": 8,
+      "student_rank_sum_remaining": 15,
+      "teacher_rank_sum_remaining": 36,
+      "captures": {
+        "teacher_captures": 4
+      },
+      "repeated_board_side_occurrences": 0,
+      "max_board_side_occurrences": 1,
+      "last_student_decision_ply": 52,
+      "last_student_search_value": -9998.0
+    },
+    {
+      "id": "F1-H512-R10-seed1729-opening2-swap1",
+      "condition": "F1-H512-R10",
+      "seed": 1729,
+      "opening_index": 2,
+      "swap": 1,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "final_ply": 200,
+      "student_pieces_remaining": 8,
+      "teacher_pieces_remaining": 8,
+      "student_rank_sum_remaining": 36,
+      "teacher_rank_sum_remaining": 36,
+      "captures": {},
+      "repeated_board_side_occurrences": 146,
+      "max_board_side_occurrences": 22,
+      "last_student_decision_ply": 199,
+      "last_student_search_value": -0.0
+    },
+    {
+      "id": "P-H128-R10-seed1730-opening2-swap0",
+      "condition": "P-H128-R10",
+      "seed": 1730,
+      "opening_index": 2,
+      "swap": 0,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "final_ply": 218,
+      "student_pieces_remaining": 5,
+      "teacher_pieces_remaining": 7,
+      "student_rank_sum_remaining": 25,
+      "teacher_rank_sum_remaining": 30,
+      "captures": {
+        "teacher_captures": 3,
+        "student_captures": 1
+      },
+      "repeated_board_side_occurrences": 141,
+      "max_board_side_occurrences": 37,
+      "last_student_decision_ply": 216,
+      "last_student_search_value": -9998.0
+    },
+    {
+      "id": "P-H128-R10-seed1730-opening2-swap1",
+      "condition": "P-H128-R10",
+      "seed": 1730,
+      "opening_index": 2,
+      "swap": 1,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "final_ply": 200,
+      "student_pieces_remaining": 8,
+      "teacher_pieces_remaining": 8,
+      "student_rank_sum_remaining": 36,
+      "teacher_rank_sum_remaining": 36,
+      "captures": {},
+      "repeated_board_side_occurrences": 162,
+      "max_board_side_occurrences": 42,
+      "last_student_decision_ply": 199,
+      "last_student_search_value": -0.0
+    },
+    {
+      "id": "F1-H512-R10-seed1730-opening2-swap0",
+      "condition": "F1-H512-R10",
+      "seed": 1730,
+      "opening_index": 2,
+      "swap": 0,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "final_ply": 54,
+      "student_pieces_remaining": 5,
+      "teacher_pieces_remaining": 8,
+      "student_rank_sum_remaining": 29,
+      "teacher_rank_sum_remaining": 36,
+      "captures": {
+        "teacher_captures": 3
+      },
+      "repeated_board_side_occurrences": 0,
+      "max_board_side_occurrences": 1,
+      "last_student_decision_ply": 52,
+      "last_student_search_value": -9998.0
+    },
+    {
+      "id": "F1-H512-R10-seed1730-opening2-swap1",
+      "condition": "F1-H512-R10",
+      "seed": 1730,
+      "opening_index": 2,
+      "swap": 1,
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "final_ply": 293,
+      "student_pieces_remaining": 4,
+      "teacher_pieces_remaining": 7,
+      "student_rank_sum_remaining": 22,
+      "teacher_rank_sum_remaining": 31,
+      "captures": {
+        "student_captures": 1,
+        "teacher_captures": 4
+      },
+      "repeated_board_side_occurrences": 187,
+      "max_board_side_occurrences": 36,
+      "last_student_decision_ply": 291,
+      "last_student_search_value": -9998.0
+    },
+    {
+      "id": "P-H128-R10-seed1731-opening2-swap0",
+      "condition": "P-H128-R10",
+      "seed": 1731,
+      "opening_index": 2,
+      "swap": 0,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "final_ply": 228,
+      "student_pieces_remaining": 5,
+      "teacher_pieces_remaining": 8,
+      "student_rank_sum_remaining": 25,
+      "teacher_rank_sum_remaining": 36,
+      "captures": {
+        "teacher_captures": 3
+      },
+      "repeated_board_side_occurrences": 162,
+      "max_board_side_occurrences": 42,
+      "last_student_decision_ply": 226,
+      "last_student_search_value": -9998.0
+    },
+    {
+      "id": "P-H128-R10-seed1731-opening2-swap1",
+      "condition": "P-H128-R10",
+      "seed": 1731,
+      "opening_index": 2,
+      "swap": 1,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "final_ply": 200,
+      "student_pieces_remaining": 8,
+      "teacher_pieces_remaining": 8,
+      "student_rank_sum_remaining": 36,
+      "teacher_rank_sum_remaining": 36,
+      "captures": {},
+      "repeated_board_side_occurrences": 162,
+      "max_board_side_occurrences": 42,
+      "last_student_decision_ply": 199,
+      "last_student_search_value": -0.0
+    },
+    {
+      "id": "F1-H512-R10-seed1731-opening2-swap0",
+      "condition": "F1-H512-R10",
+      "seed": 1731,
+      "opening_index": 2,
+      "swap": 0,
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "final_ply": 66,
+      "student_pieces_remaining": 4,
+      "teacher_pieces_remaining": 8,
+      "student_rank_sum_remaining": 12,
+      "teacher_rank_sum_remaining": 36,
+      "captures": {
+        "teacher_captures": 4
+      },
+      "repeated_board_side_occurrences": 0,
+      "max_board_side_occurrences": 1,
+      "last_student_decision_ply": 64,
+      "last_student_search_value": -9998.0
+    },
+    {
+      "id": "F1-H512-R10-seed1731-opening2-swap1",
+      "condition": "F1-H512-R10",
+      "seed": 1731,
+      "opening_index": 2,
+      "swap": 1,
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "final_ply": 200,
+      "student_pieces_remaining": 8,
+      "teacher_pieces_remaining": 8,
+      "student_rank_sum_remaining": 36,
+      "teacher_rank_sum_remaining": 36,
+      "captures": {},
+      "repeated_board_side_occurrences": 140,
+      "max_board_side_occurrences": 36,
+      "last_student_decision_ply": 199,
+      "last_student_search_value": -0.0
+    }
+  ]
+}

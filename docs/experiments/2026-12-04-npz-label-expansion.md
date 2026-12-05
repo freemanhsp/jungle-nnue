@@ -5,6 +5,14 @@
 
 用户要求加大标注量。本轮累计目标为 **10,000 个有效非终局局面**：复用首批 2,000 条完整标签，新增目标 8,000 条。数量是本轮目标，完成量以运行证据为准。
 
+## 完成状态
+
+2026-12-04 19:18（Asia/Shanghai）检查：pipeline-03已complete，10,000条标签全部完成并由后台核验、导出；done=10,000，pending／running／failed=0。实际复用旧2,000条、新增8,000条，控制器记录耗时21,518.23秒，约5小时58分，处于原8小时教师预算内。下方启动与运行中描述保留检查前的历史截点。
+
+结果文件为 [train-labeled.jsonl](../../artifacts/runs/npz-recovery/v1/pipeline-03/train-labeled.jsonl)，共10,000行／50,260,742字节，约50.26MB，SHA-256为715d1a5c268ac488d5509c9a123b08e06acbb859ffeb67d534ca4444166c28f4。全批verify_labels记录passed=true；[完成证据](2026-12-04-npz-label-expansion-completion.json)保存原result身份、最终队列和导出信息。
+
+本轮记录8,070次物理教师调用，包含重复尝试，不等于8,070条新增标签。此次状态检查只读标签库和已保存结果，核对文件存在与大小，没有重跑10,000条核验、教师或训练。大文件仍在Git忽略的artifacts，新的正式训练manifest、分布组合与独立评价尚未冻结。
+
 ## 固定条件与预算
 
 批次计划见 [npz-label-expansion-v1.json](../../configs/data/npz-label-expansion-v1.json)。沿用已验收的 `08058ce` 干净隔离工作树、同一全包封存注册表、原教师权重和 root/64 WLD；采样仍为直接棋盘哈希前缀、每关联分量上限 256。扩大同一前缀时，首批 2,000 条应全部包含并复用缓存，不重新打分。

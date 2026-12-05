@@ -1,0 +1,56 @@
+{
+  "schema": "jungle-labeled-transfer-import-v1",
+  "record_date": "2026-12-05",
+  "inputs": {
+    "exports_zip": {
+      "path": "artifacts/data/exports.zip",
+      "sha256": "90ec9f713b96044a03f4a4ee6b82aeb021045d6b948eb96b02f9c18d0d10a0c1",
+      "bytes": 55292437
+    },
+    "tasks": {
+      "path": "artifacts/transfers/label-requests/2026-12-04-100k-v1/tasks.jsonl",
+      "sha256": "9bf73f39cfc5dd6a36047783edbadcc1bdc87adef6fc3a65bb93c60e93b29443",
+      "bytes": 271766615
+    },
+    "source_manifest": {
+      "path": "artifacts/transfers/label-requests/2026-12-04-100k-v1/manifest.json",
+      "sha256": "eac9376d3b4240fc480dfde493742008e21d20bd9f1d964d963c639a8c3a4321",
+      "bytes": 2356
+    },
+    "mac_teacher_spec": {
+      "path": "artifacts/data/npz-recovery/v1/teacher-spec.json",
+      "sha256": "bc2f76a07a83c9d9176c5f912cb1a4bfb3a7f552fbc99bea83dcc090a8bab0f3",
+      "bytes": 828
+    },
+    "natural": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/dataset/labels/prepared/O.jsonl",
+      "sha256": "10ad7b6d34945f11b6c3147dfb7461f9b972fa45c5f04bcbd34f1044a6ae7e30",
+      "bytes": 9036059,
+      "rows": 6134
+    },
+    "dev": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/dataset/labels/prepared/dev.jsonl",
+      "sha256": "d3d802a09f7f313a93be304b2c45cebf1d93c33ceea9a1328b1c4a98ff7b7301",
+      "bytes": 1086856,
+      "rows": 730
+    },
+    "r10000": {
+      "path": "artifacts/runs/npz-recovery/v1/pipeline-03/train-labeled.jsonl",
+      "sha256": "715d1a5c268ac488d5509c9a123b08e06acbb859ffeb67d534ca4444166c28f4",
+      "bytes": 50260742,
+      "rows": 10000
+    },
+    "source_prepare_plan": {
+      "path": "artifacts/transfers/label-requests/2026-12-04-100k-v1/prepare-plan.json",
+      "sha256": "585fc413d7fc28be725ad3ada4daeea2e76308ed69f35f3ca35526111d201d6b",
+      "bytes": 1424
+    }
+  },
+  "seal_sha256": "0c1987382c959034592d3cb40ba04b4a48444069ba8f83309c2e1542ab769253",
+  "protection_sha256": "f9859b0d0d0c815240905a9e4359c3f9273ae01ef2556ac09f4c7c4db05f069c",
+  "expected_rows": 100000,
+  "subset_rows": 10000,
+  "subset_salt": "cuda-scale-2026-12-05-v1",
+  "output": "artifacts/data/labeled-transfer/v1",
+  "remote_plan_sha256": "9214981cf50b3a9873c1421ab204966d15e78201d1da52971bdc41e5f6618d97"
+}

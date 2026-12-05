@@ -1,0 +1,285 @@
+{
+  "schema": "jungle-large-data-match-saved-verification-v1",
+  "record_date": "2026-12-05",
+  "passed": true,
+  "complete": true,
+  "comparisons": 320,
+  "counts": {
+    "turns": 60058,
+    "pv_moves": 119828,
+    "terminal_proofs": 214,
+    "physical_games": 288,
+    "reused_comparisons": 32
+  },
+  "charged_nodes": 7457395,
+  "maximum_portable_score_error": 8.326672684688674e-16,
+  "result_sha256": "dc3ed990be21dd4c7ae6463d5253dbec43e8ea150767bb5434d2468bdbed556b",
+  "protocol_sha256": "55bdf0e4ce0c2990658244ed441660d442aeb35cf8a5756a5b692b3676cc2a44",
+  "verifier_sha256": "cd4c1b7fc2d41ce2b5c8896197f22cd2723892c9937e74d41be4a77de3fdbe6f",
+  "files_hashed": 449,
+  "independent_replay_and_pv_audits": "all physical games audited during run; saved receipts rebound here",
+  "summary": {
+    "F1-H64-C100-S / F1-H64-C10-S": {
+      "games": 16,
+      "wins": 3,
+      "draws": 11,
+      "losses": 2,
+      "score_fraction": 0.53125,
+      "mean_played_plies": 207.6875,
+      "terminal_reasons": {
+        "no_capture": 10,
+        "den": 5,
+        "max_plies": 1
+      }
+    },
+    "F1-H64-C100-S / F1-H64-R10": {
+      "games": 16,
+      "wins": 3,
+      "draws": 8,
+      "losses": 5,
+      "score_fraction": 0.4375,
+      "mean_played_plies": 187.75,
+      "terminal_reasons": {
+        "no_capture": 6,
+        "max_plies": 2,
+        "den": 8
+      }
+    },
+    "F1-H64-C100-L / F1-H64-C10-L": {
+      "games": 16,
+      "wins": 3,
+      "draws": 11,
+      "losses": 2,
+      "score_fraction": 0.53125,
+      "mean_played_plies": 207.6875,
+      "terminal_reasons": {
+        "no_capture": 10,
+        "den": 5,
+        "max_plies": 1
+      }
+    },
+    "F1-H64-C100-L / handcrafted": {
+      "games": 16,
+      "wins": 2,
+      "draws": 12,
+      "losses": 2,
+      "score_fraction": 0.5,
+      "mean_played_plies": 285.75,
+      "terminal_reasons": {
+        "no_capture": 8,
+        "den": 3,
+        "max_plies": 4,
+        "no_moves": 1
+      }
+    },
+    "F1-H64-R10 / handcrafted": {
+      "games": 16,
+      "wins": 2,
+      "draws": 12,
+      "losses": 2,
+      "score_fraction": 0.5,
+      "mean_played_plies": 251.9375,
+      "terminal_reasons": {
+        "max_plies": 5,
+        "den": 4,
+        "no_capture": 7
+      }
+    },
+    "F1-H512-C100-S / F1-H512-C10-S": {
+      "games": 16,
+      "wins": 1,
+      "draws": 14,
+      "losses": 1,
+      "score_fraction": 0.5,
+      "mean_played_plies": 264.875,
+      "terminal_reasons": {
+        "den": 2,
+        "max_plies": 2,
+        "no_capture": 12
+      }
+    },
+    "F1-H512-C100-S / F1-H512-R10": {
+      "games": 16,
+      "wins": 1,
+      "draws": 10,
+      "losses": 5,
+      "score_fraction": 0.375,
+      "mean_played_plies": 218.5,
+      "terminal_reasons": {
+        "den": 6,
+        "max_plies": 4,
+        "no_capture": 6
+      }
+    },
+    "F1-H512-C100-L / F1-H512-C10-L": {
+      "games": 16,
+      "wins": 8,
+      "draws": 8,
+      "losses": 0,
+      "score_fraction": 0.75,
+      "mean_played_plies": 182.5,
+      "terminal_reasons": {
+        "no_capture": 6,
+        "max_plies": 2,
+        "den": 8
+      }
+    },
+    "F1-H512-C100-L / handcrafted": {
+      "games": 16,
+      "wins": 7,
+      "draws": 8,
+      "losses": 1,
+      "score_fraction": 0.6875,
+      "mean_played_plies": 194.3125,
+      "terminal_reasons": {
+        "no_capture": 7,
+        "den": 8,
+        "max_plies": 1
+      }
+    },
+    "F1-H512-R10 / handcrafted": {
+      "games": 16,
+      "wins": 2,
+      "draws": 10,
+      "losses": 4,
+      "score_fraction": 0.4375,
+      "mean_played_plies": 198.5,
+      "terminal_reasons": {
+        "no_capture": 8,
+        "den": 6,
+        "max_plies": 2
+      }
+    },
+    "P-H128-C100-S / P-H128-C10-S": {
+      "games": 16,
+      "wins": 6,
+      "draws": 7,
+      "losses": 3,
+      "score_fraction": 0.59375,
+      "mean_played_plies": 181.0625,
+      "terminal_reasons": {
+        "max_plies": 3,
+        "den": 9,
+        "no_capture": 4
+      }
+    },
+    "P-H128-C100-S / P-H128-R10": {
+      "games": 16,
+      "wins": 3,
+      "draws": 9,
+      "losses": 4,
+      "score_fraction": 0.46875,
+      "mean_played_plies": 210.6875,
+      "terminal_reasons": {
+        "den": 7,
+        "no_capture": 8,
+        "max_plies": 1
+      }
+    },
+    "P-H128-C100-L / P-H128-C10-L": {
+      "games": 16,
+      "wins": 6,
+      "draws": 7,
+      "losses": 3,
+      "score_fraction": 0.59375,
+      "mean_played_plies": 181.0625,
+      "terminal_reasons": {
+        "max_plies": 3,
+        "den": 9,
+        "no_capture": 4
+      }
+    },
+    "P-H128-C100-L / handcrafted": {
+      "games": 16,
+      "wins": 6,
+      "draws": 9,
+      "losses": 1,
+      "score_fraction": 0.65625,
+      "mean_played_plies": 209.375,
+      "terminal_reasons": {
+        "den": 7,
+        "no_capture": 9
+      }
+    },
+    "P-H128-R10 / handcrafted": {
+      "games": 16,
+      "wins": 3,
+      "draws": 11,
+      "losses": 2,
+      "score_fraction": 0.53125,
+      "mean_played_plies": 219.6875,
+      "terminal_reasons": {
+        "no_capture": 9,
+        "den": 5,
+        "max_plies": 2
+      }
+    },
+    "PT-H128-C100-S / PT-H128-C10-S": {
+      "games": 16,
+      "wins": 3,
+      "draws": 12,
+      "losses": 1,
+      "score_fraction": 0.5625,
+      "mean_played_plies": 191.0,
+      "terminal_reasons": {
+        "max_plies": 1,
+        "no_capture": 11,
+        "den": 4
+      }
+    },
+    "PT-H128-C100-S / PT-H128-R10": {
+      "games": 16,
+      "wins": 1,
+      "draws": 13,
+      "losses": 2,
+      "score_fraction": 0.46875,
+      "mean_played_plies": 174.1875,
+      "terminal_reasons": {
+        "no_capture": 13,
+        "den": 3
+      }
+    },
+    "PT-H128-C100-L / PT-H128-C10-L": {
+      "games": 16,
+      "wins": 6,
+      "draws": 8,
+      "losses": 2,
+      "score_fraction": 0.625,
+      "mean_played_plies": 163.1875,
+      "terminal_reasons": {
+        "den": 8,
+        "no_capture": 7,
+        "max_plies": 1
+      }
+    },
+    "PT-H128-C100-L / handcrafted": {
+      "games": 16,
+      "wins": 5,
+      "draws": 8,
+      "losses": 3,
+      "score_fraction": 0.5625,
+      "mean_played_plies": 191.25,
+      "terminal_reasons": {
+        "den": 8,
+        "no_capture": 8
+      }
+    },
+    "PT-H128-R10 / handcrafted": {
+      "games": 16,
+      "wins": 2,
+      "draws": 11,
+      "losses": 3,
+      "score_fraction": 0.46875,
+      "mean_played_plies": 221.375,
+      "terminal_reasons": {
+        "no_capture": 8,
+        "den": 5,
+        "max_plies": 3
+      }
+    }
+  },
+  "elapsed_seconds": 2.112199374998454,
+  "new_teacher_calls": 0,
+  "new_inference_calls": 0,
+  "confirmation_opened": false
+}

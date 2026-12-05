@@ -1,0 +1,664 @@
+{
+  "schema": "jungle-brainking-sample-inspection-v1",
+  "date": "2026-12-05",
+  "inspected_utc": "2026-12-05T00:52:17.897878+00:00",
+  "collector_sha256": "a3f9cca0b8b1619e1eaa4b3a9716702acfc7e1659286cea0918d8619253e294c",
+  "snapshot": {
+    "path": "artifacts/runs/brainking-inspection/2026-12-05/candidate_games.snapshot.jsonl",
+    "sha256": "74f495b6e5f57efa9e61d46b2ab83d0b66baa6de66327bbe7e8346277289c36f",
+    "games": 4178,
+    "plies": 224043,
+    "minimum": 1,
+    "median": 48.0,
+    "maximum": 703,
+    "stored_hints": {
+      "den_entry": 2236,
+      "resignation": 836,
+      "timeout": 892,
+      "unknown": 214
+    },
+    "at_most_10": {
+      "resignation": 101,
+      "timeout": 396,
+      "unknown": 1
+    },
+    "at_most_20": {
+      "timeout": 551,
+      "resignation": 183,
+      "den_entry": 56,
+      "unknown": 5
+    },
+    "over_400": 3
+  },
+  "later_database_snapshot": {
+    "games": {
+      "done": 4315,
+      "failed": 307,
+      "pending": 769
+    },
+    "failure_reasons": {
+      "Missing ID or notation; possibly private game or incomplete page": 120,
+      "No recognizable coordinate moves": 185,
+      "Not an identified standard Jungle (7x9) record": 2
+    },
+    "collector_lock_present": true
+  },
+  "sample_protocol": "Five shortest, two longest, four seeded random, shortest den entry, shortest unknown, six seeded unknown, and one separately observed all-pieces-lost record (3737894); deduplicate by ID. Metadata inventory uses one frozen export; raw HTML only for selected samples.",
+  "sample_count": 20,
+  "samples": [
+    {
+      "source_game_id": "489887",
+      "source_url": "https://brainking.com/en/ArchivedGame?g=489887",
+      "raw_path": "raw/games/489887_c0e4601f2cbe.html",
+      "raw_sha256": "c0e4601f2cbe3fe8a3b45f8edc531008726d4ccaf5791985f7d361211ec11ce8",
+      "plies": 1,
+      "source_termination_hint": "resignation",
+      "raw_bytes": 24721,
+      "source_end_statements": [
+        "britbabe resigned the game.",
+        "BrainBeast is the winner."
+      ],
+      "sample_source_end_reason": "resignation",
+      "candidate_has_winner_field": false,
+      "source_geometry_trial": {
+        "replayed_plies": 1,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed",
+        "source_final_board_matches": true
+      },
+      "current_target_trial": {
+        "replayed_plies": 1,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed"
+      }
+    },
+    {
+      "source_game_id": "615270",
+      "source_url": "https://brainking.com/en/ArchivedGame?g=615270",
+      "raw_path": "raw/games/615270_39381ff90f39.html",
+      "raw_sha256": "39381ff90f3973414fc6943d26c5dedeb2fe86ee0673d415b6533fa6aa689cd3",
+      "plies": 1,
+      "source_termination_hint": "timeout",
+      "raw_bytes": 24912,
+      "source_end_statements": [
+        "sevendisturbed timed out.",
+        "Fencer is the winner."
+      ],
+      "sample_source_end_reason": "timeout",
+      "candidate_has_winner_field": false,
+      "source_geometry_trial": {
+        "replayed_plies": 1,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed",
+        "source_final_board_matches": true
+      },
+      "current_target_trial": {
+        "replayed_plies": 1,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed"
+      }
+    },
+    {
+      "source_game_id": "947518",
+      "source_url": "https://brainking.com/en/ArchivedGame?g=947518",
+      "raw_path": "raw/games/947518_eea8ee7f385d.html",
+      "raw_sha256": "eea8ee7f385d4c512e9d9706f7ffdbe13a080dfdbce7f8663f9645c44cee4cce",
+      "plies": 1,
+      "source_termination_hint": "timeout",
+      "raw_bytes": 25512,
+      "source_end_statements": [
+        "ughaibu timed out.",
+        "temo is the winner."
+      ],
+      "sample_source_end_reason": "timeout",
+      "candidate_has_winner_field": false,
+      "source_geometry_trial": {
+        "replayed_plies": 1,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed",
+        "source_final_board_matches": true
+      },
+      "current_target_trial": {
+        "replayed_plies": 1,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed"
+      }
+    },
+    {
+      "source_game_id": "1176900",
+      "source_url": "https://brainking.com/en/ArchivedGame?g=1176900",
+      "raw_path": "raw/games/1176900_a60df998eca4.html",
+      "raw_sha256": "a60df998eca4d389a1e6a9485447f4435d65cb1af5ac6e3a3e700c50c556c333",
+      "plies": 1,
+      "source_termination_hint": "timeout",
+      "raw_bytes": 24915,
+      "source_end_statements": [
+        "Jasondre timed out.",
+        "Kiwiyeti is the winner."
+      ],
+      "sample_source_end_reason": "timeout",
+      "candidate_has_winner_field": false,
+      "source_geometry_trial": {
+        "replayed_plies": 1,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed",
+        "source_final_board_matches": true
+      },
+      "current_target_trial": {
+        "replayed_plies": 1,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed"
+      }
+    },
+    {
+      "source_game_id": "1200631",
+      "source_url": "https://brainking.com/en/ArchivedGame?g=1200631",
+      "raw_path": "raw/games/1200631_47a33dea066a.html",
+      "raw_sha256": "47a33dea066a5fc7ea1dac770a32a4123d26962a31a80f569c56cf987c93606e",
+      "plies": 1,
+      "source_termination_hint": "timeout",
+      "raw_bytes": 24943,
+      "source_end_statements": [
+        "Jasondre timed out.",
+        "Baked Alaskan is the winner."
+      ],
+      "sample_source_end_reason": "timeout",
+      "candidate_has_winner_field": false,
+      "source_geometry_trial": {
+        "replayed_plies": 1,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed",
+        "source_final_board_matches": true
+      },
+      "current_target_trial": {
+        "replayed_plies": 1,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed"
+      }
+    },
+    {
+      "source_game_id": "5157844",
+      "source_url": "https://brainking.com/en/ArchivedGame?g=5157844",
+      "raw_path": "raw/games/5157844_bc44ab1088d4.html",
+      "raw_sha256": "bc44ab1088d45c26732124eb2292da574eca4520cf8d7bf468590e2de7b67b45",
+      "plies": 524,
+      "source_termination_hint": null,
+      "raw_bytes": 77333,
+      "source_end_statements": [
+        "Players agreed to a draw.",
+        "Draw."
+      ],
+      "sample_source_end_reason": "agreed_draw",
+      "candidate_has_winner_field": false,
+      "source_geometry_trial": {
+        "replayed_plies": 524,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed",
+        "source_final_board_matches": true
+      },
+      "current_target_trial": {
+        "replayed_plies": 400,
+        "failure": {
+          "source_ply": 401,
+          "source_move": "d2c2",
+          "error": "illegal move or finished game"
+        },
+        "outcome": {
+          "winner": 0,
+          "reason": "max_plies"
+        },
+        "independent_replay": "passed"
+      }
+    },
+    {
+      "source_game_id": "5138806",
+      "source_url": "https://brainking.com/en/ArchivedGame?g=5138806",
+      "raw_path": "raw/games/5138806_3d19e8ddaeda.html",
+      "raw_sha256": "3d19e8ddaeda9d19ac4476f86193282648a3913271384d4296a333ba8b420be6",
+      "plies": 703,
+      "source_termination_hint": "resignation",
+      "raw_bytes": 95684,
+      "source_end_statements": [
+        "ouna resigned the game.",
+        "Justaminute is the winner."
+      ],
+      "sample_source_end_reason": "resignation",
+      "candidate_has_winner_field": false,
+      "source_geometry_trial": {
+        "replayed_plies": 703,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed",
+        "source_final_board_matches": true
+      },
+      "current_target_trial": {
+        "replayed_plies": 200,
+        "failure": {
+          "source_ply": 201,
+          "source_move": "e5e6",
+          "error": "illegal move or finished game"
+        },
+        "outcome": {
+          "winner": 0,
+          "reason": "no_capture"
+        },
+        "independent_replay": "passed"
+      }
+    },
+    {
+      "source_game_id": "482599",
+      "source_url": "https://brainking.com/en/ArchivedGame?g=482599",
+      "raw_path": "raw/games/482599_fc35890ff40d.html",
+      "raw_sha256": "fc35890ff40d982c396fc3d9c2184aad0060fe104ab153ffda67e99e37791d96",
+      "plies": 47,
+      "source_termination_hint": "den_entry",
+      "raw_bytes": 30146,
+      "source_end_statements": [
+        "Gruhni entered opponents lair.",
+        "Gruhni is the winner."
+      ],
+      "sample_source_end_reason": "den_entry",
+      "candidate_has_winner_field": false,
+      "source_geometry_trial": {
+        "replayed_plies": 47,
+        "failure": null,
+        "outcome": {
+          "winner": 1,
+          "reason": "den"
+        },
+        "independent_replay": "passed",
+        "source_final_board_matches": true
+      },
+      "current_target_trial": {
+        "replayed_plies": 47,
+        "failure": null,
+        "outcome": {
+          "winner": 1,
+          "reason": "den"
+        },
+        "independent_replay": "passed"
+      }
+    },
+    {
+      "source_game_id": "4584827",
+      "source_url": "https://brainking.com/en/ArchivedGame?g=4584827",
+      "raw_path": "raw/games/4584827_fd1f41893a5a.html",
+      "raw_sha256": "fd1f41893a5aa3d920315a6c5756de7418a9b22b2df1be84def9d2b4404d988a",
+      "plies": 4,
+      "source_termination_hint": "resignation",
+      "raw_bytes": 25945,
+      "source_end_statements": [
+        "minna resigned the game.",
+        "eefke is the winner."
+      ],
+      "sample_source_end_reason": "resignation",
+      "candidate_has_winner_field": false,
+      "source_geometry_trial": {
+        "replayed_plies": 4,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed",
+        "source_final_board_matches": true
+      },
+      "current_target_trial": {
+        "replayed_plies": 4,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed"
+      }
+    },
+    {
+      "source_game_id": "487590",
+      "source_url": "https://brainking.com/en/ArchivedGame?g=487590",
+      "raw_path": "raw/games/487590_0700c85d6df8.html",
+      "raw_sha256": "0700c85d6df8daf573a3ceb937c61f359eb1ce158fdf2584dd4b3ca00c9b3e52",
+      "plies": 61,
+      "source_termination_hint": "den_entry",
+      "raw_bytes": 31689,
+      "source_end_statements": [
+        "drgnrdr entered opponents lair.",
+        "drgnrdr is the winner."
+      ],
+      "sample_source_end_reason": "den_entry",
+      "candidate_has_winner_field": false,
+      "source_geometry_trial": {
+        "replayed_plies": 61,
+        "failure": null,
+        "outcome": {
+          "winner": 1,
+          "reason": "den"
+        },
+        "independent_replay": "passed",
+        "source_final_board_matches": true
+      },
+      "current_target_trial": {
+        "replayed_plies": 61,
+        "failure": null,
+        "outcome": {
+          "winner": 1,
+          "reason": "den"
+        },
+        "independent_replay": "passed"
+      }
+    },
+    {
+      "source_game_id": "485603",
+      "source_url": "https://brainking.com/en/ArchivedGame?g=485603",
+      "raw_path": "raw/games/485603_cdd9c652f7d3.html",
+      "raw_sha256": "cdd9c652f7d37aeb8aec9cb5b1e5347b6634fb325b57cdf0e4a0462fd56fa7b9",
+      "plies": 24,
+      "source_termination_hint": "den_entry",
+      "raw_bytes": 27546,
+      "source_end_statements": [
+        "drgnrdr entered opponents lair.",
+        "drgnrdr is the winner."
+      ],
+      "sample_source_end_reason": "den_entry",
+      "candidate_has_winner_field": false,
+      "source_geometry_trial": {
+        "replayed_plies": 24,
+        "failure": null,
+        "outcome": {
+          "winner": -1,
+          "reason": "den"
+        },
+        "independent_replay": "passed",
+        "source_final_board_matches": true
+      },
+      "current_target_trial": {
+        "replayed_plies": 24,
+        "failure": null,
+        "outcome": {
+          "winner": -1,
+          "reason": "den"
+        },
+        "independent_replay": "passed"
+      }
+    },
+    {
+      "source_game_id": "517086",
+      "source_url": "https://brainking.com/en/ArchivedGame?g=517086",
+      "raw_path": "raw/games/517086_76096f562219.html",
+      "raw_sha256": "76096f562219364a2093cabee041896075279532ca47fbc22e02a36b852ce6d1",
+      "plies": 17,
+      "source_termination_hint": "den_entry",
+      "raw_bytes": 27822,
+      "source_end_statements": [
+        "BrainBeast entered opponents lair.",
+        "BrainBeast is the winner."
+      ],
+      "sample_source_end_reason": "den_entry",
+      "candidate_has_winner_field": false,
+      "source_geometry_trial": {
+        "replayed_plies": 17,
+        "failure": null,
+        "outcome": {
+          "winner": 1,
+          "reason": "den"
+        },
+        "independent_replay": "passed",
+        "source_final_board_matches": true
+      },
+      "current_target_trial": {
+        "replayed_plies": 17,
+        "failure": null,
+        "outcome": {
+          "winner": 1,
+          "reason": "den"
+        },
+        "independent_replay": "passed"
+      }
+    },
+    {
+      "source_game_id": "1650009",
+      "source_url": "https://brainking.com/en/ArchivedGame?g=1650009",
+      "raw_path": "raw/games/1650009_1314994b2bf2.html",
+      "raw_sha256": "1314994b2bf253964cf23e098af1eda53e4c62b2b60f32219fb887ca202c369f",
+      "plies": 3,
+      "source_termination_hint": null,
+      "raw_bytes": 25878,
+      "source_end_statements": [
+        "Players agreed to a draw.",
+        "Draw."
+      ],
+      "sample_source_end_reason": "agreed_draw",
+      "candidate_has_winner_field": false,
+      "source_geometry_trial": {
+        "replayed_plies": 3,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed",
+        "source_final_board_matches": true
+      },
+      "current_target_trial": {
+        "replayed_plies": 3,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed"
+      }
+    },
+    {
+      "source_game_id": "868449",
+      "source_url": "https://brainking.com/en/ArchivedGame?g=868449",
+      "raw_path": "raw/games/868449_54c4ad4356c5.html",
+      "raw_sha256": "54c4ad4356c5c4a127786c74c253a9291d6d0f41c9cd32f039df4be2d5a614c4",
+      "plies": 19,
+      "source_termination_hint": null,
+      "raw_bytes": 26588,
+      "source_end_statements": [
+        "Players agreed to a draw.",
+        "Draw."
+      ],
+      "sample_source_end_reason": "agreed_draw",
+      "candidate_has_winner_field": false,
+      "source_geometry_trial": {
+        "replayed_plies": 19,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed",
+        "source_final_board_matches": true
+      },
+      "current_target_trial": {
+        "replayed_plies": 19,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed"
+      }
+    },
+    {
+      "source_game_id": "494533",
+      "source_url": "https://brainking.com/en/ArchivedGame?g=494533",
+      "raw_path": "raw/games/494533_60afec45bb0b.html",
+      "raw_sha256": "60afec45bb0b8ce800bc6b0193f2f749650572a345099c96f8c47b44bbb8db3e",
+      "plies": 124,
+      "source_termination_hint": null,
+      "raw_bytes": 37319,
+      "source_end_statements": [
+        "The game was finished as a draw.",
+        "Draw."
+      ],
+      "sample_source_end_reason": "draw_unspecified",
+      "candidate_has_winner_field": false,
+      "source_geometry_trial": {
+        "replayed_plies": 124,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed",
+        "source_final_board_matches": true
+      },
+      "current_target_trial": {
+        "replayed_plies": 124,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed"
+      }
+    },
+    {
+      "source_game_id": "4879451",
+      "source_url": "https://brainking.com/en/ArchivedGame?g=4879451",
+      "raw_path": "raw/games/4879451_f515ae5c1148.html",
+      "raw_sha256": "f515ae5c11489a470e6d166b50d504e06303a94bbfde0d37b59cf66b91cda6f1",
+      "plies": 72,
+      "source_termination_hint": null,
+      "raw_bytes": 31894,
+      "source_end_statements": [
+        "Players agreed to a draw.",
+        "Draw."
+      ],
+      "sample_source_end_reason": "agreed_draw",
+      "candidate_has_winner_field": false,
+      "source_geometry_trial": {
+        "replayed_plies": 72,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed",
+        "source_final_board_matches": true
+      },
+      "current_target_trial": {
+        "replayed_plies": 72,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed"
+      }
+    },
+    {
+      "source_game_id": "496440",
+      "source_url": "https://brainking.com/en/ArchivedGame?g=496440",
+      "raw_path": "raw/games/496440_77f79923cfa8.html",
+      "raw_sha256": "77f79923cfa8f0cfe793802749d51b4be4965c91512b212a9a30683070bb5336",
+      "plies": 103,
+      "source_termination_hint": null,
+      "raw_bytes": 35675,
+      "source_end_statements": [
+        "Players agreed to a draw.",
+        "Draw."
+      ],
+      "sample_source_end_reason": "agreed_draw",
+      "candidate_has_winner_field": false,
+      "source_geometry_trial": {
+        "replayed_plies": 103,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed",
+        "source_final_board_matches": true
+      },
+      "current_target_trial": {
+        "replayed_plies": 103,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed"
+      }
+    },
+    {
+      "source_game_id": "868452",
+      "source_url": "https://brainking.com/en/ArchivedGame?g=868452",
+      "raw_path": "raw/games/868452_b8bd6ec479db.html",
+      "raw_sha256": "b8bd6ec479db72eb1c766ab0e980e2559cdb09441ebf183380d014e0f86633e7",
+      "plies": 24,
+      "source_termination_hint": null,
+      "raw_bytes": 26996,
+      "source_end_statements": [
+        "Players agreed to a draw.",
+        "Draw."
+      ],
+      "sample_source_end_reason": "agreed_draw",
+      "candidate_has_winner_field": false,
+      "source_geometry_trial": {
+        "replayed_plies": 24,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed",
+        "source_final_board_matches": true
+      },
+      "current_target_trial": {
+        "replayed_plies": 24,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed"
+      }
+    },
+    {
+      "source_game_id": "868448",
+      "source_url": "https://brainking.com/en/ArchivedGame?g=868448",
+      "raw_path": "raw/games/868448_bce2f0c76458.html",
+      "raw_sha256": "bce2f0c76458de9e175be187206950d8b24ac328d35f0411d014410003d896e0",
+      "plies": 20,
+      "source_termination_hint": null,
+      "raw_bytes": 26632,
+      "source_end_statements": [
+        "Players agreed to a draw.",
+        "Draw."
+      ],
+      "sample_source_end_reason": "agreed_draw",
+      "candidate_has_winner_field": false,
+      "source_geometry_trial": {
+        "replayed_plies": 20,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed",
+        "source_final_board_matches": true
+      },
+      "current_target_trial": {
+        "replayed_plies": 20,
+        "failure": null,
+        "outcome": null,
+        "independent_replay": "passed"
+      }
+    },
+    {
+      "source_game_id": "3737894",
+      "source_url": "https://brainking.com/en/ArchivedGame?g=3737894",
+      "raw_path": "raw/games/3737894_6ac073586e28.html",
+      "raw_sha256": "6ac073586e28b9284c72f2c3b8bed54741b72ecba512e9e5126dd4de5a5389ce",
+      "plies": 61,
+      "source_termination_hint": null,
+      "raw_bytes": 32203,
+      "source_end_statements": [
+        "eefke lost all pieces.",
+        "fischbrain is the winner."
+      ],
+      "sample_source_end_reason": "all_pieces_lost",
+      "candidate_has_winner_field": false,
+      "source_geometry_trial": {
+        "replayed_plies": 61,
+        "failure": null,
+        "outcome": {
+          "winner": 1,
+          "reason": "no_moves"
+        },
+        "independent_replay": "passed",
+        "source_final_board_matches": true
+      },
+      "current_target_trial": {
+        "replayed_plies": 61,
+        "failure": null,
+        "outcome": {
+          "winner": 1,
+          "reason": "no_moves"
+        },
+        "independent_replay": "passed"
+      }
+    }
+  ],
+  "trial_coordinate": "square=(9-source_rank)*7+source_file; source white maps to target +1. Display file order independently read from HTML.",
+  "limitations": [
+    "Sample evidence does not establish all BrainKing rules or all-game legality.",
+    "Rules(0,0) is only a geometric replay diagnostic, not the production teacher rules.",
+    "No source result reused as a training label; roles remain unassigned.",
+    "Collector was not stopped, restarted or modified; its live outputs were not edited."
+  ],
+  "teacher_calls": 0,
+  "training_runs": 0,
+  "network_requests": 0
+}

@@ -1,0 +1,120 @@
+{
+  "schema": "jungle-restart-training-v1",
+  "record_date": "2026-12-04",
+  "inputs": {
+    "natural": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/dataset/labels/prepared/O.jsonl",
+      "sha256": "10ad7b6d34945f11b6c3147dfb7461f9b972fa45c5f04bcbd34f1044a6ae7e30",
+      "bytes": 9036059,
+      "rows": 6134
+    },
+    "dev": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/dataset/labels/prepared/dev.jsonl",
+      "sha256": "d3d802a09f7f313a93be304b2c45cebf1d93c33ceea9a1328b1c4a98ff7b7301",
+      "bytes": 1086856,
+      "rows": 730
+    },
+    "r2000": {
+      "path": "artifacts/runs/npz-recovery/v1/pipeline-02/train-labeled.jsonl",
+      "sha256": "a2fa5ffa49a17bbf2350d6971c76f715f25efc18e877208a2ce5a115df329f74",
+      "bytes": 10052915,
+      "rows": 2000
+    },
+    "r10000": {
+      "path": "artifacts/runs/npz-recovery/v1/pipeline-03/train-labeled.jsonl",
+      "sha256": "715d1a5c268ac488d5509c9a123b08e06acbb859ffeb67d534ca4444166c28f4",
+      "bytes": 50260742,
+      "rows": 10000
+    },
+    "decisions": {
+      "path": "artifacts/runs/search-leaf-transfer/v1/dataset/labels/prepared/decisions.json",
+      "sha256": "cf600a38ee795d819a958e90a1011b50b828f2068f530021cd67b4b918692867",
+      "bytes": 49999
+    },
+    "teacher_spec": {
+      "path": "artifacts/data/npz-recovery/v1/teacher-spec.json",
+      "sha256": "bc2f76a07a83c9d9176c5f912cb1a4bfb3a7f552fbc99bea83dcc090a8bab0f3",
+      "bytes": 828
+    },
+    "teacher_build": {
+      "path": "artifacts/runs/teacher-v2/v1/build.json",
+      "sha256": "35e882466db887322cf2ae49b287d1ac72345ffa3a7df16ebc28d39f5d1c2946",
+      "bytes": 8211
+    },
+    "old_labels_protocol": {
+      "path": "configs/experiments/search-leaf-labels-v1.json",
+      "sha256": "d0c36e2b8cda34ba1db9280d0dbc20b6bded36b4b155c3bdf690da541c5160fa",
+      "bytes": 1642
+    },
+    "completion": {
+      "path": "docs/experiments/2026-12-04-npz-label-expansion-completion.json",
+      "sha256": "eae35fc9bb03c7ff0ca155c31af8dc4008a1b6395361a65ec3acf9fe3babebf5",
+      "bytes": 1464
+    }
+  },
+  "seal_sha256": "0c1987382c959034592d3cb40ba04b4a48444069ba8f83309c2e1542ab769253",
+  "protection_sha256": "f9859b0d0d0c815240905a9e4359c3f9273ae01ef2556ac09f4c7c4db05f069c",
+  "conditions": {
+    "N": null,
+    "R2": "r2000",
+    "R10": "r10000"
+  },
+  "seeds": [
+    1729,
+    1730,
+    1731
+  ],
+  "checkpoints": [
+    0,
+    96,
+    192,
+    384,
+    768,
+    1152,
+    1536,
+    2304,
+    3072,
+    4608,
+    6144
+  ],
+  "output": "artifacts/runs/f1-restart/v1/training",
+  "limits": {
+    "seconds": 1200,
+    "artifact_bytes": 300000000
+  },
+  "evaluation": "common old dev for selection; no new or old confirmation labels opened",
+  "matches": {
+    "seed": 73140500,
+    "count": 8,
+    "plies": 16,
+    "model_seed": 1729,
+    "pairs": [
+      [
+        "N",
+        "handcrafted"
+      ],
+      [
+        "R2",
+        "handcrafted"
+      ],
+      [
+        "R10",
+        "handcrafted"
+      ],
+      [
+        "R2",
+        "N"
+      ],
+      [
+        "R10",
+        "N"
+      ]
+    ],
+    "max_depth": 2,
+    "max_nodes": 250000,
+    "time_limit": 10,
+    "seconds": 2400,
+    "nodes": 20000000,
+    "artifact_bytes": 300000000
+  }
+}

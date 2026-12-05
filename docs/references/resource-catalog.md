@@ -1,6 +1,10 @@
 # 全部本地资源描述表
 
-更新日期：2026-12-03。范围：内层主仓库已归档的资料、artifacts中的补充数据，以及当前外层 references/ 实际存在的源码、数据、发布包和下载记录。正文按资源编目，同一份资料的 ZIP、解压目录、内层副本和提取文本不重复算作独立研究成果。
+更新日期：2026-12-05。范围：内层主仓库已归档的资料、artifacts中的补充数据，以及当前外层 references/ 实际存在的源码、数据、发布包和下载记录。正文按资源编目，同一份资料的 ZIP、解压目录、内层副本和提取文本不重复算作独立研究成果。
+
+2026-12-05新增[2025年6月皮卡鱼PSQT选读](2026-12-05-pikafish-2025-06-psqt.md)：官方标签Pikafish-2025-06-23／2b6cf79，8个源码与许可文件99,886字节，确认独立PSQT16桶／2048维前层及评分相加。独立目录reference-sources/pikafish-2025-06-23，不替换S01，不计入下方七份完整源码快照，不参与常规同步；[来源清单](../../reference-sources/pikafish-2025-06-23/.reference-provenance.json)保存Git对象及SHA-256。只作历史核对，没有运行或训练。
+
+2026-12-05新增[Misty本机运行审查](2026-12-05-misty-native-review.md)：S05已从原源码离线构建、两普通状态协议及合法着检查通过；E03仍是不可在Mac直接执行的Linux原资产。完整规则兼容和棋力对照未完成。
 
 2026-12-03新增[补充数据取得表](2026-12-03-supplementary-data.md)：OpenML44,819二子记录、Mistboard58章节/6,944记谱半步和20个教学测试局面。原文65份/1,977,122字节保存在Git忽略的artifacts/data/jungle-extra-data/，来源/MD5/SHA256已核对；重放及标准标签适配未完成。通过下载脚本可跨设备恢复，不能把原始数量视为有效标准训练规模。
 
@@ -44,7 +48,7 @@
 | S02 nnue-pytorch，33f19756ec2d | [README](../../reference-sources/nnue-pytorch/README.md)、[模型](../../reference-sources/nnue-pytorch/model/nnue.py) | 稀疏训练、标签映射、损失、导出；主参考 | 已核对 score/outcome 混合目标、关系特征和验证设置；根 GPL v3 | 加载器面向国际象棋；斗兽棋接口需要适配；完整生产流程仍缺 nettest |
 | S03 scikie/doushouqi-engine，272378eb0b19 | [README](../../reference-sources/doushouqi-engine/README.md)、[特征](../../reference-sources/doushouqi-engine/src/nnue_features.py) | 查看小型 NNUE 流程和已有问题；对照参考 | 静态检查发现训练/推理特征、标签视角、划分和激活不一致；README 声称 MIT，未见完整许可 | 规则也与附件冲突，教师受本机权重影响；当前不作为可信训练器或规则基准 |
 | S04 KataGomo AnimalChess2025，f7743af9e29b | [README](../../reference-sources/katago-animalchess/README.md)、[输入](../../reference-sources/katago-animalchess/cpp/neuralnet/nninputs.cpp)、[目标](../../reference-sources/katago-animalchess/cpp/dataio/trainingwrite.cpp) | 现成数据适配、规则变体、CNN/MCTS 标签解释；当前重点 | 已核对V201及来源语义；scoring0/DRAW/NONE规则/输入差分通过，0018原生OpenCL加载和完整状态分析通过；MIT，内置组件有独立许可 | 完整附件历史仍不可恢复；根认输输出尚未支持，Windows/WSL本机桥与批量监督未验证；不是NNUE实现 |
-| S05 MistyJungle，3b2babb54391 | [README](../../reference-sources/misty-jungle/README.md)、[评估/搜索](../../reference-sources/misty-jungle/jungle_rust/src/engine.rs)、[CLI](../../reference-sources/misty-jungle/jungle-engine/src/main.rs) | 手工教师、带分数搜索接口、小残局参考；当前重点 | 已读 eval_hand/可选 eval_net、节点与深度接口、残局功能；根 MIT | 规则、计步和完整循环历史不同；须固定 no-net/no-tablebase 等配置并运行核验 |
+| S05 MistyJungle，3b2babb54391 | [README](../../reference-sources/misty-jungle/README.md)、[评估/搜索](../../reference-sources/misty-jungle/jungle_rust/src/engine.rs)、[CLI](../../reference-sources/misty-jungle/jungle-engine/src/main.rs) | 完整手工搜索对手／公式基线候选 | 根MIT；Mac离线源码构建及两普通状态协议／合法着检查通过，CLI固定无net／tablebase | 原生路径重复、400总步和时钟优先级差异尚未适配；未完整验规／比赛，不等于发行构建复刻 |
 | S06 gaieepo/doushouqi，3dee20adcd0a | [README](../../reference-sources/doushouqi-alphazero/README.md)、[Position](../../reference-sources/doushouqi-alphazero/cpp/core/position.h) | Bagheera 派生 C++ 状态、do/undo、Python 桥接；次级参考 | 已初读状态与 AlphaZero 接口；未找到根许可证 | 不等于已取得 Bagheera 原版；代码复用许可、规则和运行仍未确认 |
 | S07 netcan/AnimalChess，3db39ceb4fae | [README](../../reference-sources/netcan-animalchess/README.md)、[棋盘](../../reference-sources/netcan-animalchess/core/src/board.rs) | Rust 规则/搜索与 policy-value 接口比较；次级参考 | 已初读结构；根 MIT | nightly/旧依赖、规则、数据和训练配方未验证；不作为当前实现基础 |
 

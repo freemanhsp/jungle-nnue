@@ -1,0 +1,12 @@
+{
+  "record_date": "2026-12-05",
+  "probe_sha256": "0df33a7e246d6a6feaaf668d22303411fbaee3cfb8a3efbdb3ee4fa1d3fde66a",
+  "reported_reused_rows": 60,
+  "correct_reused_rows": 51,
+  "source_progress": {
+    "path": "artifacts/runs/den-extension/v1/probe-progress.json",
+    "sha256": "e7c5d76972986e756c2f5022edb0b686289f2e99f15285e2ba69911a858a64f9"
+  },
+  "reason": "rows aliased the source list, so len(partial[rows]) was computed after appending nine new rows. Original saved evidence remains unchanged.",
+  "new_search_or_inference": 0
+}

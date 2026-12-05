@@ -1,10 +1,15 @@
 # 基于 NNUE 的斗兽棋局面评估方法研究与实现
 
-更新日期：2026-12-04。
+更新日期：2026-12-05。
 
-[10万条CUDA正式标注](docs/experiments/2026-12-04-cuda-label-transfer-100k.md)已在冻结worktree后台运行；首256条评分/独立核验通过，约2.22条/秒，整包粗估13小时。逐条持久化、分批导出和中断续跑已接入，完成量以控制器与标签库为准。
+[10万条CUDA正式标注](docs/experiments/2026-12-04-cuda-label-transfer-100k.md)已全部完成、独立核验并导出，failed=0；累计标注工作约11.52小时，约2.411条/秒。逐条持久化、分批导出和中断续跑已验收，[完成证据](docs/experiments/2026-12-05-cuda-label-transfer-100k-complete.json)保留实际结果。
 
 新增[WSL/CUDA教师开发入口](docs/specs/cuda-teacher-dev.md)：64条同权重root64/FP32样本真实评分与续跑核验通过；教师计算25.50秒，对同样本Mac165.28秒约快6.48倍，实际评分/审查/写库约2.32条/秒。见[速度与差异记录](docs/experiments/2026-12-04-wsl-cuda-label-dev.md)。
+
+
+已完成[教师实战与关键失误复盘](docs/experiments/dandelion-matches/results.md)：原48盘计划在预算内完成36盘，另1盘中断；P／宽F1各0胜5和13负，全部保存记录核验。已定位4盘可避短期入穴着，以及预想失子后仍乐观的叶子；[36盘速查](docs/experiments/dandelion-matches/games.md)可配合本地棋盘阅读。
+
+2026-12-04已完成[容量与关系模型新标签对照](docs/experiments/capacity-restart/results.md)：F1-H64／H512、P／PT共24轨迹（18新训练、6复用）及160盘共同搜索全部核验。R10开发KL分别0.564892／0.591886／0.509240／0.674033；P对手工8胜5和3负、对自身N为4胜10和2负；宽F1对小F1为4胜10和2负，PT对P为0胜11和5负。结果只是旧dev与八个新开局、单模型种子的有限证据，无新独立概率确认或人类水平认证。建议冻结P与宽F1候选、小F1成本基线，先验证更多新开局和训练种子，再决定泛化／特征干预；本轮已收束。
 
 新增[12.63GB原包回收接入审查](docs/experiments/2026-12-03-npz-recovery-integration-assessment.md)：复用六片统计，明确状态恢复、来源隔离与标注请求转换的缺口；18行字段核对未产生新TRAIN，正式NPZ接入仍待实现。
 
@@ -32,6 +37,8 @@
 
 ## 从这里开始
 
+- [本地棋盘：人机对弈、教师棋谱回放与接手试下](docs/playground.md)
+- [从最小基线到皮卡鱼：已训练模型、逐层参数与特征详解](docs/2026-12-04-model-architecture-guide.md)
 - [0028本轮验收：完整特征、采样、确认、128盘与下一步](docs/experiments/search-leaf-transfer/results.md)
 - [0022～0024历史验收：12次训练、独立确认、32盘](docs/experiments/standard-training/round-summary.md)
 - [新一轮训练前清单：已做什么、检查结果、限制和待评审提案](docs/experiments/training-readiness/review-checklist.md)

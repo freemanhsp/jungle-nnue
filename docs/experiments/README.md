@@ -1,6 +1,34 @@
 # 实验组织
 
-更新日期：2026-12-03。
+更新日期：2026-12-05。
+
+新增 [BrainKing短局和结束类型抽查](2026-12-05-brainking-sample-inspection.md)：冻结4,178份导出、20份原文／记谱／网页棋盘核对，确认早认输／超时和短入穴局并存；现行提示遗漏和棋／吃光棋子，两个长局与项目计步规则冲突。只作来源诊断，无新教师或训练；原文证据与角色边界保留。
+
+2026-12-05完成[宽F1三种子Misty同期复核](misty-scale/results.md)：288局全部完成并核验。CUDA十万对同包一万的四档总得分率31.77%／21.88%，D2／D4主要改善；种子1729／1731提升、1730持平。旧Mac一万27.08%，只有1729更好；T100十万为0胜1和23负。[事前方案](misty-scale/plan.md)、[配对与事件证据](misty-scale/evidence.json)、[288盘CSV](misty-scale/games.csv)和[九模型CSV](misty-scale/models.csv)可查。模型／搜索／特征冻结，无新训练或教师；下一定位高档早期穴败及早选点，不把KL或四开局成绩当作人类认证。
+
+2026-12-05完成[CUDA十万标签扩大训练与同期对弈](large-data/results.md)：24新轨迹／48所选模型、12旧R10复用，320比较（288实际＋32复用）全部核验。C10/C100长预算四组KL降低，宽F1对同包C10为8胜8和0负、对项目手工7胜8和1负；旧宽F1同期2胜10和4负。小F1总分未增，PT排序与拟合分离；旧dev／单实战种子／CUDA缺原生材料的边界保留。附[协议](large-data/protocol.md)、[交互曲线](large-data/learning-curves.html)、[60所选模型CSV](large-data/selected-models.csv)、[320比较CSV](large-data/games.csv)及[配对变化](large-data/paired-hand-changes.json)。下一优先其他种子／新Misty开局复核宽F1，不加新特征或教师。
+
+新增[穴前延伸正确性与成本结果](den-extension/results.md)：60条件／58完整决策，避开一处已证明短期穴败；100毫秒两次零完成，新对局46实际步后也零完成。64局计划只有0完整＋1中断＋63未开始，无棋力收益结论；默认关闭，下一问题是保障完整普通迭代和收窄触发。附[冻结方案](den-extension/plan.md)、[成本拒绝记录](den-extension/preflight-cost.md)、[独立实现审查](den-extension/implementation-review.md)、[证据](den-extension/evidence.json)、[CSV](den-extension/diagnostics.csv)及[核验](den-extension/verification.json)，无新训练／教师。
+
+新增[一万条标签后的问题清单](2026-12-05-r10-known-issues.md)，汇总已定位的危险叶子高估、提前穴防守、失子回复排序、加深边界与拟合／选着分离。逐项区分具体反例、有限短期证明与未查明原因；只整理既有证据，没有新训练、教师或对弈。
+
+2026-12-05完成[Misty四档96局](misty-ladder/results.md)：同P旧两层1胜4和27负，优化100毫秒9胜3和20负；宽F1为10胜2和20负。低中档有胜局，最高档三设置各8负；T100大部分先触20万节点保险，实际中位8层。77合法着集合／32探针、全部保存记录及独立算术复核通过。[事前方案](misty-ladder/plan.md)、[证据](misty-ladder/evidence.json)、[96盘速查](misty-ladder/games.md)可查；四开局／单种子、不等计算预算，无新训练或人类认证。
+
+2026-12-05完成[五盘手工败局与30次定点搜索](hand-loss-probe/results.md)：十状态固定权重，一处原着四半步强制败被加深避开，但陷阱失狮／狮象交换仍能移到新叶子。完整[只读复盘](hand-loss-probe/observations.md)、[事前方案](hand-loss-probe/plan.md)、[证据](hand-loss-probe/evidence.json)与[独立复核](hand-loss-probe/verification.json)可查；没有新教师／训练／完整对局。[精简棋盘接口](../playground-agent.md)另通过真实CLI／网页验收，人机试下不作为正式实验。
+
+2026-12-05完成[搜索优化与互补对手验收](search-optimization/results.md)：63次新搜索、27四层同分、32完整新开局比赛及全部保存记录核验。P新按时对同P旧两层7胜1负、宽F1为4胜4和；P对同时间手工2胜1和5负、对小F1为5胜3负。新增按时人机入口，不改权重或调用教师。[计划](search-optimization/plan.md)、[轻量证据](search-optimization/evidence.json)、[32盘速查](search-optimization/games.md)及[对手选择](search-optimization/opponents.md)可独立阅读；更深搜索／更多预算有用，但不足证明静态评价或普通人棋力。
+
+2026-12-05完成[搜索策略调研](../references/2026-12-05-search-strategy-review.md)与[时间预算诊断](timed-search-probe/results.md)：9模型×状态、54真实搜索，固定权重／规则，四层／3秒避开4个已知四半步入穴败着，低时间各3个；3秒完成4～7半步。仅旧局面开发测量，无新教师／训练／完整比赛，生产搜索未改；下一候选按时入口＋PV／有界TT，再独立补搜／实战。
+
+2026-12-05完成[教师实战复盘](dandelion-matches/results.md)：预算内36完整＋1中断＋11未开始，P／宽F1各0胜5和13负，37份记录与最后未回答请求全部核验。78例末段证明找到4盘可避短期入穴着；65次失子中32次已在保存主变，10和局均零吃子循环。[36盘速查](dandelion-matches/games.md)、[轻量证据](dandelion-matches/evidence.json)与[预算范围](dandelion-matches/scope-and-analysis.md)可独立阅读。下一建议先固定这些局面诊断搜索与叶子，再决定干预；本轮无新教师／学生搜索／训练。
+
+2026-12-04已完成[容量与关系模型新标签对照](capacity-restart/results.md)：F1-H64／H512、P／PT共24轨迹（18新训练、6复用）及160盘共同搜索全部核验。R10开发KL分别0.564892／0.591886／0.509240／0.674033；P对手工8胜5和3负、对自身N为4胜10和2负；宽F1对小F1为4胜10和2负，PT对P为0胜11和5负。结果只是旧dev与八个新开局、单模型种子的有限证据，无新独立概率确认或人类水平认证。建议冻结P与宽F1候选、小F1成本基线，先验证更多新开局和训练种子，再决定泛化／特征干预；本轮已收束。
+
+阅读各轮结果前，可先看[从最小基线到皮卡鱼：结构和参数教程](../2026-12-04-model-architecture-guide.md)及[参数账本](2026-12-04-model-parameter-inventory.json)。它按实际训练家族解释构建逻辑，区分改结构、改监督和改数据，不把所有轨迹当作不同架构；本次没有新训练。
+
+新增[Pikafish18项机制取舍与容量方案](2026-12-04-pikafish-transfer-capacity-review.md)：排除条件位置表／材料专家，区分已有374万参数迁移与最新小F1实验；提供新TRAIN关系覆盖、容量表及分开验证宽度／关系的候选顺序。仅源码／历史审查和元数据统计，无新训练或确认。
+
+完成[一万条原包标签F1对照](f1-restart/results.md)：九次真实训练、80盘完整比赛，开发KL改善而同子力regret变差，棋力仅有有限积极信号；没有新独立概率确认。[数据特征说明](f1-restart/data-characteristics.md)区分72.23%和主类、剩余棋子分布、来源动作索引与未认证原始计步；配置、曲线、模型恢复与棋谱证据已保存。
 
 新增[原包回收接入审查与待补清单](2026-12-03-npz-recovery-integration-assessment.md)：沿用六片统计，18行字段证据确认剩余预算／绝对计数的区别及stage1可回收边界。提供候选、状态、隔离、请求和验收的分工与建议文件，正式程序尚未实现，无新教师／训练。
 

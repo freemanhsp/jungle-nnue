@@ -1,0 +1,1351 @@
+{
+  "schema": "jungle-search-optimization-summary-v1",
+  "record_date": "2026-12-05",
+  "git_head": "eac5c636f2cf5ba3c6b757d6d97a04afe13c0449",
+  "protocol_sha256": "66a5b962e61035934d69d1d305ba3add3c97bc133cf759deef55cb9edd17060c",
+  "raw_records": {
+    "probe.json": {
+      "path": "artifacts/runs/search-optimization/v1/probe.json",
+      "sha256": "e5d8fde7d4849dc4f266ba3af691b9445e0690608753d860fcc772589ad6d885"
+    },
+    "openings.json": {
+      "path": "artifacts/runs/search-optimization/v1/openings.json",
+      "sha256": "a894404d6f881020be297d88696224520bd5e98c4e4db142aa9ed3b741617201"
+    },
+    "matches.json": {
+      "path": "artifacts/runs/search-optimization/v1/matches.json",
+      "sha256": "abc64736bfe90d704fe89918483f3b3408207a3ef332827851a35f86cff03618"
+    },
+    "verification.json": {
+      "path": "artifacts/runs/search-optimization/v1/verification.json",
+      "sha256": "0273d3bbc16f03e6d4c5789cde726e0c57b0be0ec7cfa6c9ec44fba0e41b7e54"
+    },
+    "probe-terminal-proofs.json": {
+      "path": "artifacts/runs/search-optimization/v1/probe-terminal-proofs.json",
+      "sha256": "d6be467ac5a8f713735b9acb0843a82afb23337257bd291b14a936cad5758308"
+    }
+  },
+  "environment": {
+    "python": "3.12.10",
+    "platform": "macOS-26.7.3-arm64-arm-64bit"
+  },
+  "models": {
+    "F1-H512-R10-seed1729": {
+      "path": "artifacts/runs/capacity-restart/v1/training/F1-H512-R10-seed1729/model.json",
+      "sha256": "8b2afb4af1c29a1bad624702101c868c855a5d3d6c4359df75ab631425d865a3",
+      "spec": {
+        "kind": "f1",
+        "hidden": 512
+      },
+      "binding": {
+        "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+        "condition": "F1-H512-R10",
+        "seed": 1729,
+        "step": 384
+      }
+    },
+    "P-H128-R10-seed1729": {
+      "path": "artifacts/runs/capacity-restart/v1/training/P-H128-R10-seed1729/model.json",
+      "sha256": "1393c26923c764988e2e77a86d30e0fe942c1d48fcd63739026107a8522cd4d4",
+      "spec": {
+        "kind": "transfer",
+        "hidden": 128,
+        "relations": "none",
+        "mirror": true
+      },
+      "binding": {
+        "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+        "condition": "P-H128-R10",
+        "seed": 1729,
+        "step": 768
+      }
+    },
+    "small-F1": {
+      "path": "artifacts/runs/f1-restart/v1/training/R10-seed1729/model.json",
+      "sha256": "acab8673bd9c743c95d861034593fc557d0f8396d39245db67292bb29e51759b",
+      "spec": {
+        "kind": "f1",
+        "hidden": 64
+      },
+      "binding": {
+        "protocol_sha256": "302d5cf41f3331af446d881d52302ae57589bca34e3439181bafd8d3a77962a0",
+        "condition": "R10",
+        "seed": 1729,
+        "step": 1152
+      }
+    }
+  },
+  "probe": {
+    "calls": 63,
+    "seconds": 47.730280874995515,
+    "max_pv_error": 3.3306690738754696e-16,
+    "fixed_depth4": {
+      "legacy": {
+        "nodes": 89150,
+        "evaluations": 78546,
+        "seconds": 4.7195177070098,
+        "tt_hits": 0,
+        "tt_cutoffs": 0
+      },
+      "pv-only": {
+        "nodes": 54939,
+        "evaluations": 46967,
+        "seconds": 2.9025579579756595,
+        "tt_hits": 0,
+        "tt_cutoffs": 0
+      },
+      "tt-only": {
+        "nodes": 79665,
+        "evaluations": 47181,
+        "seconds": 3.371029124944471,
+        "tt_hits": 24071,
+        "tt_cutoffs": 23697
+      },
+      "pv-tt": {
+        "nodes": 52435,
+        "evaluations": 32654,
+        "seconds": 2.374045834003482,
+        "tt_hits": 12900,
+        "tt_cutoffs": 12838
+      }
+    },
+    "time_curve": [
+      {
+        "case": "lion-loss",
+        "kind": "material",
+        "player": "P-H128-R10-seed1729",
+        "rows": [
+          {
+            "setting": "time0.1",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              38,
+              31
+            ],
+            "value": 0.805435276328013,
+            "completed_depth": 3,
+            "seconds": 0.10007425001822412,
+            "stop_reason": "time_budget"
+          },
+          {
+            "setting": "time0.5",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              50,
+              57
+            ],
+            "value": 0.5245411502616714,
+            "completed_depth": 4,
+            "seconds": 0.5000233330065385,
+            "stop_reason": "time_budget"
+          },
+          {
+            "setting": "time1",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              50,
+              57
+            ],
+            "value": 0.6949056582686558,
+            "completed_depth": 5,
+            "seconds": 1.000098959018942,
+            "stop_reason": "time_budget"
+          },
+          {
+            "setting": "time3",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              50,
+              57
+            ],
+            "value": 0.5559537328692535,
+            "completed_depth": 6,
+            "seconds": 3.000028749986086,
+            "stop_reason": "time_budget"
+          }
+        ]
+      },
+      {
+        "case": "trap-elephant",
+        "kind": "material",
+        "player": "F1-H512-R10-seed1729",
+        "rows": [
+          {
+            "setting": "time0.1",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              41,
+              34
+            ],
+            "value": 0.03493485242017368,
+            "completed_depth": 3,
+            "seconds": 0.10001262498553842,
+            "stop_reason": "time_budget"
+          },
+          {
+            "setting": "time0.5",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              41,
+              34
+            ],
+            "value": 0.04679288393160726,
+            "completed_depth": 5,
+            "seconds": 0.5000719170202501,
+            "stop_reason": "time_budget"
+          },
+          {
+            "setting": "time1",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              41,
+              34
+            ],
+            "value": 0.04679288393160726,
+            "completed_depth": 5,
+            "seconds": 1.0000258330255747,
+            "stop_reason": "time_budget"
+          },
+          {
+            "setting": "time3",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              41,
+              34
+            ],
+            "value": 0.11949605025033122,
+            "completed_depth": 6,
+            "seconds": 3.000036582991015,
+            "stop_reason": "time_budget"
+          }
+        ]
+      },
+      {
+        "case": "den-already-lost",
+        "kind": "doomed",
+        "player": "F1-H512-R10-seed1729",
+        "rows": [
+          {
+            "setting": "time0.1",
+            "chosen_allows_forced_loss_within_four_plies": true,
+            "move": [
+              10,
+              11
+            ],
+            "value": -9996.0,
+            "completed_depth": 4,
+            "seconds": 0.04390383302234113,
+            "stop_reason": "proven_loss"
+          },
+          {
+            "setting": "time0.5",
+            "chosen_allows_forced_loss_within_four_plies": true,
+            "move": [
+              10,
+              11
+            ],
+            "value": -9996.0,
+            "completed_depth": 4,
+            "seconds": 0.04398966702865437,
+            "stop_reason": "proven_loss"
+          },
+          {
+            "setting": "time1",
+            "chosen_allows_forced_loss_within_four_plies": true,
+            "move": [
+              10,
+              11
+            ],
+            "value": -9996.0,
+            "completed_depth": 4,
+            "seconds": 0.04338358395034447,
+            "stop_reason": "proven_loss"
+          },
+          {
+            "setting": "time3",
+            "chosen_allows_forced_loss_within_four_plies": true,
+            "move": [
+              10,
+              11
+            ],
+            "value": -9996.0,
+            "completed_depth": 4,
+            "seconds": 0.04333637497620657,
+            "stop_reason": "proven_loss"
+          }
+        ]
+      },
+      {
+        "case": "den-cat-defense",
+        "kind": "avoidable_den",
+        "player": "F1-H512-R10-seed1731",
+        "rows": [
+          {
+            "setting": "time0.1",
+            "chosen_allows_forced_loss_within_four_plies": true,
+            "move": [
+              35,
+              42
+            ],
+            "value": -0.14563708005539872,
+            "completed_depth": 3,
+            "seconds": 0.10005241702310741,
+            "stop_reason": "time_budget"
+          },
+          {
+            "setting": "time0.5",
+            "chosen_allows_forced_loss_within_four_plies": true,
+            "move": [
+              35,
+              42
+            ],
+            "value": -0.14563708005539872,
+            "completed_depth": 3,
+            "seconds": 0.5000180409988388,
+            "stop_reason": "time_budget"
+          },
+          {
+            "setting": "time1",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              50,
+              57
+            ],
+            "value": -0.26679325564951306,
+            "completed_depth": 4,
+            "seconds": 1.0000865830224939,
+            "stop_reason": "time_budget"
+          },
+          {
+            "setting": "time3",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              50,
+              57
+            ],
+            "value": -0.41650252886199124,
+            "completed_depth": 5,
+            "seconds": 3.000033291988075,
+            "stop_reason": "time_budget"
+          }
+        ]
+      },
+      {
+        "case": "den-lion-defense",
+        "kind": "avoidable_den",
+        "player": "F1-H512-R10-seed1731",
+        "rows": [
+          {
+            "setting": "time0.1",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              2,
+              1
+            ],
+            "value": -0.8152956768369335,
+            "completed_depth": 4,
+            "seconds": 0.10002512502251193,
+            "stop_reason": "time_budget"
+          },
+          {
+            "setting": "time0.5",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              2,
+              1
+            ],
+            "value": -0.9429035027290006,
+            "completed_depth": 5,
+            "seconds": 0.500028874957934,
+            "stop_reason": "time_budget"
+          },
+          {
+            "setting": "time1",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              2,
+              1
+            ],
+            "value": -0.9429035027290006,
+            "completed_depth": 5,
+            "seconds": 1.0000177909969352,
+            "stop_reason": "time_budget"
+          },
+          {
+            "setting": "time3",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              2,
+              1
+            ],
+            "value": -0.8782324422240763,
+            "completed_depth": 6,
+            "seconds": 3.0000200419453904,
+            "stop_reason": "time_budget"
+          }
+        ]
+      },
+      {
+        "case": "den-dog-defense",
+        "kind": "avoidable_den",
+        "player": "F1-H512-R10-seed1731",
+        "rows": [
+          {
+            "setting": "time0.1",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              60,
+              61
+            ],
+            "value": -0.9265905639517543,
+            "completed_depth": 5,
+            "seconds": 0.10001270798966289,
+            "stop_reason": "time_budget"
+          },
+          {
+            "setting": "time0.5",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              60,
+              61
+            ],
+            "value": -0.899334253810824,
+            "completed_depth": 6,
+            "seconds": 0.5000584580120631,
+            "stop_reason": "time_budget"
+          },
+          {
+            "setting": "time1",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              60,
+              61
+            ],
+            "value": -0.9884903628308174,
+            "completed_depth": 7,
+            "seconds": 1.0000113329733722,
+            "stop_reason": "time_budget"
+          },
+          {
+            "setting": "time3",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              60,
+              61
+            ],
+            "value": -9992.0,
+            "completed_depth": 8,
+            "seconds": 2.877571541001089,
+            "stop_reason": "proven_loss"
+          }
+        ]
+      },
+      {
+        "case": "den-wolf-defense",
+        "kind": "avoidable_den",
+        "player": "P-H128-R10-seed1731",
+        "rows": [
+          {
+            "setting": "time0.1",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              51,
+              52
+            ],
+            "value": -0.8137203039255911,
+            "completed_depth": 4,
+            "seconds": 0.10006595897721127,
+            "stop_reason": "time_budget"
+          },
+          {
+            "setting": "time0.5",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              51,
+              52
+            ],
+            "value": -0.8791897351993379,
+            "completed_depth": 5,
+            "seconds": 0.5000364169827662,
+            "stop_reason": "time_budget"
+          },
+          {
+            "setting": "time1",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              51,
+              52
+            ],
+            "value": -0.8791897351993379,
+            "completed_depth": 5,
+            "seconds": 1.000077875040006,
+            "stop_reason": "time_budget"
+          },
+          {
+            "setting": "time3",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              54,
+              53
+            ],
+            "value": -0.951986612511247,
+            "completed_depth": 6,
+            "seconds": 3.0000192080042325,
+            "stop_reason": "time_budget"
+          }
+        ]
+      },
+      {
+        "case": "opening-P",
+        "kind": "opening",
+        "player": "P-H128-R10-seed1729",
+        "rows": [
+          {
+            "setting": "time0.1",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              43,
+              44
+            ],
+            "value": -0.0011244766621014571,
+            "completed_depth": 2,
+            "seconds": 0.10005541704595089,
+            "stop_reason": "time_budget"
+          },
+          {
+            "setting": "time0.5",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              51,
+              44
+            ],
+            "value": -0.020599685799537984,
+            "completed_depth": 3,
+            "seconds": 0.5000286250142381,
+            "stop_reason": "time_budget"
+          },
+          {
+            "setting": "time1",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              35,
+              42
+            ],
+            "value": 0.00023557755963113727,
+            "completed_depth": 4,
+            "seconds": 1.000081375008449,
+            "stop_reason": "time_budget"
+          },
+          {
+            "setting": "time3",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              35,
+              42
+            ],
+            "value": 0.00023557755963113727,
+            "completed_depth": 4,
+            "seconds": 3.000054666015785,
+            "stop_reason": "time_budget"
+          }
+        ]
+      },
+      {
+        "case": "opening-F1",
+        "kind": "opening",
+        "player": "F1-H512-R10-seed1729",
+        "rows": [
+          {
+            "setting": "time0.1",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              46,
+              47
+            ],
+            "value": -0.006308120334323354,
+            "completed_depth": 3,
+            "seconds": 0.10003833298105747,
+            "stop_reason": "time_budget"
+          },
+          {
+            "setting": "time0.5",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              46,
+              47
+            ],
+            "value": -0.007780033148829961,
+            "completed_depth": 5,
+            "seconds": 0.5000482079922222,
+            "stop_reason": "time_budget"
+          },
+          {
+            "setting": "time1",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              46,
+              47
+            ],
+            "value": -0.007780033148829961,
+            "completed_depth": 5,
+            "seconds": 1.000041124993004,
+            "stop_reason": "time_budget"
+          },
+          {
+            "setting": "time3",
+            "chosen_allows_forced_loss_within_four_plies": false,
+            "move": [
+              48,
+              41
+            ],
+            "value": 0.0146402790725567,
+            "completed_depth": 6,
+            "seconds": 3.0000288750161417,
+            "stop_reason": "time_budget"
+          }
+        ]
+      }
+    ],
+    "unknown_short_proofs": 0,
+    "supplementary_terminal_proofs": {
+      "schema": "jungle-probe-terminal-proof-v1",
+      "record_date": "2026-12-05",
+      "git_head": "eac5c636f2cf5ba3c6b757d6d97a04afe13c0449",
+      "rows": [
+        {
+          "case": "den-already-lost",
+          "depth": 4,
+          "value": -9996.0,
+          "can_force": true,
+          "status": "verified",
+          "states": 602
+        },
+        {
+          "case": "den-dog-defense",
+          "depth": 8,
+          "value": -9992.0,
+          "can_force": null,
+          "status": "timeout_unknown",
+          "states": 19145
+        }
+      ],
+      "seconds": 3.094780916988384
+    }
+  },
+  "matches": {
+    "expected_games": 32,
+    "complete": true,
+    "seconds": 252.6696022080141,
+    "nodes": 6205390,
+    "stop_reason": null,
+    "summary": {
+      "P-time / P-depth2": {
+        "games": 8,
+        "wins": 7,
+        "draws": 0,
+        "losses": 1,
+        "score_fraction": 0.875,
+        "mean_played_plies": 85.125,
+        "terminal_reasons": {
+          "den": 8
+        }
+      },
+      "F1-time / F1-depth2": {
+        "games": 8,
+        "wins": 4,
+        "draws": 4,
+        "losses": 0,
+        "score_fraction": 0.75,
+        "mean_played_plies": 141.0,
+        "terminal_reasons": {
+          "no_capture": 4,
+          "den": 4
+        }
+      },
+      "P-time / hand-time": {
+        "games": 8,
+        "wins": 2,
+        "draws": 1,
+        "losses": 5,
+        "score_fraction": 0.3125,
+        "mean_played_plies": 62.0,
+        "terminal_reasons": {
+          "no_capture": 1,
+          "den": 7
+        }
+      },
+      "P-time / small-time": {
+        "games": 8,
+        "wins": 5,
+        "draws": 0,
+        "losses": 3,
+        "score_fraction": 0.625,
+        "mean_played_plies": 134.125,
+        "terminal_reasons": {
+          "den": 8
+        }
+      }
+    }
+  },
+  "verification": {
+    "complete": true,
+    "verified_saved_records": true,
+    "games": 32,
+    "played_moves": 3378,
+    "pv_plies": 9538,
+    "terminal_proofs": 94,
+    "max_portable_pv_error": 5.551115123125783e-16,
+    "seconds": 9.901261250022799
+  },
+  "search_stats": {
+    "P-time": {
+      "moves": 1126,
+      "nodes": 1479863,
+      "evaluations": 1018609,
+      "seconds": 109.10838940308895,
+      "depths": {
+        "2": 227,
+        "3": 819,
+        "4": 62,
+        "5": 2,
+        "1": 14,
+        "6": 2
+      },
+      "tt_hits": 243833,
+      "tt_cutoffs": 243666,
+      "max_seconds": 0.11995487503008917,
+      "median_depth": 3.0,
+      "mean_depth": 2.8374777975133214,
+      "mean_ms": 96.89910248942181,
+      "stops": {
+        "time_budget": 1081,
+        "proven_loss": 17,
+        "proven_win": 28
+      }
+    },
+    "P-depth2": {
+      "moves": 339,
+      "nodes": 52617,
+      "evaluations": 46371,
+      "seconds": 4.693676040042192,
+      "depths": {
+        "2": 338,
+        "1": 1
+      },
+      "tt_hits": 0,
+      "tt_cutoffs": 0,
+      "max_seconds": 0.04497404198627919,
+      "median_depth": 2,
+      "mean_depth": 1.9970501474926254,
+      "mean_ms": 13.84565203552269,
+      "stops": {
+        "max_depth": 338,
+        "proven_win": 1
+      }
+    },
+    "F1-time": {
+      "moves": 564,
+      "nodes": 1555081,
+      "evaluations": 1048494,
+      "seconds": 55.679640468617436,
+      "depths": {
+        "3": 413,
+        "2": 77,
+        "4": 63,
+        "64": 3,
+        "5": 1,
+        "1": 4,
+        "10": 1,
+        "6": 2
+      },
+      "tt_hits": 295312,
+      "tt_cutoffs": 294537,
+      "max_seconds": 0.11786712502362207,
+      "median_depth": 3.0,
+      "mean_depth": 3.3120567375886525,
+      "mean_ms": 98.72276678832878,
+      "stops": {
+        "time_budget": 552,
+        "max_depth": 3,
+        "proven_win": 9
+      }
+    },
+    "F1-depth2": {
+      "moves": 564,
+      "nodes": 118284,
+      "evaluations": 107075,
+      "seconds": 5.054987376264762,
+      "depths": {
+        "2": 564
+      },
+      "tt_hits": 0,
+      "tt_cutoffs": 0,
+      "max_seconds": 0.028016666998155415,
+      "median_depth": 2.0,
+      "mean_depth": 2,
+      "mean_ms": 8.962743574937521,
+      "stops": {
+        "max_depth": 564
+      }
+    },
+    "hand-time": {
+      "moves": 249,
+      "nodes": 1357267,
+      "evaluations": 705328,
+      "seconds": 23.691229920310434,
+      "depths": {
+        "4": 93,
+        "5": 133,
+        "8": 1,
+        "64": 1,
+        "3": 14,
+        "2": 2,
+        "1": 5
+      },
+      "tt_hits": 386928,
+      "tt_cutoffs": 386161,
+      "max_seconds": 0.11685604095691815,
+      "median_depth": 5,
+      "mean_depth": 4.658634538152611,
+      "mean_ms": 95.14550168799371,
+      "stops": {
+        "time_budget": 234,
+        "max_depth": 1,
+        "proven_loss": 2,
+        "proven_win": 12
+      }
+    },
+    "small-time": {
+      "moves": 536,
+      "nodes": 1642278,
+      "evaluations": 1096901,
+      "seconds": 52.58726768800989,
+      "depths": {
+        "4": 184,
+        "3": 341,
+        "5": 2,
+        "1": 3,
+        "2": 6
+      },
+      "tt_hits": 287129,
+      "tt_cutoffs": 285949,
+      "max_seconds": 0.1190106249996461,
+      "median_depth": 3.0,
+      "mean_depth": 3.328358208955224,
+      "mean_ms": 98.11057404479456,
+      "stops": {
+        "time_budget": 522,
+        "proven_win": 8,
+        "proven_loss": 6
+      }
+    }
+  },
+  "pair_captures": {
+    "P-time / P-depth2": {
+      "P-depth2": 19,
+      "P-time": 24
+    },
+    "F1-time / F1-depth2": {
+      "F1-time": 8,
+      "F1-depth2": 6
+    },
+    "P-time / hand-time": {
+      "hand-time": 19,
+      "P-time": 7
+    },
+    "P-time / small-time": {
+      "P-time": 20,
+      "small-time": 19
+    }
+  },
+  "games": [
+    {
+      "id": "pair0-opening0-swap0",
+      "black": "P-time",
+      "white": "P-depth2",
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 76,
+      "sha256": "47518260b69f31bd012ddad58f6e3d651f93bc51b375c0d9fef3197aa086fbfa",
+      "captures": {
+        "P-depth2": 4,
+        "P-time": 5
+      }
+    },
+    {
+      "id": "pair0-opening0-swap1",
+      "black": "P-depth2",
+      "white": "P-time",
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 60,
+      "sha256": "5f1c1556724fdd756f1d8dfc072396b460c4e5734fcfa16f41735a09520e447d",
+      "captures": {
+        "P-time": 5,
+        "P-depth2": 4
+      }
+    },
+    {
+      "id": "pair1-opening0-swap0",
+      "black": "F1-time",
+      "white": "F1-depth2",
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 184,
+      "sha256": "43dcb12ac07b12d522f934566fa5dfcf962ef476fa9aba405672c3e9a81e5abb",
+      "captures": {}
+    },
+    {
+      "id": "pair1-opening0-swap1",
+      "black": "F1-depth2",
+      "white": "F1-time",
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 140,
+      "sha256": "1c72554aa4caaa47f53be2328cfdf6bf4a981ab8440983a7b8ac7143af03bca9",
+      "captures": {
+        "F1-time": 4,
+        "F1-depth2": 1
+      }
+    },
+    {
+      "id": "pair2-opening0-swap0",
+      "black": "P-time",
+      "white": "hand-time",
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 220,
+      "sha256": "e17cac7a030df0cc2fcd5935a05ae14d2e41ba22ab937623cddacff96bda52ef",
+      "captures": {
+        "hand-time": 2,
+        "P-time": 1
+      }
+    },
+    {
+      "id": "pair2-opening0-swap1",
+      "black": "hand-time",
+      "white": "P-time",
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 30,
+      "sha256": "df568799a0965bfa6f3e0232a4169fd176034c6ee767071c4fb058eea38ee612",
+      "captures": {
+        "hand-time": 2,
+        "P-time": 2
+      }
+    },
+    {
+      "id": "pair3-opening0-swap0",
+      "black": "P-time",
+      "white": "small-time",
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 130,
+      "sha256": "4418873f4aba40f3190a05ff74aaa62fab721b5e6bc902d1f101108e9eb75bde",
+      "captures": {
+        "P-time": 2,
+        "small-time": 3
+      }
+    },
+    {
+      "id": "pair3-opening0-swap1",
+      "black": "small-time",
+      "white": "P-time",
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 64,
+      "sha256": "3d495f7c690d116406d60637cefdfad625a1ea18b02856e3348d27a0f50fbb9d",
+      "captures": {
+        "P-time": 1,
+        "small-time": 1
+      }
+    },
+    {
+      "id": "pair0-opening1-swap0",
+      "black": "P-time",
+      "white": "P-depth2",
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 217,
+      "sha256": "d72cb6b4045252471551e43be1dd34bc0ba0803f848923274279e261aea9b838",
+      "captures": {
+        "P-depth2": 3,
+        "P-time": 2
+      }
+    },
+    {
+      "id": "pair0-opening1-swap1",
+      "black": "P-depth2",
+      "white": "P-time",
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 158,
+      "sha256": "21f4e6c2c88e8be371304755ce0a31e4386dedd27615b9e49be4fdc50bf043f1",
+      "captures": {
+        "P-time": 2,
+        "P-depth2": 2
+      }
+    },
+    {
+      "id": "pair1-opening1-swap0",
+      "black": "F1-time",
+      "white": "F1-depth2",
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 206,
+      "sha256": "e86e616a266b90e87b12a89a9c3323a92ebefcfcb8dd7037e5f693a569412a6c",
+      "captures": {
+        "F1-time": 1,
+        "F1-depth2": 1
+      }
+    },
+    {
+      "id": "pair1-opening1-swap1",
+      "black": "F1-depth2",
+      "white": "F1-time",
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 54,
+      "sha256": "f537a12c4b7cbdbce3b4522edbca8890f96d09af819bcb9352df6077c8b10573",
+      "captures": {
+        "F1-time": 1
+      }
+    },
+    {
+      "id": "pair2-opening1-swap0",
+      "black": "P-time",
+      "white": "hand-time",
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 20,
+      "sha256": "b628d7ee167b0e17d66989e30fac19fb0211faf14c52104cf0d38226b468496b",
+      "captures": {}
+    },
+    {
+      "id": "pair2-opening1-swap1",
+      "black": "hand-time",
+      "white": "P-time",
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 35,
+      "sha256": "32e43613d520a62f1ff49bb51f7698b519a17d9b5d5ccf08a05f3c69f478f839",
+      "captures": {
+        "hand-time": 1
+      }
+    },
+    {
+      "id": "pair3-opening1-swap0",
+      "black": "P-time",
+      "white": "small-time",
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 131,
+      "sha256": "bed743fac0dd78f1b5c91d5479851d7601239183addd8efdf00909e205345763",
+      "captures": {
+        "P-time": 3,
+        "small-time": 2
+      }
+    },
+    {
+      "id": "pair3-opening1-swap1",
+      "black": "small-time",
+      "white": "P-time",
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 42,
+      "sha256": "6497a50e85f5b9fd275effe204a81c7b68bfda1675ea8772c7a668054ab3cfbf",
+      "captures": {
+        "P-time": 4,
+        "small-time": 1
+      }
+    },
+    {
+      "id": "pair0-opening2-swap0",
+      "black": "P-time",
+      "white": "P-depth2",
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 33,
+      "sha256": "5958fe441dda464e8f8f0935ff3282b859336472a2910ee66eda7f9e42a93d31",
+      "captures": {
+        "P-depth2": 2,
+        "P-time": 3
+      }
+    },
+    {
+      "id": "pair0-opening2-swap1",
+      "black": "P-depth2",
+      "white": "P-time",
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 46,
+      "sha256": "568bd1ad8bbbe0d72c957c5aa223994e4d57f50e67fa272970c2009649a1fbd4",
+      "captures": {
+        "P-time": 3,
+        "P-depth2": 2
+      }
+    },
+    {
+      "id": "pair1-opening2-swap0",
+      "black": "F1-time",
+      "white": "F1-depth2",
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 242,
+      "sha256": "d2371300621ebe51c0366477df6d0dde28e216e58c02fa3f447fdbc177547a88",
+      "captures": {
+        "F1-depth2": 3
+      }
+    },
+    {
+      "id": "pair1-opening2-swap1",
+      "black": "F1-depth2",
+      "white": "F1-time",
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 40,
+      "sha256": "33623caa3eb3f5829bb493cbe48af98530da42b0c6df0d5c06d70958ddb776b2",
+      "captures": {
+        "F1-time": 2
+      }
+    },
+    {
+      "id": "pair2-opening2-swap0",
+      "black": "P-time",
+      "white": "hand-time",
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 56,
+      "sha256": "f07cf64c889098254f6fac52300bcc45633ba149e83fb256a97c954f61e040f7",
+      "captures": {
+        "P-time": 2,
+        "hand-time": 6
+      }
+    },
+    {
+      "id": "pair2-opening2-swap1",
+      "black": "hand-time",
+      "white": "P-time",
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 50,
+      "sha256": "ad713b4879035431ca52597199d7db244a41d490adea2f840f5ec5cbc3501be0",
+      "captures": {
+        "hand-time": 3,
+        "P-time": 1
+      }
+    },
+    {
+      "id": "pair3-opening2-swap0",
+      "black": "P-time",
+      "white": "small-time",
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 41,
+      "sha256": "f825be614ba94c85ca0869743f7f34f4b5add771542f243a2d0fb992c0ace079",
+      "captures": {
+        "P-time": 2,
+        "small-time": 2
+      }
+    },
+    {
+      "id": "pair3-opening2-swap1",
+      "black": "small-time",
+      "white": "P-time",
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 47,
+      "sha256": "79ab69231e8c8fc03f7e5cdd88778db1ff9e221d7bed9c501dba265e890d099b",
+      "captures": {
+        "small-time": 4,
+        "P-time": 2
+      }
+    },
+    {
+      "id": "pair0-opening3-swap0",
+      "black": "P-time",
+      "white": "P-depth2",
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 59,
+      "sha256": "5212a5614f190a526ea16d41fe9274f3b7d55152c865ced70bb9a6df0f77592a",
+      "captures": {
+        "P-depth2": 1,
+        "P-time": 2
+      }
+    },
+    {
+      "id": "pair0-opening3-swap1",
+      "black": "P-depth2",
+      "white": "P-time",
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 32,
+      "sha256": "686985b04c2fbe88830badbdaca816b6e80d78b298a24b8ace10b1165c52a783",
+      "captures": {
+        "P-time": 2,
+        "P-depth2": 1
+      }
+    },
+    {
+      "id": "pair1-opening3-swap0",
+      "black": "F1-time",
+      "white": "F1-depth2",
+      "result": {
+        "winner": 0,
+        "reason": "no_capture"
+      },
+      "turns": 234,
+      "sha256": "a64085e3ce20e4c898f2900bbb7aaa16a7bef843bb9cd6af4b49a8ef627302ef",
+      "captures": {
+        "F1-depth2": 1
+      }
+    },
+    {
+      "id": "pair1-opening3-swap1",
+      "black": "F1-depth2",
+      "white": "F1-time",
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 28,
+      "sha256": "b5c4dd6c6fd07600ca749c81b692d310876b3e35a26e66ce5fd2ad6366bcfba5",
+      "captures": {}
+    },
+    {
+      "id": "pair2-opening3-swap0",
+      "black": "P-time",
+      "white": "hand-time",
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 28,
+      "sha256": "e0e52026329419e1d95260b03e057ed1062ba461e2a501aac2a14ee9405fb76c",
+      "captures": {
+        "P-time": 1,
+        "hand-time": 2
+      }
+    },
+    {
+      "id": "pair2-opening3-swap1",
+      "black": "hand-time",
+      "white": "P-time",
+      "result": {
+        "winner": 1,
+        "reason": "den"
+      },
+      "turns": 57,
+      "sha256": "970240c2d806dc50d2486d0d87b7eaf79719f9ad94665aff784b2c33002fc522",
+      "captures": {
+        "hand-time": 3
+      }
+    },
+    {
+      "id": "pair3-opening3-swap0",
+      "black": "P-time",
+      "white": "small-time",
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 382,
+      "sha256": "ccf83c62f28e0de9b4d2896c5e367bd1e708439295fc2e7336d7be1f5a40b5b2",
+      "captures": {
+        "P-time": 3,
+        "small-time": 4
+      }
+    },
+    {
+      "id": "pair3-opening3-swap1",
+      "black": "small-time",
+      "white": "P-time",
+      "result": {
+        "winner": -1,
+        "reason": "den"
+      },
+      "turns": 236,
+      "sha256": "11d0c5daef5a9d1db2e86b1bf678b332ccdb89b9fb601fab0290fedf4aaacc7d",
+      "captures": {
+        "P-time": 3,
+        "small-time": 2
+      }
+    }
+  ],
+  "teacher_calls": 0,
+  "training_steps": 0,
+  "browser_check": {
+    "path": "artifacts/runs/playground/timed-browser-check/result.json",
+    "sha256": "33745c3fd07903c1d711ee295280309aee6f0c692c7f00d813050c7b8c3bb266",
+    "result": {
+      "date": "2026-12-04T22:55:07.336Z",
+      "git_head": "eac5c636f2cf5ba3c6b757d6d97a04afe13c0449",
+      "checks": [
+        "default 1 second and six search choices",
+        "real P timed response and visible completed depth",
+        "export binds budget and optimized decision",
+        "new-game no UI error",
+        "legacy two-layer real opening preserved",
+        "replay-tab no UI error",
+        "branch no UI error",
+        "replay branch preserves history and selected time",
+        "branch export binds selected time"
+      ],
+      "console_exceptions": [],
+      "formal_experiment": false
+    }
+  }
+}

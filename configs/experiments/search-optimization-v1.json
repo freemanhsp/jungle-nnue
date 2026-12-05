@@ -1,0 +1,80 @@
+{
+  "schema": "jungle-search-optimization-v1",
+  "record_date": "2026-12-05",
+  "match_protocol": {
+    "path": "configs/experiments/dandelion-matches-v1.json",
+    "sha256": "f54e4b7bb79d6598a6ef62e021f036c1923105724b3a55d4e22346ee20ad9482"
+  },
+  "small_protocol": {
+    "path": "configs/experiments/capacity-restart-matches-v1.json",
+    "sha256": "f348402ef3abee069552ef93517ce0b923376628171dff6b374fb0b8c607d234"
+  },
+  "match_result": {
+    "path": "artifacts/runs/dandelion-matches/v1/result.json",
+    "sha256": "065a2931760a056fb7e199b453810fda5c8820cca4e5eaf91ca79f9a0e875b2b"
+  },
+  "previous_probe": {
+    "path": "artifacts/runs/timed-search-probe/v1/result.json",
+    "sha256": "ad5d1f51036dd7a6ea0f43db423affce8e92dbfde41c6f087784cac60183ce84"
+  },
+  "players": {
+    "P-time": {
+      "model": "P-H128-R10-seed1729",
+      "search": "optimized"
+    },
+    "P-depth2": {
+      "model": "P-H128-R10-seed1729",
+      "search": "legacy"
+    },
+    "F1-time": {
+      "model": "F1-H512-R10-seed1729",
+      "search": "optimized"
+    },
+    "F1-depth2": {
+      "model": "F1-H512-R10-seed1729",
+      "search": "legacy"
+    },
+    "hand-time": {
+      "model": "handcrafted",
+      "search": "optimized"
+    },
+    "small-time": {
+      "model": "small-F1",
+      "search": "optimized"
+    }
+  },
+  "pairs": [
+    [
+      "P-time",
+      "P-depth2"
+    ],
+    [
+      "F1-time",
+      "F1-depth2"
+    ],
+    [
+      "P-time",
+      "hand-time"
+    ],
+    [
+      "P-time",
+      "small-time"
+    ]
+  ],
+  "opening_seed": 73141300,
+  "opening_count": 4,
+  "opening_plies": 16,
+  "probe_times": [
+    0.1,
+    0.5,
+    1.0,
+    3.0
+  ],
+  "match_time": 0.1,
+  "probe_seconds": 180,
+  "match_seconds": 1200,
+  "verification_seconds": 300,
+  "max_nodes": 40000000,
+  "artifact_bytes": 100000000,
+  "output": "artifacts/runs/search-optimization/v1"
+}

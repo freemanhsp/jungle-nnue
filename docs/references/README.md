@@ -1,6 +1,16 @@
 # 本地参考资料索引
 
-更新日期：2026-12-03。
+更新日期：2026-12-05。
+
+补充 [2026-12-04 BrainKing直接下载证据](2026-12-04-brainking-download.json)：用户要求移除robots检查后取得10份棋谱／403半步；现行1.4.1已整合到 [包内维护入口](../brainking-collector.md)。后续 [2026-12-05抽查](../experiments/2026-12-05-brainking-sample-inspection.md)核对20份来源记录，结束提示／胜负字段与项目规则适配仍有缺口。下方首次访问检查保留其历史截点。
+
+新增[2025年6月皮卡鱼PSQT核对](2026-12-05-pikafish-2025-06-psqt.md)：官方Pikafish-2025-06-23／2b6cf79明确有psqt＋positional、16个PSQT桶与2048维前层。8个指定源码／许可文件按Git blob与SHA-256核对，独立保存在reference-sources/pikafish-2025-06-23；不替换正式2026快照、不混用训练结论。此前“无独立PSQT”限于3063a286版本。
+
+新增[皮卡鱼静态评分、搜索分与qsearch](2026-12-05-pikafish-static-evaluation.md)：正式3063a286快照的NNUE评分／子力与计步缩放／correction history逐项区分。qsearch是普通深度耗尽后的搜索机制，本项目穴前延伸按斗兽棋重定义，不是补合法规则或另加完整手工评价；只读五文件来源核对通过。
+
+新增[Misty完整手工引擎本机审查](2026-12-05-misty-native-review.md)：Linux发布资产保持原样，3b2babb源码快照已离线构建成Mac arm64程序，两次协议／普通合法着检查通过。路径重复和棋、400总步限制与裁判优先级仍有差异，尚未完整同规则接入或新比赛；它与本项目的简单手工对手分开命名。
+
+新增[搜索与时间预算对照](2026-12-05-search-strategy-review.md)：定向核对Pikafish、原版KataGo和斗兽棋fork，说明α–β／PVS／TT／静态搜索、PUCT／访问限额、软硬时钟和NNUE增量；明确当前教师64的两阶段语义及实际桥接／发布配置差异。配套[54次冻结模型诊断](../experiments/timed-search-probe/results.md)已完成，生产搜索改造尚未实施。
 
 后续[Mistboard终局尾部恢复](../experiments/2026-12-03-mistboard-terminal-recovery.md)完成32份独立入穴终局的行棋方归一化，保留原FEN／差异并新增3,080非终局候选，总5,810；原始33处差异仍记录，只有1份非终局冲突继续隔离。未生产标签或训练。
 

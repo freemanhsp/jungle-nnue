@@ -1,0 +1,11 @@
+{
+  "training_protocol": {
+    "path": "configs/experiments/f1-restart-v1.json",
+    "sha256": "302d5cf41f3331af446d881d52302ae57589bca34e3439181bafd8d3a77962a0"
+  },
+  "training_result": {
+    "path": "artifacts/runs/f1-restart/v1/training/result.json",
+    "sha256": "2b1ba0ba8551fc6a1bb27db33970f1c00881beb18434433efe0f2a020a79e940"
+  },
+  "output": "artifacts/runs/f1-restart/v1/matches"
+}

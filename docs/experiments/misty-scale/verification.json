@@ -1,0 +1,670 @@
+{
+  "schema": "jungle-misty-ladder-verification-v1",
+  "record_date": "2026-12-05",
+  "verified_saved_records": true,
+  "complete": true,
+  "games": 288,
+  "result_sha256": "b5afd9f4edcb46874e9ca4da7ea90601581bd5c611c11917ee0340dd6494dbb0",
+  "played_moves": 31416,
+  "native_responses": 15746,
+  "student_searches": 15670,
+  "student_pv_plies": 53527,
+  "max_portable_pv_error": 8.326672684688674e-16,
+  "stats": {
+    "F1-H512-C100-L-seed1729": {
+      "moves": 2014,
+      "nodes": 5815139,
+      "seconds": 197.6184629983618,
+      "depths": {
+        "2": 58,
+        "3": 1233,
+        "4": 642,
+        "5": 65,
+        "6": 4,
+        "1": 10,
+        "48": 1,
+        "64": 1
+      },
+      "median_seconds": 0.10002727099345066,
+      "max_seconds": 0.12474054197082296,
+      "median_depth": 3.0
+    },
+    "Misty-D1": {
+      "moves": 4891,
+      "nodes": 182818,
+      "seconds": 0.9204234989010729,
+      "depths": {
+        "1": 4891
+      },
+      "median_seconds": 0.0001765000051818788,
+      "max_seconds": 0.008800041978247464,
+      "median_depth": 1
+    },
+    "F1-H512-C10-L-seed1729": {
+      "moves": 1227,
+      "nodes": 3465027,
+      "seconds": 118.50200013210997,
+      "depths": {
+        "3": 638,
+        "2": 43,
+        "4": 518,
+        "5": 16,
+        "6": 4,
+        "1": 5,
+        "64": 1,
+        "7": 1,
+        "8": 1
+      },
+      "median_seconds": 0.10002762504154816,
+      "max_seconds": 0.13701745797879994,
+      "median_depth": 3
+    },
+    "F1-H512-R10-seed1729": {
+      "moves": 1505,
+      "nodes": 4321859,
+      "seconds": 146.29930000944296,
+      "depths": {
+        "3": 760,
+        "4": 661,
+        "5": 45,
+        "2": 31,
+        "1": 4,
+        "7": 1,
+        "64": 1,
+        "6": 1,
+        "8": 1
+      },
+      "median_seconds": 0.10002666700165719,
+      "max_seconds": 0.12442687503062189,
+      "median_depth": 3
+    },
+    "F1-H512-C100-L-seed1730": {
+      "moves": 1492,
+      "nodes": 4295522,
+      "seconds": 144.95001182949636,
+      "depths": {
+        "3": 716,
+        "4": 714,
+        "2": 26,
+        "1": 6,
+        "5": 23,
+        "6": 2,
+        "7": 1,
+        "64": 3,
+        "58": 1
+      },
+      "median_seconds": 0.10002608346985653,
+      "max_seconds": 0.12958675000118092,
+      "median_depth": 3.0
+    },
+    "F1-H512-C10-L-seed1730": {
+      "moves": 1926,
+      "nodes": 5502995,
+      "seconds": 188.59333603386767,
+      "depths": {
+        "3": 1055,
+        "4": 818,
+        "5": 16,
+        "6": 5,
+        "2": 23,
+        "1": 6,
+        "64": 2,
+        "24": 1
+      },
+      "median_seconds": 0.1000268954958301,
+      "max_seconds": 0.12648229097248986,
+      "median_depth": 3.0
+    },
+    "F1-H512-R10-seed1730": {
+      "moves": 1485,
+      "nodes": 4317046,
+      "seconds": 144.197163001867,
+      "depths": {
+        "2": 31,
+        "3": 859,
+        "4": 467,
+        "6": 36,
+        "1": 8,
+        "5": 80,
+        "64": 2,
+        "15": 1,
+        "12": 1
+      },
+      "median_seconds": 0.10002600000007078,
+      "max_seconds": 0.13394820800749585,
+      "median_depth": 3
+    },
+    "F1-H512-C100-L-seed1731": {
+      "moves": 2028,
+      "nodes": 5731405,
+      "seconds": 199.20608063362306,
+      "depths": {
+        "3": 1324,
+        "2": 58,
+        "4": 598,
+        "1": 8,
+        "6": 2,
+        "5": 33,
+        "64": 3,
+        "7": 1,
+        "8": 1
+      },
+      "median_seconds": 0.10002714549773373,
+      "max_seconds": 0.12311070796567947,
+      "median_depth": 3.0
+    },
+    "F1-H512-C10-L-seed1731": {
+      "moves": 2044,
+      "nodes": 5966006,
+      "seconds": 198.1710368305212,
+      "depths": {
+        "2": 49,
+        "3": 1056,
+        "4": 722,
+        "1": 4,
+        "5": 151,
+        "9": 1,
+        "64": 4,
+        "8": 1,
+        "7": 2,
+        "6": 51,
+        "17": 1,
+        "16": 1,
+        "25": 1
+      },
+      "median_seconds": 0.10002591699594632,
+      "max_seconds": 0.13128670799778774,
+      "median_depth": 3.0
+    },
+    "F1-H512-R10-seed1731": {
+      "moves": 1949,
+      "nodes": 5566822,
+      "seconds": 191.15307216253132,
+      "depths": {
+        "3": 1185,
+        "4": 702,
+        "6": 7,
+        "1": 9,
+        "2": 30,
+        "5": 13,
+        "7": 1,
+        "12": 1,
+        "64": 1
+      },
+      "median_seconds": 0.10002745798556134,
+      "max_seconds": 0.1226803750032559,
+      "median_depth": 3
+    },
+    "Misty-D2": {
+      "moves": 5040,
+      "nodes": 712132,
+      "seconds": 1.1144768357044086,
+      "depths": {
+        "2": 4998,
+        "1": 42
+      },
+      "median_seconds": 0.00021010451018810272,
+      "max_seconds": 0.00215908297104761,
+      "median_depth": 2.0
+    },
+    "Misty-D4": {
+      "moves": 4101,
+      "nodes": 7379846,
+      "seconds": 3.066892141941935,
+      "depths": {
+        "4": 3990,
+        "2": 56,
+        "1": 55
+      },
+      "median_seconds": 0.0007089169812388718,
+      "max_seconds": 0.00418404204538092,
+      "median_depth": 4
+    },
+    "Misty-T100": {
+      "moves": 1714,
+      "nodes": 297480143,
+      "seconds": 110.92627360182814,
+      "depths": {
+        "8": 811,
+        "9": 478,
+        "10": 109,
+        "4": 59,
+        "2": 71,
+        "1": 71,
+        "7": 85,
+        "6": 23,
+        "11": 4,
+        "15": 1,
+        "24": 1,
+        "14": 1
+      },
+      "median_seconds": 0.07335810401127674,
+      "max_seconds": 0.11511995800537989,
+      "median_depth": 8.0
+    }
+  },
+  "summary": {
+    "F1-H512-C100-L-seed1729 / Misty-D1": {
+      "games": 8,
+      "wins": 5,
+      "draws": 1,
+      "losses": 2,
+      "score_fraction": 0.6875,
+      "mean_played_plies": 193.875,
+      "terminal_reasons": {
+        "den": 7,
+        "no_capture": 1
+      }
+    },
+    "F1-H512-C100-L-seed1729 / Misty-D2": {
+      "games": 8,
+      "wins": 2,
+      "draws": 1,
+      "losses": 5,
+      "score_fraction": 0.3125,
+      "mean_played_plies": 127.5,
+      "terminal_reasons": {
+        "max_plies": 1,
+        "den": 7
+      }
+    },
+    "F1-H512-C100-L-seed1729 / Misty-D4": {
+      "games": 8,
+      "wins": 3,
+      "draws": 1,
+      "losses": 4,
+      "score_fraction": 0.4375,
+      "mean_played_plies": 136.125,
+      "terminal_reasons": {
+        "den": 7,
+        "no_capture": 1
+      }
+    },
+    "F1-H512-C100-L-seed1729 / Misty-T100": {
+      "games": 8,
+      "wins": 0,
+      "draws": 0,
+      "losses": 8,
+      "score_fraction": 0.0,
+      "mean_played_plies": 46.75,
+      "terminal_reasons": {
+        "den": 8
+      }
+    },
+    "F1-H512-C10-L-seed1729 / Misty-D1": {
+      "games": 8,
+      "wins": 4,
+      "draws": 1,
+      "losses": 3,
+      "score_fraction": 0.5625,
+      "mean_played_plies": 131.25,
+      "terminal_reasons": {
+        "den": 7,
+        "no_capture": 1
+      }
+    },
+    "F1-H512-C10-L-seed1729 / Misty-D2": {
+      "games": 8,
+      "wins": 1,
+      "draws": 0,
+      "losses": 7,
+      "score_fraction": 0.125,
+      "mean_played_plies": 97.875,
+      "terminal_reasons": {
+        "den": 8
+      }
+    },
+    "F1-H512-C10-L-seed1729 / Misty-D4": {
+      "games": 8,
+      "wins": 0,
+      "draws": 0,
+      "losses": 8,
+      "score_fraction": 0.0,
+      "mean_played_plies": 52.25,
+      "terminal_reasons": {
+        "den": 8
+      }
+    },
+    "F1-H512-C10-L-seed1729 / Misty-T100": {
+      "games": 8,
+      "wins": 0,
+      "draws": 0,
+      "losses": 8,
+      "score_fraction": 0.0,
+      "mean_played_plies": 26.75,
+      "terminal_reasons": {
+        "den": 8
+      }
+    },
+    "F1-H512-R10-seed1729 / Misty-D1": {
+      "games": 8,
+      "wins": 3,
+      "draws": 0,
+      "losses": 5,
+      "score_fraction": 0.375,
+      "mean_played_plies": 129.875,
+      "terminal_reasons": {
+        "den": 8
+      }
+    },
+    "F1-H512-R10-seed1729 / Misty-D2": {
+      "games": 8,
+      "wins": 0,
+      "draws": 1,
+      "losses": 7,
+      "score_fraction": 0.0625,
+      "mean_played_plies": 148.625,
+      "terminal_reasons": {
+        "den": 7,
+        "no_capture": 1
+      }
+    },
+    "F1-H512-R10-seed1729 / Misty-D4": {
+      "games": 8,
+      "wins": 1,
+      "draws": 0,
+      "losses": 7,
+      "score_fraction": 0.125,
+      "mean_played_plies": 66.375,
+      "terminal_reasons": {
+        "den": 8
+      }
+    },
+    "F1-H512-R10-seed1729 / Misty-T100": {
+      "games": 8,
+      "wins": 0,
+      "draws": 0,
+      "losses": 8,
+      "score_fraction": 0.0,
+      "mean_played_plies": 32.75,
+      "terminal_reasons": {
+        "den": 8
+      }
+    },
+    "F1-H512-C100-L-seed1730 / Misty-D1": {
+      "games": 8,
+      "wins": 5,
+      "draws": 0,
+      "losses": 3,
+      "score_fraction": 0.625,
+      "mean_played_plies": 77.625,
+      "terminal_reasons": {
+        "den": 8
+      }
+    },
+    "F1-H512-C100-L-seed1730 / Misty-D2": {
+      "games": 8,
+      "wins": 1,
+      "draws": 3,
+      "losses": 4,
+      "score_fraction": 0.3125,
+      "mean_played_plies": 177.25,
+      "terminal_reasons": {
+        "den": 5,
+        "no_capture": 2,
+        "max_plies": 1
+      }
+    },
+    "F1-H512-C100-L-seed1730 / Misty-D4": {
+      "games": 8,
+      "wins": 0,
+      "draws": 1,
+      "losses": 7,
+      "score_fraction": 0.0625,
+      "mean_played_plies": 73.75,
+      "terminal_reasons": {
+        "den": 7,
+        "no_capture": 1
+      }
+    },
+    "F1-H512-C100-L-seed1730 / Misty-T100": {
+      "games": 8,
+      "wins": 0,
+      "draws": 0,
+      "losses": 8,
+      "score_fraction": 0.0,
+      "mean_played_plies": 45.25,
+      "terminal_reasons": {
+        "den": 8
+      }
+    },
+    "F1-H512-C10-L-seed1730 / Misty-D1": {
+      "games": 8,
+      "wins": 4,
+      "draws": 0,
+      "losses": 4,
+      "score_fraction": 0.5,
+      "mean_played_plies": 150.75,
+      "terminal_reasons": {
+        "den": 8
+      }
+    },
+    "F1-H512-C10-L-seed1730 / Misty-D2": {
+      "games": 8,
+      "wins": 2,
+      "draws": 2,
+      "losses": 4,
+      "score_fraction": 0.375,
+      "mean_played_plies": 164.25,
+      "terminal_reasons": {
+        "no_capture": 2,
+        "den": 6
+      }
+    },
+    "F1-H512-C10-L-seed1730 / Misty-D4": {
+      "games": 8,
+      "wins": 0,
+      "draws": 2,
+      "losses": 6,
+      "score_fraction": 0.125,
+      "mean_played_plies": 130.375,
+      "terminal_reasons": {
+        "den": 6,
+        "no_capture": 2
+      }
+    },
+    "F1-H512-C10-L-seed1730 / Misty-T100": {
+      "games": 8,
+      "wins": 0,
+      "draws": 0,
+      "losses": 8,
+      "score_fraction": 0.0,
+      "mean_played_plies": 37.25,
+      "terminal_reasons": {
+        "den": 8
+      }
+    },
+    "F1-H512-R10-seed1730 / Misty-D1": {
+      "games": 8,
+      "wins": 4,
+      "draws": 1,
+      "losses": 3,
+      "score_fraction": 0.5625,
+      "mean_played_plies": 68.25,
+      "terminal_reasons": {
+        "no_capture": 1,
+        "den": 7
+      }
+    },
+    "F1-H512-R10-seed1730 / Misty-D2": {
+      "games": 8,
+      "wins": 3,
+      "draws": 2,
+      "losses": 3,
+      "score_fraction": 0.5,
+      "mean_played_plies": 123.5,
+      "terminal_reasons": {
+        "den": 6,
+        "no_capture": 2
+      }
+    },
+    "F1-H512-R10-seed1730 / Misty-D4": {
+      "games": 8,
+      "wins": 1,
+      "draws": 1,
+      "losses": 6,
+      "score_fraction": 0.1875,
+      "mean_played_plies": 138.375,
+      "terminal_reasons": {
+        "den": 7,
+        "max_plies": 1
+      }
+    },
+    "F1-H512-R10-seed1730 / Misty-T100": {
+      "games": 8,
+      "wins": 0,
+      "draws": 0,
+      "losses": 8,
+      "score_fraction": 0.0,
+      "mean_played_plies": 42.0,
+      "terminal_reasons": {
+        "den": 8
+      }
+    },
+    "F1-H512-C100-L-seed1731 / Misty-D1": {
+      "games": 8,
+      "wins": 4,
+      "draws": 1,
+      "losses": 3,
+      "score_fraction": 0.5625,
+      "mean_played_plies": 119.25,
+      "terminal_reasons": {
+        "den": 7,
+        "no_capture": 1
+      }
+    },
+    "F1-H512-C100-L-seed1731 / Misty-D2": {
+      "games": 8,
+      "wins": 4,
+      "draws": 0,
+      "losses": 4,
+      "score_fraction": 0.5,
+      "mean_played_plies": 100.0,
+      "terminal_reasons": {
+        "den": 8
+      }
+    },
+    "F1-H512-C100-L-seed1731 / Misty-D4": {
+      "games": 8,
+      "wins": 0,
+      "draws": 4,
+      "losses": 4,
+      "score_fraction": 0.25,
+      "mean_played_plies": 188.375,
+      "terminal_reasons": {
+        "no_capture": 3,
+        "max_plies": 1,
+        "den": 4
+      }
+    },
+    "F1-H512-C100-L-seed1731 / Misty-T100": {
+      "games": 8,
+      "wins": 0,
+      "draws": 1,
+      "losses": 7,
+      "score_fraction": 0.0625,
+      "mean_played_plies": 100.25,
+      "terminal_reasons": {
+        "den": 7,
+        "no_capture": 1
+      }
+    },
+    "F1-H512-C10-L-seed1731 / Misty-D1": {
+      "games": 8,
+      "wins": 3,
+      "draws": 4,
+      "losses": 1,
+      "score_fraction": 0.625,
+      "mean_played_plies": 222.5,
+      "terminal_reasons": {
+        "den": 4,
+        "max_plies": 2,
+        "no_capture": 2
+      }
+    },
+    "F1-H512-C10-L-seed1731 / Misty-D2": {
+      "games": 8,
+      "wins": 0,
+      "draws": 3,
+      "losses": 5,
+      "score_fraction": 0.1875,
+      "mean_played_plies": 162.75,
+      "terminal_reasons": {
+        "den": 5,
+        "no_capture": 3
+      }
+    },
+    "F1-H512-C10-L-seed1731 / Misty-D4": {
+      "games": 8,
+      "wins": 1,
+      "draws": 0,
+      "losses": 7,
+      "score_fraction": 0.125,
+      "mean_played_plies": 92.125,
+      "terminal_reasons": {
+        "den": 8
+      }
+    },
+    "F1-H512-C10-L-seed1731 / Misty-T100": {
+      "games": 8,
+      "wins": 0,
+      "draws": 0,
+      "losses": 8,
+      "score_fraction": 0.0,
+      "mean_played_plies": 35.0,
+      "terminal_reasons": {
+        "den": 8
+      }
+    },
+    "F1-H512-R10-seed1731 / Misty-D1": {
+      "games": 8,
+      "wins": 6,
+      "draws": 1,
+      "losses": 1,
+      "score_fraction": 0.8125,
+      "mean_played_plies": 129.75,
+      "terminal_reasons": {
+        "no_capture": 1,
+        "den": 7
+      }
+    },
+    "F1-H512-R10-seed1731 / Misty-D2": {
+      "games": 8,
+      "wins": 3,
+      "draws": 2,
+      "losses": 3,
+      "score_fraction": 0.5,
+      "mean_played_plies": 156.375,
+      "terminal_reasons": {
+        "no_capture": 1,
+        "den": 6,
+        "max_plies": 1
+      }
+    },
+    "F1-H512-R10-seed1731 / Misty-D4": {
+      "games": 8,
+      "wins": 0,
+      "draws": 2,
+      "losses": 6,
+      "score_fraction": 0.125,
+      "mean_played_plies": 144.0,
+      "terminal_reasons": {
+        "no_capture": 2,
+        "den": 6
+      }
+    },
+    "F1-H512-R10-seed1731 / Misty-T100": {
+      "games": 8,
+      "wins": 0,
+      "draws": 0,
+      "losses": 8,
+      "score_fraction": 0.0,
+      "mean_played_plies": 58.0,
+      "terminal_reasons": {
+        "den": 8
+      }
+    }
+  },
+  "seconds": 21.26389033300802,
+  "scope": "Independent transitions, native transport, student PV values; no native full-PV/proven-score assertion."
+}

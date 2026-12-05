@@ -1,0 +1,2773 @@
+{
+  "schema": "jungle-timed-search-probe-evidence-v1",
+  "record_date": "2026-12-05",
+  "raw_result": {
+    "path": "artifacts/runs/timed-search-probe/v1/result.json",
+    "sha256": "ad5d1f51036dd7a6ea0f43db423affce8e92dbfde41c6f087784cac60183ce84"
+  },
+  "git_head": "46355545dcecfbae5f32de1be0a9adcecfa1eaee",
+  "protocol_path": "configs/experiments/timed-search-probe-v1.json",
+  "protocol_sha256": "b534d55675d4f66fbe91f91dea6d39d9087771b197ebab9f267c67528ecde44f",
+  "complete": true,
+  "seconds": 50.711587957979646,
+  "teacher_calls": 0,
+  "training_steps": 0,
+  "new_games": 0,
+  "checked_pv_rows": 54,
+  "max_portable_pv_score_error": 3.3306690738754696e-16,
+  "proof_checked": 54,
+  "proof_timeout": 0,
+  "same_opening_state": true,
+  "summary": {
+    "depth2": {
+      "completed_depth_min": 2,
+      "completed_depth_max": 2,
+      "completed_depth_median": 2,
+      "avoidable_den_cases": 4,
+      "avoidable_den_chosen_escapes_four_ply_loss": 0,
+      "search_seconds_min": 0.002771332976408303,
+      "search_seconds_max": 0.02141891699284315
+    },
+    "depth4": {
+      "completed_depth_min": 4,
+      "completed_depth_max": 4,
+      "completed_depth_median": 4,
+      "avoidable_den_cases": 4,
+      "avoidable_den_chosen_escapes_four_ply_loss": 4,
+      "search_seconds_min": 0.06053483299911022,
+      "search_seconds_max": 1.6442787080304697
+    },
+    "time0.1": {
+      "completed_depth_min": 2,
+      "completed_depth_max": 4,
+      "completed_depth_median": 3,
+      "avoidable_den_cases": 4,
+      "avoidable_den_chosen_escapes_four_ply_loss": 3,
+      "search_seconds_min": 0.10001083300448954,
+      "search_seconds_max": 0.1000458329799585
+    },
+    "time0.5": {
+      "completed_depth_min": 3,
+      "completed_depth_max": 5,
+      "completed_depth_median": 4,
+      "avoidable_den_cases": 4,
+      "avoidable_den_chosen_escapes_four_ply_loss": 3,
+      "search_seconds_min": 0.5000174160231836,
+      "search_seconds_max": 0.5000576250022277
+    },
+    "time1": {
+      "completed_depth_min": 3,
+      "completed_depth_max": 6,
+      "completed_depth_median": 4,
+      "avoidable_den_cases": 4,
+      "avoidable_den_chosen_escapes_four_ply_loss": 3,
+      "search_seconds_min": 1.0000176249886863,
+      "search_seconds_max": 1.0000735000357963
+    },
+    "time3": {
+      "completed_depth_min": 4,
+      "completed_depth_max": 7,
+      "completed_depth_median": 5,
+      "avoidable_den_cases": 4,
+      "avoidable_den_chosen_escapes_four_ply_loss": 4,
+      "search_seconds_min": 3.0000052499817684,
+      "search_seconds_max": 3.0000883750035428
+    }
+  },
+  "cases": [
+    {
+      "id": "lion-loss",
+      "kind": "material",
+      "game": "P-H128-R10-seed1729-opening2-swap0",
+      "player": "P-H128-R10-seed1729",
+      "ply_before": 38,
+      "position_sha256": "cdfce8916a2d975753bc5aadecdff989e0dbe74492c6b2f58a17e98a78b87dbb",
+      "game_binding": {
+        "id": "P-H128-R10-seed1729-opening2-swap0",
+        "student": "P-H128-R10-seed1729",
+        "condition": "P-H128-R10",
+        "seed": 1729,
+        "opening_index": 2,
+        "swap": 0,
+        "black": "P-H128-R10-seed1729",
+        "white": "Dandelion",
+        "path": "artifacts/runs/dandelion-matches/v1/games/P-H128-R10-seed1729-opening2-swap0.json",
+        "sha256": "b7e65aa0e04c810a62618319c338bf9c58c3565ee286497443a9a50bffefa711",
+        "complete": true,
+        "result": {
+          "winner": -1,
+          "reason": "den"
+        },
+        "turns": 68,
+        "audit": {
+          "student_turns": 34,
+          "student_pv_moves": 68,
+          "terminal_proofs": 1,
+          "teacher_pv_halfmoves": 1356,
+          "teacher_turns": 34
+        },
+        "student_seconds": 0.5344652100466192,
+        "teacher_measured_seconds": 125.79385816497961,
+        "teacher_unknown_timing_requests": 0,
+        "student_nodes": 6161
+      }
+    },
+    {
+      "id": "trap-elephant",
+      "kind": "material",
+      "game": "F1-H512-R10-seed1729-opening2-swap0",
+      "player": "F1-H512-R10-seed1729",
+      "ply_before": 36,
+      "position_sha256": "eafd81284aa4a78fc5d70be3aeeefe1225a9f3ab8167699f28f2a2c91bf165fc",
+      "game_binding": {
+        "id": "F1-H512-R10-seed1729-opening2-swap0",
+        "student": "F1-H512-R10-seed1729",
+        "condition": "F1-H512-R10",
+        "seed": 1729,
+        "opening_index": 2,
+        "swap": 0,
+        "black": "F1-H512-R10-seed1729",
+        "white": "Dandelion",
+        "path": "artifacts/runs/dandelion-matches/v1/games/F1-H512-R10-seed1729-opening2-swap0.json",
+        "sha256": "514ce351c128f4bbf4cd979b2e1d378b0f175c104d0f18b3695fec02f8379d8a",
+        "complete": true,
+        "result": {
+          "winner": -1,
+          "reason": "den"
+        },
+        "turns": 38,
+        "audit": {
+          "student_turns": 19,
+          "student_pv_moves": 38,
+          "terminal_proofs": 1,
+          "teacher_pv_halfmoves": 581,
+          "teacher_turns": 19
+        },
+        "student_seconds": 0.11210937384748831,
+        "teacher_measured_seconds": 61.23461554199457,
+        "teacher_unknown_timing_requests": 0,
+        "student_nodes": 2744
+      }
+    },
+    {
+      "id": "den-already-lost",
+      "kind": "doomed",
+      "game": "F1-H512-R10-seed1729-opening1-swap1",
+      "player": "F1-H512-R10-seed1729",
+      "ply_before": 27,
+      "position_sha256": "8d7fd47607febe10a067cb6dd3ee136e752e9b03f952052b79743ea5c87cb800",
+      "game_binding": {
+        "id": "F1-H512-R10-seed1729-opening1-swap1",
+        "student": "F1-H512-R10-seed1729",
+        "condition": "F1-H512-R10",
+        "seed": 1729,
+        "opening_index": 1,
+        "swap": 1,
+        "black": "Dandelion",
+        "white": "F1-H512-R10-seed1729",
+        "path": "artifacts/runs/dandelion-matches/v1/games/F1-H512-R10-seed1729-opening1-swap1.json",
+        "sha256": "52cf660703e6c6e187f63700bc6e2e73f59fb33e1b8f5b723e437db6f519e01e",
+        "complete": true,
+        "result": {
+          "winner": 1,
+          "reason": "den"
+        },
+        "turns": 15,
+        "audit": {
+          "teacher_pv_halfmoves": 210,
+          "teacher_turns": 8,
+          "student_turns": 7,
+          "student_pv_moves": 14,
+          "terminal_proofs": 1
+        },
+        "student_seconds": 0.03701966506196186,
+        "teacher_measured_seconds": 25.670728000928648,
+        "teacher_unknown_timing_requests": 0,
+        "student_nodes": 872
+      }
+    },
+    {
+      "id": "den-cat-defense",
+      "kind": "avoidable_den",
+      "game": "F1-H512-R10-seed1731-opening0-swap0",
+      "player": "F1-H512-R10-seed1731",
+      "ply_before": 44,
+      "position_sha256": "7c023498a72c42db7376d6462a6cbbbcf4e7489a0e4977f3c1d41ea5d0e46118",
+      "game_binding": {
+        "id": "F1-H512-R10-seed1731-opening0-swap0",
+        "student": "F1-H512-R10-seed1731",
+        "condition": "F1-H512-R10",
+        "seed": 1731,
+        "opening_index": 0,
+        "swap": 0,
+        "black": "F1-H512-R10-seed1731",
+        "white": "Dandelion",
+        "path": "artifacts/runs/dandelion-matches/v1/games/F1-H512-R10-seed1731-opening0-swap0.json",
+        "sha256": "7551d872a2cae9242c94ee034c8204db22410f7d8ce6d303649344585eb8223d",
+        "complete": true,
+        "result": {
+          "winner": -1,
+          "reason": "den"
+        },
+        "turns": 32,
+        "audit": {
+          "student_turns": 16,
+          "student_pv_moves": 32,
+          "terminal_proofs": 1,
+          "teacher_pv_halfmoves": 568,
+          "teacher_turns": 16
+        },
+        "student_seconds": 0.12838929402641952,
+        "teacher_measured_seconds": 58.8365207479801,
+        "teacher_unknown_timing_requests": 0,
+        "student_nodes": 2960
+      }
+    },
+    {
+      "id": "den-lion-defense",
+      "kind": "avoidable_den",
+      "game": "F1-H512-R10-seed1731-opening0-swap1",
+      "player": "F1-H512-R10-seed1731",
+      "ply_before": 137,
+      "position_sha256": "6254b985407a3d64d8746f1b3c736f97414f23dd11ca0352ab516d28bb6e6293",
+      "game_binding": {
+        "id": "F1-H512-R10-seed1731-opening0-swap1",
+        "student": "F1-H512-R10-seed1731",
+        "condition": "F1-H512-R10",
+        "seed": 1731,
+        "opening_index": 0,
+        "swap": 1,
+        "black": "Dandelion",
+        "white": "F1-H512-R10-seed1731",
+        "path": "artifacts/runs/dandelion-matches/v1/games/F1-H512-R10-seed1731-opening0-swap1.json",
+        "sha256": "8accd8f48dad42c697959c240d4a3aa4996137cf5c77c68400ae463373c1f647",
+        "complete": true,
+        "result": {
+          "winner": 1,
+          "reason": "den"
+        },
+        "turns": 125,
+        "audit": {
+          "teacher_pv_halfmoves": 2314,
+          "teacher_turns": 63,
+          "student_turns": 62,
+          "student_pv_moves": 124,
+          "terminal_proofs": 1
+        },
+        "student_seconds": 0.28788774873828515,
+        "teacher_measured_seconds": 250.30630753788864,
+        "teacher_unknown_timing_requests": 0,
+        "student_nodes": 6510
+      }
+    },
+    {
+      "id": "den-dog-defense",
+      "kind": "avoidable_den",
+      "game": "F1-H512-R10-seed1731-opening1-swap0",
+      "player": "F1-H512-R10-seed1731",
+      "ply_before": 232,
+      "position_sha256": "cd940d8e469cc1d462c50dc81a5f7746d51f41db905692c535e31a33ba82caaa",
+      "game_binding": {
+        "id": "F1-H512-R10-seed1731-opening1-swap0",
+        "student": "F1-H512-R10-seed1731",
+        "condition": "F1-H512-R10",
+        "seed": 1731,
+        "opening_index": 1,
+        "swap": 0,
+        "black": "F1-H512-R10-seed1731",
+        "white": "Dandelion",
+        "path": "artifacts/runs/dandelion-matches/v1/games/F1-H512-R10-seed1731-opening1-swap0.json",
+        "sha256": "0369cafebee3508babf921e8faf7029d10bfd052287b679d5d7a29b04f529d5e",
+        "complete": true,
+        "result": {
+          "winner": -1,
+          "reason": "den"
+        },
+        "turns": 220,
+        "audit": {
+          "student_turns": 110,
+          "student_pv_moves": 220,
+          "terminal_proofs": 1,
+          "teacher_pv_halfmoves": 3774,
+          "teacher_turns": 110
+        },
+        "student_seconds": 0.7478103749454021,
+        "teacher_measured_seconds": 368.21715195605066,
+        "teacher_unknown_timing_requests": 0,
+        "student_nodes": 17657
+      }
+    },
+    {
+      "id": "den-wolf-defense",
+      "kind": "avoidable_den",
+      "game": "P-H128-R10-seed1731-opening2-swap0",
+      "player": "P-H128-R10-seed1731",
+      "ply_before": 224,
+      "position_sha256": "eed295b549d9effd5ddc7aa3dc2c1b67789a42511af87873f4b78e723dd8ecb0",
+      "game_binding": {
+        "id": "P-H128-R10-seed1731-opening2-swap0",
+        "student": "P-H128-R10-seed1731",
+        "condition": "P-H128-R10",
+        "seed": 1731,
+        "opening_index": 2,
+        "swap": 0,
+        "black": "P-H128-R10-seed1731",
+        "white": "Dandelion",
+        "path": "artifacts/runs/dandelion-matches/v1/games/P-H128-R10-seed1731-opening2-swap0.json",
+        "sha256": "6ef191894ab6ac49b672a4214d4738b0ed1d55bd2d493088e3332c48f1a75df3",
+        "complete": true,
+        "result": {
+          "winner": -1,
+          "reason": "den"
+        },
+        "turns": 212,
+        "audit": {
+          "student_turns": 106,
+          "student_pv_moves": 212,
+          "terminal_proofs": 1,
+          "teacher_pv_halfmoves": 3009,
+          "teacher_turns": 106
+        },
+        "student_seconds": 1.781816741800867,
+        "teacher_measured_seconds": 260.06909178593196,
+        "teacher_unknown_timing_requests": 0,
+        "student_nodes": 20060
+      }
+    },
+    {
+      "id": "opening-P",
+      "kind": "opening",
+      "game": "P-H128-R10-seed1729-opening0-swap0",
+      "player": "P-H128-R10-seed1729",
+      "ply_before": 16,
+      "position_sha256": "f0ae6474279f9b611af40ef89b800c8cb48d2e764628b84cf70b9467e0b1315c",
+      "game_binding": {
+        "id": "P-H128-R10-seed1729-opening0-swap0",
+        "student": "P-H128-R10-seed1729",
+        "condition": "P-H128-R10",
+        "seed": 1729,
+        "opening_index": 0,
+        "swap": 0,
+        "black": "P-H128-R10-seed1729",
+        "white": "Dandelion",
+        "path": "artifacts/runs/dandelion-matches/v1/games/P-H128-R10-seed1729-opening0-swap0.json",
+        "sha256": "f4fabc27bcdc9b1c4574d2541b2952aa5907581180e11cfcb6596f070fa90f96",
+        "complete": true,
+        "result": {
+          "winner": -1,
+          "reason": "den"
+        },
+        "turns": 34,
+        "audit": {
+          "student_turns": 17,
+          "student_pv_moves": 34,
+          "terminal_proofs": 1,
+          "teacher_pv_halfmoves": 563,
+          "teacher_turns": 17
+        },
+        "student_seconds": 0.34067395591409877,
+        "teacher_measured_seconds": 58.689065789978486,
+        "teacher_unknown_timing_requests": 0,
+        "student_nodes": 3532
+      }
+    },
+    {
+      "id": "opening-F1",
+      "kind": "opening",
+      "game": "F1-H512-R10-seed1729-opening0-swap0",
+      "player": "F1-H512-R10-seed1729",
+      "ply_before": 16,
+      "position_sha256": "f0ae6474279f9b611af40ef89b800c8cb48d2e764628b84cf70b9467e0b1315c",
+      "game_binding": {
+        "id": "F1-H512-R10-seed1729-opening0-swap0",
+        "student": "F1-H512-R10-seed1729",
+        "condition": "F1-H512-R10",
+        "seed": 1729,
+        "opening_index": 0,
+        "swap": 0,
+        "black": "F1-H512-R10-seed1729",
+        "white": "Dandelion",
+        "path": "artifacts/runs/dandelion-matches/v1/games/F1-H512-R10-seed1729-opening0-swap0.json",
+        "sha256": "3b5dcdd88098e9c557c12872c230f71f30000918e9f478427b02dc506bcd8cce",
+        "complete": true,
+        "result": {
+          "winner": 0,
+          "reason": "no_capture"
+        },
+        "turns": 184,
+        "audit": {
+          "student_turns": 92,
+          "student_pv_moves": 184,
+          "terminal_proofs": 0,
+          "teacher_pv_halfmoves": 2892,
+          "teacher_turns": 92
+        },
+        "student_seconds": 1.0391946682939306,
+        "teacher_measured_seconds": 275.5785759573919,
+        "teacher_unknown_timing_requests": 0,
+        "student_nodes": 23554
+      }
+    }
+  ],
+  "rows": [
+    {
+      "case": "lion-loss",
+      "kind": "material",
+      "player": "P-H128-R10-seed1729",
+      "setting": "depth2",
+      "limits": {
+        "max_depth": 2,
+        "max_nodes": 2000000,
+        "time_limit": 5.0
+      },
+      "search": {
+        "move": [
+          46,
+          18
+        ],
+        "value": 0.6005244549314747,
+        "completed_depth": 2,
+        "nodes": 104,
+        "evaluations": 82,
+        "seconds": 0.008874999999534339,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            46,
+            18
+          ],
+          [
+            19,
+            18
+          ]
+        ]
+      },
+      "pv_score_error": 1.1102230246251565e-16,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 190
+    },
+    {
+      "case": "lion-loss",
+      "kind": "material",
+      "player": "P-H128-R10-seed1729",
+      "setting": "depth4",
+      "limits": {
+        "max_depth": 4,
+        "max_nodes": 2000000,
+        "time_limit": 5.0
+      },
+      "search": {
+        "move": [
+          50,
+          57
+        ],
+        "value": 0.5245411502616714,
+        "completed_depth": 4,
+        "nodes": 8604,
+        "evaluations": 7111,
+        "seconds": 0.7539762909873389,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            50,
+            57
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            27,
+            34
+          ],
+          [
+            18,
+            11
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 217
+    },
+    {
+      "case": "lion-loss",
+      "kind": "material",
+      "player": "P-H128-R10-seed1729",
+      "setting": "time0.1",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1
+      },
+      "search": {
+        "move": [
+          46,
+          18
+        ],
+        "value": 0.6005244549314747,
+        "completed_depth": 2,
+        "nodes": 1197,
+        "evaluations": 970,
+        "seconds": 0.10001270798966289,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            46,
+            18
+          ],
+          [
+            19,
+            18
+          ]
+        ]
+      },
+      "pv_score_error": 1.1102230246251565e-16,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 190
+    },
+    {
+      "case": "lion-loss",
+      "kind": "material",
+      "player": "P-H128-R10-seed1729",
+      "setting": "time0.5",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.5
+      },
+      "search": {
+        "move": [
+          38,
+          31
+        ],
+        "value": 0.805435276328013,
+        "completed_depth": 3,
+        "nodes": 5842,
+        "evaluations": 4848,
+        "seconds": 0.5000576250022277,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            38,
+            31
+          ],
+          [
+            18,
+            11
+          ],
+          [
+            46,
+            18
+          ]
+        ]
+      },
+      "pv_score_error": 2.220446049250313e-16,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 217
+    },
+    {
+      "case": "lion-loss",
+      "kind": "material",
+      "player": "P-H128-R10-seed1729",
+      "setting": "time1",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 1.0
+      },
+      "search": {
+        "move": [
+          50,
+          57
+        ],
+        "value": 0.5245411502616714,
+        "completed_depth": 4,
+        "nodes": 11740,
+        "evaluations": 9676,
+        "seconds": 1.0000300829997286,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            50,
+            57
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            27,
+            34
+          ],
+          [
+            18,
+            11
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 217
+    },
+    {
+      "case": "lion-loss",
+      "kind": "material",
+      "player": "P-H128-R10-seed1729",
+      "setting": "time3",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 3.0
+      },
+      "search": {
+        "move": [
+          50,
+          57
+        ],
+        "value": 0.5245411502616714,
+        "completed_depth": 4,
+        "nodes": 34382,
+        "evaluations": 29077,
+        "seconds": 3.0000883750035428,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            50,
+            57
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            27,
+            34
+          ],
+          [
+            18,
+            11
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 217
+    },
+    {
+      "case": "trap-elephant",
+      "kind": "material",
+      "player": "F1-H512-R10-seed1729",
+      "setting": "depth2",
+      "limits": {
+        "max_depth": 2,
+        "max_nodes": 2000000,
+        "time_limit": 5.0
+      },
+      "search": {
+        "move": [
+          17,
+          10
+        ],
+        "value": 0.09457928771523796,
+        "completed_depth": 2,
+        "nodes": 82,
+        "evaluations": 61,
+        "seconds": 0.0034742910065688193,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            17,
+            10
+          ],
+          [
+            9,
+            10
+          ]
+        ]
+      },
+      "pv_score_error": 4.163336342344337e-17,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 86
+    },
+    {
+      "case": "trap-elephant",
+      "kind": "material",
+      "player": "F1-H512-R10-seed1729",
+      "setting": "depth4",
+      "limits": {
+        "max_depth": 4,
+        "max_nodes": 2000000,
+        "time_limit": 5.0
+      },
+      "search": {
+        "move": [
+          41,
+          34
+        ],
+        "value": 0.20078980112976957,
+        "completed_depth": 4,
+        "nodes": 4126,
+        "evaluations": 3317,
+        "seconds": 0.16455570800462738,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            41,
+            34
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            34,
+            27
+          ],
+          [
+            16,
+            17
+          ]
+        ]
+      },
+      "pv_score_error": 1.1102230246251565e-16,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 331
+    },
+    {
+      "case": "trap-elephant",
+      "kind": "material",
+      "player": "F1-H512-R10-seed1729",
+      "setting": "time0.1",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1
+      },
+      "search": {
+        "move": [
+          41,
+          34
+        ],
+        "value": 0.03493485242017368,
+        "completed_depth": 3,
+        "nodes": 2454,
+        "evaluations": 2066,
+        "seconds": 0.10003437497653067,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            41,
+            34
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            17,
+            10
+          ]
+        ]
+      },
+      "pv_score_error": 3.469446951953614e-17,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 331
+    },
+    {
+      "case": "trap-elephant",
+      "kind": "material",
+      "player": "F1-H512-R10-seed1729",
+      "setting": "time0.5",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.5
+      },
+      "search": {
+        "move": [
+          41,
+          34
+        ],
+        "value": 0.20078980112976957,
+        "completed_depth": 4,
+        "nodes": 12766,
+        "evaluations": 9486,
+        "seconds": 0.5000300420215353,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            41,
+            34
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            34,
+            27
+          ],
+          [
+            16,
+            17
+          ]
+        ]
+      },
+      "pv_score_error": 1.1102230246251565e-16,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 331
+    },
+    {
+      "case": "trap-elephant",
+      "kind": "material",
+      "player": "F1-H512-R10-seed1729",
+      "setting": "time1",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 1.0
+      },
+      "search": {
+        "move": [
+          41,
+          34
+        ],
+        "value": 0.04679288393160726,
+        "completed_depth": 5,
+        "nodes": 25332,
+        "evaluations": 19254,
+        "seconds": 1.00002737500472,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            41,
+            34
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            53,
+            60
+          ],
+          [
+            17,
+            10
+          ],
+          [
+            54,
+            53
+          ]
+        ]
+      },
+      "pv_score_error": 6.938893903907228e-18,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 331
+    },
+    {
+      "case": "trap-elephant",
+      "kind": "material",
+      "player": "F1-H512-R10-seed1729",
+      "setting": "time3",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 3.0
+      },
+      "search": {
+        "move": [
+          41,
+          34
+        ],
+        "value": 0.11949605025033122,
+        "completed_depth": 6,
+        "nodes": 76118,
+        "evaluations": 58736,
+        "seconds": 3.0000479170121253,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            41,
+            34
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            34,
+            27
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            51,
+            44
+          ],
+          [
+            20,
+            27
+          ]
+        ]
+      },
+      "pv_score_error": 4.163336342344337e-17,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 331
+    },
+    {
+      "case": "den-already-lost",
+      "kind": "doomed",
+      "player": "F1-H512-R10-seed1729",
+      "setting": "depth2",
+      "limits": {
+        "max_depth": 2,
+        "max_nodes": 2000000,
+        "time_limit": 5.0
+      },
+      "search": {
+        "move": [
+          10,
+          11
+        ],
+        "value": 0.07744425049017178,
+        "completed_depth": 2,
+        "nodes": 139,
+        "evaluations": 120,
+        "seconds": 0.005927708989474922,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            10,
+            11
+          ],
+          [
+            9,
+            2
+          ]
+        ]
+      },
+      "pv_score_error": 1.1102230246251565e-16,
+      "chosen_allows_forced_loss_within_four_plies": true,
+      "proof_status": "checked",
+      "proof_states": 53
+    },
+    {
+      "case": "den-already-lost",
+      "kind": "doomed",
+      "player": "F1-H512-R10-seed1729",
+      "setting": "depth4",
+      "limits": {
+        "max_depth": 4,
+        "max_nodes": 2000000,
+        "time_limit": 5.0
+      },
+      "search": {
+        "move": [
+          35,
+          42
+        ],
+        "value": -9996.0,
+        "completed_depth": 4,
+        "nodes": 1897,
+        "evaluations": 1055,
+        "seconds": 0.06053483299911022,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            35,
+            42
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            10,
+            3
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": true,
+      "proof_status": "checked",
+      "proof_states": 56
+    },
+    {
+      "case": "den-already-lost",
+      "kind": "doomed",
+      "player": "F1-H512-R10-seed1729",
+      "setting": "time0.1",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1
+      },
+      "search": {
+        "move": [
+          35,
+          42
+        ],
+        "value": -9996.0,
+        "completed_depth": 4,
+        "nodes": 3339,
+        "evaluations": 1640,
+        "seconds": 0.1000440830248408,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            35,
+            42
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            10,
+            3
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": true,
+      "proof_status": "checked",
+      "proof_states": 56
+    },
+    {
+      "case": "den-already-lost",
+      "kind": "doomed",
+      "player": "F1-H512-R10-seed1729",
+      "setting": "time0.5",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.5
+      },
+      "search": {
+        "move": [
+          35,
+          42
+        ],
+        "value": -9996.0,
+        "completed_depth": 5,
+        "nodes": 13389,
+        "evaluations": 10335,
+        "seconds": 0.5000214159954339,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            35,
+            42
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            10,
+            3
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": true,
+      "proof_status": "checked",
+      "proof_states": 56
+    },
+    {
+      "case": "den-already-lost",
+      "kind": "doomed",
+      "player": "F1-H512-R10-seed1729",
+      "setting": "time1",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 1.0
+      },
+      "search": {
+        "move": [
+          35,
+          42
+        ],
+        "value": -9996.0,
+        "completed_depth": 6,
+        "nodes": 28859,
+        "evaluations": 18701,
+        "seconds": 1.000042208994273,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            35,
+            42
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            10,
+            3
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": true,
+      "proof_status": "checked",
+      "proof_states": 56
+    },
+    {
+      "case": "den-already-lost",
+      "kind": "doomed",
+      "player": "F1-H512-R10-seed1729",
+      "setting": "time3",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 3.0
+      },
+      "search": {
+        "move": [
+          35,
+          42
+        ],
+        "value": -9996.0,
+        "completed_depth": 7,
+        "nodes": 81399,
+        "evaluations": 60060,
+        "seconds": 3.000039500009734,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            35,
+            42
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            10,
+            3
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": true,
+      "proof_status": "checked",
+      "proof_states": 56
+    },
+    {
+      "case": "den-cat-defense",
+      "kind": "avoidable_den",
+      "player": "F1-H512-R10-seed1731",
+      "setting": "depth2",
+      "limits": {
+        "max_depth": 2,
+        "max_nodes": 2000000,
+        "time_limit": 5.0
+      },
+      "search": {
+        "move": [
+          48,
+          41
+        ],
+        "value": 0.20284435563221528,
+        "completed_depth": 2,
+        "nodes": 262,
+        "evaluations": 245,
+        "seconds": 0.010665791050996631,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            48,
+            41
+          ],
+          [
+            51,
+            52
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": true,
+      "proof_status": "checked",
+      "proof_states": 974
+    },
+    {
+      "case": "den-cat-defense",
+      "kind": "avoidable_den",
+      "player": "F1-H512-R10-seed1731",
+      "setting": "depth4",
+      "limits": {
+        "max_depth": 4,
+        "max_nodes": 2000000,
+        "time_limit": 5.0
+      },
+      "search": {
+        "move": [
+          50,
+          57
+        ],
+        "value": -0.26679325564951306,
+        "completed_depth": 4,
+        "nodes": 41827,
+        "evaluations": 38636,
+        "seconds": 1.6442787080304697,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            50,
+            57
+          ],
+          [
+            24,
+            31
+          ],
+          [
+            48,
+            41
+          ],
+          [
+            51,
+            52
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 857
+    },
+    {
+      "case": "den-cat-defense",
+      "kind": "avoidable_den",
+      "player": "F1-H512-R10-seed1731",
+      "setting": "time0.1",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1
+      },
+      "search": {
+        "move": [
+          35,
+          42
+        ],
+        "value": -0.14563708005539872,
+        "completed_depth": 3,
+        "nodes": 2382,
+        "evaluations": 2110,
+        "seconds": 0.10002408298896626,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            35,
+            42
+          ],
+          [
+            51,
+            58
+          ],
+          [
+            48,
+            47
+          ]
+        ]
+      },
+      "pv_score_error": 1.6653345369377348e-16,
+      "chosen_allows_forced_loss_within_four_plies": true,
+      "proof_status": "checked",
+      "proof_states": 1068
+    },
+    {
+      "case": "den-cat-defense",
+      "kind": "avoidable_den",
+      "player": "F1-H512-R10-seed1731",
+      "setting": "time0.5",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.5
+      },
+      "search": {
+        "move": [
+          35,
+          42
+        ],
+        "value": -0.14563708005539872,
+        "completed_depth": 3,
+        "nodes": 12696,
+        "evaluations": 11508,
+        "seconds": 0.5000177919864655,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            35,
+            42
+          ],
+          [
+            51,
+            58
+          ],
+          [
+            48,
+            47
+          ]
+        ]
+      },
+      "pv_score_error": 1.6653345369377348e-16,
+      "chosen_allows_forced_loss_within_four_plies": true,
+      "proof_status": "checked",
+      "proof_states": 1068
+    },
+    {
+      "case": "den-cat-defense",
+      "kind": "avoidable_den",
+      "player": "F1-H512-R10-seed1731",
+      "setting": "time1",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 1.0
+      },
+      "search": {
+        "move": [
+          35,
+          42
+        ],
+        "value": -0.14563708005539872,
+        "completed_depth": 3,
+        "nodes": 25768,
+        "evaluations": 23748,
+        "seconds": 1.0000176249886863,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            35,
+            42
+          ],
+          [
+            51,
+            58
+          ],
+          [
+            48,
+            47
+          ]
+        ]
+      },
+      "pv_score_error": 1.6653345369377348e-16,
+      "chosen_allows_forced_loss_within_four_plies": true,
+      "proof_status": "checked",
+      "proof_states": 1068
+    },
+    {
+      "case": "den-cat-defense",
+      "kind": "avoidable_den",
+      "player": "F1-H512-R10-seed1731",
+      "setting": "time3",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 3.0
+      },
+      "search": {
+        "move": [
+          50,
+          57
+        ],
+        "value": -0.26679325564951306,
+        "completed_depth": 4,
+        "nodes": 75918,
+        "evaluations": 64027,
+        "seconds": 3.0000299169914797,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            50,
+            57
+          ],
+          [
+            24,
+            31
+          ],
+          [
+            48,
+            41
+          ],
+          [
+            51,
+            52
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 857
+    },
+    {
+      "case": "den-lion-defense",
+      "kind": "avoidable_den",
+      "player": "F1-H512-R10-seed1731",
+      "setting": "depth2",
+      "limits": {
+        "max_depth": 2,
+        "max_nodes": 2000000,
+        "time_limit": 5.0
+      },
+      "search": {
+        "move": [
+          5,
+          12
+        ],
+        "value": -0.6288309510598522,
+        "completed_depth": 2,
+        "nodes": 97,
+        "evaluations": 78,
+        "seconds": 0.0038841250352561474,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            5,
+            12
+          ],
+          [
+            9,
+            2
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": true,
+      "proof_status": "checked",
+      "proof_states": 38
+    },
+    {
+      "case": "den-lion-defense",
+      "kind": "avoidable_den",
+      "player": "F1-H512-R10-seed1731",
+      "setting": "depth4",
+      "limits": {
+        "max_depth": 4,
+        "max_nodes": 2000000,
+        "time_limit": 5.0
+      },
+      "search": {
+        "move": [
+          2,
+          1
+        ],
+        "value": -0.8152956768369335,
+        "completed_depth": 4,
+        "nodes": 2418,
+        "evaluations": 1644,
+        "seconds": 0.08475220901891589,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            2,
+            1
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            9,
+            2
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 368
+    },
+    {
+      "case": "den-lion-defense",
+      "kind": "avoidable_den",
+      "player": "F1-H512-R10-seed1731",
+      "setting": "time0.1",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1
+      },
+      "search": {
+        "move": [
+          2,
+          1
+        ],
+        "value": -0.8152956768369335,
+        "completed_depth": 4,
+        "nodes": 2821,
+        "evaluations": 1947,
+        "seconds": 0.10003279196098447,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            2,
+            1
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            9,
+            2
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 368
+    },
+    {
+      "case": "den-lion-defense",
+      "kind": "avoidable_den",
+      "player": "F1-H512-R10-seed1731",
+      "setting": "time0.5",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.5
+      },
+      "search": {
+        "move": [
+          2,
+          1
+        ],
+        "value": -0.9429035027290006,
+        "completed_depth": 5,
+        "nodes": 13584,
+        "evaluations": 9832,
+        "seconds": 0.5000174160231836,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            2,
+            1
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            42,
+            35
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 368
+    },
+    {
+      "case": "den-lion-defense",
+      "kind": "avoidable_den",
+      "player": "F1-H512-R10-seed1731",
+      "setting": "time1",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 1.0
+      },
+      "search": {
+        "move": [
+          2,
+          1
+        ],
+        "value": -0.9429035027290006,
+        "completed_depth": 5,
+        "nodes": 26416,
+        "evaluations": 20792,
+        "seconds": 1.0000239580404013,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            2,
+            1
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            42,
+            35
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 368
+    },
+    {
+      "case": "den-lion-defense",
+      "kind": "avoidable_den",
+      "player": "F1-H512-R10-seed1731",
+      "setting": "time3",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 3.0
+      },
+      "search": {
+        "move": [
+          2,
+          1
+        ],
+        "value": -0.9429035027290006,
+        "completed_depth": 5,
+        "nodes": 77277,
+        "evaluations": 64010,
+        "seconds": 3.0000110000255518,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            2,
+            1
+          ],
+          [
+            19,
+            20
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            42,
+            35
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 368
+    },
+    {
+      "case": "den-dog-defense",
+      "kind": "avoidable_den",
+      "player": "F1-H512-R10-seed1731",
+      "setting": "depth2",
+      "limits": {
+        "max_depth": 2,
+        "max_nodes": 2000000,
+        "time_limit": 5.0
+      },
+      "search": {
+        "move": [
+          35,
+          42
+        ],
+        "value": -0.5659953696723545,
+        "completed_depth": 2,
+        "nodes": 72,
+        "evaluations": 60,
+        "seconds": 0.002771332976408303,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            35,
+            42
+          ],
+          [
+            53,
+            60
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": true,
+      "proof_status": "checked",
+      "proof_states": 664
+    },
+    {
+      "case": "den-dog-defense",
+      "kind": "avoidable_den",
+      "player": "F1-H512-R10-seed1731",
+      "setting": "depth4",
+      "limits": {
+        "max_depth": 4,
+        "max_nodes": 2000000,
+        "time_limit": 5.0
+      },
+      "search": {
+        "move": [
+          60,
+          61
+        ],
+        "value": -0.728715883491547,
+        "completed_depth": 4,
+        "nodes": 2534,
+        "evaluations": 2060,
+        "seconds": 0.08518374996492639,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            60,
+            61
+          ],
+          [
+            16,
+            44
+          ],
+          [
+            61,
+            54
+          ],
+          [
+            53,
+            52
+          ]
+        ]
+      },
+      "pv_score_error": 3.3306690738754696e-16,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 631
+    },
+    {
+      "case": "den-dog-defense",
+      "kind": "avoidable_den",
+      "player": "F1-H512-R10-seed1731",
+      "setting": "time0.1",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1
+      },
+      "search": {
+        "move": [
+          60,
+          61
+        ],
+        "value": -0.728715883491547,
+        "completed_depth": 4,
+        "nodes": 2990,
+        "evaluations": 2293,
+        "seconds": 0.10002412501489744,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            60,
+            61
+          ],
+          [
+            16,
+            44
+          ],
+          [
+            61,
+            54
+          ],
+          [
+            53,
+            52
+          ]
+        ]
+      },
+      "pv_score_error": 3.3306690738754696e-16,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 631
+    },
+    {
+      "case": "den-dog-defense",
+      "kind": "avoidable_den",
+      "player": "F1-H512-R10-seed1731",
+      "setting": "time0.5",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.5
+      },
+      "search": {
+        "move": [
+          60,
+          61
+        ],
+        "value": -0.9265905639517543,
+        "completed_depth": 5,
+        "nodes": 14965,
+        "evaluations": 11846,
+        "seconds": 0.5000347499735653,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            60,
+            61
+          ],
+          [
+            16,
+            44
+          ],
+          [
+            35,
+            42
+          ],
+          [
+            44,
+            51
+          ],
+          [
+            61,
+            60
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 631
+    },
+    {
+      "case": "den-dog-defense",
+      "kind": "avoidable_den",
+      "player": "F1-H512-R10-seed1731",
+      "setting": "time1",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 1.0
+      },
+      "search": {
+        "move": [
+          60,
+          61
+        ],
+        "value": -0.9265905639517543,
+        "completed_depth": 5,
+        "nodes": 30424,
+        "evaluations": 25279,
+        "seconds": 1.0000395420356654,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            60,
+            61
+          ],
+          [
+            16,
+            44
+          ],
+          [
+            35,
+            42
+          ],
+          [
+            44,
+            51
+          ],
+          [
+            61,
+            60
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 631
+    },
+    {
+      "case": "den-dog-defense",
+      "kind": "avoidable_den",
+      "player": "F1-H512-R10-seed1731",
+      "setting": "time3",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 3.0
+      },
+      "search": {
+        "move": [
+          60,
+          61
+        ],
+        "value": -0.899334253810824,
+        "completed_depth": 6,
+        "nodes": 92155,
+        "evaluations": 62762,
+        "seconds": 3.0000441250158474,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            60,
+            61
+          ],
+          [
+            16,
+            44
+          ],
+          [
+            35,
+            42
+          ],
+          [
+            44,
+            51
+          ],
+          [
+            61,
+            60
+          ],
+          [
+            51,
+            52
+          ]
+        ]
+      },
+      "pv_score_error": 2.220446049250313e-16,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 631
+    },
+    {
+      "case": "den-wolf-defense",
+      "kind": "avoidable_den",
+      "player": "P-H128-R10-seed1731",
+      "setting": "depth2",
+      "limits": {
+        "max_depth": 2,
+        "max_nodes": 2000000,
+        "time_limit": 5.0
+      },
+      "search": {
+        "move": [
+          51,
+          44
+        ],
+        "value": -0.6716749294675735,
+        "completed_depth": 2,
+        "nodes": 121,
+        "evaluations": 108,
+        "seconds": 0.010469542001374066,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            51,
+            44
+          ],
+          [
+            45,
+            52
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": true,
+      "proof_status": "checked",
+      "proof_states": 553
+    },
+    {
+      "case": "den-wolf-defense",
+      "kind": "avoidable_den",
+      "player": "P-H128-R10-seed1731",
+      "setting": "depth4",
+      "limits": {
+        "max_depth": 4,
+        "max_nodes": 2000000,
+        "time_limit": 5.0
+      },
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": -0.8137203039255911,
+        "completed_depth": 4,
+        "nodes": 5108,
+        "evaluations": 4562,
+        "seconds": 0.41396124998573214,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            51,
+            52
+          ],
+          [
+            50,
+            51
+          ],
+          [
+            52,
+            45
+          ],
+          [
+            51,
+            52
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 303
+    },
+    {
+      "case": "den-wolf-defense",
+      "kind": "avoidable_den",
+      "player": "P-H128-R10-seed1731",
+      "setting": "time0.1",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1
+      },
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": -0.5879687716134444,
+        "completed_depth": 3,
+        "nodes": 1242,
+        "evaluations": 1073,
+        "seconds": 0.1000458329799585,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            51,
+            52
+          ],
+          [
+            50,
+            51
+          ],
+          [
+            52,
+            45
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 303
+    },
+    {
+      "case": "den-wolf-defense",
+      "kind": "avoidable_den",
+      "player": "P-H128-R10-seed1731",
+      "setting": "time0.5",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.5
+      },
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": -0.8137203039255911,
+        "completed_depth": 4,
+        "nodes": 6271,
+        "evaluations": 5397,
+        "seconds": 0.5000336250523105,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            51,
+            52
+          ],
+          [
+            50,
+            51
+          ],
+          [
+            52,
+            45
+          ],
+          [
+            51,
+            52
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 303
+    },
+    {
+      "case": "den-wolf-defense",
+      "kind": "avoidable_den",
+      "player": "P-H128-R10-seed1731",
+      "setting": "time1",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 1.0
+      },
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": -0.8137203039255911,
+        "completed_depth": 4,
+        "nodes": 12936,
+        "evaluations": 10079,
+        "seconds": 1.000042208994273,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            51,
+            52
+          ],
+          [
+            50,
+            51
+          ],
+          [
+            52,
+            45
+          ],
+          [
+            51,
+            52
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 303
+    },
+    {
+      "case": "den-wolf-defense",
+      "kind": "avoidable_den",
+      "player": "P-H128-R10-seed1731",
+      "setting": "time3",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 3.0
+      },
+      "search": {
+        "move": [
+          51,
+          52
+        ],
+        "value": -0.8791897351993379,
+        "completed_depth": 5,
+        "nodes": 37651,
+        "evaluations": 31428,
+        "seconds": 3.0000052499817684,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            51,
+            52
+          ],
+          [
+            50,
+            51
+          ],
+          [
+            52,
+            45
+          ],
+          [
+            51,
+            58
+          ],
+          [
+            55,
+            62
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 303
+    },
+    {
+      "case": "opening-P",
+      "kind": "opening",
+      "player": "P-H128-R10-seed1729",
+      "setting": "depth2",
+      "limits": {
+        "max_depth": 2,
+        "max_nodes": 2000000,
+        "time_limit": 5.0
+      },
+      "search": {
+        "move": [
+          43,
+          44
+        ],
+        "value": -0.0011244766621014571,
+        "completed_depth": 2,
+        "nodes": 237,
+        "evaluations": 217,
+        "seconds": 0.02141891699284315,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            43,
+            44
+          ],
+          [
+            24,
+            23
+          ]
+        ]
+      },
+      "pv_score_error": 6.938893903907228e-18,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 236
+    },
+    {
+      "case": "opening-P",
+      "kind": "opening",
+      "player": "P-H128-R10-seed1729",
+      "setting": "depth4",
+      "limits": {
+        "max_depth": 4,
+        "max_nodes": 2000000,
+        "time_limit": 5.0
+      },
+      "search": {
+        "move": [
+          35,
+          42
+        ],
+        "value": 0.00023557755963113727,
+        "completed_depth": 4,
+        "nodes": 12532,
+        "evaluations": 11419,
+        "seconds": 1.115108042024076,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            35,
+            42
+          ],
+          [
+            24,
+            31
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            31,
+            30
+          ]
+        ]
+      },
+      "pv_score_error": 6.071532165918825e-18,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 236
+    },
+    {
+      "case": "opening-P",
+      "kind": "opening",
+      "player": "P-H128-R10-seed1729",
+      "setting": "time0.1",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1
+      },
+      "search": {
+        "move": [
+          43,
+          44
+        ],
+        "value": -0.0011244766621014571,
+        "completed_depth": 2,
+        "nodes": 1085,
+        "evaluations": 1005,
+        "seconds": 0.10001083300448954,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            43,
+            44
+          ],
+          [
+            24,
+            23
+          ]
+        ]
+      },
+      "pv_score_error": 6.938893903907228e-18,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 236
+    },
+    {
+      "case": "opening-P",
+      "kind": "opening",
+      "player": "P-H128-R10-seed1729",
+      "setting": "time0.5",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.5
+      },
+      "search": {
+        "move": [
+          51,
+          44
+        ],
+        "value": -0.020599685799537984,
+        "completed_depth": 3,
+        "nodes": 5489,
+        "evaluations": 5075,
+        "seconds": 0.5000290000461973,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            51,
+            44
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            61,
+            62
+          ]
+        ]
+      },
+      "pv_score_error": 1.0408340855860843e-17,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 236
+    },
+    {
+      "case": "opening-P",
+      "kind": "opening",
+      "player": "P-H128-R10-seed1729",
+      "setting": "time1",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 1.0
+      },
+      "search": {
+        "move": [
+          51,
+          44
+        ],
+        "value": -0.020599685799537984,
+        "completed_depth": 3,
+        "nodes": 11225,
+        "evaluations": 10213,
+        "seconds": 1.0000735000357963,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            51,
+            44
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            61,
+            62
+          ]
+        ]
+      },
+      "pv_score_error": 1.0408340855860843e-17,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 236
+    },
+    {
+      "case": "opening-P",
+      "kind": "opening",
+      "player": "P-H128-R10-seed1729",
+      "setting": "time3",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 3.0
+      },
+      "search": {
+        "move": [
+          35,
+          42
+        ],
+        "value": 0.00023557755963113727,
+        "completed_depth": 4,
+        "nodes": 32680,
+        "evaluations": 29989,
+        "seconds": 3.0000298749655485,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            35,
+            42
+          ],
+          [
+            24,
+            31
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            31,
+            30
+          ]
+        ]
+      },
+      "pv_score_error": 6.071532165918825e-18,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 236
+    },
+    {
+      "case": "opening-F1",
+      "kind": "opening",
+      "player": "F1-H512-R10-seed1729",
+      "setting": "depth2",
+      "limits": {
+        "max_depth": 2,
+        "max_nodes": 2000000,
+        "time_limit": 5.0
+      },
+      "search": {
+        "move": [
+          48,
+          41
+        ],
+        "value": -0.001921933094399881,
+        "completed_depth": 2,
+        "nodes": 213,
+        "evaluations": 193,
+        "seconds": 0.008783375029452145,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            48,
+            41
+          ],
+          [
+            24,
+            31
+          ]
+        ]
+      },
+      "pv_score_error": 1.734723475976807e-17,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 236
+    },
+    {
+      "case": "opening-F1",
+      "kind": "opening",
+      "player": "F1-H512-R10-seed1729",
+      "setting": "depth4",
+      "limits": {
+        "max_depth": 4,
+        "max_nodes": 2000000,
+        "time_limit": 5.0
+      },
+      "search": {
+        "move": [
+          46,
+          47
+        ],
+        "value": 0.005973268225889641,
+        "completed_depth": 4,
+        "nodes": 10104,
+        "evaluations": 8742,
+        "seconds": 0.3971669159946032,
+        "stop_reason": "max_depth",
+        "pv": [
+          [
+            46,
+            47
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            48,
+            41
+          ],
+          [
+            24,
+            31
+          ]
+        ]
+      },
+      "pv_score_error": 2.0816681711721685e-17,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 236
+    },
+    {
+      "case": "opening-F1",
+      "kind": "opening",
+      "player": "F1-H512-R10-seed1729",
+      "setting": "time0.1",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1
+      },
+      "search": {
+        "move": [
+          46,
+          47
+        ],
+        "value": -0.006308120334323354,
+        "completed_depth": 3,
+        "nodes": 2447,
+        "evaluations": 2159,
+        "seconds": 0.10001420899061486,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            46,
+            47
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            51,
+            50
+          ]
+        ]
+      },
+      "pv_score_error": 3.469446951953614e-18,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 236
+    },
+    {
+      "case": "opening-F1",
+      "kind": "opening",
+      "player": "F1-H512-R10-seed1729",
+      "setting": "time0.5",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.5
+      },
+      "search": {
+        "move": [
+          46,
+          47
+        ],
+        "value": 0.005973268225889641,
+        "completed_depth": 4,
+        "nodes": 12755,
+        "evaluations": 10698,
+        "seconds": 0.5000185830285773,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            46,
+            47
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            48,
+            41
+          ],
+          [
+            24,
+            31
+          ]
+        ]
+      },
+      "pv_score_error": 2.0816681711721685e-17,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 236
+    },
+    {
+      "case": "opening-F1",
+      "kind": "opening",
+      "player": "F1-H512-R10-seed1729",
+      "setting": "time1",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 1.0
+      },
+      "search": {
+        "move": [
+          46,
+          47
+        ],
+        "value": 0.005973268225889641,
+        "completed_depth": 4,
+        "nodes": 24432,
+        "evaluations": 20395,
+        "seconds": 1.0000333749921992,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            46,
+            47
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            48,
+            41
+          ],
+          [
+            24,
+            31
+          ]
+        ]
+      },
+      "pv_score_error": 2.0816681711721685e-17,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 236
+    },
+    {
+      "case": "opening-F1",
+      "kind": "opening",
+      "player": "F1-H512-R10-seed1729",
+      "setting": "time3",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 3.0
+      },
+      "search": {
+        "move": [
+          43,
+          44
+        ],
+        "value": -0.007780033148829961,
+        "completed_depth": 5,
+        "nodes": 73663,
+        "evaluations": 64991,
+        "seconds": 3.0000095830182545,
+        "stop_reason": "time_budget",
+        "pv": [
+          [
+            43,
+            44
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            46,
+            47
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            51,
+            50
+          ]
+        ]
+      },
+      "pv_score_error": 0.0,
+      "chosen_allows_forced_loss_within_four_plies": false,
+      "proof_status": "checked",
+      "proof_states": 236
+    }
+  ],
+  "limitations": [
+    "Posthoc reviewed cases, not independent strength evaluation.",
+    "One timing observation per cell; no stable performance ratio.",
+    "Escaping a four-ply loss does not prove eventual survival."
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "schema": "jungle-den-extension-v1-verification",
+  "record_date": "2026-12-05",
+  "complete": false,
+  "saved_records_verified": true,
+  "result_sha256": "b35eaf158dfec4cb9c032cf1eff249458f36a5cf1769b27c5777c197c99346b7",
+  "probe_rows": 60,
+  "games": 1,
+  "played_moves": 46,
+  "student_pv_plies": 129,
+  "terminal_proofs": 0,
+  "nodes": 62563,
+  "rejected_nodes": 1045,
+  "max_portable_pv_error": 5.551115123125783e-16,
+  "stats": {
+    "P-ext": {
+      "moves": 23,
+      "nodes": 29814,
+      "seconds": 2.3105966639705002,
+      "depths": {
+        "3": 14,
+        "2": 9
+      },
+      "pv_lengths": {
+        "3": 14,
+        "2": 8,
+        "4": 1
+      },
+      "extension_nodes": 4868,
+      "extension_triggers": 1096,
+      "extension_limit_leaves": 2276,
+      "max_seconds": 0.10916387499310076
+    },
+    "P-base": {
+      "moves": 23,
+      "nodes": 31704,
+      "seconds": 2.3015221671084873,
+      "depths": {
+        "3": 17,
+        "2": 4,
+        "4": 2
+      },
+      "pv_lengths": {
+        "3": 17,
+        "2": 4,
+        "4": 2
+      },
+      "extension_nodes": 0,
+      "extension_triggers": 0,
+      "extension_limit_leaves": 0,
+      "max_seconds": 0.10012424999149516
+    }
+  },
+  "games_detail": [
+    {
+      "id": "pair0-opening0-swap0",
+      "result": null,
+      "captures": {
+        "P-base": 2,
+        "P-ext": 2
+      },
+      "remaining_black": 6,
+      "remaining_white": 6
+    }
+  ],
+  "summary": {
+    "P-ext / P-base": {
+      "games": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "score_fraction": null,
+      "mean_played_plies": null,
+      "terminal_reasons": {}
+    },
+    "F1-ext / F1-base": {
+      "games": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "score_fraction": null,
+      "mean_played_plies": null,
+      "terminal_reasons": {}
+    },
+    "P-ext / hand-base": {
+      "games": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "score_fraction": null,
+      "mean_played_plies": null,
+      "terminal_reasons": {}
+    },
+    "P-base / hand-base": {
+      "games": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "score_fraction": null,
+      "mean_played_plies": null,
+      "terminal_reasons": {}
+    },
+    "P-ext / Misty-D2": {
+      "games": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "score_fraction": null,
+      "mean_played_plies": null,
+      "terminal_reasons": {}
+    },
+    "P-base / Misty-D2": {
+      "games": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "score_fraction": null,
+      "mean_played_plies": null,
+      "terminal_reasons": {}
+    },
+    "P-ext / Misty-D4": {
+      "games": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "score_fraction": null,
+      "mean_played_plies": null,
+      "terminal_reasons": {}
+    },
+    "P-base / Misty-D4": {
+      "games": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "score_fraction": null,
+      "mean_played_plies": null,
+      "terminal_reasons": {}
+    }
+  },
+  "seconds": 2.2213538750074804
+}

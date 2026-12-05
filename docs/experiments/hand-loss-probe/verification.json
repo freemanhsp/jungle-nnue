@@ -1,0 +1,93 @@
+{
+  "result_sha256": "b7b97654fee2599a09ea25434ad595231f714196dbd46d2601f948020911314b",
+  "protocol_sha256": "ea388fd0ee65c24b57bc44ca38dde6b4e27429e5924cf5d190034ce19a39bf38",
+  "git_head": "2161529c3e28604bfea4d132203da35696e7f57b",
+  "code_hashes_checked": 132,
+  "cases_checked": 10,
+  "rows_checked": 30,
+  "old_and_new_pv_score_checks": 40,
+  "max_independent_pv_score_error": 5.551115123125783e-16,
+  "old_pv_actual_prefix_checks": [
+    {
+      "case": "pair2-opening1-swap0-ply28",
+      "old_pv_matches_actual_prefix": false,
+      "old_pv_leaf_ply": 30,
+      "old_pv_score": 0.23699740675306372,
+      "terminal": null
+    },
+    {
+      "case": "pair2-opening1-swap0-ply30",
+      "old_pv_matches_actual_prefix": false,
+      "old_pv_leaf_ply": 32,
+      "old_pv_score": 0.16990815267829182,
+      "terminal": null
+    },
+    {
+      "case": "pair2-opening1-swap1-ply47",
+      "old_pv_matches_actual_prefix": true,
+      "old_pv_leaf_ply": 49,
+      "old_pv_score": 0.7147703680752349,
+      "terminal": null
+    },
+    {
+      "case": "pair2-opening1-swap1-ply49",
+      "old_pv_matches_actual_prefix": true,
+      "old_pv_leaf_ply": 51,
+      "old_pv_score": -9998.0,
+      "terminal": {
+        "winner": 1,
+        "reason": "den"
+      }
+    },
+    {
+      "case": "pair2-opening2-swap0-ply62",
+      "old_pv_matches_actual_prefix": false,
+      "old_pv_leaf_ply": 65,
+      "old_pv_score": 0.9889424383045019,
+      "terminal": null
+    },
+    {
+      "case": "pair2-opening2-swap0-ply64",
+      "old_pv_matches_actual_prefix": false,
+      "old_pv_leaf_ply": 67,
+      "old_pv_score": 0.9646169147271246,
+      "terminal": null
+    },
+    {
+      "case": "pair2-opening3-swap0-ply34",
+      "old_pv_matches_actual_prefix": true,
+      "old_pv_leaf_ply": 36,
+      "old_pv_score": 0.11165000170907359,
+      "terminal": null
+    },
+    {
+      "case": "pair2-opening3-swap0-ply36",
+      "old_pv_matches_actual_prefix": true,
+      "old_pv_leaf_ply": 38,
+      "old_pv_score": 0.0021155621488277015,
+      "terminal": null
+    },
+    {
+      "case": "pair2-opening3-swap1-ply63",
+      "old_pv_matches_actual_prefix": true,
+      "old_pv_leaf_ply": 65,
+      "old_pv_score": 0.9657754981679206,
+      "terminal": null
+    },
+    {
+      "case": "pair2-opening3-swap1-ply65",
+      "old_pv_matches_actual_prefix": false,
+      "old_pv_leaf_ply": 67,
+      "old_pv_score": -0.9782768064186078,
+      "terminal": null
+    }
+  ],
+  "proof_values_raw_count": {
+    "False": 51,
+    "True": 9
+  },
+  "new_searches": 0,
+  "torch_inference": 0,
+  "teacher_calls": 0,
+  "new_proofs": 0
+}

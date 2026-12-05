@@ -1,0 +1,13 @@
+{
+  "record_date": "2026-12-04",
+  "training_seconds": 370.9460787080461,
+  "match_seconds": 311.5376441249973,
+  "bytes_by_directory": {
+    "analysis": 85082,
+    "training": 656929002,
+    "matches": 35297089
+  },
+  "total_artifact_bytes": 692311173,
+  "raw_artifacts_git_ignored": true,
+  "new_teacher_calls": 0
+}

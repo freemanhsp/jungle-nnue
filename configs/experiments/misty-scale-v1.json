@@ -1,0 +1,282 @@
+{
+  "schema": "jungle-misty-scale-v1",
+  "record_date": "2026-12-05",
+  "snapshot_commit": "3b2babb5439104ad991016abf12c1e6edb689dcb",
+  "native_binary": {
+    "path": "artifacts/runs/misty-snapshot-native/jungle-engine",
+    "sha256": "61e8b8201e5430c5ff1a1a7d6c2e7fe36ef3c7777214d7760ba1c39bc1461bcf"
+  },
+  "native_provenance": {
+    "path": "artifacts/runs/misty-snapshot-native/provenance.json",
+    "sha256": "8e7860412a1b143c7383a23759cd72c8f684ad3d2eeebc2c9e81616a5994cc63"
+  },
+  "tiers": {
+    "Misty-D1": {
+      "depth": 1,
+      "movetime": 0,
+      "nodes": 200000
+    },
+    "Misty-D2": {
+      "depth": 2,
+      "movetime": 0,
+      "nodes": 200000
+    },
+    "Misty-D4": {
+      "depth": 4,
+      "movetime": 0,
+      "nodes": 200000
+    },
+    "Misty-T100": {
+      "depth": 24,
+      "movetime": 100,
+      "nodes": 200000
+    }
+  },
+  "referee": "jungle-scoring0-draw-none-v1:400/200/NONE",
+  "native_rule_assumptions": "unmodified snapshot path repetition and no total-ply limit; no reps supplied",
+  "noise": 0,
+  "seed": 1729,
+  "training_result": {
+    "path": "artifacts/runs/large-data/v1/training/result.json",
+    "sha256": "6b3fd5f12bab415d885bebe33921cc822975d68f978c84b5a46bf4a9c2198428"
+  },
+  "training_verification": {
+    "path": "artifacts/runs/large-data/v1/training/verification.json",
+    "sha256": "cee509043dc67cdbd17fdf60877892703e640779481d22466a3e3b116c656a77"
+  },
+  "players": {
+    "F1-H512-C10-L-seed1729": {
+      "path": "artifacts/runs/large-data/v1/training/F1-H512-C10-seed1729/L/model.json",
+      "sha256": "746b8928371cdbaa4fd975df2f950037741dec3b98dab7054938673c56b60b5e",
+      "binding": {
+        "protocol_sha256": "5f4f691d840a4038f0448aae27099379437feff25f3890cd1f9b3985c488aa6a",
+        "condition": "F1-H512-C10-L",
+        "seed": 1729,
+        "step": 384
+      },
+      "spec": {
+        "kind": "f1",
+        "hidden": 512
+      },
+      "state_sha256": "dbc3bb7620a172ebef175be9363c3b432da1ac6c0fc87bc4e18b863dd622fef5"
+    },
+    "F1-H512-C100-L-seed1729": {
+      "path": "artifacts/runs/large-data/v1/training/F1-H512-C100-seed1729/L/model.json",
+      "sha256": "47f2559ec306c08dac7d3641376663bfd3834fa6ed3bf800694c206431cb568f",
+      "binding": {
+        "protocol_sha256": "5f4f691d840a4038f0448aae27099379437feff25f3890cd1f9b3985c488aa6a",
+        "condition": "F1-H512-C100-L",
+        "seed": 1729,
+        "step": 24576
+      },
+      "spec": {
+        "kind": "f1",
+        "hidden": 512
+      },
+      "state_sha256": "2f798f9087b34aceebfc0bc66a2f556ce6aa2f96ae77c1832291e096b33633f9"
+    },
+    "F1-H512-C10-L-seed1730": {
+      "path": "artifacts/runs/large-data/v1/training/F1-H512-C10-seed1730/L/model.json",
+      "sha256": "43be3fe2fa0c51452035875337786449e1db2128595327ccd17b29832f2ee16d",
+      "binding": {
+        "protocol_sha256": "5f4f691d840a4038f0448aae27099379437feff25f3890cd1f9b3985c488aa6a",
+        "condition": "F1-H512-C10-L",
+        "seed": 1730,
+        "step": 384
+      },
+      "spec": {
+        "kind": "f1",
+        "hidden": 512
+      },
+      "state_sha256": "4343e8c7dc212c94816f28ea27d55937572b87b1ee0927e6051ae2f9fc77b7e9"
+    },
+    "F1-H512-C100-L-seed1730": {
+      "path": "artifacts/runs/large-data/v1/training/F1-H512-C100-seed1730/L/model.json",
+      "sha256": "ddb5faaac668b1516bf5758d2dda933c00ffff75becf5a596924c8fd386b1e55",
+      "binding": {
+        "protocol_sha256": "5f4f691d840a4038f0448aae27099379437feff25f3890cd1f9b3985c488aa6a",
+        "condition": "F1-H512-C100-L",
+        "seed": 1730,
+        "step": 384
+      },
+      "spec": {
+        "kind": "f1",
+        "hidden": 512
+      },
+      "state_sha256": "64865910f3123e8aaa5e67f43edcb935dda96d8da4476a70688d0dc5752e5651"
+    },
+    "F1-H512-C10-L-seed1731": {
+      "path": "artifacts/runs/large-data/v1/training/F1-H512-C10-seed1731/L/model.json",
+      "sha256": "d7b7644b71306e9ea205733a613fead5f0195dc2e80e7db1740a6597705de7d2",
+      "binding": {
+        "protocol_sha256": "5f4f691d840a4038f0448aae27099379437feff25f3890cd1f9b3985c488aa6a",
+        "condition": "F1-H512-C10-L",
+        "seed": 1731,
+        "step": 12288
+      },
+      "spec": {
+        "kind": "f1",
+        "hidden": 512
+      },
+      "state_sha256": "e59b1595a298b7fe87672df212ef295e16ea00ae40994d907a07ef7e4eb598a9"
+    },
+    "F1-H512-C100-L-seed1731": {
+      "path": "artifacts/runs/large-data/v1/training/F1-H512-C100-seed1731/L/model.json",
+      "sha256": "e0b25a58bcef64bbbab3360429c9a74a0e9177d4661a1960956cc2428ae387e3",
+      "binding": {
+        "protocol_sha256": "5f4f691d840a4038f0448aae27099379437feff25f3890cd1f9b3985c488aa6a",
+        "condition": "F1-H512-C100-L",
+        "seed": 1731,
+        "step": 24576
+      },
+      "spec": {
+        "kind": "f1",
+        "hidden": 512
+      },
+      "state_sha256": "aa61f6ccb09ab7516f0549193c3141320df8acf3af6e09cd3c286740cd6cde0b"
+    },
+    "F1-H512-R10-seed1729": {
+      "path": "artifacts/runs/capacity-restart/v1/training/F1-H512-R10-seed1729/model.json",
+      "sha256": "8b2afb4af1c29a1bad624702101c868c855a5d3d6c4359df75ab631425d865a3",
+      "binding": {
+        "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+        "condition": "F1-H512-R10",
+        "seed": 1729,
+        "step": 384
+      },
+      "spec": {
+        "kind": "f1",
+        "hidden": 512
+      },
+      "state_sha256": "67eddd7ab61dc153eeece924370dc94d798758a91d69f1750ab1b0b79bd76b83"
+    },
+    "F1-H512-R10-seed1730": {
+      "path": "artifacts/runs/capacity-restart/v1/training/F1-H512-R10-seed1730/model.json",
+      "sha256": "3aa9f7ae38b83ac4b8e9b812a3699bc77e1d92f3426474677beb613a694fc2d1",
+      "binding": {
+        "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+        "condition": "F1-H512-R10",
+        "seed": 1730,
+        "step": 384
+      },
+      "spec": {
+        "kind": "f1",
+        "hidden": 512
+      },
+      "state_sha256": "42bc0ff6a7d522090cbd34721712450f1245ea0e29418d4a72492b627d7f5607"
+    },
+    "F1-H512-R10-seed1731": {
+      "path": "artifacts/runs/capacity-restart/v1/training/F1-H512-R10-seed1731/model.json",
+      "sha256": "cad72dbacbc7681c4bc5365f102f9aae5cc656f2ab72ed6d9c9aeb149ab57ce4",
+      "binding": {
+        "protocol_sha256": "659799838caaa471814a393f627716ef93d9ae7f943b811443cbb7c6a2526d34",
+        "condition": "F1-H512-R10",
+        "seed": 1731,
+        "step": 384
+      },
+      "spec": {
+        "kind": "f1",
+        "hidden": 512
+      },
+      "state_sha256": "61957e51d7fa888f8c16b77b944e75b5ae2af96e9b3b5cd3710f075d2c940a22"
+    }
+  },
+  "students": {
+    "F1-H512-C100-L-seed1729": {
+      "model": "F1-H512-C100-L-seed1729",
+      "search": "optimized",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1
+      }
+    },
+    "F1-H512-C10-L-seed1729": {
+      "model": "F1-H512-C10-L-seed1729",
+      "search": "optimized",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1
+      }
+    },
+    "F1-H512-R10-seed1729": {
+      "model": "F1-H512-R10-seed1729",
+      "search": "optimized",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1
+      }
+    },
+    "F1-H512-C100-L-seed1730": {
+      "model": "F1-H512-C100-L-seed1730",
+      "search": "optimized",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1
+      }
+    },
+    "F1-H512-C10-L-seed1730": {
+      "model": "F1-H512-C10-L-seed1730",
+      "search": "optimized",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1
+      }
+    },
+    "F1-H512-R10-seed1730": {
+      "model": "F1-H512-R10-seed1730",
+      "search": "optimized",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1
+      }
+    },
+    "F1-H512-C100-L-seed1731": {
+      "model": "F1-H512-C100-L-seed1731",
+      "search": "optimized",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1
+      }
+    },
+    "F1-H512-C10-L-seed1731": {
+      "model": "F1-H512-C10-L-seed1731",
+      "search": "optimized",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1
+      }
+    },
+    "F1-H512-R10-seed1731": {
+      "model": "F1-H512-R10-seed1731",
+      "search": "optimized",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1
+      }
+    }
+  },
+  "forbidden": {
+    "path": "artifacts/runs/misty-scale/v1/preparation/opening-exclusion.json",
+    "sha256": "264bee767ba673e5a3e151414dc1f182e4f2675436d190d7bdb27af406975287"
+  },
+  "opening_seed": 73151206,
+  "opening_count": 4,
+  "opening_plies": 16,
+  "probe_seconds": 60,
+  "match_seconds": 2340,
+  "verification_seconds": 300,
+  "max_nodes": 600000000,
+  "artifact_bytes": 300000000,
+  "output": "artifacts/runs/misty-scale/v1",
+  "den_extension": false,
+  "primary_comparison": "same CUDA C100-L minus nested C10-L; old Mac R10 is historical continuity"
+}

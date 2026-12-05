@@ -1,0 +1,75 @@
+{
+  "record_date": "2026-12-05",
+  "git_head": "2161529c3e28604bfea4d132203da35696e7f57b",
+  "http_result_sha256": "034834b5cf68ef829ae6dbf640cd4d3c1c928a15131206f70a895124410c2257",
+  "browser_result_sha256": "5988c7f432fe2874100fef89a3f8fb10c6f440aaa6e9a6a356338b5948fdb415",
+  "http_checks": [
+    "actual CLI options expose time budgets",
+    "new real frozen P session",
+    "move plus real AI response 0",
+    "full/compact semantic identity 0",
+    "move plus real AI response 1",
+    "full/compact semantic identity 1",
+    "move plus real AI response 2",
+    "full/compact semantic identity 2",
+    "status CLI is same revision",
+    "stale revision rejected without mutation",
+    "export is only receipt and preserves full nonformal record",
+    "existing export preserved",
+    "real undo restores two plies",
+    "paginated completed replay list",
+    "selected replay state only",
+    "real replay branch retains counter and time",
+    "human move without reply leaves pending AI"
+  ],
+  "browser_checks": [
+    "same CLI session restored",
+    "one second choice restored and pending-AI retry visible",
+    "all rendered pieces match compact CLI",
+    "63 board cells render accessible piece descriptions",
+    "refresh does not auto-play pending AI",
+    "explicit retry plays real AI exactly once",
+    "replay-branch URL restores counters and 500ms choice"
+  ],
+  "exceptions": [],
+  "sizes": [
+    {
+      "ply": 2,
+      "full": {
+        "characters": 2688,
+        "bytes": 2688
+      },
+      "compact": {
+        "characters": 1131,
+        "bytes": 1131
+      }
+    },
+    {
+      "ply": 4,
+      "full": {
+        "characters": 2726,
+        "bytes": 2726
+      },
+      "compact": {
+        "characters": 1096,
+        "bytes": 1096
+      }
+    },
+    {
+      "ply": 6,
+      "full": {
+        "characters": 2551,
+        "bytes": 2551
+      },
+      "compact": {
+        "characters": 1076,
+        "bytes": 1076
+      }
+    }
+  ],
+  "formal_experiment": false,
+  "harness_sha256": {
+    "http-check.py": "a1719b6d44eda82919028625edbf85aebc74b0108fdb24b1ad4290ec589f5ba4",
+    "browser-check.mjs": "a12ba99df13be36b4db73ff3cb206571e011323246667b324ac476319466cce8"
+  }
+}

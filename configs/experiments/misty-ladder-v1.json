@@ -1,0 +1,91 @@
+{
+  "schema": "jungle-misty-ladder-v1",
+  "record_date": "2026-12-05",
+  "snapshot_commit": "3b2babb5439104ad991016abf12c1e6edb689dcb",
+  "native_binary": {
+    "path": "artifacts/runs/misty-snapshot-native/jungle-engine",
+    "sha256": "61e8b8201e5430c5ff1a1a7d6c2e7fe36ef3c7777214d7760ba1c39bc1461bcf"
+  },
+  "native_provenance": {
+    "path": "artifacts/runs/misty-snapshot-native/provenance.json",
+    "sha256": "8e7860412a1b143c7383a23759cd72c8f684ad3d2eeebc2c9e81616a5994cc63"
+  },
+  "student_protocol": {
+    "path": "configs/experiments/search-optimization-v1.json",
+    "sha256": "66a5b962e61035934d69d1d305ba3add3c97bc133cf759deef55cb9edd17060c"
+  },
+  "previous_matches": [
+    {
+      "path": "artifacts/runs/search-optimization/v1/matches.json",
+      "sha256": "abc64736bfe90d704fe89918483f3b3408207a3ef332827851a35f86cff03618"
+    },
+    {
+      "path": "artifacts/runs/dandelion-matches/v1/result.json",
+      "sha256": "065a2931760a056fb7e199b453810fda5c8820cca4e5eaf91ca79f9a0e875b2b"
+    }
+  ],
+  "tiers": {
+    "Misty-D1": {
+      "depth": 1,
+      "movetime": 0,
+      "nodes": 200000
+    },
+    "Misty-D2": {
+      "depth": 2,
+      "movetime": 0,
+      "nodes": 200000
+    },
+    "Misty-D4": {
+      "depth": 4,
+      "movetime": 0,
+      "nodes": 200000
+    },
+    "Misty-T100": {
+      "depth": 24,
+      "movetime": 100,
+      "nodes": 200000
+    }
+  },
+  "students": {
+    "P-time": {
+      "model": "P-H128-R10-seed1729",
+      "search": "optimized",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1
+      }
+    },
+    "F1-time": {
+      "model": "F1-H512-R10-seed1729",
+      "search": "optimized",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1
+      }
+    },
+    "P-depth2": {
+      "model": "P-H128-R10-seed1729",
+      "search": "legacy",
+      "limits": {
+        "max_depth": 2,
+        "max_nodes": 250000,
+        "time_limit": 10
+      }
+    }
+  },
+  "opening_seed": 73141400,
+  "opening_count": 4,
+  "opening_plies": 16,
+  "probe_seconds": 60,
+  "match_seconds": 2340,
+  "verification_seconds": 300,
+  "max_nodes": 500000000,
+  "artifact_bytes": 200000000,
+  "output": "artifacts/runs/misty-ladder/v2",
+  "referee": "jungle-scoring0-draw-none-v1:400/200/NONE",
+  "native_rule_assumptions": "unmodified snapshot path repetition and no total-ply limit; no reps supplied",
+  "noise": 0,
+  "seed": 1729
+}

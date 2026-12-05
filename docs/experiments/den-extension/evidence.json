@@ -1,0 +1,238 @@
+{
+  "schema": "jungle-den-extension-evidence-v1",
+  "record_date": "2026-12-05",
+  "execution_head": "7af80f5f24ee0253f9131f7405df7a28a7e7c232",
+  "protocol_sha256": "cfbfb30065d9c0bd80ed63fa654993dea5f7c88bd0cd82551f56129d1bd2a69e",
+  "sources": {
+    "artifacts/runs/den-extension/v2/probe.json": "0df33a7e246d6a6feaaf668d22303411fbaee3cfb8a3efbdb3ee4fa1d3fde66a",
+    "artifacts/runs/den-extension/v2/matches.json": "b35eaf158dfec4cb9c032cf1eff249458f36a5cf1769b27c5777c197c99346b7",
+    "artifacts/runs/den-extension/v2/verification.json": "ade78f76e4ae8e9887635c9922a01e5a4a3f361a624c124feb96a0328c0fcd2f",
+    "artifacts/runs/den-extension/v2/pair0-opening0-swap0.json": "734b9a1707af84e549c16580903e8c6bbabd348ada14e9b1ca65d58647ef2d9d",
+    "configs/experiments/den-extension-v2.json": "cfbfb30065d9c0bd80ed63fa654993dea5f7c88bd0cd82551f56129d1bd2a69e"
+  },
+  "diagnostic_conditions": 60,
+  "reused_diagnostic_conditions": 51,
+  "completed_diagnostic_conditions": 58,
+  "zero_diagnostic_conditions": 2,
+  "diagnostic_summary": {
+    "P-depth2-ext0": {
+      "calls": 10,
+      "zero_completed": 0,
+      "median_nominal_depth_all_calls": 2.0,
+      "median_nodes": 120.0,
+      "seconds": 0.13816875108750537,
+      "extension_nodes": 0,
+      "nodes": 1402,
+      "extension_limit_leaves": 0,
+      "changed_vs_saved_moves": 1
+    },
+    "P-depth2-ext2": {
+      "calls": 10,
+      "zero_completed": 0,
+      "median_nominal_depth_all_calls": 2.0,
+      "median_nodes": 2703.5,
+      "seconds": 1.9778340009506792,
+      "extension_nodes": 24526,
+      "nodes": 26164,
+      "extension_limit_leaves": 15589,
+      "changed_vs_saved_moves": 7
+    },
+    "P-time100-ext0": {
+      "calls": 10,
+      "zero_completed": 0,
+      "median_nominal_depth_all_calls": 2.0,
+      "median_nodes": 1280.0,
+      "seconds": 0.9054494170704857,
+      "extension_nodes": 0,
+      "nodes": 11832,
+      "extension_limit_leaves": 0,
+      "changed_vs_saved_moves": 0
+    },
+    "P-time100-ext2": {
+      "calls": 10,
+      "zero_completed": 2,
+      "median_nominal_depth_all_calls": 1.0,
+      "median_nodes": 1250.0,
+      "seconds": 0.9041322910343297,
+      "extension_nodes": 8173,
+      "nodes": 11556,
+      "extension_limit_leaves": 5451,
+      "changed_vs_saved_moves": 3
+    },
+    "P-time1000-ext0": {
+      "calls": 10,
+      "zero_completed": 0,
+      "median_nominal_depth_all_calls": 4.0,
+      "median_nodes": 14611.5,
+      "seconds": 9.005447500036098,
+      "extension_nodes": 0,
+      "nodes": 136595,
+      "extension_limit_leaves": 0,
+      "changed_vs_saved_moves": 9
+    },
+    "P-time1000-ext2": {
+      "calls": 10,
+      "zero_completed": 0,
+      "median_nominal_depth_all_calls": 3.0,
+      "median_nodes": 14570.0,
+      "seconds": 9.004175664973445,
+      "extension_nodes": 100672,
+      "nodes": 132679,
+      "extension_limit_leaves": 53989,
+      "changed_vs_saved_moves": 10
+    }
+  },
+  "planned_games": 64,
+  "completed_games": 0,
+  "interrupted_games": 1,
+  "not_started_games": 63,
+  "match_seconds": 4.74597566697048,
+  "probe_continuation_seconds": 8.320406582963187,
+  "verification": {
+    "schema": "jungle-den-extension-v1-verification",
+    "record_date": "2026-12-05",
+    "complete": false,
+    "saved_records_verified": true,
+    "result_sha256": "b35eaf158dfec4cb9c032cf1eff249458f36a5cf1769b27c5777c197c99346b7",
+    "probe_rows": 60,
+    "games": 1,
+    "played_moves": 46,
+    "student_pv_plies": 129,
+    "terminal_proofs": 0,
+    "nodes": 62563,
+    "rejected_nodes": 1045,
+    "max_portable_pv_error": 5.551115123125783e-16,
+    "stats": {
+      "P-ext": {
+        "moves": 23,
+        "nodes": 29814,
+        "seconds": 2.3105966639705002,
+        "depths": {
+          "3": 14,
+          "2": 9
+        },
+        "pv_lengths": {
+          "3": 14,
+          "2": 8,
+          "4": 1
+        },
+        "extension_nodes": 4868,
+        "extension_triggers": 1096,
+        "extension_limit_leaves": 2276,
+        "max_seconds": 0.10916387499310076
+      },
+      "P-base": {
+        "moves": 23,
+        "nodes": 31704,
+        "seconds": 2.3015221671084873,
+        "depths": {
+          "3": 17,
+          "2": 4,
+          "4": 2
+        },
+        "pv_lengths": {
+          "3": 17,
+          "2": 4,
+          "4": 2
+        },
+        "extension_nodes": 0,
+        "extension_triggers": 0,
+        "extension_limit_leaves": 0,
+        "max_seconds": 0.10012424999149516
+      }
+    },
+    "games_detail": [
+      {
+        "id": "pair0-opening0-swap0",
+        "result": null,
+        "captures": {
+          "P-base": 2,
+          "P-ext": 2
+        },
+        "remaining_black": 6,
+        "remaining_white": 6
+      }
+    ],
+    "summary": {
+      "P-ext / P-base": {
+        "games": 0,
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "score_fraction": null,
+        "mean_played_plies": null,
+        "terminal_reasons": {}
+      },
+      "F1-ext / F1-base": {
+        "games": 0,
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "score_fraction": null,
+        "mean_played_plies": null,
+        "terminal_reasons": {}
+      },
+      "P-ext / hand-base": {
+        "games": 0,
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "score_fraction": null,
+        "mean_played_plies": null,
+        "terminal_reasons": {}
+      },
+      "P-base / hand-base": {
+        "games": 0,
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "score_fraction": null,
+        "mean_played_plies": null,
+        "terminal_reasons": {}
+      },
+      "P-ext / Misty-D2": {
+        "games": 0,
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "score_fraction": null,
+        "mean_played_plies": null,
+        "terminal_reasons": {}
+      },
+      "P-base / Misty-D2": {
+        "games": 0,
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "score_fraction": null,
+        "mean_played_plies": null,
+        "terminal_reasons": {}
+      },
+      "P-ext / Misty-D4": {
+        "games": 0,
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "score_fraction": null,
+        "mean_played_plies": null,
+        "terminal_reasons": {}
+      },
+      "P-base / Misty-D4": {
+        "games": 0,
+        "wins": 0,
+        "draws": 0,
+        "losses": 0,
+        "score_fraction": null,
+        "mean_played_plies": null,
+        "terminal_reasons": {}
+      }
+    },
+    "seconds": 2.2213538750074804
+  },
+  "artifacts_bytes": 897362,
+  "teacher_calls": 0,
+  "training_steps": 0,
+  "chess_strength_comparison_available": false,
+  "reported_reused_diagnostic_conditions": 60,
+  "reuse_count_correction": "docs/experiments/den-extension/reuse-count-correction.json"
+}

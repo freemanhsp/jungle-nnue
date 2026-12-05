@@ -1,0 +1,91 @@
+{
+  "schema": "jungle-timed-search-probe-v1",
+  "record_date": "2026-12-05",
+  "match_protocol": {
+    "path": "configs/experiments/dandelion-matches-v1.json",
+    "sha256": "f54e4b7bb79d6598a6ef62e021f036c1923105724b3a55d4e22346ee20ad9482"
+  },
+  "match_result": {
+    "path": "artifacts/runs/dandelion-matches/v1/result.json",
+    "sha256": "065a2931760a056fb7e199b453810fda5c8820cca4e5eaf91ca79f9a0e875b2b"
+  },
+  "match_verification": {
+    "path": "artifacts/runs/dandelion-matches/v1/verification.json",
+    "sha256": "33a787ba875c23115f40aa666d42b3d809dad39f21d7c3fff3f8989c44bf6f6c"
+  },
+  "cases": [
+    {
+      "id": "lion-loss",
+      "kind": "material",
+      "game": "P-H128-R10-seed1729-opening2-swap0",
+      "player": "P-H128-R10-seed1729",
+      "ply_before": 38
+    },
+    {
+      "id": "trap-elephant",
+      "kind": "material",
+      "game": "F1-H512-R10-seed1729-opening2-swap0",
+      "player": "F1-H512-R10-seed1729",
+      "ply_before": 36
+    },
+    {
+      "id": "den-already-lost",
+      "kind": "doomed",
+      "game": "F1-H512-R10-seed1729-opening1-swap1",
+      "player": "F1-H512-R10-seed1729",
+      "ply_before": 27
+    },
+    {
+      "id": "den-cat-defense",
+      "kind": "avoidable_den",
+      "game": "F1-H512-R10-seed1731-opening0-swap0",
+      "player": "F1-H512-R10-seed1731",
+      "ply_before": 44
+    },
+    {
+      "id": "den-lion-defense",
+      "kind": "avoidable_den",
+      "game": "F1-H512-R10-seed1731-opening0-swap1",
+      "player": "F1-H512-R10-seed1731",
+      "ply_before": 137
+    },
+    {
+      "id": "den-dog-defense",
+      "kind": "avoidable_den",
+      "game": "F1-H512-R10-seed1731-opening1-swap0",
+      "player": "F1-H512-R10-seed1731",
+      "ply_before": 232
+    },
+    {
+      "id": "den-wolf-defense",
+      "kind": "avoidable_den",
+      "game": "P-H128-R10-seed1731-opening2-swap0",
+      "player": "P-H128-R10-seed1731",
+      "ply_before": 224
+    },
+    {
+      "id": "opening-P",
+      "kind": "opening",
+      "game": "P-H128-R10-seed1729-opening0-swap0",
+      "player": "P-H128-R10-seed1729",
+      "ply_before": 16
+    },
+    {
+      "id": "opening-F1",
+      "kind": "opening",
+      "game": "F1-H512-R10-seed1729-opening0-swap0",
+      "player": "F1-H512-R10-seed1729",
+      "ply_before": 16
+    }
+  ],
+  "time_limits": [
+    0.1,
+    0.5,
+    1.0,
+    3.0
+  ],
+  "max_depth": 64,
+  "max_nodes": 2000000,
+  "seconds": 180,
+  "output": "artifacts/runs/timed-search-probe/v1/result.json"
+}
