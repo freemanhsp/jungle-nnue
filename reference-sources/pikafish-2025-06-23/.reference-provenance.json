@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "source_url": "https://github.com/official-pikafish/Pikafish",
+  "tag": "Pikafish-2025-06-23",
+  "commit": "2b6cf79d55d9d168604cf42ce61b517653d6f2fc",
+  "commit_date": "2025-06-23T02:29:20Z",
+  "tree": "bfd162de1b0e6a689b19f8684aa8c8841362ad80",
+  "acquired_on": "2026-12-05",
+  "scope": "eight selected source and license files; not a complete repository or runnable engine",
+  "files": [
+    {
+      "path": "Copying.txt",
+      "git_blob_sha1": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "api_url": "https://api.github.com/repos/official-pikafish/Pikafish/git/blobs/f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+    },
+    {
+      "path": "src/evaluate.cpp",
+      "git_blob_sha1": "bd7757da234a37f2a7cd088d51958244ffe4b0c0",
+      "bytes": 3763,
+      "sha256": "c07bf34a33b9255f734a2c2b70508f4cd47abffd150f54100dd675f5d6516cfc",
+      "api_url": "https://api.github.com/repos/official-pikafish/Pikafish/git/blobs/bd7757da234a37f2a7cd088d51958244ffe4b0c0"
+    },
+    {
+      "path": "src/nnue/features/half_ka_v2_hm.h",
+      "git_blob_sha1": "f0cc08269bde54b4c1480f82be4f9040434db405",
+      "bytes": 14584,
+      "sha256": "91b608c9a8d408286f86c6a51a2c1035d279e951dde6fe292ca3496781b9d8a5",
+      "api_url": "https://api.github.com/repos/official-pikafish/Pikafish/git/blobs/f0cc08269bde54b4c1480f82be4f9040434db405"
+    },
+    {
+      "path": "src/nnue/network.cpp",
+      "git_blob_sha1": "55e49b3158a97ed1e2877f5da015f73249a9ca6b",
+      "bytes": 12207,
+      "sha256": "d1444db9226f3e55508745c3c098beb529ddd4775e3be91050abda8846d40e88",
+      "api_url": "https://api.github.com/repos/official-pikafish/Pikafish/git/blobs/55e49b3158a97ed1e2877f5da015f73249a9ca6b"
+    },
+    {
+      "path": "src/nnue/nnue_accumulator.h",
+      "git_blob_sha1": "3752df7a5de3080fe4ca169162b2d90cecc6f39f",
+      "bytes": 6662,
+      "sha256": "679b868a9bc4c9f0fdee8648758af096b4a7e21c168e708e280ab2e6091ee87f",
+      "api_url": "https://api.github.com/repos/official-pikafish/Pikafish/git/blobs/3752df7a5de3080fe4ca169162b2d90cecc6f39f"
+    },
+    {
+      "path": "src/nnue/nnue_architecture.h",
+      "git_blob_sha1": "e371215d7d8808e03b7be3cfca8a67347ed97586",
+      "bytes": 6023,
+      "sha256": "460afd845e0bd67f01e651790abade6eca247b5aacc83a96e2a2114c5b3b89ce",
+      "api_url": "https://api.github.com/repos/official-pikafish/Pikafish/git/blobs/e371215d7d8808e03b7be3cfca8a67347ed97586"
+    },
+    {
+      "path": "src/nnue/nnue_common.h",
+      "git_blob_sha1": "550bcaad41b69b7ff223d8a96d6406fb29ee8425",
+      "bytes": 8691,
+      "sha256": "efd36f25f19b145d43bd3f430894dfd16c87370fdb03a7934cc22fac8d9f7209",
+      "api_url": "https://api.github.com/repos/official-pikafish/Pikafish/git/blobs/550bcaad41b69b7ff223d8a96d6406fb29ee8425"
+    },
+    {
+      "path": "src/nnue/nnue_feature_transformer.h",
+      "git_blob_sha1": "37634cbc6b71b49503dc1cfdcf16c08e8af62dfb",
+      "bytes": 12807,
+      "sha256": "7c728cc5904b7d6e3f2066209004c8b07ebf09ec2968af270e941759065ebbc9",
+      "api_url": "https://api.github.com/repos/official-pikafish/Pikafish/git/blobs/37634cbc6b71b49503dc1cfdcf16c08e8af62dfb"
+    }
+  ],
+  "bytes": 99886
+}

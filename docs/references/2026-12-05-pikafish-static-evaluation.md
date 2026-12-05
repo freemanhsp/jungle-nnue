@@ -29,6 +29,8 @@
 
 本快照没有独立PSQT、optimism或tempo项。历史版本、Stockfish文章及旧研究材料可能有不同设计；不能混用。更完整的版本差别见[特征系统审计](2026-12-02-pikafish-feature-system-audit.md)。
 
+同日按用户指定继续核对[2025-06-23官方版本](2026-12-05-pikafish-2025-06-psqt.md)：该版本确实有独立PSQT，evaluate.cpp明确相加psqt＋positional，也有optimism／complexity接线。PSQT参数从NNUE文件读取，两支路合成静态评分；它仍不是额外全套手工位置评价。本文上方“无PSQT”的结论仅针对3063a286，不代表整个皮卡鱼历史。
+
 ## 哪部分可以借鉴
 
 search.cpp:693–695在普通深度耗尽后进入qsearch；1570–1577注释明确说用于减轻战术造成的horizon effect。1648–1694：不在将军中，静态分可作为stand pat基线；在将军中，不能假设原地不动逃过危险。1701–1705及movepick.cpp:166生成吃子或应将，1754–1758递归补搜；上游仍含剪枝，不是无条件全枚举。1157–1189的singular extension则是另一类“唯一较好走法”延伸，与本轮触发器不同。
