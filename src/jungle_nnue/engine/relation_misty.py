@@ -6,10 +6,12 @@ import statistics
 import time
 
 from ..data.development import sha256_file
-from ..restart_matches import _binding, _family, _write
+from ..restart_matches import _binding, _family, _write, make_openings
 from .game import Game
 
 SCHEMA = 'jungle-misty-relations-v1'
+TIME_SCHEMA = 'jungle-misty-terrain-one-second-v1'
+TERRAIN = 'PT-terrain-C100-seed1729'
 MODES = {'none': 'P', 'full': 'PT-full', 'terrain': 'PT-terrain'}
 LIMITS = {'max_depth': 64, 'max_nodes': 2000000, 'time_limit': .1}
 TIERS = {'Misty-D1': {'depth': 1, 'movetime': 0, 'nodes': 200000},
@@ -60,17 +62,65 @@ def load_relation_models(root, cfg):
 
 
 def validate_protocol(cfg):
+    timed = cfg['schema'] == TIME_SCHEMA
     names = {name + '-C100-seed1729' for name in MODES.values()}
-    if (cfg['schema'] != SCHEMA or set(cfg['students']) != names
-            or cfg['opening_count'] != 2 or cfg['opening_plies'] != 16
-            or any(v != {'model': k, 'search': 'optimized', 'limits': LIMITS}
+    limits = {**LIMITS, 'time_limit': 1.} if timed else LIMITS
+    if (cfg['schema'] not in (SCHEMA, TIME_SCHEMA)
+            or set(cfg['students']) != ({TERRAIN} if timed else names)
+            or cfg['opening_count'] != (4 if timed else 2) or cfg['opening_plies'] != 16
+            or any(v != {'model': k, 'search': 'optimized', 'limits': limits}
                    for k, v in cfg['students'].items())
             or cfg['tiers'] != TIERS or cfg['referee'] != 'jungle-scoring0-draw-none-v1:400/200/NONE'
             or cfg['den_extension'] is not False or cfg['noise'] != 0 or cfg['seed'] != 1729
-            or not 0 < cfg['match_seconds'] <= 900 or not 0 < cfg['max_nodes'] <= 200000000
-            or not 0 < cfg['artifact_bytes'] <= 100000000
+            or not 0 < cfg['match_seconds'] <= (7200 if timed else 900)
+            or not 0 < cfg['max_nodes'] <= (2000000000 if timed else 200000000)
+            or not 0 < cfg['artifact_bytes'] <= (300000000 if timed else 100000000)
             or not 0 < cfg['probe_seconds'] <= 90 or not 0 < cfg['verification_seconds'] <= 300):
-        raise ValueError('unexpected 48-game relation comparison inventory or budget')
+        raise ValueError('unexpected frozen relation comparison inventory or budget')
+    if timed and (cfg.get('paired_opening_count') != 2
+                  or set(cfg.get('timing_baseline', {})) != {'result', 'verification', 'openings'}
+                  or cfg.get('previous_matches') or cfg['opening_seed'] != 73151262):
+        raise ValueError('require two paired baseline openings and two new openings')
+
+
+def timing_baseline(root, cfg):
+    """Require the verified original 100ms experiment, without selecting weights."""
+    bound = cfg['timing_baseline']
+    result = json.loads(_binding(root, bound['result']).read_text())
+    checked = json.loads(_binding(root, bound['verification']).read_text())
+    openings = json.loads(_binding(root, bound['openings']).read_text())
+    original = result['protocol']
+    if original['schema'] != SCHEMA:
+        raise ValueError('timing baseline must be the original 100ms relation comparison')
+    validate_protocol(original)
+    if (not result['complete'] or not checked['verified_saved_records'] or checked['games'] != 48
+            or len(result['games']) != 48 or not all(g['complete'] for g in result['games'])
+            or checked['result_sha256'] != bound['result']['sha256']
+            or result['openings_sha256'] != bound['openings']['sha256']
+            or len(openings['games']) != 2 or openings['public_prefix_plies'] != 8
+            or any(original[k] != cfg[k] for k in ('players', 'tiers', 'native_binary',
+                'native_provenance', 'snapshot_commit', 'training_result', 'training_verification',
+                'forbidden', 'referee', 'noise', 'seed', 'den_extension'))):
+        raise ValueError('timing baseline receipt, models, opponent or openings differ')
+    return result, checked, openings
+
+
+def timed_openings(root, cfg, forbidden):
+    """Reuse two old prefixes; reject old play only when drawing two fresh prefixes."""
+    result, _, previous = timing_baseline(root, cfg)
+    forbidden = set(forbidden)
+    states = 0
+    for item in result['games']:
+        game = Game.replay(json.loads(_binding(root, item).read_text())['log'])
+        positions = game.positions[9:]
+        forbidden.update(_family(p) for p in positions); states += len(positions)
+    new = make_openings({**cfg, 'opening_count': 2}, forbidden)
+    return {'games': previous['games'] + new['games'],
+            'rejected_seeds': new['rejected_seeds'], 'public_prefix_plies': 8,
+            'paired_opening_count': 2, 'new_opening_count': 2,
+            'fresh_forbidden_family_count': len(forbidden),
+            'additional_verified_games_read': len(result['games']),
+            'additional_nonpublic_states_read': states, 'teacher_calls': 0, 'label_files_read': 0}
 
 
 def prepare_exclusions(root, cfg):
@@ -163,9 +213,11 @@ def analyze(root, protocol):
     paired = {}
     names = [name + '-C100-seed1729' for name in MODES.values()]
     for first, second in [(names[1], names[0]), (names[2], names[0]), (names[2], names[1])]:
+        if first not in cfg['students'] or second not in cfg['students']:
+            continue
         comparisons = []
         for tier in cfg['tiers']:
-            for opening in range(2):
+            for opening in range(cfg['opening_count']):
                 for swap in range(2):
                     a = index.get((first, tier, opening, swap)); b = index.get((second, tier, opening, swap))
                     if a and b:
@@ -195,6 +247,8 @@ def analyze(root, protocol):
         if trial['mode'] not in MODES or trial['seed'] != 1729 or trial['data_condition'] != 'C100':
             continue
         name = MODES[trial['mode']] + '-C100-seed1729'
+        if name not in groups:
+            continue
         model_rows.append({'model': name, 'mode': trial['mode'], 'seed': 1729,
                            'parameters': trial['parameters'], 'selected_step': trial['selected_step'],
                            'selected_restart_rows_seen': trial['exposure']['restart']['unique_rows_seen'],
@@ -210,7 +264,32 @@ def analyze(root, protocol):
               'match_seconds': result['seconds'],
               'probe_seconds': json.loads((base / 'probe.json').read_text())['seconds'],
               'verification_seconds': checked['seconds'], 'teacher_calls': 0, 'training_steps': 0,
-              'scope': 'Two new openings, one fixed model seed, descriptive only; no human/Elo certification.'}
+              'scope': ('Two paired old plus two new openings; 1s student versus unchanged Misty tiers; '
+                        'one fixed model seed, descriptive only; no equal-time/human/Elo certification.'
+                        if cfg['schema'] == TIME_SCHEMA else
+                        'Two new openings, one fixed model seed, descriptive only; no human/Elo certification.')}
+    if cfg['schema'] == TIME_SCHEMA:
+        old, old_check, _ = timing_baseline(root, cfg)
+        old_index = {(g['tier'], g['opening_index'], g['swap']): g for g in old['games']
+                     if g['student'] == TERRAIN}
+        timing = []
+        for g in result['games']:
+            if g['opening_index'] < cfg['paired_opening_count'] and g['complete']:
+                previous = old_index[g['tier'], g['opening_index'], g['swap']]
+                timing.append({'tier': g['tier'], 'opening': g['opening_index'], 'swap': g['swap'],
+                               'current_game': g['id'], 'baseline_game': previous['id'],
+                               'current_score': score(g), 'baseline_score': score(previous),
+                               'score_delta': score(g) - score(previous)})
+        delta = [r['score_delta'] for r in timing]
+        report['timing_comparison'] = {
+            'baseline_result': cfg['timing_baseline']['result'], 'comparisons': len(delta),
+            'improved': sum(d > 0 for d in delta), 'same': delta.count(0.),
+            'worse': sum(d < 0 for d in delta),
+            'mean_score_delta': statistics.mean(delta) if delta else None, 'rows': timing,
+            'baseline_student_stats': old_check['stats'][TERRAIN],
+            'paired_current': summarize([g for g in result['games'] if g['opening_index'] < 2]),
+            'paired_baseline': summarize(list(old_index.values())),
+            'new_openings': summarize([g for g in result['games'] if g['opening_index'] >= 2])}
     _write(target, report)
     for name, records in [('games.csv', games), ('models.csv', model_rows)]:
         with (base / name).open('w', newline='') as stream:
