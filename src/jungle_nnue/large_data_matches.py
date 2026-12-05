@@ -1,6 +1,7 @@
 """Common-depth comparisons of frozen short/long scale-study models."""
 import json
 import os
+import copy
 from pathlib import Path
 import time
 
@@ -23,10 +24,21 @@ def selected_players(result):
             for selection in trial['selections'].values():
                 players[selection['condition']] = {k: selection[k] for k in ('path', 'sha256', 'binding')}
                 players[selection['condition']]['spec'] = trial['spec']
+                players[selection['condition']]['state_sha256'] = selection['selected_sha256']
     for trial in result['historical']:
         if trial['seed'] == 1729:
             players[trial['condition']] = {k: trial[k] for k in ('path', 'sha256', 'binding', 'spec')}
+            players[trial['condition']]['state_sha256'] = trial['selected_sha256']
     return players
+
+
+def comparison_key(cfg, assignment):
+    def model_key(name):
+        if name == 'handcrafted':
+            return ('handcrafted',)
+        item = cfg['players'][name]
+        return (json.dumps(item['spec'], sort_keys=True), item['state_sha256'])
+    return (assignment['opening_index'], model_key(assignment['black']), model_key(assignment['white']))
 
 
 def planned_pairs(architectures):
@@ -101,9 +113,18 @@ def _run(root, protocol, cfg, base, forbidden):
                 forward.append({'opening': index, 'offset': offset, 'player': name, 'error': error})
     _write(base / 'forward.json', forward)
     folder = base / 'games'; folder.mkdir(exist_ok=True)
-    assignments = inventory(cfg); games = []; used = 0; stop = None
+    assignments = inventory(cfg); games = []; used = 0; stop = None; cache = {}
     # Resume only completed, already-audited games; interrupted batches are explicit.
     for assignment in assignments:
+        key = comparison_key(cfg, assignment)
+        if key in cache:
+            source = cache[key]
+            games.append({**copy.deepcopy(source), **assignment,
+                'reused_from': source['id'], 'source_assignment': {k: source[k] for k in assignment}})
+            _write(progress_path, {'identity': ident, 'games': games,
+                'elapsed_seconds': elapsed_before + time.perf_counter() - started, 'charged_nodes': used})
+            print('reuse identical states', assignment['id'], 'from', source['id'], flush=True)
+            continue
         path = folder / (assignment['id'] + '.json'); receipt = folder / (assignment['id'] + '-audit.json')
         opening = openings['games'][assignment['opening_index']]['log']
         if path.exists():
@@ -126,6 +147,8 @@ def _run(root, protocol, cfg, base, forbidden):
             _write(receipt, {'identity': ident, 'game_sha256': sha256_file(path), 'verification': verified})
             metrics = game_metrics(saved)
         games.append({**assignment, **metrics, 'path': path.relative_to(root).as_posix(), 'sha256': sha256_file(path)})
+        if saved['complete']:
+            cache[key] = games[-1]
         _write(progress_path, {'identity': ident, 'games': games,
             'elapsed_seconds': elapsed_before + time.perf_counter() - started, 'charged_nodes': used})
         print('game', assignment['id'], metrics['result'], flush=True)
@@ -136,6 +159,8 @@ def _run(root, protocol, cfg, base, forbidden):
     report = {'schema': 'jungle-large-data-match-result-v1', **ident, 'games': games,
         'expected_games': len(assignments), 'complete': len(games) == len(assignments) and all(g['complete'] for g in games),
         'summary': summarize(games, cfg['pairs']), 'charged_nodes': used, 'stop_reason': stop,
+        'physical_games': sum('reused_from' not in g for g in games),
+        'reused_comparisons': sum('reused_from' in g for g in games),
         'elapsed_seconds': elapsed_before + time.perf_counter() - started, 'forward_checks': len(forward),
         'maximum_forward_difference': max(x['error'] for x in forward),
         'opening_sha256': sha256_file(base / 'openings.json'), 'forbidden': cfg['forbidden'],
