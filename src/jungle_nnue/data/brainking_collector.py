@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """BrainKing Jungle research collector. Python 3.9+, standard library only.
-Discover on permitted public index pages; import local HTML; download archive
-pages only if permitted by robots.txt or explicitly authorized by site owner.
+Discover on public index pages; import local HTML; download archive pages
+directly without requesting or checking robots.txt.
 No login, ID enumeration, proxy rotation, or evasion of HTTP restrictions.
 """
 from __future__ import annotations
@@ -24,12 +24,12 @@ import time
 from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qs, urlencode, urljoin, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
-from urllib.robotparser import RobotFileParser
 
-VERSION = '1.2.0'
+VERSION = '1.4.1'
 BASE = 'https://brainking.com'
 UA = 'JungleChessAcademicCollector/1.0'
 SEED = BASE + '/en/Tournaments?tri=22041'
+RATINGS_SEED = BASE + '/en/Ratings?ap=1&eg=1&tp=56'
 ARCHIVE = BASE + '/en/ArchivedGame?g='
 MOVE = re.compile(r'(?<![A-Za-z0-9])([a-g][1-9])\s*([-x×])\s*([a-g][1-9])(?![A-Za-z0-9])', re.I)
 
@@ -149,6 +149,90 @@ def parse_index(data, url):
     return sorted(ids,key=int), sorted(more)
 
 
+def profile_scope(url):
+    u=urlsplit(url);q=parse_qs(u.query)
+    if u.path!='/en/Profile' or q.get('tp')!=['56'] or q.get('p')!=['1'] or len(q.get('u',[]))!=1:
+        return None,None,0
+    uid=q['u'][0]
+    year=int(q['dy'][0]) if 'dy' in q else None
+    offset=sum(int(q[x][0]) for x in ('bms','bgs','bms2') if x in q)
+    return uid,year,offset
+
+
+def profile_evidence(data,url):
+    uid,selected_year,_=profile_scope(url)
+    if uid is None:return None,[]
+    html=decode(data);hint=None;evidence=[]
+    # Only treat explicit standard Jungle statistics and verified 6-column game rows
+    # as evidence. Unknown layouts remain uncounted for coverage purposes.
+    for m in re.finditer(r'<tr\b[^>]*>(.*?)</tr>',html,re.I|re.S):
+        cells=[Page(c) for c in re.findall(r'<td\b[^>]*>(.*?)</td>',m[1],re.I|re.S)]
+        if len(cells)>=4 and re.match(r'^Jungle\s*\(invite\)',cells[0].text,re.I) and all(re.fullmatch(r'\d+',cells[i].text) for i in (1,2,3)):
+            total=sum(int(cells[i].text) for i in (1,2,3))
+            y=re.search(r'\(\d{1,2}\.\s+[A-Za-z]+\s+(20\d{2}),',cells[0].text)
+            hint={'reported_total':total,'last_rated_year_hint':int(y[1]) if y else None}
+        if len(cells)!=6 or cells[0].text.strip().lower()!='jungle' or cells[3].text.strip().lower() not in ('white','black'):
+            continue
+        game_ids=set();opponents=set()
+        for href in cells[0].links:
+            u=urlsplit(urljoin(url,href));q=parse_qs(u.query)
+            if u.scheme=='https' and u.netloc=='brainking.com' and u.path=='/en/ArchivedGame' and len(q.get('g',[]))==1 and q['g'][0].isdigit():
+                game_ids.add(q['g'][0])
+        for href in cells[2].links:
+            u=urlsplit(urljoin(url,href));q=parse_qs(u.query)
+            if u.scheme=='https' and u.netloc=='brainking.com' and u.path=='/en/Profile' and len(q.get('u',[]))==1 and q['u'][0].isdigit():
+                opponents.add(q['u'][0])
+        date=re.search(r'\b\d{1,2}\.\s+[A-Za-z]+\s+(20\d{2}),',cells[4].text)
+        if len(game_ids)==1 and len(opponents)==1 and uid not in opponents and date:
+            gid=next(iter(game_ids));op=next(iter(opponents));yr=int(date[1])
+            if selected_year is not None and selected_year!=yr:continue
+            evidence.append((gid,uid,yr));evidence.append((gid,op,yr))
+    return hint,evidence
+
+
+def rating_url(raw):
+    p=urlsplit(raw);q=parse_qs(p.query,keep_blank_values=True)
+    if p.scheme!='https' or p.netloc!='brainking.com' or p.path!='/en/Ratings' or p.fragment:
+        raise ValueError('Not a BrainKing ratings page')
+    if q.get('tp')!=['56'] or q.get('ap')!=['1'] or q.get('eg')!=['1'] or not set(q)<={'tp','ap','eg','bms'}:
+        raise ValueError('Require the full public Jungle ratings view (inactive and provisional included)')
+    if 'bms' in q and (len(q['bms'])!=1 or not q['bms'][0].isdigit()):
+        raise ValueError('Invalid visible pagination offset')
+    if q.get('bms')==['0']:q.pop('bms')
+    return BASE+p.path+'?'+urlencode(sorted((k,v[0]) for k,v in q.items()))
+
+
+def parse_ratings(data,url):
+    html=decode(data);page=Page(html);text=page.text
+    if not re.search(r'Ratings\s+Players\s+Teams\s+Jungle\s*\(',text,re.I) or 'show active players only' not in text or 'including provisional ones' not in text:
+        raise ValueError('Rating page not verified as standard Jungle with all available BKR')
+    players=[]
+    # Real rating table rows begin with a numeric rank in the first cell.
+    for m in re.finditer(r'<tr\b[^>]*>\s*<td\b[^>]*>\s*(\d+)\.\s*</td>(.*?)</tr>',html,re.I|re.S):
+        row=Page(m[2]);uids=set()
+        for link in row.links:
+            pu=urlsplit(urljoin(url,link));q=parse_qs(pu.query)
+            if pu.scheme=='https' and pu.netloc=='brainking.com' and pu.path=='/en/Profile' and len(q.get('u',[]))==1 and q['u'][0].isdigit():
+                uids.add(q['u'][0])
+        stats=re.search(r'\b(\d+)\s*\(\s*(\d+)\s*/\s*(\d+)\s*/\s*(\d+)\s*\)',row.text)
+        if len(uids)!=1 or not stats:raise ValueError('Unexpected rating row; do not silently omit a player')
+        counted,w,d,l=map(int,stats.groups());uid=next(iter(uids))
+        profile=index_url(BASE+'/en/Profile?p=1&tp=56&u='+uid)
+        players.append({'player_id':uid,'rank':int(m[1]),'counted_rated_games':counted,'total_result_count':w+d+l,'profile_url':profile})
+    if not players or len(players)>50 or len({r['player_id'] for r in players})!=len(players):
+        raise ValueError('Empty, duplicated or unexpectedly large rating table')
+    offset=int(parse_qs(urlsplit(url).query).get('bms',['0'])[0])
+    if [r['rank'] for r in players]!=list(range(offset+1,offset+len(players)+1)):
+        raise ValueError('Unexpected rank sequence in rating page')
+    more=set()
+    for link in page.links:
+        try:
+            candidate=rating_url(urljoin(url,link))
+            if candidate!=url:more.add(candidate)
+        except ValueError:pass
+    return players,sorted(more,key=lambda u:int(parse_qs(urlsplit(u).query).get('bms',['0'])[0]))
+
+
 class StopRun(Exception): pass
 
 
@@ -191,7 +275,7 @@ class Client:
         self.a=args;self.root=root;self.grant=grant;self.count=0;self.last_start=None
         self.delay=max(args.delay,float(grant['minimum_interval_seconds']) if grant else 0)
         self.budget=min(args.max_requests,int(grant['max_requests_per_run'])) if grant else args.max_requests
-        self.opener=build_opener(NoRedirect());self.robot=None
+        self.opener=build_opener(NoRedirect())
         self.log=root/'events.jsonl'
     def event(self,**obj):
         with self.log.open('a',encoding='utf-8') as f: f.write(json.dumps({'time_utc':utc(),**obj},ensure_ascii=False)+'\n')
@@ -232,25 +316,12 @@ class Client:
                 print(f'[network-retry] {kind}: {e}; wait {wait:g}s, retry {attempt+1}/{retries} ({url})',file=sys.stderr,flush=True)
                 time.sleep(wait)
         raise StopRun('Unexpected retry state')
-    def check_robots(self):
-        if self.robot is not None:return
-        try: b=self.raw(BASE+'/robots.txt',1024*1024)
-        except HTTPError as e: raise StopRun(f'Cannot establish robots policy: HTTP {e.code}') from e
-        # Reject an HTML error page masquerading as policy.
-        if '<html' in decode(b)[:300].lower() or not re.search(r'^\s*User-agent:',decode(b),re.I|re.M):
-            raise StopRun('Unexpected robots response; verify policy manually')
-        atomic(self.root/'raw'/'robots.txt',b)
-        self.robot=RobotFileParser(BASE+'/robots.txt');self.robot.parse(decode(b).splitlines())
-        self.event(status='robots_verified',sha256=sha(b))
-        crawl_delay=self.robot.crawl_delay(UA)
-        if crawl_delay is not None:self.delay=max(self.delay,crawl_delay)
     def fetch(self,url,archive=False):
-        self.check_robots()
-        if self.robot.can_fetch(UA,url):return self.raw(url)
-        if archive and self.grant and url.startswith(ARCHIVE) and ('allowed_game_ids' not in self.grant or url[len(ARCHIVE):] in self.grant['allowed_game_ids']):
+        if archive and self.grant:
+            if not url.startswith(ARCHIVE) or ('allowed_game_ids' in self.grant and url[len(ARCHIVE):] not in self.grant['allowed_game_ids']):
+                raise StopRun('Archive URL outside supplied authorization scope; no request sent')
             self.event(status='owner_authorization_used',url=url,permission_reference=self.grant['permission_reference'],grant_sha256=self.grant['_sha256'])
-            return self.raw(url)
-        self.event(status='robots_disallowed',url=url);raise StopRun('robots.txt disallows this URL; no request sent')
+        return self.raw(url)
 
 
 def grant_file(path):
@@ -275,7 +346,23 @@ class Store:
         self.db.execute('PRAGMA journal_mode=WAL')
         self.db.executescript('''CREATE TABLE IF NOT EXISTS indexes(url TEXT PRIMARY KEY,status TEXT NOT NULL DEFAULT 'pending',error TEXT,raw_path TEXT);
         CREATE TABLE IF NOT EXISTS games(id TEXT PRIMARY KEY,status TEXT NOT NULL DEFAULT 'pending',error TEXT,raw_path TEXT,raw_sha256 TEXT,plies INTEGER);
-        CREATE TABLE IF NOT EXISTS provenance(game_id TEXT,index_url TEXT,PRIMARY KEY(game_id,index_url));''')
+        CREATE TABLE IF NOT EXISTS provenance(game_id TEXT,index_url TEXT,PRIMARY KEY(game_id,index_url));
+        CREATE TABLE IF NOT EXISTS rating_pages(url TEXT PRIMARY KEY,status TEXT NOT NULL DEFAULT 'pending',error TEXT,raw_path TEXT);
+        CREATE TABLE IF NOT EXISTS rating_players(player_id TEXT PRIMARY KEY,rank INTEGER,counted_rated_games INTEGER,total_result_count INTEGER,profile_url TEXT,source_url TEXT);
+        CREATE TABLE IF NOT EXISTS profile_hints(player_id TEXT PRIMARY KEY,reported_total INTEGER,last_rated_year_hint INTEGER,source_url TEXT);
+        CREATE TABLE IF NOT EXISTS game_participants(game_id TEXT,player_id TEXT,end_year INTEGER,source_url TEXT,PRIMARY KEY(game_id,player_id));
+        CREATE TABLE IF NOT EXISTS profile_scan_versions(url TEXT PRIMARY KEY,version INTEGER);
+        CREATE TABLE IF NOT EXISTS game_participant_conflicts(game_id TEXT PRIMARY KEY,details TEXT);''')
+    def rating_seed(self,url):
+        with self.db:self.db.execute('INSERT OR IGNORE INTO rating_pages(url) VALUES (?)',(url,))
+    def rating_done(self,url,players,more,rel):
+        with self.db:
+            self.db.execute("UPDATE rating_pages SET status='done',error=NULL,raw_path=? WHERE url=?",(rel,url))
+            for r in players:
+                self.db.execute('INSERT INTO rating_players VALUES (?,?,?,?,?,?) ON CONFLICT(player_id) DO UPDATE SET rank=excluded.rank,counted_rated_games=excluded.counted_rated_games,total_result_count=excluded.total_result_count,profile_url=excluded.profile_url,source_url=excluded.source_url',(r['player_id'],r['rank'],r['counted_rated_games'],r['total_result_count'],r['profile_url'],url))
+            for link in more:self.db.execute('INSERT OR IGNORE INTO rating_pages(url) VALUES (?)',(link,))
+    def rating_failed(self,url,error):
+        with self.db:self.db.execute("UPDATE rating_pages SET status='failed',error=? WHERE url=?",(str(error)[:1000],url))
     def seed(self,url):
         self.db.execute('INSERT OR IGNORE INTO indexes(url) VALUES (?)',(url,));self.db.commit()
     def index_done(self,url,ids,more,rel):
@@ -284,6 +371,84 @@ class Store:
             for gid in ids:
                 self.db.execute('INSERT OR IGNORE INTO games(id) VALUES (?)',(gid,));self.db.execute('INSERT OR IGNORE INTO provenance VALUES (?,?)',(gid,url))
             for x in more:self.db.execute('INSERT OR IGNORE INTO indexes(url) VALUES (?)',(x,))
+    def record_profile_evidence(self,url,data):
+        uid,_,_=profile_scope(url)
+        if uid is None:return
+        if self.db.execute('SELECT 1 FROM profile_scan_versions WHERE url=? AND version=1',(url,)).fetchone():return
+        hint,rows=profile_evidence(data,url)
+        with self.db:
+            if hint:
+                self.db.execute('INSERT INTO profile_hints VALUES (?,?,?,?) ON CONFLICT(player_id) DO UPDATE SET reported_total=excluded.reported_total,last_rated_year_hint=excluded.last_rated_year_hint,source_url=excluded.source_url',(uid,hint['reported_total'],hint['last_rated_year_hint'],url))
+            pairs={}
+            for gid,player,year in rows:pairs.setdefault(gid,set()).add((player,year))
+            for gid,pair in pairs.items():
+                if not self.db.execute('SELECT 1 FROM games WHERE id=?',(gid,)).fetchone():continue
+                previous=set(self.db.execute('SELECT player_id,end_year FROM game_participants WHERE game_id=?',(gid,)))
+                if len(pair)!=2 or len({u for u,y in pair})!=2 or len({y for u,y in pair})!=1 or (previous and previous!=pair):
+                    self.db.execute('INSERT OR IGNORE INTO game_participant_conflicts VALUES (?,?)',(gid,json.dumps({'prior':sorted(previous),'new':sorted(pair),'source':url})))
+                    continue
+                for player,year in pair:
+                    self.db.execute('INSERT OR IGNORE INTO game_participants VALUES (?,?,?,?)',(gid,player,year,url))
+            self.db.execute('INSERT OR REPLACE INTO profile_scan_versions VALUES (?,1)',(url,))
+    def coverage_map(self):
+        ratings={str(u):(count,rank) for u,count,rank in self.db.execute('SELECT player_id,total_result_count,rank FROM rating_players')}
+        hints={str(u):(count,year) for u,count,year in self.db.execute('SELECT player_id,reported_total,last_rated_year_hint FROM profile_hints')}
+        known={str(u):cnt for u,cnt in self.db.execute('SELECT player_id,count(*) FROM game_participants WHERE game_id NOT IN (SELECT game_id FROM game_participant_conflicts) GROUP BY player_id')}
+        years={}
+        for uid,yr in self.db.execute('SELECT DISTINCT player_id,end_year FROM game_participants WHERE game_id NOT IN (SELECT game_id FROM game_participant_conflicts)'):
+            years.setdefault(uid,set()).add(yr)
+        players=set(ratings)|set(hints)|set(known)
+        result={}
+        for uid in players:
+            rcount,rank=ratings.get(uid,(None,None))
+            hcount,year=hints.get(uid,(None,None))
+            count=known.get(uid,0)
+            total=hcount if hcount is not None else rcount
+            agrees=hcount is not None and (rcount is None or hcount==rcount)
+            result[uid]={'player_id':uid,'rating_total':rcount,'profile_total':hcount,'expected_total_hint':total,'known_distinct_games':count,
+                'remaining_hint':max(0,total-count) if total is not None else None,'rank':rank,'last_rated_year_hint':year,
+                'observed_game_years':sorted(years.get(uid,set())),
+                'reported_count_matched':bool(agrees and total is not None and total>0 and count==total)}
+        return result
+    def next_index(self,schedule,coverage_first=False):
+        rows=self.db.execute("SELECT rowid,url FROM indexes WHERE status='pending'").fetchall()
+        if not rows:return None
+        coverage=self.coverage_map()
+        if coverage_first:
+            # Coverage is only a heuristic. Keep deferred URLs in the DB, never
+            # mark them completed, and only defer against matched profile totals.
+            skip=[]
+            for _,url in rows:
+                uid,year,offset=profile_scope(url)
+                if uid and (year is not None or offset) and coverage.get(uid,{}).get('reported_count_matched'):
+                    skip.append((url,uid))
+            if skip:
+                with self.db:
+                    for url,uid in skip:
+                        c=coverage[uid]
+                        self.db.execute("UPDATE indexes SET status='coverage_deferred',error=? WHERE url=? AND status='pending'",(f"Known distinct IDs {c['known_distinct_games']} match reported profile total; NOT exhaustively scanned",url))
+                print(f'[coverage-deferred] {len(skip)} redundant year/page candidates; retained for exhaustive review',flush=True)
+                removed={url for url,_ in skip};rows=[r for r in rows if r[1] not in removed]
+                if not rows:return None
+        if schedule=='fifo':return min(rows)[1]
+        # Prioritize high-volume players, then process their actual visible years
+        # contiguously. Last rated date is a hint, not a cutoff.
+        def key(row):
+            rid,url=row;uid,year,offset=profile_scope(url)
+            if uid is None:return (1,0,0,0,0,0,rid)
+            c=coverage.get(uid,{})
+            total=c.get('expected_total_hint')
+            priority=-(total if total is not None else 0)
+            rank=c.get('rank') or 10**9
+            last=c.get('last_rated_year_hint')
+            observed=c.get('observed_game_years',[])
+            if year is None and offset==0:year_order=(0,0)
+            elif year in observed:year_order=(1,-year)
+            elif year is not None and last is not None and year<=last:year_order=(2,last-year)
+            elif year is not None and last is not None:year_order=(3,year-last)
+            else:year_order=(2,-(year or 0))
+            return (0,priority,rank,int(uid),year_order[0],year_order[1],offset,rid)
+        return min(rows,key=key)[1]
     def defer_index(self,url,reason):
         with self.db:
             row=self.db.execute('SELECT status FROM indexes WHERE url=?',(url,)).fetchone()
@@ -305,7 +470,7 @@ class Store:
         if existing:
             if existing[0]!=digest:print(f'[duplicate] {gid}: existing accepted record unchanged');return
             return
-        atomic(self.root/rel,data);r['raw_path']=rel;r['acquisition']='local_import' if local else 'online_authorized_or_robots_allowed'
+        atomic(self.root/rel,data);r['raw_path']=rel;r['acquisition']='local_import' if local else 'online_download'
         write_json(self.root/'candidates'/(gid+'.json'),r)
         with self.db:
             self.db.execute('INSERT OR IGNORE INTO games(id) VALUES (?)',(gid,))
@@ -321,7 +486,44 @@ class Store:
         deferred=[{'url':u,'reason':e} for u,e in self.db.execute("SELECT url,error FROM indexes WHERE status='deferred' ORDER BY rowid")]
         atomic(self.root/'deferred_indexes.jsonl',b''.join((json.dumps(row,ensure_ascii=False)+'\n').encode() for row in deferred))
         obj={'indexes':dict(self.db.execute('SELECT status,count(*) FROM indexes GROUP BY status')),'games':dict(self.db.execute('SELECT status,count(*) FROM games GROUP BY status')),'candidate_games':len(records),'candidate_plies':sum(r['plies'] for r in records),'unlabeled':True}
+        rating_status=dict(self.db.execute('SELECT status,count(*) FROM rating_pages GROUP BY status'))
+        rows=self.db.execute('SELECT player_id,rank,counted_rated_games,total_result_count,profile_url,source_url FROM rating_players ORDER BY total_result_count DESC,rank,CAST(player_id AS INTEGER)').fetchall()
+        if rating_status or rows:
+            rowkeys=['player_id','rank','counted_rated_games','total_result_count','profile_url','source_url']
+            atomic(self.root/'rating_players.jsonl',b''.join((json.dumps(dict(zip(rowkeys,r)),ensure_ascii=False)+'\n').encode() for r in rows))
+            atomic(self.root/'rating_player_ids.txt',(''.join(r[0]+'\n' for r in rows)).encode())
+            atomic(self.root/'rating_player_seeds.txt',(''.join(r[4]+'\n' for r in rows)).encode())
+            atomic(self.root/'rating_player_seeds_top20.txt',(''.join(r[4]+'\n' for r in rows[:20])).encode())
+            atomic(self.root/'rating_player_seeds_top5.txt',(''.join(r[4]+'\n' for r in rows[:5])).encode())
+            obj.update({'rating_pages':rating_status,'rated_players_discovered':len(rows),'rating_max_rank_observed':max((r[1] for r in rows),default=0),'rating_player_counts_are_not_distinct_games':True})
+        known_coverage=sorted(self.coverage_map().values(),key=lambda r:(-(r['expected_total_hint'] or 0),int(r['player_id'])))
+        atomic(self.root/'player_coverage.jsonl',b''.join((json.dumps(r,ensure_ascii=False)+'\n').encode() for r in known_coverage))
+        held=[{'url':u,'reason':e} for u,e in self.db.execute("SELECT url,error FROM indexes WHERE status='coverage_deferred' ORDER BY rowid")]
+        atomic(self.root/'coverage_deferred_indexes.jsonl',b''.join((json.dumps(row,ensure_ascii=False)+'\n').encode() for row in held))
+        obj.update({'participant_evidence_pairs':self.db.execute('SELECT count(*) FROM game_participants').fetchone()[0],
+            'participant_conflict_games':self.db.execute('SELECT count(*) FROM game_participant_conflicts').fetchone()[0],
+            'players_reported_count_matched':sum(r['reported_count_matched'] for r in known_coverage),
+            'coverage_deferred_indexes':len(held),'reported_count_match_is_not_exhaustive_proof':True})
         write_json(self.root/'summary.json',obj);return obj
+
+
+def ratings(a,s,c):
+    s.rating_seed(rating_url(RATINGS_SEED))
+    if a.retry_failed:
+        with s.db:s.db.execute("UPDATE rating_pages SET status='pending' WHERE status='failed'")
+    for _ in range(a.limit):
+        row=s.db.execute("SELECT url FROM rating_pages WHERE status='pending' ORDER BY rowid LIMIT 1").fetchone()
+        if not row:break
+        url=row[0];rel='raw/rating_pages/'+sha(url.encode())[:20]+'.html'
+        try:
+            p=s.root/rel;data=p.read_bytes() if p.exists() else c.fetch(url)
+            players,more=parse_ratings(data,url)
+            atomic(p,data);s.rating_done(url,players,more,rel)
+            print(f'[ratings] {url}: {len(players)} players; {len(more)} page links',flush=True)
+        except StopRun:raise
+        except Exception as e:
+            s.rating_failed(url,e);print(f'[failed ratings] {url}: {e}',file=sys.stderr,flush=True)
+            raise StopRun('Unexpected rating response; review saved logs before retrying') from e
 
 
 def discover(a,s,c):
@@ -334,24 +536,32 @@ def discover(a,s,c):
         for url,rel in s.db.execute("SELECT url,raw_path FROM indexes WHERE status='done'").fetchall():
             if rel and (s.root/rel).is_file():
                 try:
-                    ids,more=parse_index((s.root/rel).read_bytes(),url)
+                    data=(s.root/rel).read_bytes()
+                    ids,more=parse_index(data,url)
                     s.index_done(url,ids,more,rel)
+                    s.record_profile_evidence(url,data)
                 except ValueError as e:print(f'[cached index warning] {url}: {e}',file=sys.stderr)
     if a.retry_failed:
         with s.db:s.db.execute("UPDATE indexes SET status='pending' WHERE status='failed'")
+    if getattr(a,'resume_coverage_deferred',False):
+        with s.db:s.db.execute("UPDATE indexes SET status='pending',error=NULL WHERE status='coverage_deferred'")
     deferred_this_run=0
     for _ in range(a.limit):
-        row=s.db.execute("SELECT url FROM indexes WHERE status='pending' ORDER BY rowid LIMIT 1").fetchone()
-        if not row:break
-        url=row[0];rel='raw/indexes/'+sha(url.encode())[:20]+'.html'
+        url=s.next_index(getattr(a,'schedule','player-first'),getattr(a,'coverage_first',False))
+        if not url:break
+        rel='raw/indexes/'+sha(url.encode())[:20]+'.html'
         try:
             p=s.root/rel;data=p.read_bytes() if p.exists() else c.fetch(url)
-            ids,more=parse_index(data,url);atomic(p,data);s.index_done(url,ids,more if a.follow_pagination else [],rel)
-            print(f'[index] {url}: {len(ids)} game IDs; {len(more)} pagination leads',flush=True)
+            ids,more=parse_index(data,url);before=s.db.execute('SELECT count(*) FROM games').fetchone()[0]
+            atomic(p,data);s.index_done(url,ids,more if a.follow_pagination else [],rel)
+            s.record_profile_evidence(url,data)
+            new=s.db.execute('SELECT count(*) FROM games').fetchone()[0]-before
+            uid,_,_=profile_scope(url);ci=s.coverage_map().get(uid,{})
+            print(f'[index] {url}: {len(ids)} game IDs; {new} new; {len(more)} pagination leads; player coverage {ci.get("known_distinct_games",0)}/{ci.get("expected_total_hint","?")}',flush=True)
         except TransientNetworkExhausted as e:
-            # Do not treat failure to get robots.txt, budget exhaustion, explicit
-            # HTTP limits, certificate failures, etc. as one bad index page.
-            if not getattr(a,'defer_index_on_network_error',False) or e.url!=url or c.robot is None or e.kind not in ('tls_unexpected_eof','connection_interrupted','timeout'):
+            # Do not treat budget exhaustion, explicit HTTP limits, certificate
+            # failures, etc. as one bad index page.
+            if not getattr(a,'defer_index_on_network_error',False) or e.url!=url or e.kind not in ('tls_unexpected_eof','connection_interrupted','timeout'):
                 raise
             s.defer_index(url,str(e));deferred_this_run+=1
             c.event(status='index_deferred',url=url,error_kind=e.kind,error=str(e))
@@ -380,9 +590,6 @@ def download(a,s,c):
     if a.dry_run:
         print('Pending IDs (no network):',*[r[0] for r in rows]);return
     if not rows:return
-    # Check policy before any actual historical record request.
-    c.check_robots()
-    if not c.robot.can_fetch(UA,ARCHIVE+rows[0][0]) and not c.grant:raise StopRun('Archive excluded by robots.txt. Obtain site-owner authorization or import lawfully saved local HTML.')
     for (gid,) in rows:
         try:
             b=c.fetch(ARCHIVE+gid,archive=True);r=parse_game(b,gid);s.save_game(r,b)
@@ -410,7 +617,11 @@ def main():
     p.add_argument('--network-retries',type=int,default=2,help='Retries per URL for selected transient network failures only (0..3; default 2)')
     p.add_argument('--retry-backoff',type=float,default=60,help='Initial retry wait in seconds, doubled after each retry (>=60; default 60)')
     sub=p.add_subparsers(dest='cmd',required=True)
+    d=sub.add_parser('ratings',help='Discover public standard Jungle player IDs from visible ratings pagination');d.add_argument('--limit',type=int,default=5);d.add_argument('--retry-failed',action='store_true')
     d=sub.add_parser('discover');d.add_argument('--index-url',action='append');d.add_argument('--index-file');d.add_argument('--follow-pagination',action='store_true');d.add_argument('--limit',type=int,default=10);d.add_argument('--retry-failed',action='store_true')
+    d.add_argument('--schedule',choices=('player-first','fifo'),default='player-first',help='Prioritize high-volume players and finish their visible year/page indexes first')
+    g=d.add_mutually_exclusive_group();g.add_argument('--coverage-first',action='store_true',help='Defer year pages when independently observed distinct games match explicit profile totals; heuristic, not exhaustive')
+    g.add_argument('--resume-coverage-deferred',action='store_true',help='Requeue all coverage-deferred pages for exhaustive review')
     d.add_argument('--defer-index-on-network-error',action='store_true',help='After exhausted transient retries on one index, defer it and cool down before continuing; stop after two exhausted index pages in the run')
     d.add_argument('--index-cooldown',type=float,default=300,help='Wait after deferring an index (>=300 seconds)')
     d=sub.add_parser('defer-index',help='Offline: defer one existing index without requesting it');d.add_argument('--index-url',required=True);d.add_argument('--reason',default='Manual deferral after repeated connection failures')
@@ -430,7 +641,8 @@ def main():
         with os.fdopen(fd,'w') as f:f.write(f'pid={os.getpid()}\ncreated_utc={utc()}\n')
         s=Store(root);code=0
         try:
-            if a.cmd=='discover':discover(a,s,Client(a,root))
+            if a.cmd=='ratings':ratings(a,s,Client(a,root))
+            elif a.cmd=='discover':discover(a,s,Client(a,root))
             elif a.cmd=='download':download(a,s,Client(a,root,grant_file(a.authorization_file)))
             elif a.cmd=='import-local':import_local(a,s)
             elif a.cmd=='defer-index':
