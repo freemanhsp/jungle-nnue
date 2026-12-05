@@ -2,6 +2,8 @@
 
 更新日期：2026-12-05。
 
+新增[三档PT关系粒度协议](pt-relation-optimization/protocol.md)：用户授权五表示×原始／加一万／加十万×三种子共45轨迹，计算CE／KL与支持，另48盘同深度PT／P；新v3编码及接口验证通过，正式运行须先通过冻结的折叠／覆盖／成本门。原文审查与正式结果分别维护。
+
 新增[PT关系优化方案本地审查](2026-12-05-pt-relation-optimization-assessment.md)：外部原件归档，复算去重／相对／地形T18,380／896／2,676，10,180互反／阻跳组合及512合成棋盘、八份旧实战1,145状态通过。补清去重的推理无损与重训差异、最新十万及192盘背景、低／高数据研究与版本接入；[审计脚本](pt-relation-optimization-review/audit.py)和[JSON证据](pt-relation-optimization-review/audit.json)可查。只有审查，尚无新编码、训练、教师或对局。
 
 2026-12-05完成[PT三种子一万／十万Misty192盘](misty-pt-scale/results.md)：得分10.42%→18.23%，主要D2改善，D4相同；两个种子改善、1730略降，T100十万0胜2和22负。77合法着集合／32探针／48前向及全部14,265实际步／19,374学生PV核验通过，冻结权重与搜索、无新训练或教师标注。[协议](misty-pt-scale/protocol.md)、[配对证据](misty-pt-scale/evidence.json)、[192盘CSV](misty-pt-scale/games.csv)、[六模型CSV](misty-pt-scale/models.csv)及[独立核验](misty-pt-scale/verification.json)已归档。四开局只支持有限改善，不认证普通人水平；棋牌室15个对手的[交互验收](2026-12-05-playground-opponents-verification.json)另存。
