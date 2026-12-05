@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'src'))
 from jungle_nnue.data.development import sha256_file
 from jungle_nnue.engine.verification import replay
-from jungle_nnue.restart_matches import _binding, _write
+from jungle_nnue.restart_matches import _binding, _write, make_openings
 
 
 def score(item):
@@ -61,6 +61,10 @@ def main():
     if not receipt['verified_saved_records'] or receipt['result_sha256'] != sha256_file(result_path):
         raise ValueError('require matching saved verification')
     cfg = result['protocol']; rows = result['games']; groups = ('C100-L', 'C10-L', 'R10')
+    exclusion = json.loads(_binding(ROOT, cfg['forbidden']).read_text())
+    saved_openings = json.loads((base / 'openings.json').read_text())
+    if make_openings(cfg, set(exclusion['families'])) != saved_openings:
+        raise ValueError('saved openings differ from frozen metadata/RNG recipe')
     for k, student in cfg['students'].items():
         if receipt['summary'][k + ' / Misty-D1']['games'] != summary([
                 g for g in rows if g['student'] == k and g['tier'] == 'Misty-D1'])['games']:
@@ -119,6 +123,8 @@ def main():
     analysis = {'schema': 'jungle-misty-scale-analysis-v1', 'record_date': '2026-12-05',
         'complete': result['complete'], 'result_sha256': sha256_file(result_path),
         'verification_sha256': sha256_file(receipt_path), 'analyzer_sha256': sha256_file(Path(__file__)),
+        'run_git_head': result['git_head'], 'opening_seeds': [o['seed'] for o in saved_openings['games']],
+        'exclusion_families': len(exclusion['families']), 'independent_opening_recipe_verified': True,
         'groups': {c: {'overall': summary([g for g in rows if condition(g) == c]),
             'tiers': {tier: summary([g for g in rows if condition(g) == c and g['tier'] == tier]) for tier in cfg['tiers']},
             'seeds': {str(seed): summary([g for g in rows if condition(g) == c and g['student'].endswith(f'seed{seed}')])
