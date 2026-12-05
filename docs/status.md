@@ -2,6 +2,10 @@
 
 更新日期：2026-12-05。
 
+## 2026-12-05 棋牌室扩充与真实人机验收
+
+[棋牌室](playground.md)已接入15个选项：P／PT／小F1／宽F1的CUDA一万／十万L选点、两份旧R10、Misty四档与Dandelion V201-root64。15种真实落子、完整历史／悔棋／导出及24个浏览器断言通过，25项相关快速回归通过；原生请求仅在AI回合执行，认输与棋盘终局分开保存，不把Misty分数冒充WLD。后续CUDA改动造成旧Dandelion二进制绑定不一致，已从cae188e恢复所有绑定源码并逐文件核验，保留原build／资产。仅本机Mac真实验收，Windows／WSL需对应平台资产与配置。验收期间3次Dandelion请求单独保存，无新训练或正式棋力认证；[证据](experiments/2026-12-05-playground-opponents-verification.json)可查。本机服务http://127.0.0.1:8768。
+
 ## 2026-12-05 WSL fork推送完成
 
 用户反馈push失败，实际HTTPS连接返回GnuTLS (-110)；已有SSH身份为ziyouren55，对freemanhsp主仓库无写权限。配置origin使用SSH读取主仓库、fork使用当前账号的ziyouren55/jungle-nnue，main.pushRemote=fork使普通git push指向fork；主仓库合入仍经PR。待推送对象约1.12MB，无数据库或训练原文进入Git；见[通道说明](2026-12-05-wsl-git-push.md)。用户暂缓BrainKing注册表交接及新标注，本轮先完成推送处理。

@@ -63,6 +63,8 @@ Misty和Dandelion不显示当前局面的学生WLD，也不会在读取／刷新
 
 ## 本机验收
 
+2026-12-05，实现提交fef1ddc在干净隔离目录通过本机验收：15个选项都真实合法落子，Misty／Dandelion完整历史、悔棋与精简状态核对通过；HTTP流程22.12秒。Chrome实际点击Misty-D4、Dandelion和PT-C100完成应手、导出、悔棋及390像素布局，共24个断言，无JS异常；相关25项快速回归通过。手动验收共3次Dandelion root64请求，和正式PT对局分开调度／保存，没有新训练或人类棋力认证。[轻量验收证据](experiments/2026-12-05-playground-opponents-verification.json)已入仓库，原始脚本／响应／截图在artifacts/runs/playground/opponents-check。验收服务保留在http://127.0.0.1:8768；它运行冻结提交，日后改代码需重启。
+
 2026-12-05，搜索实现提交eac5c63在干净隔离目录通过Chrome按时验收：默认1秒与六档选择、真实P按时应手、完成深度显示、预算／算法导出、旧两层真实先手、正式回放第16半步接手保留历史与0.5秒档。9个流程断言通过，无JS异常。使用本机Chrome调试接口，没有安装新依赖；原始证据与脚本位于 `artifacts/runs/playground/timed-browser-check/`。正式32盘搜索比较见[报告](experiments/search-optimization/results.md)。
 
 2026-12-04 23:22（Asia/Shanghai），实现提交 `0421360` 在干净隔离工作树上通过本机 Chrome 验收：真实 P 两层应手、宽 F1 先手、四层请求与实际完成深度、合法目标提示、悔棋精确恢复、完整棋谱导出、正式回放首尾与逐步移动、从第 16 半步接手保留历史、390 像素窄屏及本机请求来源限制。页面没有 JavaScript 异常。此前四项合成接口测试已覆盖非法／重复落子、概率视角与分支边界。
