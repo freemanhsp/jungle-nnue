@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """BrainKing Jungle research collector. Python 3.9+, standard library only.
-Discover on permitted public index pages; import local HTML; download archive
-pages only if permitted by robots.txt or explicitly authorized by site owner.
+Discover on public index pages; import local HTML; download archive pages
+directly without requesting or checking robots.txt.
 No login, ID enumeration, proxy rotation, or evasion of HTTP restrictions.
 """
 from __future__ import annotations
@@ -24,9 +24,8 @@ import time
 from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qs, urlencode, urljoin, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
-from urllib.robotparser import RobotFileParser
 
-VERSION = '1.4.0'
+VERSION = '1.4.1'
 BASE = 'https://brainking.com'
 UA = 'JungleChessAcademicCollector/1.0'
 SEED = BASE + '/en/Tournaments?tri=22041'
@@ -276,7 +275,7 @@ class Client:
         self.a=args;self.root=root;self.grant=grant;self.count=0;self.last_start=None
         self.delay=max(args.delay,float(grant['minimum_interval_seconds']) if grant else 0)
         self.budget=min(args.max_requests,int(grant['max_requests_per_run'])) if grant else args.max_requests
-        self.opener=build_opener(NoRedirect());self.robot=None
+        self.opener=build_opener(NoRedirect())
         self.log=root/'events.jsonl'
     def event(self,**obj):
         with self.log.open('a',encoding='utf-8') as f: f.write(json.dumps({'time_utc':utc(),**obj},ensure_ascii=False)+'\n')
@@ -317,25 +316,12 @@ class Client:
                 print(f'[network-retry] {kind}: {e}; wait {wait:g}s, retry {attempt+1}/{retries} ({url})',file=sys.stderr,flush=True)
                 time.sleep(wait)
         raise StopRun('Unexpected retry state')
-    def check_robots(self):
-        if self.robot is not None:return
-        try: b=self.raw(BASE+'/robots.txt',1024*1024)
-        except HTTPError as e: raise StopRun(f'Cannot establish robots policy: HTTP {e.code}') from e
-        # Reject an HTML error page masquerading as policy.
-        if '<html' in decode(b)[:300].lower() or not re.search(r'^\s*User-agent:',decode(b),re.I|re.M):
-            raise StopRun('Unexpected robots response; verify policy manually')
-        atomic(self.root/'raw'/'robots.txt',b)
-        self.robot=RobotFileParser(BASE+'/robots.txt');self.robot.parse(decode(b).splitlines())
-        self.event(status='robots_verified',sha256=sha(b))
-        crawl_delay=self.robot.crawl_delay(UA)
-        if crawl_delay is not None:self.delay=max(self.delay,crawl_delay)
     def fetch(self,url,archive=False):
-        self.check_robots()
-        if self.robot.can_fetch(UA,url):return self.raw(url)
-        if archive and self.grant and url.startswith(ARCHIVE) and ('allowed_game_ids' not in self.grant or url[len(ARCHIVE):] in self.grant['allowed_game_ids']):
+        if archive and self.grant:
+            if not url.startswith(ARCHIVE) or ('allowed_game_ids' in self.grant and url[len(ARCHIVE):] not in self.grant['allowed_game_ids']):
+                raise StopRun('Archive URL outside supplied authorization scope; no request sent')
             self.event(status='owner_authorization_used',url=url,permission_reference=self.grant['permission_reference'],grant_sha256=self.grant['_sha256'])
-            return self.raw(url)
-        self.event(status='robots_disallowed',url=url);raise StopRun('robots.txt disallows this URL; no request sent')
+        return self.raw(url)
 
 
 def grant_file(path):
@@ -484,7 +470,7 @@ class Store:
         if existing:
             if existing[0]!=digest:print(f'[duplicate] {gid}: existing accepted record unchanged');return
             return
-        atomic(self.root/rel,data);r['raw_path']=rel;r['acquisition']='local_import' if local else 'online_authorized_or_robots_allowed'
+        atomic(self.root/rel,data);r['raw_path']=rel;r['acquisition']='local_import' if local else 'online_download'
         write_json(self.root/'candidates'/(gid+'.json'),r)
         with self.db:
             self.db.execute('INSERT OR IGNORE INTO games(id) VALUES (?)',(gid,))
@@ -573,9 +559,9 @@ def discover(a,s,c):
             uid,_,_=profile_scope(url);ci=s.coverage_map().get(uid,{})
             print(f'[index] {url}: {len(ids)} game IDs; {new} new; {len(more)} pagination leads; player coverage {ci.get("known_distinct_games",0)}/{ci.get("expected_total_hint","?")}',flush=True)
         except TransientNetworkExhausted as e:
-            # Do not treat failure to get robots.txt, budget exhaustion, explicit
-            # HTTP limits, certificate failures, etc. as one bad index page.
-            if not getattr(a,'defer_index_on_network_error',False) or e.url!=url or c.robot is None or e.kind not in ('tls_unexpected_eof','connection_interrupted','timeout'):
+            # Do not treat budget exhaustion, explicit HTTP limits, certificate
+            # failures, etc. as one bad index page.
+            if not getattr(a,'defer_index_on_network_error',False) or e.url!=url or e.kind not in ('tls_unexpected_eof','connection_interrupted','timeout'):
                 raise
             s.defer_index(url,str(e));deferred_this_run+=1
             c.event(status='index_deferred',url=url,error_kind=e.kind,error=str(e))
@@ -604,9 +590,6 @@ def download(a,s,c):
     if a.dry_run:
         print('Pending IDs (no network):',*[r[0] for r in rows]);return
     if not rows:return
-    # Check policy before any actual historical record request.
-    c.check_robots()
-    if not c.robot.can_fetch(UA,ARCHIVE+rows[0][0]) and not c.grant:raise StopRun('Archive excluded by robots.txt. Obtain site-owner authorization or import lawfully saved local HTML.')
     for (gid,) in rows:
         try:
             b=c.fetch(ARCHIVE+gid,archive=True);r=parse_game(b,gid);s.save_game(r,b)

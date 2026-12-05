@@ -1,0 +1,253 @@
+{
+  "schema": "jungle-brainking-direct-download-check-v1",
+  "date": "2026-12-04",
+  "collector_version": "1.4.1",
+  "collector_sha256": "a3f9cca0b8b1619e1eaa4b3a9716702acfc7e1659286cea0918d8619253e294c",
+  "preexisting_worktree_version": "1.4.0",
+  "pre_edit_sha256": "1fca9aa741785dd93245aa0063a8b9b0ae3f762dfd3b5c9d69a4ff05828376d9",
+  "command": "python -B docs/external-reviews/attachments/2026-12-03-data-labeling/brainking_collector.py --output artifacts/data/brainking-win --delay 30 --max-requests 20 download --limit 10",
+  "output": "artifacts/data/brainking-win",
+  "before": {
+    "indexes": {
+      "coverage_deferred": 664,
+      "done": 1085,
+      "pending": 714
+    },
+    "games": {
+      "pending": 5391
+    },
+    "candidate_games": 0,
+    "candidate_plies": 0,
+    "unlabeled": true,
+    "rating_pages": {
+      "done": 16
+    },
+    "rated_players_discovered": 764,
+    "rating_max_rank_observed": 764,
+    "rating_player_counts_are_not_distinct_games": true,
+    "participant_evidence_pairs": 10782,
+    "participant_conflict_games": 0,
+    "players_reported_count_matched": 44,
+    "coverage_deferred_indexes": 664,
+    "reported_count_match_is_not_exhaustive_proof": true
+  },
+  "after": {
+    "indexes": {
+      "coverage_deferred": 664,
+      "done": 1085,
+      "pending": 714
+    },
+    "games": {
+      "done": 10,
+      "pending": 5381
+    },
+    "candidate_games": 10,
+    "candidate_plies": 403,
+    "unlabeled": true,
+    "rating_pages": {
+      "done": 16
+    },
+    "rated_players_discovered": 764,
+    "rating_max_rank_observed": 764,
+    "rating_player_counts_are_not_distinct_games": true,
+    "participant_evidence_pairs": 10782,
+    "participant_conflict_games": 0,
+    "players_reported_count_matched": 44,
+    "coverage_deferred_indexes": 664,
+    "reported_count_match_is_not_exhaustive_proof": true
+  },
+  "requests": 10,
+  "robots_requests": 0,
+  "raw_bytes_downloaded": 290238,
+  "started_utc": "2026-12-04T03:22:35.642190+00:00",
+  "last_response_utc": "2026-12-04T03:27:07.186191+00:00",
+  "records": [
+    {
+      "game_id": "471678",
+      "plies": 59,
+      "raw_path": "raw/games/471678_27f46541f4a8.html",
+      "raw_bytes": 31317,
+      "raw_sha256": "27f46541f4a8624b2668e46f029a20bf41ca8ba8623fc9c1e1cc6c50697a41c7"
+    },
+    {
+      "game_id": "471723",
+      "plies": 34,
+      "raw_path": "raw/games/471723_7776179985c6.html",
+      "raw_bytes": 28316,
+      "raw_sha256": "7776179985c68442389f4fe4b1852113269f015d007594dc755b5ef18ef5edca"
+    },
+    {
+      "game_id": "471752",
+      "plies": 21,
+      "raw_path": "raw/games/471752_e94e874ea9cc.html",
+      "raw_bytes": 26843,
+      "raw_sha256": "e94e874ea9cca4a74042f47e5133612e778db619b2c1489cc867b7adc19eaa99"
+    },
+    {
+      "game_id": "471753",
+      "plies": 78,
+      "raw_path": "raw/games/471753_893c988a4474.html",
+      "raw_bytes": 32583,
+      "raw_sha256": "893c988a447434b17848ba84f14be1ab81dc34a077e5ca0117ef8fcf7019a5c0"
+    },
+    {
+      "game_id": "471754",
+      "plies": 38,
+      "raw_path": "raw/games/471754_15d7cb78c8a5.html",
+      "raw_bytes": 28773,
+      "raw_sha256": "15d7cb78c8a5c2d3ea2e9871859578cc6cceca7b08d85f6ecbf8fedc6823b7b6"
+    },
+    {
+      "game_id": "471879",
+      "plies": 65,
+      "raw_path": "raw/games/471879_422bb2de81eb.html",
+      "raw_bytes": 31762,
+      "raw_sha256": "422bb2de81eb8d2aef926b667f8fa120f86f0f1215f42d1be4b599fa4f7cad05"
+    },
+    {
+      "game_id": "471893",
+      "plies": 21,
+      "raw_path": "raw/games/471893_354bb8b53bbd.html",
+      "raw_bytes": 27060,
+      "raw_sha256": "354bb8b53bbda4807f9024916ff78263edc38e034c2d0e330fffa6aa208a2c59"
+    },
+    {
+      "game_id": "471901",
+      "plies": 32,
+      "raw_path": "raw/games/471901_361aff7dd650.html",
+      "raw_bytes": 28107,
+      "raw_sha256": "361aff7dd650585f0a5e8f84519810dd0019dd55b769b9399264316d6a04c627"
+    },
+    {
+      "game_id": "471904",
+      "plies": 35,
+      "raw_path": "raw/games/471904_d0c0fcac2e1a.html",
+      "raw_bytes": 28531,
+      "raw_sha256": "d0c0fcac2e1a50ce6672d7173f19d6dbdc8fc1b9d29fd088d7d79c1dbd07f4ef"
+    },
+    {
+      "game_id": "471906",
+      "plies": 20,
+      "raw_path": "raw/games/471906_2f63002d5c28.html",
+      "raw_bytes": 26946,
+      "raw_sha256": "2f63002d5c28d2873ce1c68a8c924f1dcfb99620952208f7efb5e706eb724d9c"
+    }
+  ],
+  "http_successes": [
+    {
+      "time_utc": "2026-12-04T03:22:37.579600+00:00",
+      "status": "http_ok",
+      "url": "https://brainking.com/en/ArchivedGame?g=471678",
+      "http_status": 200,
+      "bytes": 31317,
+      "sha256": "27f46541f4a8624b2668e46f029a20bf41ca8ba8623fc9c1e1cc6c50697a41c7",
+      "request_number": 1,
+      "attempt": 1
+    },
+    {
+      "time_utc": "2026-12-04T03:23:07.023724+00:00",
+      "status": "http_ok",
+      "url": "https://brainking.com/en/ArchivedGame?g=471723",
+      "http_status": 200,
+      "bytes": 28316,
+      "sha256": "7776179985c68442389f4fe4b1852113269f015d007594dc755b5ef18ef5edca",
+      "request_number": 2,
+      "attempt": 1
+    },
+    {
+      "time_utc": "2026-12-04T03:23:37.050742+00:00",
+      "status": "http_ok",
+      "url": "https://brainking.com/en/ArchivedGame?g=471752",
+      "http_status": 200,
+      "bytes": 26843,
+      "sha256": "e94e874ea9cca4a74042f47e5133612e778db619b2c1489cc867b7adc19eaa99",
+      "request_number": 3,
+      "attempt": 1
+    },
+    {
+      "time_utc": "2026-12-04T03:24:07.020824+00:00",
+      "status": "http_ok",
+      "url": "https://brainking.com/en/ArchivedGame?g=471753",
+      "http_status": 200,
+      "bytes": 32583,
+      "sha256": "893c988a447434b17848ba84f14be1ab81dc34a077e5ca0117ef8fcf7019a5c0",
+      "request_number": 4,
+      "attempt": 1
+    },
+    {
+      "time_utc": "2026-12-04T03:24:37.931725+00:00",
+      "status": "http_ok",
+      "url": "https://brainking.com/en/ArchivedGame?g=471754",
+      "http_status": 200,
+      "bytes": 28773,
+      "sha256": "15d7cb78c8a5c2d3ea2e9871859578cc6cceca7b08d85f6ecbf8fedc6823b7b6",
+      "request_number": 5,
+      "attempt": 1
+    },
+    {
+      "time_utc": "2026-12-04T03:25:07.730864+00:00",
+      "status": "http_ok",
+      "url": "https://brainking.com/en/ArchivedGame?g=471879",
+      "http_status": 200,
+      "bytes": 31762,
+      "sha256": "422bb2de81eb8d2aef926b667f8fa120f86f0f1215f42d1be4b599fa4f7cad05",
+      "request_number": 6,
+      "attempt": 1
+    },
+    {
+      "time_utc": "2026-12-04T03:25:37.019760+00:00",
+      "status": "http_ok",
+      "url": "https://brainking.com/en/ArchivedGame?g=471893",
+      "http_status": 200,
+      "bytes": 27060,
+      "sha256": "354bb8b53bbda4807f9024916ff78263edc38e034c2d0e330fffa6aa208a2c59",
+      "request_number": 7,
+      "attempt": 1
+    },
+    {
+      "time_utc": "2026-12-04T03:26:07.135590+00:00",
+      "status": "http_ok",
+      "url": "https://brainking.com/en/ArchivedGame?g=471901",
+      "http_status": 200,
+      "bytes": 28107,
+      "sha256": "361aff7dd650585f0a5e8f84519810dd0019dd55b769b9399264316d6a04c627",
+      "request_number": 8,
+      "attempt": 1
+    },
+    {
+      "time_utc": "2026-12-04T03:26:38.109204+00:00",
+      "status": "http_ok",
+      "url": "https://brainking.com/en/ArchivedGame?g=471904",
+      "http_status": 200,
+      "bytes": 28531,
+      "sha256": "d0c0fcac2e1a50ce6672d7173f19d6dbdc8fc1b9d29fd088d7d79c1dbd07f4ef",
+      "request_number": 9,
+      "attempt": 1
+    },
+    {
+      "time_utc": "2026-12-04T03:27:07.186191+00:00",
+      "status": "http_ok",
+      "url": "https://brainking.com/en/ArchivedGame?g=471906",
+      "http_status": 200,
+      "bytes": 26946,
+      "sha256": "2f63002d5c28d2873ce1c68a8c924f1dcfb99620952208f7efb5e706eb724d9c",
+      "request_number": 10,
+      "attempt": 1
+    }
+  ],
+  "saved_output_verification": "passed",
+  "offline_checks": [
+    "direct archive request",
+    "raw/candidate export",
+    "completed queue makes zero further requests",
+    "HTTP 403 stops"
+  ],
+  "related_tests": {
+    "pattern": "test_supplementary*.py",
+    "passed": 9
+  },
+  "environment_note": "Initial sandbox run failed with WinError 10013; approved outside-sandbox run succeeded with HTTPS verification enabled.",
+  "legal_replay_verified": false,
+  "labels_produced": 0,
+  "training_runs": 0
+}
