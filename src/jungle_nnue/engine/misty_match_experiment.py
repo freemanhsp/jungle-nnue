@@ -10,6 +10,8 @@ import time
 
 from ..data.development import sha256_file
 from ..data.supervision_study import committed_config
+from ..capacity_restart_matches import WideF1Evaluator
+from ..inference import CPUModel
 from ..restart_matches import _binding, _write, _family, make_openings, summarize
 from .game import Game, position_hash
 from .native_misty import Misty, fen, parse_reply
@@ -21,6 +23,43 @@ from .search_experiment import identity, line_audit, load
 from .verification import independent_play, independent_moves, independent_outcome, replay
 
 
+def scale_players(result):
+    """Use every preselected long-budget wide F1, including historical controls."""
+    players = {}
+    for trial in result['trials'] + result['historical']:
+        if trial['architecture'] != 'F1-H512':
+            continue
+        seed = trial['seed']
+        item = trial['selections']['L'] if 'selections' in trial else trial
+        condition = item['condition']
+        name = f'{condition}-seed{seed}'
+        if (name in players or trial['spec'] != {'kind': 'f1', 'hidden': 512}
+                or item['binding']['seed'] != seed or item['binding']['condition'] != condition):
+            raise ValueError('scale selected model identity differs')
+        players[name] = {**{k: item[k] for k in ('path', 'sha256', 'binding')},
+                         'spec': trial['spec'], 'state_sha256': item['selected_sha256']}
+    expected = {f'F1-H512-{condition}-seed{seed}'
+                for seed in (1729, 1730, 1731) for condition in ('C10-L', 'C100-L', 'R10')}
+    if set(players) != expected:
+        raise ValueError('all nine preselected scale models are required')
+    return players
+
+
+def load_scale_models(root, cfg):
+    result = json.loads(_binding(root, cfg['training_result']).read_text())
+    checked = json.loads(_binding(root, cfg['training_verification']).read_text())
+    if (result['schema'] != 'jungle-large-data-training-result-v1' or not checked['passed']
+            or checked['training_result_sha256'] != cfg['training_result']['sha256']
+            or cfg['players'] != scale_players(result)):
+        raise ValueError('scale models must match the verified frozen selections')
+    evaluators = {}; portable = {}
+    for name, item in cfg['players'].items():
+        document = json.loads(_binding(root, item).read_text())
+        evaluators[name] = WideF1Evaluator(document, item['spec'], item['binding'])
+        portable[name] = CPUModel(document)
+    return evaluators, portable
+
+
 def binding(root, protocol, cfg):
     native = _binding(root,cfg['native_binary'])
     provenance = json.loads(_binding(root,cfg['native_provenance']).read_text())
@@ -30,8 +69,11 @@ def binding(root, protocol, cfg):
     for path in ('jungle-engine/src/main.rs','jungle_rust/src/engine.rs','LICENSE'):
         if sha256_file(root/'reference-sources/misty-jungle'/path) != sources[path]:
             raise ValueError('native snapshot source differs')
-    scfg = json.loads(_binding(root,cfg['student_protocol']).read_text())
-    evaluators, portable = load(root,scfg)
+    if cfg['schema'] == 'jungle-misty-scale-v1':
+        evaluators, portable = load_scale_models(root, cfg)
+    else:
+        scfg = json.loads(_binding(root,cfg['student_protocol']).read_text())
+        evaluators, portable = load(root,scfg)
     ident = {**identity(root,protocol),'native_binary':cfg['native_binary'],
              'native_provenance':cfg['native_provenance'],'snapshot_commit':cfg['snapshot_commit'],
              'native_source_sha256':sources,
@@ -49,7 +91,13 @@ def inventory(cfg):
 
 def load_openings(root,cfg):
     forbidden=set()
-    for bound in cfg['previous_matches']:
+    if 'forbidden' in cfg:
+        document = json.loads(_binding(root, cfg['forbidden']).read_text())
+        if (document['schema'] != 'jungle-misty-scale-opening-exclusion-v1'
+                or document['public_prefix_plies'] != 8 or document['confirmation_opened']):
+            raise ValueError('scale opening exclusions differ')
+        forbidden.update(document['families'])
+    for bound in cfg.get('previous_matches', []):
         previous=json.loads(_binding(root,bound).read_text())
         for item in previous['games']:
             if item['complete']:
@@ -99,6 +147,16 @@ def probe(root,protocol,cfg,compiler):
             raise ValueError('native FEN/legal-set mismatch at '+name)
         checked.append({'id':name,'position':p.to_dict(),'position_sha256':position_hash(p),
                         'native_codes':codes,'native_moves':[list(m) for m in moves],'legal_count':len(moves)})
+    forwards=[]
+    if cfg['schema'] == 'jungle-misty-scale-v1':
+        from .context import observation
+        for i,item in enumerate(openings['games']):
+            for p in Game.replay(item['log']).positions[-2:]:
+                for name, evaluator in evaluators.items():
+                    obs=observation(p,check_terminal=False)
+                    error=max(abs(a-b) for a,b in zip(evaluator.predict(obs),portable[name].predict(obs)))
+                    if error>1e-10:raise ValueError('scale opening forward differs')
+                    forwards.append({'opening':i,'ply':p.ply,'model':name,'error':error})
     rows=[]
     with Misty(native,base/'probe-stderr.txt') as engine:
         handshake=engine.handshake
@@ -124,7 +182,8 @@ def probe(root,protocol,cfg,compiler):
     result={**ident,'schema':'jungle-misty-ladder-probe-v1','record_date':cfg['record_date'],
             'complete':True,'seconds':time.perf_counter()-started,'oracle_cases':checked,
             'oracle_binary_sha256':sha256_file(oracle),'compile_command':built.args,
-            'handshake':handshake,'rows':rows,'openings_sha256':sha256_file(base/'openings.json'),
+            'handshake':handshake,'rows':rows,'forward_checks':forwards,
+            'openings_sha256':sha256_file(base/'openings.json'),
             'oracle_stdout_sha256':sha256_file(base/'oracle-stdout.txt'),
             'probe_stderr_sha256':sha256_file(base/'probe-stderr.txt')}
     _write(target,result);return result
@@ -298,6 +357,21 @@ def verify(root,protocol,cfg):
 
 def run(root,protocol,phase,compiler='rustc'):
     cfg=committed_config(root,protocol)
-    if cfg['schema']!='jungle-misty-ladder-v1' or len(inventory(cfg))!=96 or cfg['noise']!=0 or cfg['seed']!=1729:
+    if cfg['schema'] == 'jungle-misty-scale-v1':
+        limits={'max_depth':64,'max_nodes':2000000,'time_limit':0.1}
+        expected={f'F1-H512-{c}-seed{s}' for s in (1729,1730,1731) for c in ('C10-L','C100-L','R10')}
+        if (len(inventory(cfg))!=288 or set(cfg['students'])!=expected or cfg['opening_count']!=4
+                or cfg['opening_plies']!=16 or any(v!={'model':k,'search':'optimized','limits':limits}
+                                                    for k,v in cfg['students'].items())
+                or cfg['tiers']!={'Misty-D1':{'depth':1,'movetime':0,'nodes':200000},
+                                 'Misty-D2':{'depth':2,'movetime':0,'nodes':200000},
+                                 'Misty-D4':{'depth':4,'movetime':0,'nodes':200000},
+                                 'Misty-T100':{'depth':24,'movetime':100,'nodes':200000}}
+                or not 0<cfg['match_seconds']<=2340 or not 0<cfg['max_nodes']<=600000000
+                or not 0<cfg['artifact_bytes']<=300000000):
+            raise ValueError('unexpected scale comparison inventory or budget')
+    elif cfg['schema']!='jungle-misty-ladder-v1' or len(inventory(cfg))!=96:
         raise ValueError('unexpected predeclared ladder protocol')
+    if cfg['noise']!=0 or cfg['seed']!=1729:
+        raise ValueError('native randomness contract differs')
     return probe(root,protocol,cfg,compiler) if phase=='probe' else {'matches':matches,'verify':verify}[phase](root,protocol,cfg)
