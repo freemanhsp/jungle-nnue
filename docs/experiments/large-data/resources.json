@@ -1,0 +1,21 @@
+{
+  "record_date": "2026-12-05",
+  "training_seconds": 1406.5019882080378,
+  "training_artifact_bytes": 1146968478,
+  "successful_training_verification_seconds": 33.00559850002173,
+  "matches_seconds_including_per_game_audit": 527.7419450000161,
+  "match_artifact_bytes": 60330565,
+  "saved_match_verification_seconds": 2.112199374998454,
+  "physical_games": 288,
+  "reused_comparisons": 32,
+  "comparison_slots": 320,
+  "formal_search_nodes": 7457395,
+  "failed_interface_run_search_nodes": 32856,
+  "total_actual_search_nodes": 7490251,
+  "failed_interface_run_search_seconds": 1.1787636126973666,
+  "new_teacher_calls": 0,
+  "optimization_steps": 589824,
+  "budget_passed": true,
+  "unmeasured_wall_time": "preparation, first failed verification, offline discrepancy scan, report work",
+  "storage": "artifacts outputs ignored by Git; isolated checkouts share frozen artifacts by hard link"
+}

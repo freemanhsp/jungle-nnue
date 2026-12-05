@@ -1,0 +1,12 @@
+{
+  "record_date": "2026-12-05",
+  "git_head": "62d25ad",
+  "failure": "portable probability model lacked callable W-L audit adapter",
+  "formal_games_counted": 0,
+  "record_path": "artifacts/runs/large-data/v1/failed-match-interface/games/pair0-opening0-swap0.json",
+  "record_sha256": "d8e3fa53ad9a9b2a56de9b56aba8d0ae1885973c1cceeb4f0fca4247b37af452",
+  "actual_search_nodes": 32856,
+  "actual_search_seconds": 1.1787636126973666,
+  "actual_played_plies": 184,
+  "training_and_weights_changed": false
+}
