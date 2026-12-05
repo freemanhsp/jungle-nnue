@@ -2,7 +2,9 @@
 
 更新日期：2026-12-05。
 
-项目维护入口为 [collect_brainking.py](../scripts/collect_brainking.py)，逻辑位于 [data/brainking_collector.py](../src/jungle_nnue/data/brainking_collector.py)。本次将另一终端已修改的采集器迁入包内，完整保留其 1.2.0 版本程序字节，不重新下载数据。
+项目维护入口为 [collect_brainking.py](../scripts/collect_brainking.py)，逻辑位于 [data/brainking_collector.py](../src/jungle_nnue/data/brainking_collector.py)。首次迁入保存另一终端的1.2.0版本；2026-12-05整合Windows工作区已存在的1.4.0改动，保留主分支的包导入和薄脚本结构，不重新下载数据。
+
+1.4.0新增公开Jungle评级分页、玩家ID及个人页种子导出、玩家／年份／对局参与证据、优先高产玩家的索引调度，以及计数匹配后的coverage_deferred与显式恢复。计数匹配只是覆盖启发，不是穷尽证明。原SQLite表和完成记录保留；新表按需创建，使用同一输出目录续跑。
 
 来源为用户提供的 [2026-12-03 原始附件](external-reviews/attachments/2026-12-03-data-labeling/README.md)，作者与程序许可未注明。原件恢复为归档清单的 21,223 字节，SHA-256 为 `18f568ce3398cbe069a196f1ae28df29eb580fcb6fb65111c8fd31b885ed490e`。迁入维护版为 28,439 字节，SHA-256 为 `4092a79be0f98718052565ba3c9996637dd097b41005166a5c8254954dd9c7c2`。历史报告中的附件命令仍表示当时的入口；今后用薄脚本维护运行。
 
@@ -23,6 +25,7 @@ python3 -B scripts/collect_brainking.py --output artifacts/data/brainking status
 ## 已保存的改进与边界
 
 - 超时、连接中断及部分 TLS EOF 支持有界重试，默认两次，初始等待至少 60 秒；每次请求均计入预算。证书校验失败与 HTTP 拒绝、限流、重定向、服务器错误不自动重试。
+- ratings与discover保留实际可见分页、玩家覆盖证据和player-first／fifo调度；coverage-first只延后匹配明确个人总数的候选页，resume-coverage-deferred恢复穷尽检查，不能以启发计数宣称来源已全部取得。
 - `discover --defer-index-on-network-error` 可将耗尽重试的索引记为 deferred，至少冷却 300 秒，再处理一个待处理索引；本轮两页均失败就停止。`deferred_indexes.jsonl` 保存清单。
 - `defer-index --index-url URL` 离线暂存已有未完成索引；`requeue-index --index-url URL` 将 deferred 恢复为 pending。已完成索引受状态检查保护。
 
