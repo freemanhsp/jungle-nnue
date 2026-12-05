@@ -107,19 +107,19 @@ def scores(rows, p, decisions):
     return result
 
 
-def compare(actual, expected, *, compact=False, trail='result'):
+def compare(actual, expected, *, compact=False, trail='result', tolerance=1e-10):
     """Check the complete reported metric structure, not just displayed averages."""
     if isinstance(expected, dict):
         keys = set(actual) - ({'per_component'} if compact else set())
         if keys != set(expected):
             raise ValueError('metric keys differ: ' + trail)
-        return max((compare(actual[k], v, compact=compact, trail=trail + '/' + k)
+        return max((compare(actual[k], v, compact=compact, trail=trail + '/' + k, tolerance=tolerance)
                     for k, v in expected.items()), default=0.)
     if isinstance(expected, (int, float)):
         if not np.isfinite(actual) or not np.isfinite(expected):
             raise ValueError('nonfinite metric: ' + trail)
         difference = abs(float(actual) - float(expected))
-        if difference > 1e-10:
+        if difference > tolerance:
             raise ValueError(f'metric differs: {trail}: {actual} != {expected}')
         return difference
     if actual != expected:

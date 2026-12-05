@@ -273,6 +273,7 @@ def run(root, protocol, seconds=1800):
         p = np.asarray(document['probabilities'], dtype=np.float64)
         return scores(domain_rows, p, decision_list), p
 
+    maximum_probe_difference = 0.
     for trial in result['trials']:
         check_time()
         architecture, condition, seed = trial['architecture'], trial['data_condition'], trial['seed']
@@ -400,8 +401,14 @@ def run(root, protocol, seconds=1800):
                 if domain == 'restart':
                     indices = probe[cfg['conditions'][condition]]
                     probe_score = scores([domain_rows[i] for i in indices], p[indices], [])
-                    maximum = max(maximum, compare(probe_score,
-                        curve[CHECKPOINTS.index(step)]['scores']['restart_probe'], compact=True))
+                    # The probe and full pool were separate float32 forward batches.
+                    # Keep saved-prediction arithmetic strict; allow only this
+                    # cross-batch comparison a small floating-point tolerance.
+                    probe_difference = compare(probe_score,
+                        curve[CHECKPOINTS.index(step)]['scores']['restart_probe'],
+                        compact=True, tolerance=1e-8)
+                    maximum_probe_difference = max(maximum_probe_difference, probe_difference)
+                    maximum = max(maximum, probe_difference)
                 del p
             key = condition, seed, step
             if key not in exposures:
@@ -428,6 +435,8 @@ def run(root, protocol, seconds=1800):
         'passed': True, 'trials_verified': 24, 'historical_trials_pinned': 12,
         'selections_verified': len(restored), 'prediction_files_recomputed': prediction_count,
         'files_hashed': checked_hashes, 'maximum_metric_difference': maximum,
+        'maximum_probe_cross_batch_metric_difference': maximum_probe_difference,
+        'saved_predictions_metric_tolerance': 1e-10, 'probe_forward_metric_tolerance': 1e-8,
         'optimization_steps_verified': 24 * 24576, 'sample_schedules_recreated': len(schedules),
         'nested_full_row_bytes_identical': True, 'curve_probes_sha256': sha256(probe_path),
         'checkpoints_restored': restored, 'selected_metrics': selected_records,
@@ -446,10 +455,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--protocol', default='configs/experiments/large-data-training-v1.json')
     parser.add_argument('--seconds', type=int, default=1800, help='saved-output verification wall budget')
+    parser.add_argument('--root', type=Path, default=Path(__file__).resolve().parents[1],
+                        help='unchanged frozen training checkout to audit')
     args = parser.parse_args()
     if args.seconds <= 0:
         parser.error('--seconds must be positive')
-    report = run(Path(__file__).resolve().parents[1], args.protocol, args.seconds)
+    report = run(args.root, args.protocol, args.seconds)
     print(json.dumps({k: v for k, v in report.items()
         if k not in ('checkpoints_restored', 'selected_metrics', 'development_learning_curves')}, indent=2))
 
