@@ -2,6 +2,8 @@
 
 更新日期：2026-12-05。
 
+新增[穴前延伸正确性与成本结果](den-extension/results.md)：60条件／58完整决策，避开一处已证明短期穴败；100毫秒两次零完成，新对局46实际步后也零完成。64局计划只有0完整＋1中断＋63未开始，无棋力收益结论；默认关闭，下一问题是保障完整普通迭代和收窄触发。附[冻结方案](den-extension/plan.md)、[成本拒绝记录](den-extension/preflight-cost.md)、[独立实现审查](den-extension/implementation-review.md)、[证据](den-extension/evidence.json)、[CSV](den-extension/diagnostics.csv)及[核验](den-extension/verification.json)，无新训练／教师。
+
 新增[一万条标签后的问题清单](2026-12-05-r10-known-issues.md)，汇总已定位的危险叶子高估、提前穴防守、失子回复排序、加深边界与拟合／选着分离。逐项区分具体反例、有限短期证明与未查明原因；只整理既有证据，没有新训练、教师或对弈。
 
 2026-12-05完成[Misty四档96局](misty-ladder/results.md)：同P旧两层1胜4和27负，优化100毫秒9胜3和20负；宽F1为10胜2和20负。低中档有胜局，最高档三设置各8负；T100大部分先触20万节点保险，实际中位8层。77合法着集合／32探针、全部保存记录及独立算术复核通过。[事前方案](misty-ladder/plan.md)、[证据](misty-ladder/evidence.json)、[96盘速查](misty-ladder/games.md)可查；四开局／单种子、不等计算预算，无新训练或人类认证。
