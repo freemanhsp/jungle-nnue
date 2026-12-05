@@ -103,6 +103,7 @@ class RelationV3Tests(unittest.TestCase):
                 restored.load_state_dict(torch.load(path, weights_only=True))
                 self.assertTrue(torch.equal(model(*data[0]), restored(*data[0])))
             doc = export_document(model, {"seed": 1729})
+            self.assertIsNot(doc["encoding"], f.table(mode).contract)
             cpu = RelationCPU(doc)
             fast = RelationFastEvaluator(doc, {"kind": "relation-v3", **spec}, {"seed": 1729})
             independent = numpy_probabilities(model, data[0])

@@ -62,7 +62,7 @@ def export_document(model, provenance):
     current = features.table(model.spec["mode"])
     document = {"schema": MODEL_SCHEMA, "feature_schema": features.FEATURE_SCHEMA,
                 "spec": dict(model.spec), "dimensions": features.dimensions(model.spec),
-                "encoding": current.contract, "vocabulary_sha256": current.sha256,
+                "encoding": dict(current.contract), "vocabulary_sha256": current.sha256,
                 "classes": ["win", "loss", "draw"], "numerics": dict(NUMERICS),
                 "initialization": "matched-common-P-and-tail;T-zero-v1",
                 "weights": {k: v.detach().cpu().tolist() for k, v in model.state_dict().items()},

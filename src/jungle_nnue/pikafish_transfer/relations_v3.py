@@ -68,7 +68,7 @@ class RelationTable:
     old_to_new: tuple
     canonical: object
     sha256: str
-    contract: dict
+    contract: object
     enemy_count: int
     friendly_count: int
 
@@ -90,7 +90,7 @@ def table(mode):
     enemy = sum(k[0] != k[target] for k in keys)
     return RelationTable(mode, keys, MappingProxyType(indices), old_to_new,
                          MappingProxyType(canonical), hashlib.sha256(raw).hexdigest(),
-                         contract, enemy, len(keys) - enemy)
+                         MappingProxyType(contract), enemy, len(keys) - enemy)
 
 
 def dimensions(spec):
