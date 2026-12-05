@@ -2,6 +2,8 @@
 
 更新日期：2026-12-05。
 
+补充 [2026-12-04 BrainKing直接下载证据](2026-12-04-brainking-download.json)：用户要求移除robots检查后取得10份棋谱／403半步；现行1.4.1已整合到 [包内维护入口](../brainking-collector.md)。后续 [2026-12-05抽查](../experiments/2026-12-05-brainking-sample-inspection.md)核对20份来源记录，结束提示／胜负字段与项目规则适配仍有缺口。下方首次访问检查保留其历史截点。
+
 新增[2025年6月皮卡鱼PSQT核对](2026-12-05-pikafish-2025-06-psqt.md)：官方Pikafish-2025-06-23／2b6cf79明确有psqt＋positional、16个PSQT桶与2048维前层。8个指定源码／许可文件按Git blob与SHA-256核对，独立保存在reference-sources/pikafish-2025-06-23；不替换正式2026快照、不混用训练结论。此前“无独立PSQT”限于3063a286版本。
 
 新增[皮卡鱼静态评分、搜索分与qsearch](2026-12-05-pikafish-static-evaluation.md)：正式3063a286快照的NNUE评分／子力与计步缩放／correction history逐项区分。qsearch是普通深度耗尽后的搜索机制，本项目穴前延伸按斗兽棋重定义，不是补合法规则或另加完整手工评价；只读五文件来源核对通过。
