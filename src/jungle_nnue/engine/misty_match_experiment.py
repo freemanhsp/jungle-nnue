@@ -13,6 +13,7 @@ from ..data.supervision_study import committed_config
 from ..capacity_restart_matches import WideF1Evaluator
 from ..inference import CPUModel
 from ..leaf_transfer_matches import FastEvaluator
+from ..pikafish_transfer.inference import TransferCPU
 from ..restart_matches import _binding, _write, _family, make_openings, summarize
 from .game import Game, position_hash
 from .native_misty import Misty, fen, parse_reply
@@ -78,7 +79,8 @@ def load_scale_models(root, cfg):
         document = json.loads(_binding(root, item).read_text())
         cls = WideF1Evaluator if item['spec']['kind'] == 'f1' else FastEvaluator
         evaluators[name] = cls(document, item['spec'], item['binding'])
-        portable[name] = CPUModel(document)
+        portable[name] = (CPUModel(document) if item['spec']['kind'] == 'f1'
+                          else TransferCPU(document))
     return evaluators, portable
 
 
