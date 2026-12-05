@@ -2,6 +2,8 @@
 
 更新日期：2026-12-05。
 
+2026-12-05完成[宽F1三种子Misty同期复核](misty-scale/results.md)：288局全部完成并核验。CUDA十万对同包一万的四档总得分率31.77%／21.88%，D2／D4主要改善；种子1729／1731提升、1730持平。旧Mac一万27.08%，只有1729更好；T100十万为0胜1和23负。[事前方案](misty-scale/plan.md)、[配对与事件证据](misty-scale/evidence.json)、[288盘CSV](misty-scale/games.csv)和[九模型CSV](misty-scale/models.csv)可查。模型／搜索／特征冻结，无新训练或教师；下一定位高档早期穴败及早选点，不把KL或四开局成绩当作人类认证。
+
 2026-12-05完成[CUDA十万标签扩大训练与同期对弈](large-data/results.md)：24新轨迹／48所选模型、12旧R10复用，320比较（288实际＋32复用）全部核验。C10/C100长预算四组KL降低，宽F1对同包C10为8胜8和0负、对项目手工7胜8和1负；旧宽F1同期2胜10和4负。小F1总分未增，PT排序与拟合分离；旧dev／单实战种子／CUDA缺原生材料的边界保留。附[协议](large-data/protocol.md)、[交互曲线](large-data/learning-curves.html)、[60所选模型CSV](large-data/selected-models.csv)、[320比较CSV](large-data/games.csv)及[配对变化](large-data/paired-hand-changes.json)。下一优先其他种子／新Misty开局复核宽F1，不加新特征或教师。
 
 新增[穴前延伸正确性与成本结果](den-extension/results.md)：60条件／58完整决策，避开一处已证明短期穴败；100毫秒两次零完成，新对局46实际步后也零完成。64局计划只有0完整＋1中断＋63未开始，无棋力收益结论；默认关闭，下一问题是保障完整普通迭代和收窄触发。附[冻结方案](den-extension/plan.md)、[成本拒绝记录](den-extension/preflight-cost.md)、[独立实现审查](den-extension/implementation-review.md)、[证据](den-extension/evidence.json)、[CSV](den-extension/diagnostics.csv)及[核验](den-extension/verification.json)，无新训练／教师。
