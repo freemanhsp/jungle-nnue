@@ -2,6 +2,8 @@
 
 更新日期：2026-12-05。
 
+新增[皮卡鱼静态评分、搜索分与qsearch](2026-12-05-pikafish-static-evaluation.md)：正式3063a286快照的NNUE评分／子力与计步缩放／correction history逐项区分。qsearch是普通深度耗尽后的搜索机制，本项目穴前延伸按斗兽棋重定义，不是补合法规则或另加完整手工评价；只读五文件来源核对通过。
+
 新增[Misty完整手工引擎本机审查](2026-12-05-misty-native-review.md)：Linux发布资产保持原样，3b2babb源码快照已离线构建成Mac arm64程序，两次协议／普通合法着检查通过。路径重复和棋、400总步限制与裁判优先级仍有差异，尚未完整同规则接入或新比赛；它与本项目的简单手工对手分开命名。
 
 新增[搜索与时间预算对照](2026-12-05-search-strategy-review.md)：定向核对Pikafish、原版KataGo和斗兽棋fork，说明α–β／PVS／TT／静态搜索、PUCT／访问限额、软硬时钟和NNUE增量；明确当前教师64的两阶段语义及实际桥接／发布配置差异。配套[54次冻结模型诊断](../experiments/timed-search-probe/results.md)已完成，生产搜索改造尚未实施。
