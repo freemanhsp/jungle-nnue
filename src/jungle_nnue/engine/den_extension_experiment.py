@@ -54,10 +54,10 @@ def line_audit(p, s, model):
     return error
 
 
-def audit_search(p, s, spec, portable):
+def audit_search(p, s, spec, portable, *, allow_uncompleted=False):
     limits = spec['limits']; extra = limits['den_extension_plies']; depth = s['completed_depth']
     if (s['algorithm'] != (DEN_ALGORITHM if extra else ALGORITHM)
-            or s['den_extension_plies'] != extra or not 1 <= depth <= limits['max_depth']
+            or s['den_extension_plies'] != extra or not 0 <= depth <= limits['max_depth']
             or not 0 <= s['evaluations'] <= s['nodes'] <= limits['max_nodes']
             or not math.isfinite(s['seconds']) or not 0 <= s['seconds'] <= limits['time_limit']+.2
             or s['tt_capacity'] != 50000 or s['tt_entries'] > 50000 or s['hint_entries'] > 50000
@@ -66,6 +66,13 @@ def audit_search(p, s, spec, portable):
             or not 0 <= s['extension_triggers'] <= s['nodes']
             or not 0 <= s['extension_limit_leaves'] <= s['evaluations']):
         raise ValueError('saved algorithm or shared resource contract differs')
+    if depth == 0:
+        if (not allow_uncompleted or s['value'] is not None or s['iterations']
+                or s['stop_reason'] not in ('time_budget', 'node_budget')
+                or s['pv'] != [s['move']]):
+            raise ValueError('uncompleted decision cannot be published')
+        independent_play(p, s['move'])  # Legal fallback is recorded, never scored or played.
+        return None
     if [r['depth'] for r in s['iterations']] != list(range(1, depth+1)):
         raise ValueError('iteration inventory differs')
     if any(s['iterations'][-1][k] != s[k] for k in ('move', 'value', 'pv')):
@@ -99,17 +106,45 @@ def probe(root, protocol, cfg):
         if previous['code_sha256'][path] != ident['code_sha256'][path]:
             raise ValueError('rule, old search or evaluation changed')
     openings = load_openings(root, cfg); _write(base/'openings.json', openings)
-    rows = []; proofs = {}
+    rows = []; proofs = {}; reused = 0
+    if cfg.get('probe_resume'):
+        partial = json.loads(_binding(root, cfg['probe_resume']['progress']).read_text())
+        previous_identity = json.loads(_binding(root, cfg['probe_resume']['identity']).read_text())
+        for path in ident['code_sha256']:
+            if path != 'src/jungle_nnue/engine/den_extension_experiment.py' and ident['code_sha256'][path] != previous_identity['code_sha256'][path]:
+                raise ValueError('resume changed search or evaluator code')
+        old_config = json.loads(_binding(root, cfg['probe_resume']['protocol']).read_text())
+        if old_config['probe_settings'] != cfg['probe_settings']:
+            raise ValueError('resume changed diagnostic conditions')
+        rows = partial['rows']; reused = len(rows)
+        for index, row in enumerate(rows):
+            case = previous['cases'][index//len(cfg['probe_settings'])]
+            setting = cfg['probe_settings'][index % len(cfg['probe_settings'])]
+            if row['case'] != case['id'] or row['setting'] != setting:
+                raise ValueError('resume is not an ordered diagnostic prefix')
+            audit_search(case['position'], row['search'], setting, portable[setting['model']])
+            for label, move in (('saved_move', case['source_search']['move']), ('chosen_move', row['search']['move'])):
+                proofs[(case['id'], tuple(move))] = row[label]
     for case in previous['cases']:
         p = case['position']; position = Position.from_dict(p)
         if digest(p) != case['position_sha256']:
             raise ValueError('saved case identity differs')
         for setting in cfg['probe_settings']:
+            if reused > 0:
+                reused -= 1; continue
             if time.perf_counter()+setting['limits']['time_limit']+2 >= deadline:
                 raise TimeoutError('diagnostic shared budget exhausted')
             model = setting['model']; s = search(position, evaluators[model], **setting['limits']).to_dict()
-            error = audit_search(p, s, setting, portable[model]); selected_proof = {}
+            try:
+                error = audit_search(p, s, setting, portable[model], allow_uncompleted=True)
+            except ValueError as exc:
+                _write(base/'probe-failure.json', {**ident, 'case':case['id'], 'setting':setting,
+                                                 'search':s, 'error':str(exc)})
+                raise
+            selected_proof = {}
             for label, move in (('saved_move', case['source_search']['move']), ('chosen_move', s['move'])):
+                if label == 'chosen_move' and s['completed_depth'] == 0:
+                    selected_proof[label] = None; continue
                 key = (case['id'], tuple(move))
                 if key not in proofs:
                     proof = TerminalProof(min(deadline, time.perf_counter()+cfg['proof_seconds']))
@@ -142,6 +177,8 @@ def probe(root, protocol, cfg):
     result = {**ident, 'schema':cfg['schema'], 'complete':True, 'record_date':cfg['record_date'],
               'cases':previous['cases'], 'rows':rows, 'native_rows':native_rows,
               'openings_sha256':sha256_file(base/'openings.json'), 'seconds':time.perf_counter()-started,
+              'reused_rows':len(partial['rows']) if cfg.get('probe_resume') else 0,
+              'probe_resume':cfg.get('probe_resume'),
               'teacher_calls':0, 'training_steps':0}
     if result['seconds'] > cfg['probe_seconds']: raise TimeoutError('probe budget exceeded')
     _write(base/'probe.json', result); return result
@@ -188,7 +225,8 @@ def matches(root, protocol, cfg):
                             words = line.split()
                             if 'nodes' in words: reported.append(int(words[words.index('nodes')+1]))
                         used += max([0, *reported])
-                    stop = 'correctness_or_protocol_failure'
+                    stop = ('uncompleted_iteration' if str(exc) == 'student failed to complete first iteration'
+                            else 'correctness_or_protocol_failure')
                     failure = {'type':type(exc).__name__, 'message':str(exc), 'position':p.to_dict(),
                                'player':player, 'rejected_search':s or getattr(engine, 'latest', None)}; break
                 if len(turns) % 20 == 0:
@@ -230,13 +268,14 @@ def verify(root, protocol, cfg):
     cases = {c['id']:c for c in preflight['cases']}; error = 0.
     for row in preflight['rows']:
         s = row['search']; spec = row['setting']
-        error = max(error, audit_search(cases[row['case']]['position'], s, spec, portable[spec['model']]))
+        row_error = audit_search(cases[row['case']]['position'], s, spec, portable[spec['model']], allow_uncompleted=True)
+        if row_error is not None: error = max(error, row_error)
     for row in preflight['native_rows']:
         parsed = parse_reply(row['search']['response_lines'], Position.from_dict(row['position']), cfg['tiers'][row['tier']])
         if any(parsed[k] != row['search'][k] for k in parsed): raise ValueError('saved native probe differs')
     if (base/'probe-stderr.txt').stat().st_size: raise ValueError('native probe stderr is not empty')
     expected = sorted(inventory(cfg), key=lambda a:(a['opening_index'], a['id'].split('-')[0], a['swap']))
-    nodes = moves = pv_plies = terminal_proofs = 0; stats = {}; games_detail = []
+    nodes = moves = pv_plies = terminal_proofs = rejected_nodes = 0; stats = {}; games_detail = []
     for index, item in enumerate(result['games']):
         if any(item[k] != expected[index][k] for k in expected[index]): raise ValueError('ordered schedule differs')
         record = json.loads(_binding(root, item).read_text()); states = replay(record['log'])
@@ -284,6 +323,14 @@ def verify(root, protocol, cfg):
         if 'stderr_path' in item:
             if sha256_file(root/item['stderr_path']) != item['stderr_sha256'] or (root/item['stderr_path']).stat().st_size:
                 raise ValueError('native stderr changed or was not empty')
+        if record.get('failure'):
+            failed = record['failure']; player = failed['player']; s = failed['rejected_search']
+            if (failed['position'] != states[-1] or player not in cfg['players']
+                    or result['stop_reason'] != 'uncompleted_iteration' or s['completed_depth'] != 0):
+                raise ValueError('unsupported rejected decision requires separate audit')
+            audit_search(states[-1], s, cfg['players'][player], portable[cfg['players'][player]['model']],
+                         allow_uncompleted=True)
+            rejected_nodes += s['nodes']; nodes += s['nodes']
         games_detail.append({'id':item['id'], 'result':item['result'], 'captures':dict(captures),
                              'remaining_black':sum(a > 0 for a in states[-1]['board']),
                              'remaining_white':sum(a < 0 for a in states[-1]['board'])})
@@ -295,6 +342,7 @@ def verify(root, protocol, cfg):
              'complete':complete, 'saved_records_verified':True, 'result_sha256':sha256_file(base/'matches.json'),
              'probe_rows':len(preflight['rows']), 'games':len(result['games']), 'played_moves':moves,
              'student_pv_plies':pv_plies, 'terminal_proofs':terminal_proofs, 'nodes':nodes,
+             'rejected_nodes':rejected_nodes,
              'max_portable_pv_error':error, 'stats':stats, 'games_detail':games_detail,
              'summary':result['summary'], 'seconds':time.perf_counter()-started}
     _write(base/'verification.json', value); return value

@@ -36,3 +36,13 @@ class DenRecordTests(unittest.TestCase):
         self.assertEqual(s['stop_reason'], 'proven_win')
         self.assertEqual(len(s['pv']), 1)
         self.assertEqual(line_audit(p.to_dict(), s, handcrafted), 0.)
+
+    def test_zero_iteration_is_diagnostic_only_and_cannot_publish_a_score(self):
+        p = initial_position()
+        limits = {'max_depth':1, 'max_nodes':1, 'time_limit':2., 'den_extension_plies':2}
+        s = search(p, handcrafted, **limits).to_dict()
+        self.assertEqual(s['completed_depth'], 0)
+        with self.assertRaises(ValueError): audit_search(p.to_dict(), s, {'limits':limits}, handcrafted)
+        self.assertIsNone(audit_search(p.to_dict(), s, {'limits':limits}, handcrafted, allow_uncompleted=True))
+        with self.assertRaises(ValueError):
+            audit_search(p.to_dict(), {**s, 'value':0.}, {'limits':limits}, handcrafted, allow_uncompleted=True)

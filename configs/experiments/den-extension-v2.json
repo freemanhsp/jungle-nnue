@@ -1,0 +1,224 @@
+{
+  "schema": "jungle-den-extension-v1",
+  "record_date": "2026-12-05",
+  "snapshot_commit": "3b2babb5439104ad991016abf12c1e6edb689dcb",
+  "native_binary": {
+    "path": "artifacts/runs/misty-snapshot-native/jungle-engine",
+    "sha256": "61e8b8201e5430c5ff1a1a7d6c2e7fe36ef3c7777214d7760ba1c39bc1461bcf"
+  },
+  "native_provenance": {
+    "path": "artifacts/runs/misty-snapshot-native/provenance.json",
+    "sha256": "8e7860412a1b143c7383a23759cd72c8f684ad3d2eeebc2c9e81616a5994cc63"
+  },
+  "student_protocol": {
+    "path": "configs/experiments/search-optimization-v1.json",
+    "sha256": "66a5b962e61035934d69d1d305ba3add3c97bc133cf759deef55cb9edd17060c"
+  },
+  "previous_matches": [
+    {
+      "path": "artifacts/runs/search-optimization/v1/matches.json",
+      "sha256": "abc64736bfe90d704fe89918483f3b3408207a3ef332827851a35f86cff03618"
+    },
+    {
+      "path": "artifacts/runs/dandelion-matches/v1/result.json",
+      "sha256": "065a2931760a056fb7e199b453810fda5c8820cca4e5eaf91ca79f9a0e875b2b"
+    },
+    {
+      "path": "artifacts/runs/misty-ladder/v2/matches.json",
+      "sha256": "61648cf07b4a88c6da7d2a46be504dcdc8bea36b226e13bc9ec0c8276fdfb273"
+    }
+  ],
+  "diagnostic_source": {
+    "path": "artifacts/runs/hand-loss-probe/v1/result.json",
+    "sha256": "b7b97654fee2599a09ea25434ad595231f714196dbd46d2601f948020911314b"
+  },
+  "native_verification": {
+    "path": "artifacts/runs/misty-ladder/v2/verification.json",
+    "sha256": "7474504a0c2d5c8bbe97111517976d17bd5cdcf90104f81f95836e971a988e43"
+  },
+  "tiers": {
+    "Misty-D2": {
+      "depth": 2,
+      "movetime": 0,
+      "nodes": 200000
+    },
+    "Misty-D4": {
+      "depth": 4,
+      "movetime": 0,
+      "nodes": 200000
+    }
+  },
+  "players": {
+    "P-base": {
+      "model": "P-H128-R10-seed1729",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1,
+        "den_extension_plies": 0
+      }
+    },
+    "P-ext": {
+      "model": "P-H128-R10-seed1729",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1,
+        "den_extension_plies": 2
+      }
+    },
+    "F1-base": {
+      "model": "F1-H512-R10-seed1729",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1,
+        "den_extension_plies": 0
+      }
+    },
+    "F1-ext": {
+      "model": "F1-H512-R10-seed1729",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1,
+        "den_extension_plies": 2
+      }
+    },
+    "hand-base": {
+      "model": "handcrafted",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1,
+        "den_extension_plies": 0
+      }
+    }
+  },
+  "pairs": [
+    [
+      "P-ext",
+      "P-base"
+    ],
+    [
+      "F1-ext",
+      "F1-base"
+    ],
+    [
+      "P-ext",
+      "hand-base"
+    ],
+    [
+      "P-base",
+      "hand-base"
+    ],
+    [
+      "P-ext",
+      "Misty-D2"
+    ],
+    [
+      "P-base",
+      "Misty-D2"
+    ],
+    [
+      "P-ext",
+      "Misty-D4"
+    ],
+    [
+      "P-base",
+      "Misty-D4"
+    ]
+  ],
+  "probe_settings": [
+    {
+      "id": "P-depth2-ext0",
+      "model": "P-H128-R10-seed1729",
+      "limits": {
+        "max_depth": 2,
+        "max_nodes": 2000000,
+        "time_limit": 5.0,
+        "den_extension_plies": 0
+      }
+    },
+    {
+      "id": "P-depth2-ext2",
+      "model": "P-H128-R10-seed1729",
+      "limits": {
+        "max_depth": 2,
+        "max_nodes": 2000000,
+        "time_limit": 5.0,
+        "den_extension_plies": 2
+      }
+    },
+    {
+      "id": "P-time100-ext0",
+      "model": "P-H128-R10-seed1729",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1,
+        "den_extension_plies": 0
+      }
+    },
+    {
+      "id": "P-time100-ext2",
+      "model": "P-H128-R10-seed1729",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 0.1,
+        "den_extension_plies": 2
+      }
+    },
+    {
+      "id": "P-time1000-ext0",
+      "model": "P-H128-R10-seed1729",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 1.0,
+        "den_extension_plies": 0
+      }
+    },
+    {
+      "id": "P-time1000-ext2",
+      "model": "P-H128-R10-seed1729",
+      "limits": {
+        "max_depth": 64,
+        "max_nodes": 2000000,
+        "time_limit": 1.0,
+        "den_extension_plies": 2
+      }
+    }
+  ],
+  "opening_seed": 73141500,
+  "opening_count": 4,
+  "opening_plies": 16,
+  "probe_seconds": 90,
+  "proof_seconds": 1.0,
+  "match_seconds": 1200,
+  "verification_seconds": 180,
+  "max_nodes": 100000000,
+  "artifact_bytes": 100000000,
+  "output": "artifacts/runs/den-extension/v2",
+  "referee": "jungle-scoring0-draw-none-v1:400/200/NONE",
+  "native_rule_assumptions": "unmodified snapshot path repetition and no total-ply limit; no reps supplied",
+  "noise": 0,
+  "seed": 1729,
+  "teacher_calls": 0,
+  "training_steps": 0,
+  "probe_resume": {
+    "progress": {
+      "path": "artifacts/runs/den-extension/v1/probe-progress.json",
+      "sha256": "e7c5d76972986e756c2f5022edb0b686289f2e99f15285e2ba69911a858a64f9"
+    },
+    "identity": {
+      "path": "artifacts/runs/den-extension/v1/failed-case-diagnostic.json",
+      "sha256": "7d684595c3677b17e5acbd51b34889fc7923a41eba57f4b7dc8d78363e15eb1c"
+    },
+    "protocol": {
+      "path": "configs/experiments/den-extension-v1.json",
+      "sha256": "795b3ec3c55692839dd2cc33f6ee734fa980d636e0be04c4a237a8db54c0f443"
+    }
+  }
+}
