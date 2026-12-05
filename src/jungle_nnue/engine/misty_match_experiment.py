@@ -12,6 +12,7 @@ from ..data.development import sha256_file
 from ..data.supervision_study import committed_config
 from ..capacity_restart_matches import WideF1Evaluator
 from ..inference import CPUModel
+from ..leaf_transfer_matches import FastEvaluator
 from ..restart_matches import _binding, _write, _family, make_openings, summarize
 from .game import Game, position_hash
 from .native_misty import Misty, fen, parse_reply
@@ -45,17 +46,38 @@ def scale_players(result):
     return players
 
 
+def long_players(result, architecture, seeds=(1729, 1730, 1731)):
+    """Bind nested C10/C100 long selections without choosing a new checkpoint."""
+    players = {}
+    expected = {f'{architecture}-{c}-seed{s}' for s in seeds for c in ('C10-L', 'C100-L')}
+    for trial in result['trials']:
+        if trial['architecture'] != architecture or trial['seed'] not in seeds:
+            continue
+        item = trial['selections']['L']; name = f"{item['condition']}-seed{trial['seed']}"
+        if (name not in expected or name in players or item['binding']['seed'] != trial['seed']
+                or item['binding']['condition'] != item['condition']):
+            raise ValueError('long selected model identity differs')
+        players[name] = {**{k: item[k] for k in ('path', 'sha256', 'binding')},
+                         'spec': trial['spec'], 'state_sha256': item['selected_sha256']}
+    if set(players) != expected:
+        raise ValueError('all preselected long models are required')
+    return players
+
+
 def load_scale_models(root, cfg):
     result = json.loads(_binding(root, cfg['training_result']).read_text())
     checked = json.loads(_binding(root, cfg['training_verification']).read_text())
+    selected = (long_players(result, 'PT-H128') if cfg.get('schema') == 'jungle-misty-pt-scale-v1'
+                else scale_players(result))
     if (result['schema'] != 'jungle-large-data-training-result-v1' or not checked['passed']
             or checked['training_result_sha256'] != cfg['training_result']['sha256']
-            or cfg['players'] != scale_players(result)):
+            or cfg['players'] != selected):
         raise ValueError('scale models must match the verified frozen selections')
     evaluators = {}; portable = {}
     for name, item in cfg['players'].items():
         document = json.loads(_binding(root, item).read_text())
-        evaluators[name] = WideF1Evaluator(document, item['spec'], item['binding'])
+        cls = WideF1Evaluator if item['spec']['kind'] == 'f1' else FastEvaluator
+        evaluators[name] = cls(document, item['spec'], item['binding'])
         portable[name] = CPUModel(document)
     return evaluators, portable
 
@@ -69,7 +91,7 @@ def binding(root, protocol, cfg):
     for path in ('jungle-engine/src/main.rs','jungle_rust/src/engine.rs','LICENSE'):
         if sha256_file(root/'reference-sources/misty-jungle'/path) != sources[path]:
             raise ValueError('native snapshot source differs')
-    if cfg['schema'] == 'jungle-misty-scale-v1':
+    if cfg['schema'] in ('jungle-misty-scale-v1', 'jungle-misty-pt-scale-v1'):
         evaluators, portable = load_scale_models(root, cfg)
     else:
         scfg = json.loads(_binding(root,cfg['student_protocol']).read_text())
@@ -148,7 +170,7 @@ def probe(root,protocol,cfg,compiler):
         checked.append({'id':name,'position':p.to_dict(),'position_sha256':position_hash(p),
                         'native_codes':codes,'native_moves':[list(m) for m in moves],'legal_count':len(moves)})
     forwards=[]
-    if cfg['schema'] == 'jungle-misty-scale-v1':
+    if cfg['schema'] in ('jungle-misty-scale-v1', 'jungle-misty-pt-scale-v1'):
         from .context import observation
         for i,item in enumerate(openings['games']):
             for p in Game.replay(item['log']).positions[-2:]:
@@ -357,10 +379,13 @@ def verify(root,protocol,cfg):
 
 def run(root,protocol,phase,compiler='rustc'):
     cfg=committed_config(root,protocol)
-    if cfg['schema'] == 'jungle-misty-scale-v1':
+    if cfg['schema'] in ('jungle-misty-scale-v1', 'jungle-misty-pt-scale-v1'):
         limits={'max_depth':64,'max_nodes':2000000,'time_limit':0.1}
         expected={f'F1-H512-{c}-seed{s}' for s in (1729,1730,1731) for c in ('C10-L','C100-L','R10')}
-        if (len(inventory(cfg))!=288 or set(cfg['students'])!=expected or cfg['opening_count']!=4
+        if cfg['schema'] == 'jungle-misty-pt-scale-v1':
+            expected={f'PT-H128-{c}-seed{s}' for s in (1729,1730,1731) for c in ('C10-L','C100-L')}
+        count = 192 if cfg['schema'] == 'jungle-misty-pt-scale-v1' else 288
+        if (len(inventory(cfg))!=count or set(cfg['students'])!=expected or cfg['opening_count']!=4
                 or cfg['opening_plies']!=16 or any(v!={'model':k,'search':'optimized','limits':limits}
                                                     for k,v in cfg['students'].items())
                 or cfg['tiers']!={'Misty-D1':{'depth':1,'movetime':0,'nodes':200000},
