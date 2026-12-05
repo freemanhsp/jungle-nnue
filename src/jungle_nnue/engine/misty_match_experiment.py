@@ -20,6 +20,7 @@ from .native_misty import Misty, fen, parse_reply
 from .optimized_search import search as optimized
 from .optimized_search import ALGORITHM
 from .rules import Move, Position, adjudicate, legal_moves
+from .relation_misty import SCHEMA as RELATION_SCHEMA, load_relation_models, validate_protocol
 from .search import search as legacy
 from .search_experiment import identity, line_audit, load
 from .verification import independent_play, independent_moves, independent_outcome, replay
@@ -93,7 +94,9 @@ def binding(root, protocol, cfg):
     for path in ('jungle-engine/src/main.rs','jungle_rust/src/engine.rs','LICENSE'):
         if sha256_file(root/'reference-sources/misty-jungle'/path) != sources[path]:
             raise ValueError('native snapshot source differs')
-    if cfg['schema'] in ('jungle-misty-scale-v1', 'jungle-misty-pt-scale-v1'):
+    if cfg['schema'] == RELATION_SCHEMA:
+        evaluators, portable = load_relation_models(root, cfg)
+    elif cfg['schema'] in ('jungle-misty-scale-v1', 'jungle-misty-pt-scale-v1'):
         evaluators, portable = load_scale_models(root, cfg)
     else:
         scfg = json.loads(_binding(root,cfg['student_protocol']).read_text())
@@ -172,7 +175,7 @@ def probe(root,protocol,cfg,compiler):
         checked.append({'id':name,'position':p.to_dict(),'position_sha256':position_hash(p),
                         'native_codes':codes,'native_moves':[list(m) for m in moves],'legal_count':len(moves)})
     forwards=[]
-    if cfg['schema'] in ('jungle-misty-scale-v1', 'jungle-misty-pt-scale-v1'):
+    if cfg['schema'] in ('jungle-misty-scale-v1', 'jungle-misty-pt-scale-v1', RELATION_SCHEMA):
         from .context import observation
         for i,item in enumerate(openings['games']):
             for p in Game.replay(item['log']).positions[-2:]:
@@ -381,7 +384,9 @@ def verify(root,protocol,cfg):
 
 def run(root,protocol,phase,compiler='rustc'):
     cfg=committed_config(root,protocol)
-    if cfg['schema'] in ('jungle-misty-scale-v1', 'jungle-misty-pt-scale-v1'):
+    if cfg['schema'] == RELATION_SCHEMA:
+        validate_protocol(cfg)
+    elif cfg['schema'] in ('jungle-misty-scale-v1', 'jungle-misty-pt-scale-v1'):
         limits={'max_depth':64,'max_nodes':2000000,'time_limit':0.1}
         expected={f'F1-H512-{c}-seed{s}' for s in (1729,1730,1731) for c in ('C10-L','C100-L','R10')}
         if cfg['schema'] == 'jungle-misty-pt-scale-v1':

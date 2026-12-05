@@ -2,6 +2,8 @@
 
 更新日期：2026-12-05。
 
+Misty关系表示对照：`PYTHONPATH=src:tests .venv/bin/python -B -m unittest test_relation_misty test_misty_scale test_misty_interface -v`，新增三项风险检查覆盖45轨迹完整身份／固定十万种子选择、外来核验拒绝，以及共同搜索／档位／数量预算约束。真实v3加载前向、原生探针与48盘棋谱／PV核验另作独立阶段，不加入默认单测。
+
 Misty数据规模复核：`PYTHONPATH=src:tests .venv/bin/python -B -m unittest test_misty_scale test_misty_interface -v`，新增三项检查覆盖九个预选种子身份／缺失与重复拒绝、外来训练核验receipt拒绝，以及独立概率模型与真实优化搜索PV接口。实际288局按[方案](../docs/experiments/misty-scale/plan.md)独立执行，不进入默认单测。
 
 Dandelion 预算停止核验边界：`.venv/bin/python -B -m unittest discover -s tests -p 'test_dandelion_audit_scope.py' -v`，五项小检查覆盖完整赛程／显式前缀、缺盘乱序、伪造完成／中断胜负、未回答请求的完整历史，以及中断盘不进入胜负分母。真实保存记录独立核验见[范围说明](../docs/experiments/dandelion-matches/scope-and-analysis.md)，不重跑比赛。
