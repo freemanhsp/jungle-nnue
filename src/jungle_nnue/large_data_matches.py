@@ -17,6 +17,20 @@ from .pikafish_transfer.inference import TransferCPU
 from .restart_matches import _binding, _write, make_openings, inventory, summarize
 
 
+class PortableEvaluator:
+    """Adapt an independent probability model to the scalar search-audit API."""
+
+    def __init__(self, model):
+        self.model = model
+
+    def predict(self, record):
+        return self.model.predict(record)
+
+    def __call__(self, position):
+        win, loss, _ = self.predict(observation(position, check_terminal=False))
+        return win - loss
+
+
 def selected_players(result):
     players = {}
     for trial in result['trials']:
@@ -95,10 +109,10 @@ def _run(root, protocol, cfg, base, forbidden):
         document = json.loads(_binding(root, item).read_text())
         if item['spec']['kind'] == 'f1':
             models[name] = WideF1Evaluator(document, item['spec'], item['binding'])
-            portable[name] = CPUModel(document)
+            portable[name] = PortableEvaluator(CPUModel(document))
         else:
             models[name] = FastEvaluator(document, item['spec'], item['binding'])
-            portable[name] = TransferCPU(document)
+            portable[name] = PortableEvaluator(TransferCPU(document))
     openings = make_openings(cfg, set(forbidden['families']))
     _write(base / 'openings.json', openings)
     forward = []
