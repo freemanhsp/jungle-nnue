@@ -2,6 +2,8 @@
 
 更新日期：2026-12-06。
 
+BrainKing标签／Terra混合对照：入口为 `PYTHONPATH=src:tests .venv/bin/python -B -m unittest test_brainking_labels test_brainking_terra_study test_brainking_terra_matches -v`。3项导入风险、5项训练风险和8项比赛风险覆盖完整前缀／供应别名／传递保护、分量等权与固定域配额、相同采样流／不重复乘权、完整分量探针、独立换方regret及非有限回执、18份权重身份／8组互战／六学生四档／同开局配对。实现时分别通过，关联19项旧width／Misty回归通过；真实12条训练和32＋96盘对局按[冻结协议](../docs/experiments/brainking-terra/protocol.md)独立执行，不加入日常单测。
+
 Misty关系表示对照：`PYTHONPATH=src:tests .venv/bin/python -B -m unittest test_relation_misty test_misty_scale test_misty_interface -v`，风险检查覆盖45轨迹完整身份／固定十万种子选择、外来核验拒绝、共同搜索／档位／数量预算，以及独立的一秒32盘协议和旧开局配对／新开局排除。真实v3加载前向、原生探针与完整棋谱／PV核验另作独立阶段，不加入默认单测。
 
 Misty数据规模复核：`PYTHONPATH=src:tests .venv/bin/python -B -m unittest test_misty_scale test_misty_interface -v`，新增三项检查覆盖九个预选种子身份／缺失与重复拒绝、外来训练核验receipt拒绝，以及独立概率模型与真实优化搜索PV接口。实际288局按[方案](../docs/experiments/misty-scale/plan.md)独立执行，不进入默认单测。
