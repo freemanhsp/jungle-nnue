@@ -1,6 +1,6 @@
 # H512共同两层互战结果
 
-实验日期：2026-12-06。更新日期：2026-12-06。比赛在871ebd1干净独立工作树运行，预定36盘全部完成，保存记录核验通过。Misty每手1秒场次另行进行，不混入本页分母。
+实验日期：2026-12-06。更新日期：2026-12-06。比赛在871ebd1干净独立工作树运行，预定36盘全部完成，保存记录核验通过。[Misty每手1秒场次](results.md)也已完成并核验，不混入本页分母。
 
 ## 起始问题
 
@@ -32,4 +32,4 @@ Terra-C10平均开发CE改善，却对自身H128为0胜2和2负；Dedup-C100平�
 
 36盘均完整，无中断或未开始；耗时164.02秒／2.73分钟，共980,691节点。独立核对6,923实际半步、13,810主变半步、32个搜索终局声明，最大评分误差6.384e−16。全部在冻结30分钟／3,000万节点预算内；没有新教师、训练或独立确认。
 
-[分析证据](direct-analysis.json)、[运行与逐盘核验摘要](direct-run.json)、[36盘CSV](direct-games.csv)、[12比赛模型](direct-models.csv)、[共同开局](openings.json)保存轻量指标与哈希；完整棋谱、搜索响应与原始核验在artifacts/runs/pt-relation-width/v1/direct/。本页不估算稳定Elo或普通人水平；Misty用按时搜索，随后单独回答外部对手问题。
+[分析证据](direct-analysis.json)、[运行与逐盘核验摘要](direct-run.json)、[36盘CSV](direct-games.csv)、[12比赛模型](direct-models.csv)、[共同开局](openings.json)保存轻量指标与哈希；完整棋谱、搜索响应与原始核验在artifacts/runs/pt-relation-width/v1/direct/。本页不估算稳定Elo或普通人水平；Misty用按时搜索，[整体报告](results.md)单独回答外部对手问题。

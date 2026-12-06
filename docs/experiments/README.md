@@ -2,7 +2,7 @@
 
 更新日期：2026-12-06。
 
-2026-12-06完成[Dedup／Terra H512三档训练](pt-relation-width/training-results.md)：18条／三种子，Dedup十万平均CE由0.715484降至0.700333；Terra一万由0.749188降至0.712753，十万由0.616610升至0.625930。18轨迹／270曲线点／783,552保存行核验通过；[逐种子宽度差值](pt-relation-width/width-seed-comparisons.csv)、[曝光诊断](pt-relation-width/training-diagnostics.csv)与[协议](pt-relation-width/protocol.md)可查。[36盘共同两层互战](pt-relation-width/direct-results.md)完成并核验，H512对各自H128合计1胜16和7负，十万Dedup-H512对Terra-H512四胜；96盘1秒Misty进行中，不从CE直接推定棋力。
+2026-12-06完成[Dedup／Terra H512三档训练](pt-relation-width/training-results.md)及[36盘互战／96盘Misty](pt-relation-width/results.md)，全部核验通过。18轨迹／三种子中，Dedup十万平均CE由0.715484降至0.700333；Terra一万由0.749188降至0.712753，十万由0.616610升至0.625930。H512对各自H128共同两层合计1胜16和7负；1秒Misty三档菜单得分Dedup37.5%／40.625%／37.5%，Terra34.375%／34.375%／46.875%，十万Terra本批最高但直接对十万Dedup四负，不能据CE或单菜单认定全面最强。[逐种子宽度差值](pt-relation-width/width-seed-comparisons.csv)、[曝光诊断](pt-relation-width/training-diagnostics.csv)、[Misty分析](pt-relation-width/misty-analysis.json)、[核验](pt-relation-width/misty-verification.json)及[96盘CSV](pt-relation-width/misty-games.csv)可查；本轮收束，仅两开局／seed1729，无新教师／独立确认。
 
 2026-12-06完成[地形共享PT一秒Misty32盘](pt-terrain-misty-1s/results.md)：固定权重、学生1秒、原四档对手；两旧开局16条件配对25%→28.125%，完成深度中位2→4，4改善／9相同／3退化。新增两开局16盘62.5%，本轮32盘合计13胜3和16负／45.3125%，T100八负；全量独立核验通过，不能将新旧总分差全部归因时间。[方案](pt-terrain-misty-1s/plan.md)、[时间配对CSV](pt-terrain-misty-1s/timing-pairs.csv)、[32盘CSV](pt-terrain-misty-1s/games.csv)、[分析证据](pt-terrain-misty-1s/evidence.json)、[核验](pt-terrain-misty-1s/verification.json)和[源码不变对照](pt-terrain-misty-1s/control-check.json)可查，无新训练／教师。
 
