@@ -4,6 +4,8 @@
 
 沿用[固定v2规则与网络](pikafish-transfer-v2.md)，新增独立版本的表示，旧v2词表、spec和导出仍可加载。P固定1008行，H、镜像、乘积、17上下文、32／32后层及W/L/D顺序不变。
 
+[统一模型名称](../model-names.md)将none／full／dedup／relative／terrain分别称为P-H128／PT-Full-H128／PT-Dedup-H128／PT-Relative-H128／PT-Terra-H128；H按实际spec填写。Terra是terrain的可读简称，代码mode和冻结证据ID继续沿用原值。
+
 ## 编码合同
 
 spec只含hidden（2～8192偶数）、mode和mirror布尔。mode为none／full／dedup／relative／terrain。v3 feature schema为jungle-pikafish-relation-granularity-context-v3，model schema为jungle-pikafish-relation-granularity-float-json-v3；旧v2加载器拒绝v3文档。
