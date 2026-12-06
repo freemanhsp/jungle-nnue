@@ -1,6 +1,8 @@
 # 实验组织
 
-更新日期：2026-12-06。
+更新日期：2026-12-07。
+
+新增[十万标签之后的完整实验总览与强化学习评审材料](2026-12-07-supervised-to-rl-review.md)：汇总同源C10/C100、五种关系表示、Terra一秒搜索、Dedup／Terra H512三档和BrainKing五万／联合来源全部实验，补齐一万标签、0028、教师与搜索诊断背景及未完成延伸。核心99条新训练／1,156盘新完整比赛，32复用比较另计；逐轮列原问题、配方、拟合／排序／实战、曝光、核验和限制。提供RL设施盘点、监督数据聚合／价值型RL／策略与MCTS候选区别及12项外部评审问题；只是整理，不启动新训练或决定进入RL。
 
 2026-12-06完成[BrainKing五万标签Terra整体验收](brainking-terra/results.md)：实际49,987条／3,981盘，12新轨迹、六旧C100控制、32互战及96Misty全部核验。H128 B50／联合／旧C100菜单得分50%／62.5%／37.5%，H512为53.125%／65.625%／46.875%；联合组平均CE0.561370／0.548611，优于各自旧C100，联合组对自身旧控制互战H128为3胜1和、H512为2胜1和1负。但联合组H512对H128为0胜3和1负，不能全面升格宽度。训练20.90分钟／Misty109.05分钟，全部保存记录核验；[训练结果](brainking-terra/training-results.md)、[96盘CSV](brainking-terra/misty-games.csv)、[配对CSV](brainking-terra/misty-paired-comparisons.csv)与[核验](brainking-terra/misty-verification.json)可查。本轮收束，两开局／seed1729、已观察dev、无新教师／独立确认。
 
