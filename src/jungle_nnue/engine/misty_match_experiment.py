@@ -24,6 +24,8 @@ from .relation_misty import (SCHEMA as RELATION_SCHEMA, TIME_SCHEMA, load_relati
                              validate_protocol, timed_openings)
 from ..relation_width_matches import (MISTY_SCHEMA as WIDTH_SCHEMA, load_width_models,
                                      load_width_openings, validate_protocol as validate_width_protocol)
+from ..brainking_terra_matches import (MISTY_SCHEMA as BRAINKING_SCHEMA, load_brainking_models,
+                                     load_brainking_openings, validate_protocol as validate_brainking_protocol)
 from .search import search as legacy
 from .search_experiment import identity, line_audit, load
 from .verification import independent_play, independent_moves, independent_outcome, replay
@@ -97,7 +99,9 @@ def binding(root, protocol, cfg):
     for path in ('jungle-engine/src/main.rs','jungle_rust/src/engine.rs','LICENSE'):
         if sha256_file(root/'reference-sources/misty-jungle'/path) != sources[path]:
             raise ValueError('native snapshot source differs')
-    if cfg['schema'] == WIDTH_SCHEMA:
+    if cfg['schema'] == BRAINKING_SCHEMA:
+        evaluators, portable = load_brainking_models(root, cfg)
+    elif cfg['schema'] == WIDTH_SCHEMA:
         evaluators, portable = load_width_models(root, cfg)
     elif cfg['schema'] in (RELATION_SCHEMA, TIME_SCHEMA):
         evaluators, portable = load_relation_models(root, cfg)
@@ -122,6 +126,8 @@ def inventory(cfg):
 
 
 def load_openings(root,cfg):
+    if cfg['schema'] == BRAINKING_SCHEMA:
+        return load_brainking_openings(root, cfg)
     if cfg['schema'] == WIDTH_SCHEMA:
         return load_width_openings(root, cfg)
     forbidden=set()
@@ -184,7 +190,7 @@ def probe(root,protocol,cfg,compiler):
         checked.append({'id':name,'position':p.to_dict(),'position_sha256':position_hash(p),
                         'native_codes':codes,'native_moves':[list(m) for m in moves],'legal_count':len(moves)})
     forwards=[]
-    if cfg['schema'] in ('jungle-misty-scale-v1', 'jungle-misty-pt-scale-v1', RELATION_SCHEMA, TIME_SCHEMA, WIDTH_SCHEMA):
+    if cfg['schema'] in ('jungle-misty-scale-v1', 'jungle-misty-pt-scale-v1', RELATION_SCHEMA, TIME_SCHEMA, WIDTH_SCHEMA, BRAINKING_SCHEMA):
         from .context import observation
         for i,item in enumerate(openings['games']):
             for p in Game.replay(item['log']).positions[-2:]:
@@ -393,7 +399,9 @@ def verify(root,protocol,cfg):
 
 def run(root,protocol,phase,compiler='rustc'):
     cfg=committed_config(root,protocol)
-    if cfg['schema'] == WIDTH_SCHEMA:
+    if cfg['schema'] == BRAINKING_SCHEMA:
+        validate_brainking_protocol(cfg)
+    elif cfg['schema'] == WIDTH_SCHEMA:
         validate_width_protocol(cfg)
     elif cfg['schema'] in (RELATION_SCHEMA, TIME_SCHEMA):
         validate_protocol(cfg)
