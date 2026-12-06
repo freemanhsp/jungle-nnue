@@ -148,8 +148,10 @@ def import_labels(root, protocol):
     if target.exists():
         raise ValueError('preserve previous BrainKing import')
     bindings = {k: _binding(root, v) for k, v in cfg['inputs'].items()}
-    prior = _json(bindings['teacher_manifest'].read_bytes()); teacher = prior['teacher_spec']
-    if not prior['ready_for_exploratory_training'] or teacher.get('backend') != 'cuda':
+    prior = _json(bindings['teacher_manifest'].read_bytes())
+    teacher = _json(_binding(root, prior['teacher_spec']).read_bytes())
+    if (not prior['ready_for_exploratory_training'] or teacher.get('backend') != 'cuda'
+            or teacher != prior['remote_binding']['teacher_spec']):
         raise ValueError('prior verified CUDA label import required')
     old_families = {}
     for domain in ('natural', 'dev', 'c100000'):
