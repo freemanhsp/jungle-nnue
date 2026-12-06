@@ -219,7 +219,7 @@ def prepare(root, protocol):
                 for kind in ("checkpoint", "curve"):
                     _binding(root, {"path": t[kind + "_path"], "sha256": t[kind + "_sha256"]})
     sources = [{"kind": "direct",
-                "result": _bound(root, "docs/experiments/pt-relation-width/direct-run.json"),
+                "result": _bound(root, "artifacts/runs/pt-relation-width/v1/direct/result.json"),
                 "verification": _bound(root, "docs/experiments/pt-relation-width/direct-analysis.json")},
                {"kind": "misty",
                 "result": _bound(root, "docs/experiments/pt-relation-width/misty-matches.json"),
