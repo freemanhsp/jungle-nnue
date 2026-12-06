@@ -2,6 +2,12 @@
 
 更新日期：2026-12-06。
 
+## 2026-12-06 BrainKing标签Terra对照：已导入，训练待启动
+
+用户提供labeled-50000.zip，要求PT-Terra-H128／H512各做只加BrainKing、BrainKing加旧十万两种训练及模型／Misty对弈。已完成[来源审查](experiments/brainking-terra/source-review.md)和8985d58干净树正式导入：50,000条／3,982盘，240,685半步完整已保存前缀重放通过；9163046整盘13条受封存NPZ关联保护，实际49,987条／3,981盘／3,728分量，31.67秒完成，教师调用0。轻量[导入审计](experiments/brainking-terra/import-audit.json)与[清单](experiments/brainking-terra/import-manifest.json)随Git。
+
+[冻结方案](experiments/brainking-terra/protocol.md)规定12新轨迹、三种子、每轨迹24,576更新，两组自然／BrainKing／NPZ配额16／48／0与16／32／16；旧C100六轨迹复用。沿用已观察dev730、Terra数学和优化器，准备32盘共同两层及96盘学生1秒Misty同新开局比较，尚无新训练／比赛结果。原HTML、整盘末段、原生教师响应／PV未取得，本轮不扩大来源认证、不读取旧独立确认标签。
+
 ## 2026-12-06 Dedup／Terra H512三档与对弈收束
 
 用户授权两表示扩为H512、三档训练及相互／Misty对弈。[协议](experiments/pt-relation-width/protocol.md)与实现冻结145ee63，在独立干净worktree完成18条新轨迹，复用旧H128对应18条权重与已有标签。[训练结果](experiments/pt-relation-width/training-results.md)：Dedup三档平均CE为0.801052／0.771706／0.700333；Terra为0.799467／0.712753／0.625930。Dedup十万改善、Terra一万改善，但Terra十万略退化，扩宽无一致收益。442,368次正式更新73.29分钟／1.729GB；18条、270曲线点、783,552保存行及144便携前向核验通过。
