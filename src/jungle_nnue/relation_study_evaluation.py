@@ -17,7 +17,7 @@ from .large_data_training import load
 from .leaf_transfer_matches import play_game, audit_game, game_metrics
 from .pikafish_transfer.relation_evaluator import RelationFastEvaluator
 from .pikafish_transfer.relation_model import RelationNetwork, RelationCPU
-from .relation_study import config, metadata, MODES, CONDITIONS
+from .relation_study import config, metadata, layout, WIDTH_SCHEMA, MODES, CONDITIONS
 from .restart_matches import make_openings, inventory, summarize
 from .supervision_training import digest_state
 from .engine.teacher import write_json
@@ -48,17 +48,21 @@ def independent_metrics(rows, p):
 
 def verify(root, protocol):
     root = Path(root); cfg = config(root, protocol)
+    modes, hidden = layout(cfg)
+    planned = len(modes) * len(CONDITIONS) * len(cfg["seeds"])
     base = root / cfg["output"] / "training"
     result = json.loads((base / "result.json").read_text())
     current = metadata(root, root / protocol)
     if result["code_sha256"] != current["code_sha256"] or result["protocol_sha256"] != current["protocol_sha256"]:
         raise ValueError("training source/protocol changed")
-    expected = {(m, c, s) for m in MODES for c in CONDITIONS for s in cfg["seeds"]}
-    if len(result["trials"]) != 45 or {(t["mode"], t["data_condition"], t["seed"]) for t in result["trials"]} != expected:
-        raise ValueError("all 45 trajectories are required")
+    expected = {(m, c, s) for m in modes for c in CONDITIONS for s in cfg["seeds"]}
+    if len(result["trials"]) != planned or {(t["mode"], t["data_condition"], t["seed"]) for t in result["trials"]} != expected:
+        raise ValueError("all declared trajectories are required")
     started = time.perf_counter(); deadline = started + cfg["verification_seconds"]
     rows, _, _ = load(root, cfg); maximum = 0.; curves = forwards = saved_rows = 0
     for trial in result["trials"]:
+        if trial["spec"] != {"hidden": hidden, "mode": trial["mode"], "mirror": True}:
+            raise ValueError("selected model width or representation differs")
         if time.perf_counter() >= deadline:
             raise TimeoutError("verification budget exceeded")
         for field in ("path", "checkpoint_path", "curve_path"):
@@ -78,6 +82,15 @@ def verify(root, protocol):
             raise ValueError("selection/budget differs")
         cp = torch.load(root / trial["checkpoint_path"], weights_only=True, map_location="cpu")
         model = RelationNetwork(trial["spec"], seed=trial["seed"])
+        expected_binding = {"protocol_sha256": result["protocol_sha256"], "mode": trial["mode"],
+                            "condition": trial["data_condition"], "seed": trial["seed"],
+                            "step": trial["selected_step"]}
+        if cfg["schema"] == WIDTH_SCHEMA:
+            expected_binding["hidden"] = hidden
+        if (cp["spec"] != trial["spec"] or trial["binding"] != expected_binding
+                or sum(p.numel() for p in model.parameters()) != trial["parameters"]
+                or digest_state(model) != trial["initial_sha256"]):
+            raise ValueError("checkpoint spec, initialization or declared binding differs")
         model.load_state_dict(cp["model"])
         if cp["binding"] != trial["binding"] or digest_state(model) != trial["selected_sha256"]:
             raise ValueError("checkpoint state/binding differs")
@@ -104,7 +117,7 @@ def verify(root, protocol):
         raise ValueError("saved metrics/independent forward differ")
     report = {"schema": "jungle-relation-verification-v1", "passed": True,
               "training_result_sha256": sha256_file(base / "result.json"),
-              "trajectories": 45, "curve_points_checked": curves,
+              "trajectories": planned, "curve_points_checked": curves,
               "selected_prediction_rows_checked": saved_rows, "portable_forwards": forwards,
               "max_error": maximum, "elapsed_seconds": time.perf_counter() - started}
     write_json(root / cfg["output"] / "verification.json", report)
@@ -113,12 +126,13 @@ def verify(root, protocol):
 
 def analyze(root, protocol):
     root = Path(root); cfg = config(root, protocol); base = root / cfg["output"]
+    modes, hidden = layout(cfg)
     result = json.loads((base / "training/result.json").read_text())
     receipt = json.loads((base / "verification.json").read_text())
     if not receipt["passed"] or receipt["training_result_sha256"] != sha256_file(base / "training/result.json"):
         raise ValueError("training must be verified before analysis")
     summary = {}; selections = []; learning = []
-    for mode in MODES:
+    for mode in modes:
         summary[mode] = {}
         for condition in CONDITIONS:
             members = [t for t in result["trials"] if t["mode"] == mode and t["data_condition"] == condition]
@@ -148,9 +162,11 @@ def analyze(root, protocol):
                         "natural_ce": entry["scores"]["natural"]["metrics"]["teacher_cross_entropy"],
                         "dev_ce": entry["scores"]["dev"]["metrics"]["teacher_cross_entropy"],
                         "dev_kl": entry["scores"]["dev"]["metrics"]["teacher_kl"]})
+    adjacent = (("terrain", "dedup"),) if hidden == 512 else (
+        ("full", "none"), ("dedup", "full"), ("relative", "dedup"), ("terrain", "relative"))
     comparisons = {c: {a + "-" + b: summary[a][c]["domains"]["dev"]["teacher_cross_entropy"]
                        - summary[b][c]["domains"]["dev"]["teacher_cross_entropy"]
-                       for a, b in (("full", "none"), ("dedup", "full"), ("relative", "dedup"), ("terrain", "relative"))}
+                       for a, b in adjacent}
                    for c in CONDITIONS}
     report = {"schema": "jungle-relation-analysis-v1", "summary": summary, "comparisons_dev_ce": comparisons,
               "scope": "observed development set; descriptive, no independent confirmation",
@@ -168,6 +184,8 @@ def analyze(root, protocol):
 
 def matches(root, protocol):
     root = Path(root); cfg = config(root, protocol); base = root / cfg["output"]
+    if layout(cfg)[1] != 128:
+        raise ValueError("H512 matches require the separate committed width-match protocol")
     result = json.loads((base / "training/result.json").read_text())
     receipt = json.loads((base / "verification.json").read_text())
     if not receipt["passed"] or receipt["training_result_sha256"] != sha256_file(base / "training/result.json"):
