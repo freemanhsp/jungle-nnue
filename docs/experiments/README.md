@@ -2,7 +2,7 @@
 
 更新日期：2026-12-06。
 
-2026-12-06启动[BrainKing五万标签Terra对照](brainking-terra/protocol.md)：导入实际49,987条／3,981盘，关联受保护对局13条隔离。固定H128／H512、B50／B50C100、三种子12条新训练，保留原6,134TRAIN和已观察dev730；复用六份旧C100权重，计划32盘共同两层与96盘学生1秒Misty。两新组合域权重25%／75%和25%／50%／25%，只研究来源混合配方，尚无新训练或棋力结果。[来源审查](brainking-terra/source-review.md)、[实际导入审计](brainking-terra/import-audit.json)可查。
+2026-12-06完成[BrainKing五万标签Terra训练](brainking-terra/training-results.md)：49,987条／3,981盘，H128／H512×两组合×三种子12轨迹及六旧C100控制核验通过。平均dev CE：H128 B50／B50C100为0.648517／0.561370，H512为0.643775／0.548611；联合配方各种子优于旧C100和B50，H128同子力regret仍退化，棋力待32互战／96Misty。20.90分钟／352.98MB，180曲线点、1,282,212保存预测核验通过。[协议](brainking-terra/protocol.md)、[模型清单](brainking-terra/models.csv)、[曝光诊断](brainking-terra/training-diagnostics.csv)和[核验](brainking-terra/training-verification.json)可查；无新教师／独立确认。
 
 2026-12-06完成[Dedup／Terra H512三档训练](pt-relation-width/training-results.md)及[36盘互战／96盘Misty](pt-relation-width/results.md)，全部核验通过。18轨迹／三种子中，Dedup十万平均CE由0.715484降至0.700333；Terra一万由0.749188降至0.712753，十万由0.616610升至0.625930。H512对各自H128共同两层合计1胜16和7负；1秒Misty三档菜单得分Dedup37.5%／40.625%／37.5%，Terra34.375%／34.375%／46.875%，十万Terra本批最高但直接对十万Dedup四负，不能据CE或单菜单认定全面最强。[逐种子宽度差值](pt-relation-width/width-seed-comparisons.csv)、[曝光诊断](pt-relation-width/training-diagnostics.csv)、[Misty分析](pt-relation-width/misty-analysis.json)、[核验](pt-relation-width/misty-verification.json)及[96盘CSV](pt-relation-width/misty-games.csv)可查；本轮收束，仅两开局／seed1729，无新教师／独立确认。
 

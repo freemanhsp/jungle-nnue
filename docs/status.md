@@ -2,11 +2,13 @@
 
 更新日期：2026-12-06。
 
-## 2026-12-06 BrainKing标签Terra对照：已导入，训练待启动
+## 2026-12-06 BrainKing标签Terra对照：训练已验收，比赛待启动
 
 用户提供labeled-50000.zip，要求PT-Terra-H128／H512各做只加BrainKing、BrainKing加旧十万两种训练及模型／Misty对弈。已完成[来源审查](experiments/brainking-terra/source-review.md)和8985d58干净树正式导入：50,000条／3,982盘，240,685半步完整已保存前缀重放通过；9163046整盘13条受封存NPZ关联保护，实际49,987条／3,981盘／3,728分量，31.67秒完成，教师调用0。轻量[导入审计](experiments/brainking-terra/import-audit.json)与[清单](experiments/brainking-terra/import-manifest.json)随Git。
 
-[冻结方案](experiments/brainking-terra/protocol.md)规定12新轨迹、三种子、每轨迹24,576更新，两组自然／BrainKing／NPZ配额16／48／0与16／32／16；旧C100六轨迹复用。沿用已观察dev730、Terra数学和优化器，准备32盘共同两层及96盘学生1秒Misty同新开局比较，尚无新训练／比赛结果。原HTML、整盘末段、原生教师响应／PV未取得，本轮不扩大来源认证、不读取旧独立确认标签。
+[训练结果](experiments/brainking-terra/training-results.md)：39907c3干净冻结树12条新轨迹共294,912更新，1254.09秒／352.98MB；180 dev曲线点、1,282,212保存预测、126便携前向、采样曝光和六旧控制全部核验，最大误差3.69e−7。H128 B50／B50C100平均CE0.648517／0.561370，H512为0.643775／0.548611；联合配方两宽度三个种子均优于旧C100及B50，联合组扩宽平均改善0.012759。H128同子力regret仍比旧C100差；多数B50较早选点，不能把更大来源池直接归为棋力收益。
+
+[冻结方案](experiments/brainking-terra/protocol.md)规定自然／BrainKing／NPZ配额16／48／0与16／32／16，旧C100六轨迹复用。沿用已观察dev730、Terra数学和优化器；比赛prepare已绑定18份权重、两新16步开局与上一轮132份棋谱排除，计划32盘共同两层及96盘学生1秒Misty同开局比较，尚无新比赛结果。原HTML、整盘末段、原生教师响应／PV未取得，不扩大来源认证、不读取旧独立确认标签。
 
 ## 2026-12-06 Dedup／Terra H512三档与对弈收束
 
