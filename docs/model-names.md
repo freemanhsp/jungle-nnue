@@ -22,10 +22,11 @@
 | `P-H128` | 位置迁移模型 | P；v2 `relations=none`／v3 `mode=none` | 136,291 | 已训练；[关系表示对照](experiments/pt-relation-optimization/results.md) |
 | `PT-Full-H128` | 完整关系模型 | 完整PT／旧PT-H128；v2 `relations=both`／v3 `mode=full` | 3,742,819 | 已训练；[关系表示对照](experiments/pt-relation-optimization/results.md) |
 | `PT-Dedup-H128` | 互反去重关系模型 | 互反去重PT；v3 `mode=dedup` | 2,488,931 | 已训练；[关系表示对照](experiments/pt-relation-optimization/results.md) |
+| `PT-Dedup-H512` | 加宽互反去重关系模型 | v3 `mode=dedup, hidden=512` | 9,946,595 | 三档／三种子已训练并核验；[扩宽结果](experiments/pt-relation-width/training-results.md) |
 | `PT-Relative-H128` | 相对位置共享关系模型 | 相对共享PT；v3 `mode=relative` | 250,979 | 已训练；[关系表示对照](experiments/pt-relation-optimization/results.md) |
 | **`PT-Terra-H128`** | **地形共享关系模型** | 地形共享PT／PT-T-H128；v3 `mode=terrain` | **478,819** | 已训练；[一秒Misty对弈](experiments/pt-terrain-misty-1s/results.md) |
 | `P-H3592` | 近参数位置迁移模型 | 0028中的CAP；位置输入，主宽度3,592 | 3,742,315 | 已训练；[0028结果](experiments/search-leaf-transfer/results.md) |
-| `PT-Terra-H512` | 加宽地形共享关系模型 | 拟议的 `mode=terrain, hidden=512` | 1,906,147（结构公式计算） | **尚未训练**，名称不代表已有权重 |
+| `PT-Terra-H512` | 加宽地形共享关系模型 | v3 `mode=terrain, hidden=512` | 1,906,147 | 三档／三种子已训练并核验；[扩宽结果](experiments/pt-relation-width/training-results.md) |
 
 F1与P虽然都使用位置输入，但视角、激活、上下文结合方式和后层不同，不能互称。完整PT与地形PT的差异是关系表示，名称中的H单独说明宽度。P／PT当前后续两层仍为32／32，单独把H改成512不会把后层也改成512。参数公式与编码见[迁移v2](specs/pikafish-transfer-v2.md)和[关系粒度v3](specs/pikafish-relations-v3.md)。
 
@@ -78,4 +79,4 @@ F1与P虽然都使用位置输入，但视角、激活、上下文结合方式�
 
 这些时间来自各轨迹的`result.json`，包含随机初始化、抽样计划、完整训练、检查点评分、全池评分、导出与轨迹内前向核对；共享数据加载／特征编码在轨迹计时之外。三条合计约2.50分钟。完整五表示×三数据档×三种子的45条流程共50.43分钟，不能作为单个地形模型的训练耗时。seed1729虽保留18,432步权重，实际仍训练至24,576步，未单独记录到选点的纯训练用时。
 
-仅将地形方案H128改为H512，输入地址仍3,684，后层仍32／32，参数由478,819变成1,906,147，约四倍。特征表、激活与优化器状态开销增大，但Python编码等开销不随H同比增加，不能把四倍参数直接写成已测四倍耗时。当前没有PT-Terra-H512的耗时、开发指标或对弈证据；可检验表达容量与泛化是否改善，同时须记录每次估值耗时及相同思考时间下的搜索深度。
+仅将地形方案H128改为H512，输入地址仍3,684，后层仍32／32，参数由478,819变成1,906,147，约四倍。2026-12-06已完成[H512三档训练](experiments/pt-relation-width/training-results.md)：C100三个种子完整单轨迹为149.34／152.36／151.23秒，约为原对应H128的3.09／3.05／2.93倍；共享编码仍另计。Terra-H512一万档平均开发CE改善，十万档平均反而略退化；相同思考时间的搜索深度与棋力由后续比赛单独报告，不能从四倍参数推定收益。

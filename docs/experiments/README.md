@@ -2,6 +2,8 @@
 
 更新日期：2026-12-06。
 
+2026-12-06完成[Dedup／Terra H512三档训练](pt-relation-width/training-results.md)：18条／三种子，Dedup十万平均CE由0.715484降至0.700333；Terra一万由0.749188降至0.712753，十万由0.616610升至0.625930。18轨迹／270曲线点／783,552保存行核验通过；[逐种子宽度差值](pt-relation-width/width-seed-comparisons.csv)、[曝光诊断](pt-relation-width/training-diagnostics.csv)与[协议](pt-relation-width/protocol.md)可查。36盘模型互战、96盘1秒Misty比赛已冻结待执行，不从CE直接推定棋力。
+
 2026-12-06完成[地形共享PT一秒Misty32盘](pt-terrain-misty-1s/results.md)：固定权重、学生1秒、原四档对手；两旧开局16条件配对25%→28.125%，完成深度中位2→4，4改善／9相同／3退化。新增两开局16盘62.5%，本轮32盘合计13胜3和16负／45.3125%，T100八负；全量独立核验通过，不能将新旧总分差全部归因时间。[方案](pt-terrain-misty-1s/plan.md)、[时间配对CSV](pt-terrain-misty-1s/timing-pairs.csv)、[32盘CSV](pt-terrain-misty-1s/games.csv)、[分析证据](pt-terrain-misty-1s/evidence.json)、[核验](pt-terrain-misty-1s/verification.json)和[源码不变对照](pt-terrain-misty-1s/control-check.json)可查，无新训练／教师。
 
 2026-12-05完成[十万关系模型Misty同期48盘](pt-relations-misty/results.md)：P／完整PT／地形共享PT，四档、两新开局、固定1729种子、同100毫秒；菜单得分15.625%／12.5%／25%。地形D4独有一胜，D2完整PT更高，T100三组各4负；全部原生响应／实际步／学生PV核验通过，无新训练或教师。[方案](pt-relations-misty/plan.md)、[配对与搜索证据](pt-relations-misty/evidence.json)、[48盘CSV](pt-relations-misty/games.csv)、[三模型CSV](pt-relations-misty/models.csv)及[核验](pt-relations-misty/verification.json)可查；仍只支持两开局小样本观察，不作Elo／人类认证。
